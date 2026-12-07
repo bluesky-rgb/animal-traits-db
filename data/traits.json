@@ -1,0 +1,242 @@
+[
+  {
+    "tid": "T-0001",
+    "aid": "REP-001",
+    "sys": "神经",
+    "f": "头被砍下后，蛇头仍能反射性地咬人并注入毒液。",
+    "d": "2018年5月，美国得州一名男子用铲子砍下一条约1.2米长的西部菱斑响尾蛇的头，捡起蛇头时被咬，前后用了26剂抗蛇毒血清。专家指出，蛇头在断开后至少一小时内仍可能咬人注毒；而且断头的蛇可能一次排空毒腺，比活蛇的警告性咬伤更危险。",
+    "h": "接受采访的抗蛇毒专家指出，爬行动物和哺乳动物的神经系统在这方面“接线方式”不同，人和其他哺乳动物断头后神经活动很快停止。",
+    "m": "“打死或砍了头的毒蛇就安全了”。",
+    "w": "咬合是由触碰触发的反射，不需要大脑判断；爬行动物代谢较慢，一般认为这让神经组织在断开后能维持更久（机制仍缺少系统研究）。",
+    "src": [
+      [
+        "国家地理（2018）：被砍下的蛇头差点咬死人",
+        "https://www.nationalgeographic.com/animals/article/texas-man-bit-decapitated-rattlesnake-venom-animals",
+        "媒体"
+      ],
+      [
+        "华盛顿邮报转载（2018）：A Texas man decapitated a rattlesnake, then it bit him anyway",
+        "https://www.heraldnet.com/nation-world/a-texas-man-decapitated-a-rattlesnake-then-it-bit-him-anyway/",
+        "媒体"
+      ],
+      [
+        "RNZ（2018）：26剂抗蛇毒血清",
+        "https://www.rnz.co.nz/news/world/359101/texas-man-nearly-dies-after-bite-from-severed-snake-head",
+        "媒体"
+      ]
+    ],
+    "st": "待核实",
+    "note": "目前只有媒体报道，需补充关于断头后反射持续时间的学术文献",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0002",
+    "aid": "REP-001",
+    "sys": "感官",
+    "f": "眼和鼻孔之间的颊窝能感知红外线，在黑暗中“看见”猎物的体温。",
+    "d": "颊窝约5毫米深，内外两个腔室之间隔着一层薄膜，能感知极细微的温差。2010年《自然》的一项研究发现，起作用的是TRPA1离子通道：它在颊窝神经中的活跃程度是脊髓神经的约400倍。",
+    "h": "人也有TRPA1，它让我们吃芥末、闻到芥子时感到冲鼻；响尾蛇把同一种蛋白改造成了热感应器。",
+    "m": "",
+    "w": "主要在夜间捕猎恒温的小型哺乳动物和鸟类，体温信号比光线更可靠。",
+    "src": [
+      [
+        "Gracheva et al. 2010，Nature 464:1006–1011：Molecular basis of infrared detection by snakes",
+        "https://www.nature.com/articles/nature08943",
+        "论文"
+      ],
+      [
+        "Animal Diversity Web：Crotalus atrox",
+        "https://animaldiversity.org/accounts/Crotalus_atrox/",
+        "大学"
+      ],
+      [
+        "国家地理（Ed Yong，2010）：“芥末蛋白”让响尾蛇感知热量",
+        "https://www.nationalgeographic.com/science/article/wasabi-protein-responsible-for-the-heat-seeking-sixth-sense-of-rattlesnakes",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0003",
+    "aid": "REP-001",
+    "sys": "防御",
+    "f": "尾部的响环由蜕皮残留形成，摇动频率可达每秒40到60次。",
+    "d": "每节响环是一次蜕皮留下的最后一片鳞，每蜕一次皮就多一节，而旧的末端节会脱落。",
+    "h": "相当于把自己脱下的旧皮做成了警报器。",
+    "m": "“数响环的节数就知道蛇几岁”。响环随蜕皮增加，又会不断脱落，节数不能代表年龄。",
+    "w": "向可能踩到它的大型动物提前发出警告，避免冲突。",
+    "src": [
+      [
+        "Animal Diversity Web：Crotalus atrox",
+        "https://animaldiversity.org/accounts/Crotalus_atrox/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0004",
+    "aid": "MOL-001",
+    "sys": "神经",
+    "f": "约有5亿个神经元，其中超过三分之二分布在腕和身体里，而不在中央大脑。",
+    "d": "每条腕都能独立感知和控制动作。但冲绳科学技术大学院大学（OIST）2020年的研究显示，腕和大脑之间有信息往来，腕并不是完全各自为政。",
+    "h": "狗的神经元总数与章鱼接近，但狗和其他脊椎动物的神经元大多集中在脑里。",
+    "m": "“章鱼有九个大脑”。研究者认为更准确的说法是“一个大脑，加上八条聪明的腕”。",
+    "w": "腕的活动自由度几乎无限，把一部分控制交给腕本身，能减轻中央大脑的负担。",
+    "src": [
+      [
+        "OIST新闻稿（2020）：Do octopuses’ arms have a mind of their own?",
+        "https://oist.jp/node/35601",
+        "科研机构"
+      ],
+      [
+        "Gutnick et al.相关报道，ScienceDaily（2020）",
+        "https://sciencedaily.com/releases/2020/11/201102120027.htm",
+        "媒体"
+      ],
+      [
+        "Zullo et al. 2019，J Comp Physiol A：Motor control pathways in the nervous system of Octopus vulgaris arm",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6478645",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0005",
+    "aid": "MOL-001",
+    "sys": "神经",
+    "f": "切下来的腕仍能躲避伤害性刺激。",
+    "d": "2013年一项实验用10只普通章鱼的离体腕做测试：被夹的腕在1秒内收缩、卷成螺旋状；遇到自来水或酸也有类似反应。研究者认为，腕能在不经过大脑的情况下完成回避反射。",
+    "h": "人的手被烫时也会先缩回、后感到疼，那是脊髓反射；章鱼的腕离开身体后还能做到这一点。",
+    "m": "",
+    "w": "腕本身就有大量神经元，能就地处理感觉和动作。",
+    "src": [
+      [
+        "科学美国人博客（2013）：Even severed octopus arms have smart moves",
+        "https://www.scientificamerican.com/blog/octopus-chronicles/even-severed-octopus-arms-have-smart-moves/",
+        "媒体"
+      ]
+    ],
+    "st": "待核实",
+    "note": "需找到原始论文（Journal of Experimental Marine Biology and Ecology，2013年9月特刊）",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0006",
+    "aid": "MOL-001",
+    "sys": "循环",
+    "f": "有三颗心脏，血液因含铜的血蓝蛋白而呈蓝色。",
+    "d": "两颗较小的鳃心负责把血泵过鳃，一颗体心把含氧血送往全身。据报道，体心在章鱼游泳时会停止跳动，这可能是章鱼更常爬行而不是游泳的原因之一。",
+    "h": "人的心脏右半边负责把血送往肺，作用和章鱼的两颗鳃心相同；人的血红蛋白含铁，所以血是红色。",
+    "m": "",
+    "w": "分开泵血能弥补血压偏低的问题；血蓝蛋白在寒冷、低氧的海水里运氧更有优势。",
+    "src": [
+      [
+        "印第安纳大学 A Moment of Science（2024）：You’ve gotta have hearts",
+        "https://www.ipm.org/show/amomentofscience/2024-09-10/youve-gotta-have-hearts",
+        "大学"
+      ],
+      [
+        "史密森尼杂志：Ten wild facts about octopuses",
+        "https://www.smithsonianmag.com/science-nature/ten-curious-facts-about-octopuses-7625828/",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“游泳时体心停跳”目前只有媒体来源，可补充原始研究",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0007",
+    "aid": "AVE-001",
+    "sys": "繁殖",
+    "f": "雄企鹅在南极寒冬里独自孵蛋约65天，前后共禁食约4个月。",
+    "d": "雌企鹅产下唯一一枚蛋后回海里觅食，雄企鹅把蛋放在腹部的育雏袋里。到雏鸟孵出时，雄性已经禁食约4个月，体重减少约40%。",
+    "h": "体重减少40%，相当于一个70公斤的人瘦掉28公斤。",
+    "m": "",
+    "w": "冬季繁殖，让雏鸟在南极夏季海冰破裂、食物最丰富时刚好可以下海独立生活。",
+    "src": [
+      [
+        "Animal Diversity Web：Aptenodytes forsteri",
+        "https://animaldiversity.org/accounts/Aptenodytes_forsteri/",
+        "大学"
+      ],
+      [
+        "澳大利亚南极局：帝企鹅繁殖周期",
+        "https://www.antarctica.gov.au/about-antarctica/animals/penguins/emperor-penguin/breeding-cycle/",
+        "政府机构"
+      ],
+      [
+        "国家地理：Emperor penguin",
+        "https://www.nationalgeographic.com/animals/birds/facts/emperor-penguin",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0008",
+    "aid": "AVE-001",
+    "sys": "生存",
+    "f": "靠成百上千只挤在一起抱团取暖，并轮流进出温暖的中心。",
+    "d": "抱团密度可达每平方米10只。蛋要发育完整需要约35°C，抱团让孵蛋的雄企鹅在严寒中保持体温。帝企鹅是唯一没有领地意识的企鹅，这让大规模抱团成为可能。",
+    "h": "企鹅抱团是轮换的，有点像冬天排队时大家轮流站到背风的位置。",
+    "m": "“最强壮的企鹅一直占据中间”。实际上个体会轮流从外圈移到内部，暖和后再回到外圈。",
+    "w": "减少每只企鹅暴露在寒风中的体表面积，节省禁食期间的能量。",
+    "src": [
+      [
+        "Gilbert et al.：Huddling behavior in emperor penguins: dynamics of huddling（arXiv）",
+        "https://arxiv.org/pdf/q-bio/0701051",
+        "论文"
+      ],
+      [
+        "澳大利亚南极局：Emperor penguin",
+        "https://www.antarctica.gov.au/about-antarctica/animals/penguins/emperor-penguin/",
+        "政府机构"
+      ],
+      [
+        "国家地理：Emperor penguin",
+        "https://www.nationalgeographic.com/animals/birds/facts/emperor-penguin",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0009",
+    "aid": "AVE-001",
+    "sys": "运动",
+    "f": "保持着鸟类潜水深度纪录：564米，最长一次潜水约22分钟。",
+    "d": "一项对93只帝企鹅、超过13万次潜水的记录中，最深564米、最长21.8分钟，由两只不同的企鹅分别创下。它们的大多数潜水在100到200米、3到6分钟。",
+    "h": "普通人屏气一般只能坚持一两分钟。",
+    "m": "",
+    "w": "深水里有南极银鱼等猎物，深潜能扩大觅食范围。",
+    "src": [
+      [
+        "Wienecke et al. 2007，Polar Biology：Extreme dives by free-ranging emperor penguins",
+        "https://link.springer.com/article/10.1007/s00300-006-0168-8",
+        "论文"
+      ],
+      [
+        "澳大利亚南极局：How deep can they dive?",
+        "https://www.antarctica.gov.au/about-antarctica/animals/penguins/emperor-penguin/how-deep-can-they-dive/",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  }
+]

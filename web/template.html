@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>动物特点数据库</title>
+<meta name="claude:search" content="一个动物特点数据库网页，分为动物档案和特点条目两张表，每条特点都附有来源链接和核实状态。可以按纲、身体系统、核实状态筛选和搜索，查看每种动物的学名、分类、分布、体型、寿命、保护等级，并能复制表格数据。像博物馆的标本档案柜。">
+<style>
+/* VOICE work: a reference database, calm and exact
+   IDEA a museum specimen register: each animal a ledger page, each fact a catalogued slip with its citation
+   PICTURE the register itself: animal list beside an open ledger page
+   COLOUR white paper, deep ink, specimen-label ochre accent, green/amber/red status marks
+   TYPE Songti titles + system sans text
+   LAYOUT progress strip, filters, list + ledger side by side on wide screens, stacked on phone; queue and data rules below */
+:root{color-scheme:light;--bg:#ffffff;--ink:#17201b;--mute:#5b665f;--line:#dfe4e0;--card:#f6f7f4;--acc:#a8650f;--ok:#2e7d4f;--wait:#b07a12;--bad:#b23a32}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#121513;--ink:#e9eee9;--mute:#9aa59e;--line:#2a302c;--card:#1a1f1c;--acc:#e3a34a;--ok:#5cc28a;--wait:#e0b04a;--bad:#e07a72}}
+:root[data-theme=light]{color-scheme:light;--bg:#ffffff;--ink:#17201b;--mute:#5b665f;--line:#dfe4e0;--card:#f6f7f4;--acc:#a8650f;--ok:#2e7d4f;--wait:#b07a12;--bad:#b23a32}
+:root[data-theme=dark]{color-scheme:dark;--bg:#121513;--ink:#e9eee9;--mute:#9aa59e;--line:#2a302c;--card:#1a1f1c;--acc:#e3a34a;--ok:#5cc28a;--wait:#e0b04a;--bad:#e07a72}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,"PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei",sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:"Songti SC","Noto Serif SC","STSong",serif;font-weight:700;line-height:1.2;margin:0}
+.band{padding:clamp(20px,3.5vw,48px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+a{color:var(--acc)}
+button,input,select{font:inherit;color:inherit}
+button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{border-bottom:1px solid var(--line)}
+.top .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px 48px;align-items:end}
+h1{font-size:clamp(30px,4.6vw,46px)}
+.lede{margin:10px 0 0;color:var(--mute);max-width:38em}
+.prog{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.prog div{border-top:2px solid var(--ink);padding-top:8px}
+.prog b{display:block;font-size:clamp(26px,3.6vw,36px);line-height:1}
+.prog span{font-size:13px;color:var(--mute)}
+.prog .meter{grid-column:1/-1;border-top:0;padding:0;height:8px;background:var(--line);border-radius:4px;overflow:hidden}
+.meter i{display:block;height:100%;background:var(--acc)}
+@media(max-width:700px){.top .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band top"><div class="wrap">
+  <div>
+    <h1>动物特点数据库</h1>
+    <p class="lede">先把底子打好：每种动物一份档案，每条特点都附来源和核实状态。现在是三种动物的样板，确认格式后再逐步铺开。</p>
+  </div>
+  <div class="prog">
+    <div><b id="pA">0</b><span id="pAl">种已建档</span></div>
+    <div><b id="pT">0</b><span>条特点</span></div>
+    <div><b id="pV">0</b><span>条已核实</span></div>
+    <div class="meter" aria-hidden="true"><i id="pBar"></i></div>
+  </div>
+</div></header>
+
+<style>
+.ctl{border-bottom:1px solid var(--line);padding-top:14px;padding-bottom:14px}
+.ctl .wrap{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+#q{flex:1 1 220px;height:44px;padding:0 14px;border:1px solid var(--line);border-radius:8px;background:var(--card);font-size:16px;-webkit-appearance:none}
+.ctl select{height:44px;padding:0 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);font-size:16px}
+</style>
+<div class="band ctl"><div class="wrap">
+  <input id="q" type="search" placeholder="搜中文名、学名、特点或来源" aria-label="搜索">
+  <select id="fc" aria-label="按纲筛选"></select>
+  <select id="fs" aria-label="按身体系统筛选"></select>
+  <select id="fv" aria-label="按核实状态筛选"><option value="">全部状态</option><option>已核实</option><option>待核实</option><option>存疑</option></select>
+</div></div>
+
+<style>
+.main .wrap{display:grid;grid-template-columns:260px minmax(0,1fr);gap:28px;align-items:start}
+.list{display:flex;flex-direction:column;gap:6px;position:-webkit-sticky;position:sticky;top:12px}
+.item{display:block;width:100%;text-align:left;border:1px solid var(--line);background:none;border-radius:10px;padding:10px 14px;cursor:pointer;min-height:44px}
+.item[aria-current=true]{border-color:var(--ink);background:var(--card)}
+.item b{display:block;font-size:17px}
+.item i{display:block;font-size:13px;color:var(--mute)}
+.item em{font-style:normal;font-size:13px;color:var(--acc)}
+.ledger h2{font-size:clamp(26px,3.4vw,34px)}
+.sci{font-style:italic;color:var(--mute);margin:4px 0 16px}
+.prof{width:100%;border-collapse:collapse;font-size:15px;margin-bottom:8px}
+.prof th{width:7em;text-align:left;color:var(--mute);font-weight:600;padding:8px 12px 8px 0;vertical-align:top;border-bottom:1px solid var(--line);white-space:nowrap}
+.prof td{padding:8px 0;border-bottom:1px solid var(--line)}
+.psrc{font-size:13px;color:var(--mute);margin:0 0 24px}
+.ledger h3{font-size:20px;margin:8px 0 12px}
+.empty{padding:40px 0;color:var(--mute)}
+@media(max-width:760px){.main .wrap{grid-template-columns:minmax(0,1fr)}.list{position:static;flex-direction:row;overflow-x:auto;padding-bottom:4px}.item{flex:0 0 auto;width:auto}}
+</style>
+<main class="band main"><div class="wrap">
+  <nav class="list" id="list" aria-label="动物列表"></nav>
+  <section class="ledger" id="ledger" aria-live="polite"></section>
+</div></main>
+
+<style>
+.slip{border:1px solid var(--line);border-left:4px solid var(--c);border-radius:10px;padding:16px 18px;margin-bottom:14px;background:var(--bg)}
+.slip .hd{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:6px;font-size:13px;color:var(--mute)}
+.badge{padding:1px 8px;border-radius:4px;border:1px solid currentColor;font-weight:600;white-space:nowrap}
+.b-ok{color:var(--ok)}.b-wait{color:var(--wait)}.b-bad{color:var(--bad)}
+.sysTag{white-space:nowrap}
+.slip .f{font-size:18px;font-weight:600;margin:0 0 8px}
+.slip dl{margin:0;display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:6px 12px;font-size:15px}
+.slip dt{color:var(--mute)}
+.slip dd{margin:0}
+.slip .note{margin:10px 0 0;font-size:14px;color:var(--wait)}
+.srcs{margin:12px 0 0;padding:10px 0 0;border-top:1px dashed var(--line);font-size:14px;list-style:none}
+.srcs li{margin-bottom:4px;overflow-wrap:anywhere}
+.srcs .ty{display:inline-block;font-size:12px;color:var(--mute);border:1px solid var(--line);border-radius:4px;padding:0 6px;margin-right:6px;white-space:nowrap}
+@media(max-width:480px){.slip dl{grid-template-columns:minmax(0,1fr)}.slip dt{margin-top:4px}}
+</style>
+
+<style>
+.q{border-top:1px solid var(--line);background:var(--card)}
+.q h2,.rules h2{font-size:clamp(22px,3vw,28px);margin-bottom:6px}
+.q .note,.rules .note{color:var(--mute);font-size:14px;margin:0 0 18px}
+.qg{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.qc{background:var(--bg);border-radius:10px;padding:14px 16px}
+.qc b{display:flex;justify-content:space-between;font-size:16px;margin-bottom:6px}
+.qc b span{color:var(--mute);font-weight:400;font-size:14px}
+.qc p{margin:0;font-size:14px;color:var(--mute);line-height:1.8}
+</style>
+<section class="band q"><div class="wrap">
+  <h2>待建档队列</h2>
+  <p class="note">这些动物来自早期草稿，特点还没有核实，暂不展示。按纲逐批建档，每建一种就从这里移到上方。</p>
+  <div class="qg" id="queue"></div>
+</div></section>
+
+<style>
+.rules{border-top:1px solid var(--line)}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.rules h3{font-size:18px;margin-bottom:8px}
+.rules table{width:100%;border-collapse:collapse;font-size:14px}
+.rules td{padding:6px 8px 6px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.rules td:first-child{white-space:nowrap;font-weight:600;width:7em}
+.rules ul{margin:0;padding-left:1.2em;font-size:15px}
+.rules li{margin-bottom:6px}
+.exp{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px;align-items:center}
+.btn{height:44px;padding:0 18px;border-radius:8px;border:1px solid var(--ink);background:none;cursor:pointer}
+#msg{font-size:14px;color:var(--mute)}
+@media(max-width:760px){.cols{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band rules"><div class="wrap">
+  <h2>数据规范</h2>
+  <p class="note">新增动物和特点都按这套规范填写，保证以后筛选、统计和扩展不乱。</p>
+  <div class="cols">
+    <div>
+      <h3>动物档案字段</h3>
+      <table><tbody>
+        <tr><td>编号</td><td>纲代码加序号，如 MAM-001（哺乳）、AVE（鸟）、REP（爬行）、AMP（两栖）、FIS（鱼）、INS（昆虫）、ARA（蛛形）、MOL（软体）</td></tr>
+        <tr><td>名称</td><td>中文名、别名、英文名、学名</td></tr>
+        <tr><td>分类</td><td>纲、目、科</td></tr>
+        <tr><td>分布与环境</td><td>分布地区；栖息环境从固定选项中选</td></tr>
+        <tr><td>体型与寿命</td><td>写明范围和单位；野外与圈养分开写</td></tr>
+        <tr><td>食性</td><td>大类加主要食物</td></tr>
+        <tr><td>保护等级</td><td>IUCN红色名录等级；中国保护级别（非原生物种写“不涉及”）</td></tr>
+        <tr><td>来源</td><td>档案信息的出处</td></tr>
+      </tbody></table>
+      <h3 style="margin-top:20px">特点条目字段</h3>
+      <table><tbody>
+        <tr><td>特点</td><td>一句话，能单独成立</td></tr>
+        <tr><td>身体系统</td><td>神经、感官、循环、再生、生存、代谢、繁殖、皮肤与体色、运动、防御、沟通</td></tr>
+        <tr><td>详细解释</td><td>数字、实验、案例</td></tr>
+        <tr><td>分析角度</td><td>和人类对比、常见误区、为什么会这样（没有就留空）</td></tr>
+        <tr><td>来源</td><td>至少一条，标明类型</td></tr>
+        <tr><td>核实状态</td><td>已核实、待核实、存疑，附待办说明</td></tr>
+      </tbody></table>
+    </div>
+    <div>
+      <h3>核实规则</h3>
+      <ul>
+        <li>“已核实”至少要有一条一级来源：学术论文、大学、科研机构、博物馆或政府机构。</li>
+        <li>只有媒体报道的，标“待核实”，并写明还缺什么。</li>
+        <li>来源之间互相矛盾的，标“存疑”，在解释里写清分歧。</li>
+        <li>机制仍有争议的，在“为什么会这样”里写明“仍在研究”。</li>
+        <li>百科只用来找线索，不作为来源。</li>
+        <li>具体到物种建档；“蛇”“章鱼”这类大类不建档，挑一个代表物种。</li>
+      </ul>
+      <h3 style="margin-top:20px">建档顺序</h3>
+      <ul>
+        <li>第一批：每个纲各选5到10种代表动物。</li>
+        <li>每种动物先收3到5条最有代表性的特点。</li>
+        <li>档案和特点都核实完，才进入展示。</li>
+      </ul>
+    </div>
+  </div>
+  <div class="exp">
+    <button class="btn" id="cpA" type="button">复制动物档案表</button>
+    <button class="btn" id="cpT" type="button">复制特点条目表</button>
+    <span id="msg">复制后可直接粘贴到表格软件。</span>
+  </div>
+</div></section>
+
+<script>
+/*DATA*/
+</script>
+<script>
+(function(){
+var SYSC={"神经":"#7b5cc4","感官":"#2f7fc1","循环":"#c8423b","再生":"#2e9a6b","生存":"#a8650f","代谢":"#d08a1e","繁殖":"#c4507f","皮肤与体色":"#1f9aa3","运动":"#5d7a2a","防御":"#8a5a44","沟通":"#4f6bd8"};
+var st={q:"",c:"",s:"",v:"",cur:ANIMALS[0]?ANIMALS[0].aid:null};
+function $(id){return document.getElementById(id)}
+function esc(t){return String(t==null?"":t).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function uniq(a){var o={},r=[];a.forEach(function(x){if(!o[x]){o[x]=1;r.push(x)}});return r}
+$("fc").innerHTML='<option value="">全部纲</option>'+uniq(ANIMALS.map(function(a){return a.cls})).map(function(c){return"<option>"+esc(c)+"</option>"}).join("");
+$("fs").innerHTML='<option value="">全部身体系统</option>'+Object.keys(SYSC).map(function(s){return"<option>"+s+"</option>"}).join("");
+var queued=QUEUE.reduce(function(n,g){return n+g[1].length},0),total=ANIMALS.length+queued;
+$("pA").textContent=ANIMALS.length+" / "+total;$("pT").textContent=TRAITS.length;
+$("pV").textContent=TRAITS.filter(function(t){return t.st==="已核实"}).length;
+$("pBar").style.width=(ANIMALS.length/total*100)+"%";
+function aText(a){return[a.cn,a.alias,a.en,a.sci,a.cls,a.ord,a.fam,a.range].join(" ")}
+function tText(t){return[t.f,t.d,t.h,t.m,t.w,t.sys,t.src.map(function(s){return s[0]}).join(" ")].join(" ")}
+function traitsOf(a){var q=st.q.trim().toLowerCase(),aHit=q&&aText(a).toLowerCase().indexOf(q)>-1;
+  return TRAITS.filter(function(t){return t.aid===a.aid&&(!st.s||t.sys===st.s)&&(!st.v||t.st===st.v)&&(!q||aHit||tText(t).toLowerCase().indexOf(q)>-1)})}
+function visible(){return ANIMALS.filter(function(a){return(!st.c||a.cls===st.c)&&traitsOf(a).length>0})}
+function badge(s){return'<span class="badge '+(s==="已核实"?"b-ok":s==="存疑"?"b-bad":"b-wait")+'">'+esc(s)+"</span>"}
+function render(){
+  var V=visible();
+  if(V.length&&!V.some(function(a){return a.aid===st.cur}))st.cur=V[0].aid;
+  $("list").innerHTML=V.length?V.map(function(a){var n=traitsOf(a).length;return'<button class="item" data-a="'+a.aid+'" aria-current="'+(a.aid===st.cur)+'"><b>'+esc(a.cn)+"</b><i>"+esc(a.cls)+" · "+esc(a.sci)+"</i><em>"+n+" 条特点</em></button>"}).join(""):"";
+  var a=V.filter(function(x){return x.aid===st.cur})[0];
+  if(!a){$("ledger").innerHTML='<p class="empty">没有符合条件的条目，换个关键词或筛选条件。</p>';return}
+  var T=traitsOf(a);
+  var rows=[["编号",a.aid],["别名",a.alias],["英文名",a.en],["分类",a.cls+" · "+a.ord+" · "+a.fam],["分布",a.range],["栖息环境",a.env],["体型",a.size],["寿命",a.life],["食性",a.diet],["IUCN等级",a.iucn],["中国保护级别",a.cn_protect]];
+  $("ledger").innerHTML='<h2>'+esc(a.cn)+'</h2><p class="sci">'+esc(a.sci)+'</p><table class="prof"><tbody>'+rows.map(function(r){return"<tr><th>"+r[0]+"</th><td>"+esc(r[1])+"</td></tr>"}).join("")+'</tbody></table><p class="psrc">档案来源：'+a.src.map(function(s){return'<a href="'+esc(s[1])+'">'+esc(s[0])+"</a>"}).join("；")+" · 更新于 "+esc(a.upd)+"</p><h3>特点（"+T.length+"）</h3>"+
+  T.map(function(t){
+    var dl=[["详细解释",t.d],["和人类对比",t.h],["常见误区",t.m],["为什么会这样",t.w]].filter(function(r){return r[1]});
+    return'<article class="slip" style="--c:'+(SYSC[t.sys]||"#888")+'"><div class="hd">'+badge(t.st)+'<span class="sysTag">'+esc(t.sys)+"</span><span>"+esc(t.tid)+'</span></div><p class="f">'+esc(t.f)+"</p><dl>"+dl.map(function(r){return"<dt>"+r[0]+"</dt><dd>"+esc(r[1])+"</dd>"}).join("")+"</dl>"+(t.note?'<p class="note">待办：'+esc(t.note)+"</p>":"")+'<ul class="srcs">'+t.src.map(function(s){return'<li><span class="ty">'+esc(s[2])+'</span><a href="'+esc(s[1])+'">'+esc(s[0])+"</a></li>"}).join("")+"</ul></article>"}).join("");
+}
+$("queue").innerHTML=QUEUE.map(function(g){return'<div class="qc"><b>'+esc(g[0])+"<span>"+g[1].length+" 种</span></b><p>"+g[1].map(esc).join("、")+"</p></div>"}).join("");
+$("list").addEventListener("click",function(e){var b=e.target.closest(".item");if(!b)return;st.cur=b.dataset.a;render()});
+$("q").addEventListener("input",function(e){st.q=e.target.value;render()});
+$("fc").addEventListener("change",function(e){st.c=e.target.value;render()});
+$("fs").addEventListener("change",function(e){st.s=e.target.value;render()});
+$("fv").addEventListener("change",function(e){st.v=e.target.value;render()});
+function tsv(rows){return rows.map(function(r){return r.map(function(c){return String(c==null?"":c).replace(/[\t\n]/g," ")}).join("\t")}).join("\n")}
+function copy(txt){function ok(){$("msg").textContent="已复制，可以粘贴到表格软件。"}function no(){$("msg").textContent="浏览器不允许复制，请在新窗口中打开页面再试。"}try{navigator.clipboard.writeText(txt).then(ok,no)}catch(e){no()}}
+$("cpA").addEventListener("click",function(){copy(tsv([["编号","中文名","别名","英文名","学名","纲","目","科","分布","栖息环境","体型","寿命","食性","IUCN等级","中国保护级别","来源","更新日期"]].concat(ANIMALS.map(function(a){return[a.aid,a.cn,a.alias,a.en,a.sci,a.cls,a.ord,a.fam,a.range,a.env,a.size,a.life,a.diet,a.iucn,a.cn_protect,a.src.map(function(s){return s[0]+" "+s[1]}).join("；"),a.upd]}))))});
+$("cpT").addEventListener("click",function(){copy(tsv([["条目编号","动物编号","身体系统","特点","详细解释","和人类对比","常见误区","为什么会这样","来源","核实状态","待办","更新日期"]].concat(TRAITS.map(function(t){return[t.tid,t.aid,t.sys,t.f,t.d,t.h,t.m,t.w,t.src.map(function(s){return"["+s[2]+"] "+s[0]+" "+s[1]}).join("；"),t.st,t.note,t.upd]}))))});
+render();
+})();
+</script>
+</body>
+</html>

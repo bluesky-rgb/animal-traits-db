@@ -1,0 +1,82 @@
+[
+  {
+    "aid": "REP-001",
+    "cn": "西部菱斑响尾蛇",
+    "alias": "西部钻纹响尾蛇",
+    "en": "Western diamondback rattlesnake",
+    "sci": "Crotalus atrox",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "蝰科",
+    "range": "美国得克萨斯州中西部、新墨西哥州南部、亚利桑那州至加利福尼亚州南部，向南深入墨西哥中部",
+    "env": "沙漠草原",
+    "size": "体长约1.5米，体重最高约6.7公斤",
+    "life": "圈养约22年（野外寿命缺少数据）",
+    "diet": "肉食：以小型哺乳动物和鸟类为主，也吃其他爬行类、两栖类",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种，不涉及",
+    "src": [
+      [
+        "Animal Diversity Web：Crotalus atrox（密歇根大学）",
+        "https://animaldiversity.org/accounts/Crotalus_atrox/"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "MOL-001",
+    "cn": "普通章鱼",
+    "alias": "真蛸",
+    "en": "Common octopus",
+    "sci": "Octopus vulgaris",
+    "cls": "头足纲",
+    "ord": "八腕目",
+    "fam": "章鱼科",
+    "range": "全球温带和热带海域，地中海、东大西洋常见；不见于极地。各海域种群的分类归属仍在修订",
+    "env": "海洋",
+    "size": "常见体长约60厘米，最大约1.8米、10公斤",
+    "life": "1到2年",
+    "diet": "肉食：甲壳类、鱼类、贝类",
+    "iucn": "无危（LC）",
+    "cn_protect": "未列入",
+    "src": [
+      [
+        "Animal Diversity Web：Octopus vulgaris（密歇根大学）",
+        "https://animaldiversity.org/accounts/Octopus_vulgaris/"
+      ],
+      [
+        "Marine Conservation Society：Common octopus",
+        "https://www.mcsuk.org/ocean-learning/wildlife-a-z/common-octopus/"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "AVE-001",
+    "cn": "帝企鹅",
+    "alias": "皇帝企鹅",
+    "en": "Emperor penguin",
+    "sci": "Aptenodytes forsteri",
+    "cls": "鸟纲",
+    "ord": "企鹅目",
+    "fam": "企鹅科",
+    "range": "南极洲沿岸，繁殖群位于南纬66°到78°",
+    "env": "极地高寒",
+    "size": "身高101到132厘米，体重25到45公斤，雌性平均轻约18公斤",
+    "life": "野外通常15到20年",
+    "diet": "肉食：以鱼类和磷虾为主，也吃乌贼",
+    "iucn": "濒危（EN），2026年4月由近危上调",
+    "cn_protect": "非中国原生物种，不涉及",
+    "src": [
+      [
+        "Animal Diversity Web：Aptenodytes forsteri（密歇根大学）",
+        "https://animaldiversity.org/accounts/Aptenodytes_forsteri/"
+      ],
+      [
+        "IUCN新闻稿（2026-04-09）：帝企鹅升为濒危",
+        "https://iucn.org/press-release/202604/emperor-penguin-and-antarctic-fur-seal-now-endangered-due-climate-change-iucn"
+      ]
+    ],
+    "upd": "2026-12-07"
+  }
+]
