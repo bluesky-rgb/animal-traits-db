@@ -2506,33 +2506,5 @@
       ]
     ],
     "upd": "2026-12-07"
-  },
-  {
-    "aid": "AVE-011",
-    "cn": "帝企鹅",
-    "alias": "皇帝企鹅",
-    "en": "Emperor penguin",
-    "sci": "Aptenodytes forsteri",
-    "cls": "鸟纲",
-    "ord": "企鹅目",
-    "fam": "企鹅科",
-    "range": "南极洲沿岸海冰；已知约66个繁殖群",
-    "env": "海洋和海冰",
-    "size": "最大的企鹅，平均身高约1.1米",
-    "life": "资料不详",
-    "diet": "鱼、磷虾、鱿鱼",
-    "iucn": "近危（NT）",
-    "cn_protect": "非中国原生物种",
-    "src": [
-      [
-        "澳大利亚南极局：Emperor penguin",
-        "https://www.antarctica.gov.au/about-antarctica/animals/penguins/emperor-penguin/"
-      ],
-      [
-        "WWF英国：Top 10 facts about emperor penguins",
-        "https://www.wwf.org.uk/node/35036"
-      ]
-    ],
-    "upd": "2026-12-07"
   }
 ]
