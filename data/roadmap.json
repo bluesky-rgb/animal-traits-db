@@ -91,6 +91,10 @@
         [
           "补齐每种至少 4 条特点（第6至10批新增的 27 种共补 50 条）；档案空缺字段补 31 项，其余如实标为“资料不详”",
           true
+        ],
+        [
+          "第11批：新增 8 种（川金丝猴、雪豹、长江江豚、朱鹮、游隼、中华鲟、大王乌贼、澳大利亚箱水母），34 条特点（1 条待核实）",
+          true
         ]
       ]
     },
@@ -164,7 +168,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 13,
+      "target": 16,
       "batch": 1,
       "candidates": [
         [
@@ -218,6 +222,18 @@
         [
           "大熊猫",
           "Ailuropoda melanoleuca"
+        ],
+        [
+          "川金丝猴",
+          "Rhinopithecus roxellana"
+        ],
+        [
+          "雪豹",
+          "Panthera uncia"
+        ],
+        [
+          "长江江豚",
+          "Neophocaena asiaeorientalis"
         ]
       ]
     },
@@ -226,7 +242,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 10,
+      "target": 12,
       "batch": 2,
       "candidates": [
         [
@@ -264,6 +280,14 @@
         [
           "华丽琴鸟",
           "Menura novaehollandiae"
+        ],
+        [
+          "朱鹮",
+          "Nipponia nippon"
+        ],
+        [
+          "游隼",
+          "Falco peregrinus"
         ]
       ]
     },
@@ -328,7 +352,7 @@
         "软骨鱼纲",
         "盲鳗纲"
       ],
-      "target": 10,
+      "target": 11,
       "batch": 3,
       "candidates": [
         [
@@ -370,6 +394,10 @@
         [
           "大西洋盲鳗",
           "Myxine glutinosa"
+        ],
+        [
+          "中华鲟",
+          "Acipenser sinensis"
         ]
       ]
     },
@@ -527,9 +555,10 @@
         "寡毛纲",
         "海参纲",
         "多毛纲",
-        "腹足纲"
+        "腹足纲",
+        "立方水母纲"
       ],
-      "target": 11,
+      "target": 13,
       "batch": 5,
       "candidates": [
         [
@@ -571,6 +600,14 @@
         [
           "鳞角腹足蜗牛",
           "Chrysomallon squamiferum"
+        ],
+        [
+          "大王乌贼",
+          "Architeuthis dux"
+        ],
+        [
+          "澳大利亚箱水母",
+          "Chironex fleckeri"
         ]
       ]
     }

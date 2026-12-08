@@ -2802,5 +2802,229 @@
       ]
     ],
     "upd": "2026-12-07"
+  },
+  {
+    "aid": "MAM-014",
+    "cn": "川金丝猴",
+    "alias": "金丝猴、仰鼻猴",
+    "en": "Golden snub-nosed monkey",
+    "sci": "Rhinopithecus roxellana",
+    "cls": "哺乳纲",
+    "ord": "灵长目",
+    "fam": "猴科（疣猴亚科）",
+    "range": "中国特有，分布于中部和西南部的温带山地森林（川、陕、甘、鄂）",
+    "env": "陆地（温带山地森林）",
+    "size": "资料不详",
+    "life": "资料不详（约7岁成熟）",
+    "diet": "以树叶为主，冬季缺叶时吃地衣和树皮",
+    "iucn": "濒危（EN）",
+    "cn_protect": "国家一级",
+    "src": [
+      [
+        "Qiu et al. 2014，Nature Communications 5:5296（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4220467"
+      ],
+      [
+        "威斯康星大学灵长类信息网：Golden Snub-nosed monkey",
+        "https://primate.wisc.edu/primate-info-net/pin-factsheets/pin-factsheet-golden-snub-nosed-monkey/"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "MAM-015",
+    "cn": "雪豹",
+    "alias": "艾叶豹、草豹",
+    "en": "Snow leopard",
+    "sci": "Panthera uncia",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "猫科",
+    "range": "中亚高山，横跨12个国家；夏季可见于海拔约5500米处",
+    "env": "陆地（高山裸岩、陡坡）",
+    "size": "体长约99到130厘米，尾长约80到100厘米",
+    "life": "野外约10到13年，动物园中可达22年",
+    "diet": "主要捕食岩羊和北山羊，也吃旱獭、鸟类和家畜",
+    "iucn": "易危（VU）",
+    "cn_protect": "国家一级",
+    "src": [
+      [
+        "圣地亚哥动物园：Snow Leopard",
+        "https://animals.sandiegozoo.org/node/146"
+      ],
+      [
+        "Discover Wildlife：Snow leopard facts",
+        "https://www.discoverwildlife.com/mammals/facts-about-snow-leopards"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "MAM-016",
+    "cn": "长江江豚",
+    "alias": "江猪、微笑天使",
+    "en": "Yangtze finless porpoise",
+    "sci": "Neophocaena asiaeorientalis",
+    "cls": "哺乳纲",
+    "ord": "鲸偶蹄目（鲸下目）",
+    "fam": "鼠海豚科",
+    "range": "中国特有，长江中下游干流及鄱阳湖、洞庭湖",
+    "env": "淡水（大江大湖）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "鱼类",
+    "iucn": "极危（CR，2013年起；长江种群）",
+    "cn_protect": "国家一级（2021年由二级升为一级）",
+    "src": [
+      [
+        "中国科学院院刊/科学通报类综述：长江江豚保护现状（SciEngine）",
+        "https://www.sciengine.com/doi/pdfView/3999ECBCB2A746CCBD3392BE7139474E"
+      ],
+      [
+        "澎湃新闻：1249头！2022年长江江豚科学考察数据公布",
+        "https://m.thepaper.cn/newsDetail_forward_22124172"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "AVE-011",
+    "cn": "朱鹮",
+    "alias": "朱鹭、东方宝石",
+    "en": "Crested ibis",
+    "sci": "Nipponia nippon",
+    "cls": "鸟纲",
+    "ord": "鹈形目",
+    "fam": "鹮科",
+    "range": "历史上遍布中国、日本、朝鲜半岛和俄罗斯远东；现主要在陕西秦岭一带及各放归地",
+    "env": "陆地/湿地（稻田、溪流、林地）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "在稻田和浅水中觅食小型水生动物",
+    "iucn": "濒危（EN，由极危下调）",
+    "cn_protect": "国家一级",
+    "src": [
+      [
+        "湖南省人民政府网（英文）：Crested ibis 45 years after rediscovery",
+        "https://enghunan.gov.cn/hneng/News/Text_News/202605/t20260525_33985115.html"
+      ],
+      [
+        "新华网：朱鹮种群规模稳步扩大（2026）",
+        "https://www.news.cn/photo/20260604/a0c9e1f7047443fbbab42955dfc9fcc2/c.html"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "AVE-012",
+    "cn": "游隼",
+    "alias": "花梨鹰、鸭虎",
+    "en": "Peregrine falcon",
+    "sci": "Falco peregrinus",
+    "cls": "鸟纲",
+    "ord": "隼形目",
+    "fam": "隼科",
+    "range": "除南极洲外各大洲及许多海岛，是分布最广的鸟类之一",
+    "env": "陆地（悬崖、海岸、城市高楼等）",
+    "size": "资料不详（雌鸟明显大于雄鸟）",
+    "life": "资料不详",
+    "diet": "几乎只吃中等体型的鸟类",
+    "iucn": "无危（LC）",
+    "cn_protect": "国家二级",
+    "src": [
+      [
+        "康奈尔鸟类学实验室 All About Birds：Peregrine Falcon",
+        "https://allaboutbirds.org/guide/Peregrine_Falcon"
+      ],
+      [
+        "大英百科全书：Peregrine falcon",
+        "https://www.britannica.com/animal/peregrine-falcon"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "FIS-011",
+    "cn": "中华鲟",
+    "alias": "鲟鱼、腊子",
+    "en": "Chinese sturgeon",
+    "sci": "Acipenser sinensis",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲟形目",
+    "fam": "鲟科",
+    "range": "生于长江、长于海洋，在长江与中国近海之间洄游",
+    "env": "淡水与海洋（江海洄游）",
+    "size": "资料不详",
+    "life": "资料不详（性成熟晚）",
+    "diet": "资料不详",
+    "iucn": "极危（CR）",
+    "cn_protect": "国家一级",
+    "src": [
+      [
+        "危起伟等：中华鲟保护综述（SciEngine）",
+        "https://www.sciengine.com/doi/pdf/41CF3387C6E2482193CC6DDD2C703A84"
+      ],
+      [
+        "光明网/中新网：农业农村部谈中华鲟拯救（2026）",
+        "https://m.gmw.cn/2026-01/30/content_1304325164.htm"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "MOL-005",
+    "cn": "大王乌贼",
+    "alias": "巨型鱿鱼、大王鱿",
+    "en": "Giant squid",
+    "sci": "Architeuthis dux",
+    "cls": "头足纲",
+    "ord": "开眼目",
+    "fam": "大王乌贼科",
+    "range": "全球各大洋深海",
+    "env": "海洋（约300到1000多米深）",
+    "size": "有记录的最大个体近13米长，可能接近1吨",
+    "life": "资料不详",
+    "diet": "捕食性，用两条长触腕捕捉猎物",
+    "iucn": "无危（LC）",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "史密森学会海洋门户：Giant Squid",
+        "https://ocean.si.edu/node/109790"
+      ],
+      [
+        "Nilsson et al. 2012，Current Biology 22:683（ADS）",
+        "https://ui.adsabs.harvard.edu/abs/2012CBio...22..683N"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "HYD-002",
+    "cn": "澳大利亚箱水母",
+    "alias": "海黄蜂、澳洲箱水母",
+    "en": "Australian box jellyfish",
+    "sci": "Chironex fleckeri",
+    "cls": "立方水母纲",
+    "ord": "Chirodropida（多触手箱水母类）",
+    "fam": "Chirodropidae",
+    "range": "澳大利亚北部、新几内亚到东南亚沿海",
+    "env": "海洋（温暖近岸水域）",
+    "size": "伞径通常约16厘米，最大约30厘米；触手长可达3米",
+    "life": "资料不详",
+    "diet": "主要捕食小鱼和虾类",
+    "iucn": "未评估",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "NOAA 海洋局：What is a box jellyfish?",
+        "https://oceanservice.noaa.gov/facts/box-jellyfish.html"
+      ],
+      [
+        "Animal Diversity Web：Chironex fleckeri（密歇根大学）",
+        "https://animaldiversity.org/accounts/Chironex_fleckeri"
+      ]
+    ],
+    "upd": "2026-12-07"
   }
 ]
