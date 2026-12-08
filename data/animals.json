@@ -1034,5 +1034,253 @@
       ]
     ],
     "upd": "2026-12-07"
+  },
+  {
+    "aid": "INS-001",
+    "cn": "美洲大蠊",
+    "alias": "美国蟑螂",
+    "en": "American cockroach",
+    "sci": "Periplaneta americana",
+    "cls": "昆虫纲",
+    "ord": "蜚蠊目",
+    "fam": "蜚蠊科",
+    "range": "随人类贸易遍布全球；虽名为“美洲”，原产地被认为在非洲（待补一手来源）",
+    "env": "城市人居",
+    "size": "常见蟑螂中体型最大（具体数值待补）",
+    "life": "待补",
+    "diet": "杂食",
+    "iucn": "未评估",
+    "cn_protect": "未列入",
+    "src": [
+      [
+        "Full & Tu 1991，Journal of Experimental Biology 156:215",
+        "https://cob.silverchair.com/jeb/article-pdf/156/1/215/2579388/jexbio_156_1_215.pdf"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "INS-002",
+    "cn": "西方蜜蜂",
+    "alias": "意大利蜂（常见品种）",
+    "en": "Western honey bee",
+    "sci": "Apis mellifera",
+    "cls": "昆虫纲",
+    "ord": "膜翅目",
+    "fam": "蜜蜂科",
+    "range": "原产欧洲、非洲和西亚，现随养蜂业遍布世界",
+    "env": "多种环境",
+    "size": "待补",
+    "life": "待补",
+    "diet": "花蜜和花粉",
+    "iucn": "待补",
+    "cn_protect": "未列入（中国引进的养殖蜂种）",
+    "src": [
+      [
+        "冯·弗里施诺贝尔奖演讲（1973）",
+        "https://www.nobelprize.org/uploads/2018/06/frisch-lecture.pdf"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "INS-003",
+    "cn": "君主斑蝶",
+    "alias": "帝王蝶、黑脉金斑蝶",
+    "en": "Monarch butterfly",
+    "sci": "Danaus plexippus",
+    "cls": "昆虫纲",
+    "ord": "鳞翅目",
+    "fam": "蛱蝶科",
+    "range": "北美洲；东部种群秋季迁徙到墨西哥中部越冬",
+    "env": "多种环境",
+    "size": "翼展8.9到10.2厘米",
+    "life": "夏季成虫约3到6周；迁徙一代可活6到9个月",
+    "diet": "幼虫只吃马利筋，成虫吸食花蜜",
+    "iucn": "待补",
+    "cn_protect": "非中国原生物种，不涉及",
+    "src": [
+      [
+        "美国鱼类及野生动物管理局：The monarch super generation",
+        "https://www.fws.gov/story/phenomenal-monarch-migration"
+      ],
+      [
+        "美国国家公园管理局：Monarch butterfly – Featured creature",
+        "https://www.nps.gov/articles/000/monarch-butterfly-featured-creature.htm"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "INS-004",
+    "cn": "头切叶蚁",
+    "alias": "切叶蚁",
+    "en": "Leafcutter ant",
+    "sci": "Atta cephalotes",
+    "cls": "昆虫纲",
+    "ord": "膜翅目",
+    "fam": "蚁科",
+    "range": "中美洲和南美洲热带",
+    "env": "森林雨林",
+    "size": "待补",
+    "life": "待补",
+    "diet": "只吃自己种植的真菌",
+    "iucn": "未评估",
+    "cn_protect": "非中国原生物种，不涉及",
+    "src": [
+      [
+        "史密森尼学会：Mutual attraction – The evolution of agriculture in ants",
+        "https://biogenomics.si.edu/research/research-action/mutual-attraction-evolution-agriculture-ants"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "INS-005",
+    "cn": "埃及伊蚊",
+    "alias": "黄热病蚊",
+    "en": "Yellow fever mosquito",
+    "sci": "Aedes aegypti",
+    "cls": "昆虫纲",
+    "ord": "双翅目",
+    "fam": "蚊科",
+    "range": "全球热带和亚热带，靠近人类聚居区",
+    "env": "城市人居",
+    "size": "待补",
+    "life": "成蚊约3周",
+    "diet": "雄蚊吸食植物汁液；雌蚊产卵前需要吸血",
+    "iucn": "未评估",
+    "cn_protect": "未列入",
+    "src": [
+      [
+        "欧洲疾控中心：Aedes aegypti factsheet",
+        "https://www.ecdc.europa.eu/en/disease-vectors/facts/mosquito-factsheets/aedes-aegypti"
+      ],
+      [
+        "世界卫生组织：Dengue and severe dengue",
+        "https://who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "INS-006",
+    "cn": "萨提尔圣甲虫",
+    "alias": "一种夜行蜣螂（屎壳郎）",
+    "en": "Nocturnal dung beetle",
+    "sci": "Scarabaeus satyrus",
+    "cls": "昆虫纲",
+    "ord": "鞘翅目",
+    "fam": "金龟科",
+    "range": "非洲南部",
+    "env": "沙漠草原",
+    "size": "待补",
+    "life": "待补",
+    "diet": "动物粪便",
+    "iucn": "未评估",
+    "cn_protect": "非中国原生物种，不涉及",
+    "src": [
+      [
+        "Dacke et al. 2013，Current Biology 23:298",
+        "https://www.sciencebuddies.org/science-fair-projects/ask-an-expert/download/file.php?id=261"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "INS-007",
+    "cn": "北美萤火虫",
+    "alias": "大北斗萤火虫",
+    "en": "Common eastern firefly (Big Dipper firefly)",
+    "sci": "Photinus pyralis",
+    "cls": "昆虫纲",
+    "ord": "鞘翅目",
+    "fam": "萤科",
+    "range": "北美洲东部",
+    "env": "多种环境",
+    "size": "待补",
+    "life": "待补",
+    "diet": "待补",
+    "iucn": "待补",
+    "cn_protect": "非中国原生物种，不涉及",
+    "src": [
+      [
+        "Fallon et al. 2018，eLife：Firefly genomes illuminate parallel origins of bioluminescence in beetles",
+        "https://elifesciences.org/articles/36495"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "ARA-001",
+    "cn": "大胆跳蛛",
+    "alias": "大胆蝇虎",
+    "en": "Bold jumping spider",
+    "sci": "Phidippus audax",
+    "cls": "蛛形纲",
+    "ord": "蜘蛛目",
+    "fam": "跳蛛科",
+    "range": "北美洲（待补来源）",
+    "env": "多种环境",
+    "size": "待补",
+    "life": "待补",
+    "diet": "小型昆虫",
+    "iucn": "未评估",
+    "cn_protect": "非中国原生物种，不涉及",
+    "src": [
+      [
+        "Shamble et al. 2016，Current Biology 26:2913",
+        "https://cohengroup.lassp.cornell.edu/userfiles/pubs/Shamble_CurrBio_2016.pdf"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "ARA-002",
+    "cn": "南方黑寡妇蛛",
+    "alias": "黑寡妇",
+    "en": "Southern black widow",
+    "sci": "Latrodectus mactans",
+    "cls": "蛛形纲",
+    "ord": "蜘蛛目",
+    "fam": "球蛛科",
+    "range": "美国东南部、墨西哥、加勒比地区",
+    "env": "多种环境",
+    "size": "雌蛛远大于雄蛛（具体数值待补）",
+    "life": "待补",
+    "diet": "昆虫和其他蜘蛛",
+    "iucn": "未评估",
+    "cn_protect": "非中国原生物种，不涉及",
+    "src": [
+      [
+        "伯克博物馆：Myth – Black widows eat their mates",
+        "https://www.burkemuseum.org/blog/myth-black-widows-eat-their-mates"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "ARA-003",
+    "cn": "以色列金蝎",
+    "alias": "死亡追猎者蝎",
+    "en": "Deathstalker scorpion",
+    "sci": "Leiurus quinquestriatus",
+    "cls": "蛛形纲",
+    "ord": "蝎目",
+    "fam": "钳蝎科",
+    "range": "北非和中东（待补来源）",
+    "env": "沙漠草原",
+    "size": "待补",
+    "life": "待补",
+    "diet": "待补",
+    "iucn": "未评估",
+    "cn_protect": "非中国原生物种，不涉及",
+    "src": [
+      [
+        "Dardevet et al. 2015，Toxins 7:1079",
+        "https://pubmed.ncbi.nlm.nih.gov/25826056/"
+      ]
+    ],
+    "upd": "2026-12-07"
   }
 ]
