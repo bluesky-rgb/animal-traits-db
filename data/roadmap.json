@@ -127,6 +127,10 @@
         [
           "第17批：新增 8 种（驯鹿、开罗刺毛鼠、鸮鹦鹉、澳洲魔蜥、鲸鲨、南部胃育蛙、家蚕、紫贻贝），32 条特点",
           true
+        ],
+        [
+          "第18批：新增 8 种（一角鲸、短吻针鼹、渡鸦、蠵龟、西印度洋矛尾鱼、斑点钝口螈、黑腹果蝇、秀丽隐杆线虫），32 条特点",
+          true
         ]
       ]
     },
@@ -200,7 +204,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 26,
+      "target": 28,
       "batch": 1,
       "candidates": [
         [
@@ -306,6 +310,14 @@
         [
           "开罗刺毛鼠",
           "Acomys cahirinus"
+        ],
+        [
+          "一角鲸",
+          "Monodon monoceros"
+        ],
+        [
+          "短吻针鼹",
+          "Tachyglossus aculeatus"
         ]
       ]
     },
@@ -314,7 +326,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 18,
+      "target": 19,
       "batch": 2,
       "candidates": [
         [
@@ -384,6 +396,10 @@
         [
           "鸮鹦鹉",
           "Strigops habroptila"
+        ],
+        [
+          "渡鸦",
+          "Corvus corax"
         ]
       ]
     },
@@ -392,7 +408,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 18,
+      "target": 19,
       "batch": 2,
       "candidates": [
         [
@@ -462,6 +478,10 @@
         [
           "澳洲魔蜥",
           "Moloch horridus"
+        ],
+        [
+          "蠵龟",
+          "Caretta caretta"
         ]
       ]
     },
@@ -471,9 +491,10 @@
         "辐鳍鱼纲",
         "软骨鱼纲",
         "盲鳗纲",
-        "肺鱼纲"
+        "肺鱼纲",
+        "腔棘鱼纲"
       ],
-      "target": 16,
+      "target": 17,
       "batch": 3,
       "candidates": [
         [
@@ -539,6 +560,10 @@
         [
           "鲸鲨",
           "Rhincodon typus"
+        ],
+        [
+          "西印度洋矛尾鱼",
+          "Latimeria chalumnae"
         ]
       ]
     },
@@ -547,7 +572,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 16,
+      "target": 17,
       "batch": 3,
       "candidates": [
         [
@@ -613,6 +638,10 @@
         [
           "南部胃育蛙",
           "Rheobatrachus silus"
+        ],
+        [
+          "斑点钝口螈",
+          "Ambystoma maculatum"
         ]
       ]
     },
@@ -621,7 +650,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 18,
+      "target": 19,
       "batch": 4,
       "candidates": [
         [
@@ -695,6 +724,10 @@
         [
           "家蚕",
           "Bombyx mori"
+        ],
+        [
+          "黑腹果蝇",
+          "Drosophila melanogaster"
         ]
       ]
     },
@@ -764,9 +797,10 @@
         "立方水母纲",
         "环带纲（蛭亚纲）",
         "海星纲",
-        "双壳纲"
+        "双壳纲",
+        "色矛纲"
       ],
-      "target": 18,
+      "target": 19,
       "batch": 5,
       "candidates": [
         [
@@ -836,6 +870,10 @@
         [
           "紫贻贝",
           "Mytilus edulis"
+        ],
+        [
+          "秀丽隐杆线虫",
+          "Caenorhabditis elegans"
         ]
       ]
     }

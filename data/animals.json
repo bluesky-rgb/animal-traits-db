@@ -4482,5 +4482,229 @@
       ]
     ],
     "upd": "2026-12-08"
+  },
+  {
+    "aid": "MAM-027",
+    "cn": "一角鲸",
+    "alias": "独角鲸",
+    "en": "Narwhal",
+    "sci": "Monodon monoceros",
+    "cls": "哺乳纲",
+    "ord": "鲸偶蹄目（鲸下目）",
+    "fam": "一角鲸科",
+    "range": "北极：加拿大高纬度北极地区、格陵兰东西两侧，偶见于斯瓦尔巴；冬季在密集浮冰覆盖的深海越冬",
+    "env": "海洋（北极海域）",
+    "size": "雄性体长约5米、最重约1800千克；雌性约4米、最重约1000千克",
+    "life": "根据眼球晶状体测年，可能活到约90岁",
+    "diet": "主要吃格陵兰庸鲽，也吃北极鳕、虾和鱿鱼",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "华盛顿大学 Laidre 实验室：Narwhal FAQ",
+        "https://staff.washington.edu/klaidre/narwhal-faq"
+      ],
+      [
+        "美国国家海洋渔业局：Narwhal",
+        "https://www.fisheries.noaa.gov/species/narwhal"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "MAM-028",
+    "cn": "短吻针鼹",
+    "alias": "针鼹、刺食蚁兽",
+    "en": "Short-beaked echidna",
+    "sci": "Tachyglossus aculeatus",
+    "cls": "哺乳纲",
+    "ord": "单孔目",
+    "fam": "针鼹科",
+    "range": "澳大利亚全境（包括塔斯马尼亚）和新几内亚",
+    "env": "陆地（森林、林地、荒原、草原到干旱地区和雪山）",
+    "size": "最重约6千克",
+    "life": "野外可活约45年，圈养可达50年",
+    "diet": "以蚂蚁和白蚁为主",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "澳大利亚博物馆：Short-beaked echidna",
+        "https://australian.museum/learn/animals/mammals/short-beaked-echidna"
+      ],
+      [
+        "英国自然历史博物馆：Ten reasons to love echidnas",
+        "https://www.nhm.ac.uk/discover/ten-reasons-to-love-echidnas.html"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "AVE-019",
+    "cn": "渡鸦",
+    "alias": "普通渡鸦",
+    "en": "Common raven",
+    "sci": "Corvus corax",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "鸦科",
+    "range": "北半球广布，除热带雨林外几乎所有生境都有",
+    "env": "陆地（从荒漠、山地到森林和城镇）",
+    "size": "雀形目中体型最大；翼展略超过1.2米",
+    "life": "野外约15年，人工饲养可超过40年",
+    "diet": "杂食，以动物尸体为主，也吃昆虫、鸟类等，常贮藏食物",
+    "iucn": "无危（LC）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "康奈尔鸟类学实验室 All About Birds：Common raven",
+        "https://allaboutbirds.org/guide/Common_Raven/overview"
+      ],
+      [
+        "Animal Diversity Web / EOL：Corvus corax",
+        "https://www.eol.org/pages/45510016/articles"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "REP-019",
+    "cn": "蠵龟",
+    "alias": "红海龟",
+    "en": "Loggerhead sea turtle",
+    "sci": "Caretta caretta",
+    "cls": "爬行纲",
+    "ord": "龟鳖目",
+    "fam": "海龟科",
+    "range": "全球温带和热带海域；最大的筑巢地在美国佛罗里达半岛和阿曼",
+    "env": "海洋（幼龟在大洋中漂流，成龟多在近岸觅食）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "头大、颌肌发达，专吃海螺等硬壳猎物",
+    "iucn": "易危（VU）",
+    "cn_protect": "国家一级（2021年新名录将中国分布的海龟由二级升为一级）",
+    "src": [
+      [
+        "美国国家海洋渔业局：Loggerhead turtle",
+        "https://www.fisheries.noaa.gov/species/loggerhead-turtle"
+      ],
+      [
+        "Fuxjager et al. 2014，Proc R Soc B（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4132683"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "FIS-017",
+    "cn": "西印度洋矛尾鱼",
+    "alias": "腔棘鱼、拉蒂迈鱼",
+    "en": "West Indian Ocean coelacanth",
+    "sci": "Latimeria chalumnae",
+    "cls": "腔棘鱼纲",
+    "ord": "腔棘鱼目",
+    "fam": "矛尾鱼科",
+    "range": "西印度洋边缘：科摩罗群岛为主，也见于南非、莫桑比克、坦桑尼亚、肯尼亚和马达加斯加",
+    "env": "海洋（约100到400米深的岩石陡坡和洞穴）",
+    "size": "体长可达约2米",
+    "life": "可能约100年",
+    "diet": "夜间漂流捕食头足类、鳗鱼、深海鱼等",
+    "iucn": "极危（CR）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "史密森学会海洋门户：Coelacanth",
+        "https://www.ocean.si.edu/node/110270"
+      ],
+      [
+        "Mahé, Ernande & Herbin 2021，Current Biology（HAL 存档）",
+        "https://hal.umontpellier.fr/hal-03451171/document"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "AMP-017",
+    "cn": "斑点钝口螈",
+    "alias": "黄斑钝口螈、斑点蝾螈",
+    "en": "Spotted salamander",
+    "sci": "Ambystoma maculatum",
+    "cls": "两栖纲",
+    "ord": "有尾目",
+    "fam": "钝口螈科",
+    "range": "北美东部：加拿大东南部至美国佐治亚、阿拉巴马，西到得克萨斯东部",
+    "env": "陆地（森林落叶层下）；春季到无鱼的季节性池塘繁殖",
+    "size": "全长约15到25厘米",
+    "life": "野外一般约20年，最长约30年",
+    "diet": "肉食：昆虫、蠕虫等小型无脊椎动物",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "AmphibiaWeb：Ambystoma maculatum（加州大学伯克利）",
+        "https://amphibiaweb.org/species/3841"
+      ],
+      [
+        "康涅狄格州能源与环境保护部：Spotted salamander fact sheet",
+        "https://portal.ct.gov/DEEP/Wildlife/Fact-Sheets/Spotted-Salamander"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "INS-019",
+    "cn": "黑腹果蝇",
+    "alias": "果蝇",
+    "en": "Common fruit fly",
+    "sci": "Drosophila melanogaster",
+    "cls": "昆虫纲",
+    "ord": "双翅目",
+    "fam": "果蝇科",
+    "range": "随人类活动遍布世界各地",
+    "env": "陆地（成熟和腐烂的水果附近）",
+    "size": "体长仅几毫米",
+    "life": "资料不详",
+    "diet": "以腐烂水果上的酵母等为食",
+    "iucn": "未评估（NE）",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "美国国立卫生研究院 NIH News in Health：The mighty fruit fly",
+        "https://newsinhealth.nih.gov/node/5621"
+      ],
+      [
+        "美国国家普通医学科学研究所：Research organism superheroes — fruit flies",
+        "https://www.nigms.nih.gov/node/145251"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "NEM-001",
+    "cn": "秀丽隐杆线虫",
+    "alias": "线虫",
+    "en": "Caenorhabditis elegans",
+    "sci": "Caenorhabditis elegans",
+    "cls": "色矛纲",
+    "ord": "小杆目",
+    "fam": "小杆科",
+    "range": "温带地区的土壤和腐烂植物中，世界广布",
+    "env": "陆地（土壤颗粒间的水膜中）",
+    "size": "体长约1毫米，身体透明",
+    "life": "约2到3周",
+    "diet": "吃细菌",
+    "iucn": "未评估（NE）",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "美国国家人类基因组研究所：1998 genome of roundworm C. elegans sequenced",
+        "https://www.genome.gov/25520394/online-education-kit-1998-genome-of-roundworm-c-elegans-sequenced"
+      ],
+      [
+        "麻省理工学院生物系：How C. elegans wormed its way into science stardom",
+        "https://biology.mit.edu/unusual-labmates-how-c-elegans-wormed-its-way-into-science-stardom"
+      ]
+    ],
+    "upd": "2026-12-08"
   }
 ]
