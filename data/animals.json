@@ -4930,5 +4930,229 @@
       ]
     ],
     "upd": "2026-12-08"
+  },
+  {
+    "aid": "MAM-031",
+    "cn": "欧亚河狸",
+    "alias": "河狸；中国新疆的亚种为蒙新河狸",
+    "en": "Eurasian beaver",
+    "sci": "Castor fiber",
+    "cls": "哺乳纲",
+    "ord": "啮齿目",
+    "fam": "河狸科",
+    "range": "欧洲到亚洲北部；在中国仅分布于新疆阿勒泰地区的乌伦古河流域",
+    "env": "淡水（河流、湖泊沿岸，半水栖）",
+    "size": "头体长约80到100厘米，尾长约25到50厘米；欧亚大陆最大的原生啮齿动物",
+    "life": "资料不详",
+    "diet": "植食：树皮、嫩枝、水生植物等",
+    "iucn": "无危（LC）",
+    "cn_protect": "国家一级（中国仅有蒙新河狸一个亚种）",
+    "src": [
+      [
+        "Chu & Jiang，Oryx：Distribution and conservation of the Sino-Mongolian beaver Castor fiber birulai in China（剑桥大学出版社）",
+        "https://www.cambridge.org/core/product/A7B50D4212ABD48EF4D72D6BF335B33E/core-reader"
+      ],
+      [
+        "Nolet & Rosell 1998，Biological Conservation（挪威东南大学存档）",
+        "https://openarchive.usn.no/usn-xmlui/bitstream/11250/2438001/2/Comeback_of_the_beaver_Castor_fiber.pdf"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "MAM-032",
+    "cn": "北象海豹",
+    "alias": "北方象海豹",
+    "en": "Northern elephant seal",
+    "sci": "Mirounga angustirostris",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "海豹科",
+    "range": "东北太平洋：从阿拉斯加湾到墨西哥下加利福尼亚，在加州和墨西哥沿岸海滩繁殖",
+    "env": "海洋（一年中大部分时间在远洋深潜觅食）",
+    "size": "雄性平均体长约3.85米、体重约1844千克；雌性约2.65米、平均约488千克",
+    "life": "资料不详",
+    "diet": "深海鱼类和鱿鱼等",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "美国国家海洋渔业局：Northern elephant seal",
+        "https://www.fisheries.noaa.gov/species/northern-elephant-seal"
+      ],
+      [
+        "杜克大学 OBIS-SEAMAP：Northern elephant seal",
+        "https://seamap.env.duke.edu/species/180672/html"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "AVE-021",
+    "cn": "普通雨燕",
+    "alias": "雨燕；北京的亚种称北京雨燕",
+    "en": "Common swift",
+    "sci": "Apus apus",
+    "cls": "鸟纲",
+    "ord": "雨燕目",
+    "fam": "雨燕科",
+    "range": "繁殖于欧洲、北非和亚洲大部分地区（含中国北方）；在撒哈拉以南非洲越冬",
+    "env": "空中（几乎一生都在飞行，繁殖时在建筑物缝隙等处筑巢）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "只吃空中捕获的飞虫和随风飘的小蜘蛛",
+    "iucn": "无危（LC）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "Hedenström et al. 2016，Current Biology 26:3066（隆德大学）",
+        "https://lup.lub.lu.se/record/223d24a5-e6c8-4ee1-b7ae-2d449e8d25ab"
+      ],
+      [
+        "Zhao et al. 2022，Movement Ecology（PMC）",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9245314/"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "REP-021",
+    "cn": "内陆太攀蛇",
+    "alias": "细鳞太攀蛇、凶猛蛇",
+    "en": "Inland taipan",
+    "sci": "Oxyuranus microlepidotus",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "眼镜蛇科",
+    "range": "澳大利亚中东部内陆（昆士兰、南澳、新南威尔士交界的河漫滩）",
+    "env": "陆地（半干旱的龟裂黏土平原，躲在土缝和鼠洞里）",
+    "size": "平均全长约2米，最长记录2.5米",
+    "life": "资料不详",
+    "diet": "只吃哺乳动物，尤其是长毛鼠",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "澳大利亚博物馆：Inland taipan",
+        "https://australian.museum/learn/animals/reptiles/inland-taipan/"
+      ],
+      [
+        "墨尔本大学澳大利亚蛇毒研究所：Australo-Papuan taipans",
+        "https://biomedicalsciences.unimelb.edu.au/departments/pharmacology/engage/avru/discover/snakes/taipansoxyuranus-sp."
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "FIS-019",
+    "cn": "欧洲鳗鲡",
+    "alias": "欧洲鳗",
+    "en": "European eel",
+    "sci": "Anguilla anguilla",
+    "cls": "辐鳍鱼纲",
+    "ord": "鳗鲡目",
+    "fam": "鳗鲡科",
+    "range": "欧洲和北非的河流、湖泊与沿海；在大西洋马尾藻海繁殖",
+    "env": "淡水与海洋之间洄游（海里出生，淡水中生长，回海产卵）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "极危（CR）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Wright et al. 2022，Scientific Reports 12:15362（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9562336"
+      ],
+      [
+        "欧洲议会研究服务处 2024：European eel",
+        "https://www.europarl.europa.eu/RegData/etudes/BRIE/2024/762306/EPRS_BRI(2024)762306_EN.pdf"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "AMP-019",
+    "cn": "产婆蟾",
+    "alias": "普通产婆蟾",
+    "en": "Common midwife toad",
+    "sci": "Alytes obstetricans",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "产婆蟾科",
+    "range": "西欧：法国、比利时、德国西部、荷兰东南部、西班牙和葡萄牙北部等地；已被引入英国",
+    "env": "陆地为主（在陆上交配，蝌蚪在水中发育）",
+    "size": "体长最长约5.5厘米，雌性通常较大",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Animal Diversity Web：Alytes obstetricans（密歇根大学）",
+        "https://animaldiversity.org/accounts/Alytes_obstetricans/"
+      ],
+      [
+        "AmphibiaWeb：Alytes obstetricans（加州大学伯克利）",
+        "https://amphibiaweb.org/species/1522"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "INS-021",
+    "cn": "欧洲熊蜂",
+    "alias": "地熊蜂、明亮熊蜂（不同译名）",
+    "en": "Buff-tailed bumblebee",
+    "sci": "Bombus terrestris",
+    "cls": "昆虫纲",
+    "ord": "膜翅目",
+    "fam": "蜜蜂科",
+    "range": "原产欧洲、北非和西亚；作为温室授粉昆虫被引入多个国家",
+    "env": "陆地（草地、花园、农田；大量人工繁育用于温室）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "花蜜和花粉",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "伦敦玛丽女王大学：First-ever study shows bumble bees play",
+        "https://www.qmul.ac.uk/news/latest-news/2022/se/first-ever-study-shows-bumble-bees-play.html"
+      ],
+      [
+        "俄亥俄州立大学推广站：熊蜂温室授粉",
+        "https://ohioline.osu.edu/factsheet/ent-0092"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "ARA-011",
+    "cn": "基氏巴希拉跳蛛",
+    "alias": "素食跳蛛",
+    "en": "Bagheera kiplingi",
+    "sci": "Bagheera kiplingi",
+    "cls": "蛛形纲",
+    "ord": "蜘蛛目",
+    "fam": "跳蛛科",
+    "range": "中美洲，包括墨西哥、哥斯达黎加、危地马拉、伯利兹",
+    "env": "陆地（只生活在有蚂蚁共生的牛角相思树上）",
+    "size": "体长约5到6毫米",
+    "life": "资料不详",
+    "diet": "以相思树叶尖的“贝尔特体”和花外蜜为主，偶尔吃蚂蚁幼虫、苍蝇",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "EurekAlert（Cell Press 新闻稿）：First 'mainly vegetarian' spider described",
+        "https://www.eurekalert.org/news-releases/543480"
+      ],
+      [
+        "美国生态学会 2008 年会摘要：Exploitation of the Pseudomyrmex–Acacia mutualism by a predominantly vegetarian jumping spider",
+        "https://eco.confex.com/eco/2008/techprogram/P12401.HTM"
+      ]
+    ],
+    "upd": "2026-12-08"
   }
 ]

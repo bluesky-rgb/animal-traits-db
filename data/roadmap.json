@@ -135,6 +135,10 @@
         [
           "第19批：新增 8 种（狐獴、黑猩猩、大亭鸟、希拉毒蜥、裂唇鱼、美洲牛蛙、扁头泥蜂、加州海兔），32 条特点",
           true
+        ],
+        [
+          "第20批：新增 8 种（欧亚河狸、北象海豹、普通雨燕、内陆太攀蛇、欧洲鳗鲡、产婆蟾、欧洲熊蜂、基氏巴希拉跳蛛），32 条特点",
+          true
         ]
       ]
     },
@@ -208,7 +212,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 30,
+      "target": 32,
       "batch": 1,
       "candidates": [
         [
@@ -330,6 +334,14 @@
         [
           "黑猩猩",
           "Pan troglodytes"
+        ],
+        [
+          "欧亚河狸",
+          "Castor fiber"
+        ],
+        [
+          "北象海豹",
+          "Mirounga angustirostris"
         ]
       ]
     },
@@ -338,7 +350,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 20,
+      "target": 21,
       "batch": 2,
       "candidates": [
         [
@@ -416,6 +428,10 @@
         [
           "大亭鸟",
           "Chlamydera nuchalis"
+        ],
+        [
+          "普通雨燕",
+          "Apus apus"
         ]
       ]
     },
@@ -424,7 +440,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 20,
+      "target": 21,
       "batch": 2,
       "candidates": [
         [
@@ -502,6 +518,10 @@
         [
           "希拉毒蜥",
           "Heloderma suspectum"
+        ],
+        [
+          "内陆太攀蛇",
+          "Oxyuranus microlepidotus"
         ]
       ]
     },
@@ -514,7 +534,7 @@
         "肺鱼纲",
         "腔棘鱼纲"
       ],
-      "target": 18,
+      "target": 19,
       "batch": 3,
       "candidates": [
         [
@@ -588,6 +608,10 @@
         [
           "裂唇鱼",
           "Labroides dimidiatus"
+        ],
+        [
+          "欧洲鳗鲡",
+          "Anguilla anguilla"
         ]
       ]
     },
@@ -596,7 +620,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 18,
+      "target": 19,
       "batch": 3,
       "candidates": [
         [
@@ -670,6 +694,10 @@
         [
           "美洲牛蛙",
           "Lithobates catesbeianus"
+        ],
+        [
+          "产婆蟾",
+          "Alytes obstetricans"
         ]
       ]
     },
@@ -678,7 +706,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 20,
+      "target": 21,
       "batch": 4,
       "candidates": [
         [
@@ -760,6 +788,10 @@
         [
           "扁头泥蜂",
           "Ampulex compressa"
+        ],
+        [
+          "欧洲熊蜂",
+          "Bombus terrestris"
         ]
       ]
     },
@@ -768,7 +800,7 @@
       "classes": [
         "蛛形纲"
       ],
-      "target": 10,
+      "target": 11,
       "batch": 4,
       "candidates": [
         [
@@ -810,6 +842,10 @@
         [
           "普通盲蛛",
           "Phalangium opilio"
+        ],
+        [
+          "基氏巴希拉跳蛛",
+          "Bagheera kiplingi"
         ]
       ]
     },
