@@ -238,5 +238,835 @@
     "st": "已核实",
     "note": "",
     "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0010",
+    "aid": "MAM-001",
+    "sys": "沟通",
+    "f": "每只海豚都有自己独特的“签名哨声”，同伴会模仿它来呼唤对方，相当于叫名字。",
+    "d": "签名哨声在幼年时形成，身份信息编码在音调的起伏变化里，而不是声音本身的音色。2013年的野外实验中，研究者用电脑合成的哨声回放给苏格兰东海岸的野生海豚，每只海豚只在听到自己的签名哨声时才回叫。",
+    "h": "人类用名字称呼彼此；研究者认为宽吻海豚是目前已知唯一在自然交流中用习得信号作为个体“标签”的非人类哺乳动物。",
+    "m": "",
+    "w": "海豚在大海里常常看不见彼此，靠声音维持群体联系、找到特定伙伴。",
+    "src": [
+      [
+        "King & Janik 2013，PNAS 110:13216：Bottlenose dolphins can use learned vocal labels to address each other",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3740840",
+        "论文"
+      ],
+      [
+        "圣安德鲁斯大学新闻：Dolphins respond to individual names",
+        "https://news.st-andrews.ac.uk/archive/dolphins-respond-to-individual-names/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0011",
+    "aid": "MAM-001",
+    "sys": "神经",
+    "f": "睡觉时可以只让一半大脑进入深睡，另一半保持清醒，常常睁着一只眼。",
+    "d": "脑电记录显示，鲸类睡眠时通常一侧大脑半球出现慢波睡眠，另一侧呈清醒状态，称为“单半球慢波睡眠”。与睡眠半球相对的那只眼通常闭着，与清醒半球相对的那只眼多半睁着。宽吻海豚是研究最多的鲸类，已有30多只个体做过睡眠记录。",
+    "h": "人睡觉时两侧大脑同时进入睡眠。",
+    "m": "",
+    "w": "需要不断上浮呼吸、躲避天敌并与群体保持联系，不能让整个大脑同时“下线”。",
+    "src": [
+      [
+        "Lyamin, Mukhametov & Siegel：Relationship between sleep and eye state in cetaceans and pinnipeds",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8767446",
+        "论文"
+      ],
+      [
+        "鲸类睡眠综述（Lyamin & Siegel）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8665646",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0012",
+    "aid": "MAM-001",
+    "sys": "感官",
+    "f": "靠回声定位“看”世界，能判断物体的大小、形状、结构、材质、速度、距离和方向。",
+    "d": "海豚发出声波，声波碰到物体后反射回来，由此在浑水或黑暗中定位猎物、识别天敌。佐治亚水族馆的资料称其有效范围约70米。",
+    "h": "人类的声呐和医学超声波用的是同一原理。",
+    "m": "",
+    "w": "海水里光线衰减快，声音传得更远，比视觉更可靠。",
+    "src": [
+      [
+        "佐治亚水族馆：Bottlenose dolphin",
+        "https://www.georgiaaquarium.org/animal/bottlenose-dolphin/",
+        "动物园/水族馆"
+      ],
+      [
+        "国家地理：Common bottlenose dolphin",
+        "https://www.nationalgeographic.com/animals/mammals/facts/bottlenose-dolphin",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0013",
+    "aid": "MAM-001",
+    "sys": "皮肤与体色",
+    "f": "表皮比人类厚15到20倍，而且大约每2小时就脱落更新一次。",
+    "d": "频繁更新的皮肤保持体表光滑。",
+    "h": "人的表皮细胞大约要几周才完成一次更替。",
+    "m": "",
+    "w": "光滑的皮肤有助于减少游泳阻力，也让藤壶等附着生物难以立足（后一点为推测）。",
+    "src": [
+      [
+        "佐治亚水族馆：Bottlenose dolphin",
+        "https://www.georgiaaquarium.org/animal/bottlenose-dolphin/",
+        "动物园/水族馆"
+      ]
+    ],
+    "st": "待核实",
+    "note": "仅有水族馆资料，“每2小时脱落一次”需补充原始研究；“人的表皮几周更替”需补来源",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0014",
+    "aid": "MAM-002",
+    "sys": "运动",
+    "f": "脖子长达2米多，却和人一样只有7节颈椎，每节可超过25厘米。",
+    "d": "长颈鹿的脖子之所以长，是因为每一节颈椎都被大幅拉长，而不是节数变多。",
+    "h": "人也是7节颈椎。",
+    "m": "“脖子越长，颈椎越多”。几乎所有哺乳动物都是7节颈椎，长颈鹿也不例外（例外见三趾树懒）。",
+    "w": "够到其他植食动物够不到的高处树叶；雄性也用脖子互相撞击争斗。",
+    "src": [
+      [
+        "圣迭戈动物园：Giraffe",
+        "https://animals.sandiegozoo.org/node/66",
+        "动物园/水族馆"
+      ],
+      [
+        "长颈鹿保护基金会：Why do giraffe have such a long neck?",
+        "https://giraffeconservation.org/facts-about-giraffe/why-do-giraffe-have-such-a-long-neck/",
+        "科研机构"
+      ],
+      [
+        "Danowitz & Solounias 2015：长颈鹿与霍加狓颈椎比较研究",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4547811",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0015",
+    "aid": "MAM-002",
+    "sys": "循环",
+    "f": "心脏附近的血压约是人的两倍，腿部紧绷的皮肤像“弹力袜”一样防止血液积在脚下。",
+    "d": "大脑可比心脏高出2米以上，心脏必须用很高的压力才能把血送上去：心脏附近的血压约200到250毫米汞柱。心脏消耗约全身16%的能量，一头成年长颈鹿的心脏比一个静息成年人全身耗能还多。腿部紧而缺乏弹性的皮肤帮助把组织液往上推。",
+    "h": "人的正常血压约120/80毫米汞柱。同样的高血压在人身上会导致心衰、肾衰和下肢水肿。",
+    "m": "",
+    "w": "又高又长的身体必须对抗重力，这是长脖子付出的代价。",
+    "src": [
+      [
+        "Hargens et al. 1987，Nature 329:59：Gravitational haemodynamics and oedema prevention in the giraffe",
+        "https://www.nature.com/articles/329059a0",
+        "论文"
+      ],
+      [
+        "比勒陀利亚大学新闻：Why giraffes have long legs",
+        "https://www.up.ac.za/faculty-of-veterinary-science/news/leg-hypertension-adelaide-study-reveals-why-giraffes-have-long-legs",
+        "大学"
+      ],
+      [
+        "史密森尼杂志：The cardiovascular secrets of giraffes",
+        "https://www.smithsonianmag.com/science-nature/cardiovascular-secrets-giraffes-180977785/",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0016",
+    "aid": "MAM-002",
+    "sys": "循环",
+    "f": "长颈鹿的长腿比长脖子先演化出来，而长腿能把心脏抬高、减轻供血负担。",
+    "d": "比勒陀利亚大学与阿德莱德大学的研究发现，长腿让心脏离头部更近，从而降低把血送到大脑所需的压力，为长颈鹿节省能量。化石记录显示，长颈鹿家族的腿先变长，脖子后变长。",
+    "h": "",
+    "m": "",
+    "w": "在不增加心脏负担的前提下变高，“先长腿”是更省力的路线。",
+    "src": [
+      [
+        "比勒陀利亚大学新闻：Why giraffes have long legs",
+        "https://www.up.ac.za/faculty-of-veterinary-science/news/leg-hypertension-adelaide-study-reveals-why-giraffes-have-long-legs",
+        "大学"
+      ],
+      [
+        "BBC Wildlife：Giraffes have ridiculously high blood pressure",
+        "https://www.discoverwildlife.com/mammals/giraffes-high-blood-pressure",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0017",
+    "aid": "MAM-003",
+    "sys": "代谢",
+    "f": "大约每周才下树一次，在树下挖坑排便，再爬回树上。",
+    "d": "下树一次要消耗约8%的能量，还容易被美洲豹捕食。2014年的研究提出解释：树懒毛里住着专门的蛾子，蛾子在树懒的粪便里产卵；蛾子把养分带进毛发，促进毛里藻类生长，而树懒会吃这些藻类来补充营养。",
+    "h": "",
+    "m": "",
+    "w": "冒险下树是在维持一个“毛发生态系统”：树懒、蛾子和藻类互相依赖。",
+    "src": [
+      [
+        "Pauli et al. 2014，Proc R Soc B 281:20133006：A syndrome of mutualism reinforces the lifestyle of a sloth",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3906947",
+        "论文"
+      ],
+      [
+        "英国皇家学会新闻：The sloth and the moth",
+        "https://royalsociety.org/news/2014/sloths-moths-mutualisms",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0018",
+    "aid": "MAM-003",
+    "sys": "代谢",
+    "f": "野外实测的日常代谢率是所有哺乳动物中最低的。",
+    "d": "研究者在哥斯达黎加测量了10只褐喉树懒和12只二趾树懒，三趾树懒每天每公斤体重约消耗162千焦，比二趾树懒低约31%，也远低于考拉的410千焦。它们还会借助晒太阳来调节体温。",
+    "h": "按每公斤体重算，考拉每天的耗能是褐喉树懒的2.5倍。",
+    "m": "",
+    "w": "只吃营养很少的树叶，又长期挂在树上，必须把能量消耗压到最低。",
+    "src": [
+      [
+        "NSF新闻：Putting the sloth in sloths（Pauli et al. 2016，American Naturalist）",
+        "https://www.nsf.gov/news/putting-sloth-sloths-arboreal-lifestyle-drives",
+        "政府机构"
+      ],
+      [
+        "科学美国人：It's official: three-toed sloths are the slowest mammals on Earth",
+        "https://www.scientificamerican.com/article/it-s-official-three-toed-sloths-are-the-slowest-mammals-on-earth/",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0019",
+    "aid": "MAM-003",
+    "sys": "运动",
+    "f": "三趾树懒有9到10节颈椎，是哺乳动物“7节颈椎”规则的少数例外。",
+    "d": "几乎所有哺乳动物都是7节颈椎，已知例外只有海牛（6节）、三趾树懒（9或10节）和二趾树懒（6节）。",
+    "h": "人和长颈鹿都是7节颈椎，而小小的树懒反而更多。",
+    "m": "“所有哺乳动物都是7节颈椎”。",
+    "w": "多出来的颈椎让树懒头部转动范围更大，挂在树上不动身体也能四处取食（此解释仍在讨论）。",
+    "src": [
+      [
+        "长颈鹿科颈椎研究论文（Zenodo存档）",
+        "https://zenodo.org/records/5445023",
+        "论文"
+      ]
+    ],
+    "st": "待核实",
+    "note": "需确认这篇论文的题目、作者和期刊；“转动范围更大”的解释需补来源",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0020",
+    "aid": "MAM-004",
+    "sys": "感官",
+    "f": "扁嘴上布满约4万个电感受器，能感知猎物肌肉收缩产生的微弱电场，闭着眼睛也能捕猎。",
+    "d": "1986年的《自然》论文首次证明鸭嘴兽能凭直流电场定位和躲避物体，灵敏度约为每厘米50微伏。嘴上还有感知压力和运动的机械感受器，鸭嘴兽左右摆头，综合两类信号判断猎物的方向和距离。",
+    "h": "人没有电感受能力。",
+    "m": "鸭嘴兽的嘴像鸭子一样是硬的。其实它柔软而有弹性，是一个感觉器官。",
+    "w": "在浑浊的河底捕猎时闭着眼、耳和鼻孔，只能靠嘴来“看”。",
+    "src": [
+      [
+        "Scheich et al. 1986，Nature 319:401：Electroreception and electrolocation in platypus",
+        "https://www.nature.com/articles/319401a0",
+        "论文"
+      ],
+      [
+        "鸭嘴兽和针鼹的感受器综述",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1692308",
+        "论文"
+      ],
+      [
+        "美国自然历史博物馆：To hunt, the platypus uses its electric sixth sense",
+        "https://www.amnh.org/explore/news-blogs/platypus-electroreception-hunting",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0021",
+    "aid": "MAM-004",
+    "sys": "繁殖",
+    "f": "会下蛋的哺乳动物，而且没有乳头，乳汁从腹部的毛孔渗出。",
+    "d": "鸭嘴兽和4种针鼹是现存仅有的5种单孔目动物，也是唯一会产卵的哺乳动物。雌性一次产1到3枚软壳蛋，用尾巴把蛋压在腹部孵化，大约10天孵出。",
+    "h": "人类和绝大多数哺乳动物都是胎生，靠乳头哺乳。",
+    "m": "“哺乳动物都是胎生的”。",
+    "w": "单孔目很早就从其他哺乳动物中分出来，保留了祖先产卵的特征。",
+    "src": [
+      [
+        "澳大利亚博物馆：What is a monotreme?",
+        "https://australian.museum/learn/species-identification/ask-an-expert/what-is-a-monotreme",
+        "博物馆"
+      ],
+      [
+        "新南威尔士大学鸭嘴兽保护计划：The platypus",
+        "https://unsw.edu.au/research/platypus-conservation-initiative/the-platypus",
+        "大学"
+      ],
+      [
+        "墨尔本大学：Wide world of venom – the platypus",
+        "https://biomedicalsciences.unimelb.edu.au/departments/pharmacology/engage/avru/blog/wide-world-of-venom-the-platypus",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0022",
+    "aid": "MAM-004",
+    "sys": "防御",
+    "f": "雄性后脚踝上有约12毫米长的毒刺，是少数有毒的哺乳动物之一。",
+    "d": "毒刺通过导管连接大腿处的毒腺，毒液在繁殖季分泌最多。毒液对人不致命，但会造成剧烈疼痛和肿胀。",
+    "h": "人被刺后会剧烈疼痛、肿胀，但不致命。",
+    "m": "",
+    "w": "繁殖季毒腺最大，研究者认为毒刺主要用于雄性之间争夺配偶。",
+    "src": [
+      [
+        "澳大利亚博物馆：Platypus",
+        "https://australian.museum/learn/animals/mammals/platypus/",
+        "博物馆"
+      ],
+      [
+        "澳大利亚博物馆：What is a monotreme?",
+        "https://australian.museum/learn/species-identification/ask-an-expert/what-is-a-monotreme",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0023",
+    "aid": "MAM-004",
+    "sys": "皮肤与体色",
+    "f": "在紫外线照射下，鸭嘴兽棕色的毛会发出蓝绿色荧光。",
+    "d": "2020年研究者检查了博物馆收藏的3件鸭嘴兽标本，可见光下是均匀的棕色，紫外线下呈绿色或青色，荧光峰值约500纳米。这是单孔目动物生物荧光的首次报告。",
+    "h": "人的皮肤和毛发没有这种荧光。",
+    "m": "",
+    "w": "作用仍不清楚，可能与伪装或夜间同类辨认有关。",
+    "src": [
+      [
+        "Anich et al. 2020，Mammalia 85(2)：Biofluorescence in the platypus",
+        "https://www.degruyterbrill.com/document/doi/10.1515/mammalia-2020-0027/html",
+        "论文"
+      ],
+      [
+        "国家地理（2020）：We knew platypuses were incredible. Now we know they glow, too",
+        "https://www.nationalgeographic.com/animals/article/glowing-platypus",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0024",
+    "aid": "MAM-005",
+    "sys": "代谢",
+    "f": "驼峰里储存的是脂肪，不是水。",
+    "d": "单峰驼的驼峰最多可储存约36公斤脂肪，食物匮乏时分解利用，驼峰会随之变软、倒向一侧。其他哺乳动物的脂肪分布全身，骆驼把脂肪集中在驼峰里。",
+    "h": "人的脂肪分布在全身皮下。",
+    "m": "“驼峰里装的是水”。",
+    "w": "脂肪集中在背上，身体其他部位的散热不受脂肪层阻碍，更容易保持凉爽。",
+    "src": [
+      [
+        "圣迭戈动物园：Camel",
+        "https://animals.sandiegozoo.org/node/173",
+        "动物园/水族馆"
+      ],
+      [
+        "圣迭戈动物园野生动物联盟图书馆：Camels fact sheet",
+        "https://ielc.libguides.com/sdzg/factsheets/extantcamels/characteristics",
+        "动物园/水族馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0025",
+    "aid": "MAM-005",
+    "sys": "生存",
+    "f": "体温可以在34.5°C到40.7°C之间大幅波动，用“白天存热、夜里散热”的方式省水。",
+    "d": "炎热时骆驼不急着靠出汗降温，而是让体温升高；夜里再把热量散掉，体温到黎明降到最低。这样白天就少流汗，节省大量水分。",
+    "h": "人的体温通常维持在37°C上下，主要靠出汗散热，在高温下会大量失水。",
+    "m": "",
+    "w": "沙漠里最缺的是水，用体温波动代替出汗，是最省水的散热方式。",
+    "src": [
+      [
+        "Rangifer期刊（1990）：单峰驼对炎热和缺水环境的适应",
+        "https://doaj.org/article/852b8d4233c7482c85f56132fbe65df4",
+        "论文"
+      ],
+      [
+        "阿拉伯骆驼体温节律研究，Physiological Reports 2014",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4270234",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0026",
+    "aid": "MAM-005",
+    "sys": "生存",
+    "f": "平均气温30到35°C时，可以10到15天不喝水，极端情况下能撑一个多月；补水时3分钟能喝下约200升。",
+    "d": "缺水时肾脏会减少水分流失。研究记录到骆驼在3分钟内喝下200升水，另有10分钟喝下110升的记录。",
+    "h": "人失水达到体重的约18%就会致命。",
+    "m": "",
+    "w": "沙漠水源稀少且相隔很远，必须既能长时间不喝水，又能一次喝足。",
+    "src": [
+      [
+        "Rangifer期刊（1990）：单峰驼对炎热和缺水环境的适应",
+        "https://doaj.org/article/852b8d4233c7482c85f56132fbe65df4",
+        "论文"
+      ],
+      [
+        "骆驼生理适应综述（埃及期刊，引Yagil et al. 1974）",
+        "https://journals.ekb.eg/article_271988_6505db60d31aa2db0daa7798634864a2.pdf",
+        "论文"
+      ],
+      [
+        "Schmidt-Nielsen 1962：Comparative physiology of desert mammals（密苏里大学讲座）",
+        "https://core.ac.uk/download/75906319.pdf",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0027",
+    "aid": "MAM-006",
+    "sys": "感官",
+    "f": "能通过脚掌“听”到远处同伴通过地面传来的振动。",
+    "d": "大象的低频隆隆声会同时在空气和地面中传播，地面振动可传出2公里以上。斯坦福大学的研究发现，大象会在接收振动时身体前倾、把重心压到前脚上，振动可能经脚趾骨传到内耳（骨传导），脚掌里也有对振动敏感的小体。",
+    "h": "人主要靠耳朵接收空气中的声音；研究者指出听障人士对振动更敏感。",
+    "m": "",
+    "w": "地面振动传得远，适合在开阔草原上远距离联络和预警。",
+    "src": [
+      [
+        "斯坦福大学新闻（2001）：Elephants pick up good vibrations through their feet",
+        "https://news.stanford.edu/pr/01/elephants37.html",
+        "大学"
+      ],
+      [
+        "斯坦福大学医学院（2007）：African elephants communicate by ground vibration",
+        "https://med.stanford.edu/news/all-news/2007/05/caller-id-in-the-wild-african-elephants-communicate-by-ground-vibration-stanford-researcher-finds",
+        "大学"
+      ],
+      [
+        "Physics World：Elephants turn to seismic communication（O'Connell-Rodwell et al.，Geophysical Research Letters）",
+        "https://physicsworld.com/a/elephants-turn-to-seismic-communication/",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0028",
+    "aid": "MAM-006",
+    "sys": "沟通",
+    "f": "会用类似“名字”的叫声呼唤特定的同伴，而且不是靠模仿对方的声音。",
+    "d": "2024年的研究分析了肯尼亚101头野生非洲象的469次叫声，机器学习模型能仅凭叫声判断它是叫给谁的。回放实验中，大象对“叫自己”的录音反应更强烈，会回叫或走向扬声器。",
+    "h": "人类给彼此起名字；海豚和鹦鹉也会“叫名字”，但方式是模仿对方的标志性叫声，大象不需要模仿。",
+    "m": "",
+    "w": "大象生活在复杂的家族社群中，能点名呼唤特定个体，便于协调行动。",
+    "src": [
+      [
+        "Pardo et al. 2024，Nature Ecology & Evolution：African elephants address one another with individually specific name-like calls",
+        "https://www.nature.com/articles/s41559-024-02420-w",
+        "论文"
+      ],
+      [
+        "科罗拉多州立大学新闻（2024）：Elephants have names for each other",
+        "https://newsmediarelations.colostate.edu/2024/06/10/elephants-have-names-for-each-other-like-people-do-new-study-shows/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0029",
+    "aid": "MAM-006",
+    "sys": "繁殖",
+    "f": "怀孕约22个月，是所有哺乳动物中孕期最长的。",
+    "d": "一头雌象大约每4到5年才生一头小象。",
+    "h": "人的孕期约9个月，大象是人的两倍多。",
+    "m": "",
+    "w": "体型庞大、大脑复杂，胎儿需要更长时间发育。",
+    "src": [
+      [
+        "史密森尼：Why elephant moms always stay close to their calves",
+        "https://www.smithsonianmag.com/videos/why-elephant-moms-always-stay-close-to-their-c/",
+        "博物馆"
+      ],
+      [
+        "国家地理：Mammals have extremely diverse pregnancies",
+        "https://www.nationalgeographic.com/animals/article/mammals-have-extremely-diverse-pregnancies-heres-why",
+        "媒体"
+      ],
+      [
+        "PBS Nature：Elephant fact sheet（资料来自史密森尼国家动物园和WWF）",
+        "https://www.pbs.org/wnet/nature/blog/elephant-fact-sheet",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0030",
+    "aid": "MAM-007",
+    "sys": "生存",
+    "f": "在完全没有氧气的环境中能存活18分钟，恢复供氧后没有明显损伤。",
+    "d": "实验中，裸鼹鼠在只有5%氧气的空气里待了5小时毫无异常，而小鼠不到15分钟就窒息死亡。完全无氧时，裸鼹鼠会失去意识，但18分钟后恢复供氧能完全苏醒；30分钟则无法恢复。秘诀是缺氧时改用果糖作为能量来源，果糖代谢不需要氧气。",
+    "h": "人缺氧几分钟就可能造成脑损伤。",
+    "m": "",
+    "w": "上百只挤在地下洞穴里，空气中氧气低、二氧化碳高，必须耐缺氧。",
+    "src": [
+      [
+        "Park et al. 2017，Science 356:307：Fructose-driven glycolysis supports anoxia resistance in the naked mole-rat",
+        "https://www.science.org/doi/10.1126/science.aab3896",
+        "论文"
+      ],
+      [
+        "Science同期评论（PMC存档）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6661067",
+        "论文"
+      ],
+      [
+        "EurekAlert（AAAS）：The naked mole-rat's secret to surviving oxygen deprivation",
+        "https://www.eurekalert.org/news-releases/726340",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0031",
+    "aid": "MAM-007",
+    "sys": "生存",
+    "f": "几乎不得癌症，寿命超过30年，是寿命最长的啮齿动物。",
+    "d": "对大型群体的多年观察中没有发现一例癌症。2013年的研究发现，裸鼹鼠的细胞分泌一种超大分子的透明质酸，比人和小鼠的大5倍以上，能阻止细胞失控生长；去掉这种物质后，裸鼹鼠细胞就可能癌变。",
+    "h": "体型相近的家鼠最长只活约4年。",
+    "m": "“裸鼹鼠完全不会得癌症”。说“极少得”更准确，相关研究仍在进行。",
+    "w": "这种透明质酸最初可能是为了让皮肤更有弹性、适应在狭窄隧道里穿行，后来附带了抗癌作用。",
+    "src": [
+      [
+        "Tian et al. 2013，Nature 499:346：High-molecular-mass hyaluronan mediates the cancer resistance of the naked mole rat",
+        "https://pubmed.ncbi.nlm.nih.gov/23783513/",
+        "论文"
+      ],
+      [
+        "Nature Reviews Clinical Oncology 2013评论",
+        "https://www.nature.com/articles/nrclinonc.2013.118",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“完全不会得癌症”的反驳需补充裸鼹鼠肿瘤病例的研究来源",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0032",
+    "aid": "MAM-007",
+    "sys": "繁殖",
+    "f": "像蜜蜂和蚂蚁一样过“真社会性”生活：一个群体里只有女王繁殖。",
+    "d": "群体平均约70只，最多记录到近300只。女王只与1到3只雄性交配，其他成员终生做挖洞、觅食、守卫、照顾幼崽等工作。它们是已知仅有的两种真社会性哺乳动物之一（另一种是达马拉兰鼹鼠）。",
+    "h": "人类社会有分工，但每个人都可以生育；裸鼹鼠群体里绝大多数个体终生不繁殖。",
+    "m": "“裸鼹鼠是鼹鼠或大鼠”。它既不是鼹鼠也不是大鼠。",
+    "w": "地下沙漠环境食物稀少、分布零散，集体挖掘和分工合作才能找到足够的食物。",
+    "src": [
+      [
+        "史密森尼国家动物园：Naked mole-rat",
+        "https://nationalzoo.si.edu/animals/naked-mole-rat",
+        "动物园/水族馆"
+      ],
+      [
+        "圣迭戈动物园：Naked mole-rat",
+        "https://animals.sandiegozoo.org/node/130",
+        "动物园/水族馆"
+      ],
+      [
+        "PBS Nature：Queen naked mole-rat",
+        "https://www.pbs.org/wnet/nature/animal-guide-queen-naked-mole-rat/473",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0033",
+    "aid": "MAM-008",
+    "sys": "皮肤与体色",
+    "f": "毛其实是透明中空的，皮肤是黑色的，看起来白只是光线散射的效果。",
+    "d": "北极熊有两层毛：柔软浓密的底绒和中空的长针毛。毛里的空隙把所有可见光散射出去，所以显得白；在动物园里，藻类还可能长进中空的毛里，让北极熊看起来发绿。",
+    "h": "人的头发含有色素，北极熊的毛没有白色色素。",
+    "m": "“北极熊是白色的”。",
+    "w": "白色外观在冰雪中是很好的伪装，黑皮肤可能有助于吸收热量。",
+    "src": [
+      [
+        "国家地理教育：Animals 101: Polar bears",
+        "https://education.nationalgeographic.org/resource/animals-101-polar-bears/",
+        "媒体"
+      ],
+      [
+        "WWF：Why do polar bears have white fur?",
+        "https://www.worldwildlife.org/resources/facts/why-do-polar-bears-have-white-fur-and-10-other-polar-bear-facts/",
+        "媒体"
+      ],
+      [
+        "Ocean Conservancy：Why do polar bears have white fur?",
+        "https://oceanconservancy.org/blog/2020/02/20/polar-bears-white-fur/",
+        "媒体"
+      ]
+    ],
+    "st": "待核实",
+    "note": "需补充北极熊毛发光学特性的原始研究；“黑皮肤吸热”与“毛像光纤导热”的说法有争议，需查证后再写",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0034",
+    "aid": "MAM-008",
+    "sys": "运动",
+    "f": "有一只雌性北极熊连续游泳9天、游了687公里。",
+    "d": "2008年美国地质调查局在波弗特海追踪到这只戴项圈的雌熊，她游完687公里后，又在海冰上走走游游了约1800公里。两次捕获之间，她体重下降了22%，一岁大的幼崽也没能活下来。另一项研究在6年间记录到20只北极熊的50次长距离游泳，平均154公里。",
+    "h": "",
+    "m": "",
+    "w": "北极熊依赖海冰捕猎海豹；海冰减少后，它们不得不在冰块之间长距离游泳，研究者认为这是对海冰退缩的行为反应。",
+    "src": [
+      [
+        "Durner et al. 2011，Polar Biology：Consequences of long-distance swimming（美国地质调查局）",
+        "https://www.usgs.gov/publications/consequences-long-distance-swimming-and-travel-over-deep-water-pack-ice-female-polar",
+        "政府机构"
+      ],
+      [
+        "Pagano et al. 2012，Canadian Journal of Zoology：Long-distance swimming by polar bears（美国地质调查局）",
+        "https://www.usgs.gov/publications/long-distance-swimming-polar-bears-ursus-maritimus-southern-beaufort-sea-during-years",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0035",
+    "aid": "MAM-008",
+    "sys": "皮肤与体色",
+    "f": "刚出生的北极熊幼崽皮肤是粉色的，3到4个月后才变黑。",
+    "d": "",
+    "h": "人的皮肤颜色在出生后基本不会这样剧烈变化。",
+    "m": "",
+    "w": "原因还不清楚，多数推测与阳光有关。",
+    "src": [
+      [
+        "IFAW：Polar bears",
+        "https://www.ifaw.org/animals/polar-bears",
+        "媒体"
+      ]
+    ],
+    "st": "待核实",
+    "note": "只有公益组织网站来源，需补研究文献",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0036",
+    "aid": "MAM-009",
+    "sys": "运动",
+    "f": "野外实测最高时速约93公里，但大多数狩猎只用中等速度。",
+    "d": "2013年研究者给博茨瓦纳5只野生猎豹戴上带GPS和惯性传感器的项圈，记录了367次奔跑：最快一次达每秒25.9米（约93公里/小时），但平均最高速度只有每秒14.9米。真正决定成败的是急加速、急减速和急转弯的能力。",
+    "h": "人类最快的短跑运动员时速约45公里。",
+    "m": "“猎豹靠全速冲刺抓猎物”。实际上加速和转弯能力往往比极速更重要。",
+    "w": "羚羊会急转躲避，单靠直线速度抓不住，灵活性同样关键。",
+    "src": [
+      [
+        "Wilson et al. 2013，Nature 498:185：Locomotion dynamics of hunting in wild cheetahs",
+        "https://www.nature.com/articles/nature12295",
+        "论文"
+      ],
+      [
+        "Nature新闻（2013）：Speed test for wild cheetahs",
+        "https://www.nature.com/articles/498150a",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0037",
+    "aid": "MAM-009",
+    "sys": "运动",
+    "f": "爪子只能半缩回，像短跑钉鞋一样提供抓地力；2.5秒内能从静止加速到72公里/小时。",
+    "d": "猎豹的爪子钝而外露，脚印里能看到爪尖，更像狗而不像猫。它是猎豹属唯一的物种，也是唯一爪子不能完全缩回的大型猫科动物。",
+    "h": "短跑运动员穿钉鞋是同样的道理。",
+    "m": "",
+    "w": "高速奔跑和急转时需要牢牢抓地，用不着像狮子那样靠利爪撕扯或爬树。",
+    "src": [
+      [
+        "史密森尼国家动物园：Cheetah",
+        "https://www.nationalzoo.si.edu/node/6886",
+        "动物园/水族馆"
+      ],
+      [
+        "国家地理：Cheetah",
+        "https://www.nationalgeographic.com/animals/mammals/facts/cheetah",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0038",
+    "aid": "MAM-009",
+    "sys": "沟通",
+    "f": "不会吼叫，但会像家猫一样发出呼噜声，还会发出像鸟一样的“啾啾”声。",
+    "d": "猎豹的叫声包括呼噜、吠叫、嘶嘶声和啾啾声。2001年史密森尼国家动物园的研究发现，每只猎豹的啾啾声各不相同，可能凭叫声就能认出彼此。",
+    "h": "",
+    "m": "“猎豹是会吼的大猫”。猎豹不能像狮子、老虎那样吼叫。",
+    "w": "",
+    "src": [
+      [
+        "史密森尼国家动物园：Why do cheetahs have spots? And other cheetah facts",
+        "https://nationalzoo.si.edu/node/10504",
+        "动物园/水族馆"
+      ],
+      [
+        "史密森尼国家动物园：Cheetah",
+        "https://www.nationalzoo.si.edu/node/6886",
+        "动物园/水族馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0039",
+    "aid": "MAM-010",
+    "sys": "感官",
+    "f": "靠回声定位捕虫，能在约3米外发现直径不到5毫米的小球。",
+    "d": "研究记录到大棕蝠能在5.1米外发现直径19毫米的球，在2.9米外发现直径4.8毫米的球。接近猎物时，它们会加快发出叫声的频率。",
+    "h": "人类在黑暗中几乎什么也看不见，更别说找到几毫米大的飞虫。",
+    "m": "“蝙蝠是瞎子”。蝙蝠并不瞎，美国地质调查局指出它们的视觉相当敏感，能在人类看来漆黑一片的环境中看东西。",
+    "w": "黄昏和夜间光线太弱，靠声音捕捉飞行中的小昆虫更可靠。",
+    "src": [
+      [
+        "Animal Diversity Web：Eptesicus fuscus",
+        "https://animaldiversity.org/accounts/Eptesicus_fuscus/",
+        "大学"
+      ],
+      [
+        "美国地质调查局：Are bats blind?",
+        "https://www.usgs.gov/faqs/are-bats-blind",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0040",
+    "aid": "MAM-010",
+    "sys": "代谢",
+    "f": "冬眠时心跳每分钟约12次，苏醒时可飙升到800次。",
+    "d": "冬眠期结束时体重可能减轻多达25%。有一项实验把大棕蝠放在恒定低温的冰箱里，只给水，它冬眠了300到340天。",
+    "h": "人的静息心率约每分钟60到100次。",
+    "m": "",
+    "w": "冬天没有飞虫可吃，降低心跳和体温能把能量消耗降到最低。",
+    "src": [
+      [
+        "Animal Diversity Web：Eptesicus fuscus",
+        "https://animaldiversity.org/accounts/Eptesicus_fuscus/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0041",
+    "aid": "MAM-010",
+    "sys": "繁殖",
+    "f": "秋天交配，但雌性要等到第二年春天才真正怀孕。",
+    "d": "大棕蝠在冬眠前交配，雌性把精子储存在体内过冬，4月初才受精怀孕，约60天后产下1到2只幼崽。美国地质调查局的研究还发现，相当多的交配发生在冬眠期间。",
+    "h": "人类受孕和交配几乎同时发生。",
+    "m": "",
+    "w": "让幼崽在食物最丰富的初夏出生，同时避免在冬眠期间承担怀孕的消耗。",
+    "src": [
+      [
+        "Animal Diversity Web：Eptesicus fuscus",
+        "https://animaldiversity.org/accounts/Eptesicus_fuscus/",
+        "大学"
+      ],
+      [
+        "美国地质调查局：Species we study: bats",
+        "https://www.usgs.gov/programs/species-management-research-program/science/species-we-study-bats",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
   }
 ]

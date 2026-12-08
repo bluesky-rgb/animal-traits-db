@@ -78,5 +78,321 @@
       ]
     ],
     "upd": "2026-12-07"
+  },
+  {
+    "aid": "MAM-001",
+    "cn": "宽吻海豚",
+    "alias": "瓶鼻海豚",
+    "en": "Common bottlenose dolphin",
+    "sci": "Tursiops truncatus",
+    "cls": "哺乳纲",
+    "ord": "鲸偶蹄目（鲸下目）",
+    "fam": "海豚科",
+    "range": "全球温带和热带海域，近岸到远洋都有",
+    "env": "海洋",
+    "size": "体长约2到4米；海洋中记录的最大体重，西北大西洋约284公斤，东北大西洋约635公斤",
+    "life": "至少40年，部分雌性可达60年以上",
+    "diet": "肉食：鱼类和头足类",
+    "iucn": "无危（LC）",
+    "cn_protect": "待查（分布于中国沿海，需核对2021年《国家重点保护野生动物名录》）",
+    "src": [
+      [
+        "NOAA Fisheries：Common Bottlenose Dolphin",
+        "https://www.fisheries.noaa.gov/species/common-bottlenose-dolphin"
+      ],
+      [
+        "佐治亚水族馆：Bottlenose dolphin",
+        "https://www.georgiaaquarium.org/animal/bottlenose-dolphin/"
+      ],
+      [
+        "Oceana：Common Bottlenose Dolphin",
+        "https://oceana.org/?p=16355"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "MAM-002",
+    "cn": "长颈鹿",
+    "alias": "北方长颈鹿（按2025年新分类）",
+    "en": "Giraffe (Northern giraffe)",
+    "sci": "Giraffa camelopardalis",
+    "cls": "哺乳纲",
+    "ord": "鲸偶蹄目",
+    "fam": "长颈鹿科",
+    "range": "撒哈拉以南非洲；按新分类，北方长颈鹿零散分布于东非和中非",
+    "env": "沙漠草原",
+    "size": "身高4到6米；雌性最重约680公斤，雄性最重约1360公斤",
+    "life": "最长约25年",
+    "diet": "植食：以树叶为主",
+    "iucn": "2016年按单一物种评估为易危（VU）；2025年IUCN确认长颈鹿分为4个物种，各物种的新评估待查",
+    "cn_protect": "非中国原生物种，不涉及",
+    "src": [
+      [
+        "IUCN新闻稿（2025-08-21）：长颈鹿正式分为4个物种",
+        "https://iucn.org/node/44442"
+      ],
+      [
+        "Mongabay（2025）：Giraffe is now officially four species",
+        "https://news.mongabay.com/short-article/2025/08/giraffe-is-now-officially-four-species/"
+      ],
+      [
+        "圣迭戈动物园：Giraffe",
+        "https://animals.sandiegozoo.org/node/66"
+      ],
+      [
+        "EarthDate（得克萨斯大学）：Giraffes have high blood pressure",
+        "https://www.earthdate.org/episodes/giraffes-have-high-blood-pressure"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "MAM-003",
+    "cn": "褐喉树懒",
+    "alias": "褐喉三趾树懒",
+    "en": "Brown-throated three-toed sloth",
+    "sci": "Bradypus variegatus",
+    "cls": "哺乳纲",
+    "ord": "披毛目",
+    "fam": "三趾树懒科",
+    "range": "中美洲南部和南美洲",
+    "env": "森林雨林",
+    "size": "成体平均约4.7公斤，大小与家猫相近",
+    "life": "资料差异很大：IUCN食蚁兽、树懒和犰狳专家组估计12到15年；Animal Diversity Web记为野外30到40年",
+    "diet": "植食：以号角树属等树叶为主，也吃花和果实",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种，不涉及",
+    "src": [
+      [
+        "Animal Diversity Web：Bradypus variegatus",
+        "https://animaldiversity.org/accounts/Bradypus_variegatus/"
+      ],
+      [
+        "IUCN食蚁兽、树懒和犰狳专家组：Brown-throated three-toed sloth",
+        "https://xenarthrans.org/species/sloths/brown-throated-three-toed-sloth/"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "MAM-004",
+    "cn": "鸭嘴兽",
+    "alias": "",
+    "en": "Platypus",
+    "sci": "Ornithorhynchus anatinus",
+    "cls": "哺乳纲",
+    "ord": "单孔目",
+    "fam": "鸭嘴兽科",
+    "range": "澳大利亚东部，包括塔斯马尼亚",
+    "env": "淡水湿地",
+    "size": "雄性体长40到63厘米、体重0.8到3公斤；雌性体长37到55厘米、体重0.6到1.7公斤",
+    "life": "野外和圈养最长约20年",
+    "diet": "肉食：夜间捕食各种水生无脊椎动物",
+    "iucn": "近危（NT），2014年评估",
+    "cn_protect": "非中国原生物种，不涉及",
+    "src": [
+      [
+        "澳大利亚博物馆：Platypus",
+        "https://australian.museum/learn/animals/mammals/platypus/"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "MAM-005",
+    "cn": "单峰驼",
+    "alias": "阿拉伯骆驼",
+    "en": "Dromedary camel",
+    "sci": "Camelus dromedarius",
+    "cls": "哺乳纲",
+    "ord": "鲸偶蹄目",
+    "fam": "骆驼科",
+    "range": "北非、阿拉伯半岛、伊朗、印度等干旱地区（驯养）；澳大利亚有野化种群",
+    "env": "沙漠草原",
+    "size": "驼峰可储存约36公斤脂肪（体长、体重数据待补）",
+    "life": "待补",
+    "diet": "植食：每天可连续采食6到8小时",
+    "iucn": "未评估（现存单峰驼均为驯养或野化，已没有真正的野生种群）",
+    "cn_protect": "非中国原生物种，不涉及",
+    "src": [
+      [
+        "圣迭戈动物园：Camel",
+        "https://animals.sandiegozoo.org/node/173"
+      ],
+      [
+        "国家地理：Arabian camel",
+        "https://www.nationalgeographic.com/animals/mammals/facts/arabian-camel"
+      ],
+      [
+        "PBS Nature：Camel fact sheet",
+        "https://www.pbs.org/wnet/nature/blog/camel-fact-sheet"
+      ],
+      [
+        "SeaWorld：Dromedary camel",
+        "https://seaworld.org/animals/facts/mammals/dromedary-camel"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "MAM-006",
+    "cn": "非洲草原象",
+    "alias": "非洲象",
+    "en": "African savanna elephant",
+    "sci": "Loxodonta africana",
+    "cls": "哺乳纲",
+    "ord": "长鼻目",
+    "fam": "象科",
+    "range": "撒哈拉以南非洲",
+    "env": "沙漠草原",
+    "size": "肩高最高约4米；雄性平均体重约6000公斤",
+    "life": "野外最长约70年",
+    "diet": "植食：草、树叶、树皮等",
+    "iucn": "濒危（EN），2021年将非洲象拆分为两个物种后评定",
+    "cn_protect": "非中国原生物种，不涉及",
+    "src": [
+      [
+        "IUCN新闻稿（2021-03-25）：African elephant species now Endangered and Critically Endangered",
+        "https://iucn.org/news/species/202103/african-elephant-species-now-endangered-and-critically-endangered-iucn-red-list"
+      ],
+      [
+        "圣迭戈动物园野生动物联盟图书馆：African elephants fact sheet",
+        "https://ielc.libguides.com/sdzg/factsheets/african_elephant/summary"
+      ],
+      [
+        "国家地理：African savanna elephant",
+        "https://www.nationalgeographic.com/animals/mammals/facts/african-savanna-elephant"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "MAM-007",
+    "cn": "裸鼹鼠",
+    "alias": "裸滨鼠",
+    "en": "Naked mole-rat",
+    "sci": "Heterocephalus glaber",
+    "cls": "哺乳纲",
+    "ord": "啮齿目",
+    "fam": "滨鼠科（部分分类将其独立为裸鼹鼠科）",
+    "range": "非洲之角（东非）",
+    "env": "沙漠草原",
+    "size": "体长约7.5厘米，体重28到42克；女王最重约71克",
+    "life": "最长超过30年",
+    "diet": "植食：地下的根和块茎",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种，不涉及",
+    "src": [
+      [
+        "史密森尼国家动物园：Naked mole-rat",
+        "https://nationalzoo.si.edu/animals/naked-mole-rat"
+      ],
+      [
+        "国家地理：Naked mole rat",
+        "https://www.nationalgeographic.com/animals/mammals/n/naked-mole-rat/"
+      ],
+      [
+        "PBS Nature：Queen naked mole-rat",
+        "https://www.pbs.org/wnet/nature/animal-guide-queen-naked-mole-rat/473"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "MAM-008",
+    "cn": "北极熊",
+    "alias": "白熊",
+    "en": "Polar bear",
+    "sci": "Ursus maritimus",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "熊科",
+    "range": "环北极地区：加拿大、俄罗斯、格陵兰、挪威和美国",
+    "env": "极地高寒",
+    "size": "头体长约2.2到2.4米，体重约410到730公斤",
+    "life": "野外25到30年",
+    "diet": "肉食：以海豹为主",
+    "iucn": "易危（VU），2015年评估",
+    "cn_protect": "非中国原生物种，不涉及",
+    "src": [
+      [
+        "国家地理：Polar bear",
+        "https://www.nationalgeographic.com/animals/mammals/facts/polar-bear"
+      ],
+      [
+        "国际熊类研究与管理协会：Ursus maritimus",
+        "https://www.bearbiology.org/the-eight-bear-species/ursus-maritimus-polar-bear/"
+      ],
+      [
+        "Born Free：Polar bears",
+        "https://bornfree.org.uk/animals/polar-bears"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "MAM-009",
+    "cn": "猎豹",
+    "alias": "",
+    "en": "Cheetah",
+    "sci": "Acinonyx jubatus",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "猫科",
+    "range": "非洲和伊朗中部",
+    "env": "沙漠草原",
+    "size": "体长1.1到1.4米，尾长0.6到0.8米，体重35到65公斤",
+    "life": "野外最长约14年，圈养最长约20年",
+    "diet": "肉食：以中小型羚羊为主",
+    "iucn": "易危（VU）",
+    "cn_protect": "非中国原生物种，不涉及",
+    "src": [
+      [
+        "国家地理：Cheetah",
+        "https://www.nationalgeographic.com/animals/mammals/facts/cheetah"
+      ],
+      [
+        "史密森尼国家动物园：Cheetah",
+        "https://www.nationalzoo.si.edu/node/6886"
+      ],
+      [
+        "PBS Nature：Cheetah fact sheet",
+        "https://www.pbs.org/wnet/nature/blog/cheetah-fact-sheet"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "MAM-010",
+    "cn": "大棕蝠",
+    "alias": "",
+    "en": "Big brown bat",
+    "sci": "Eptesicus fuscus",
+    "cls": "哺乳纲",
+    "ord": "翼手目",
+    "fam": "蝙蝠科",
+    "range": "加拿大南部经北美温带、中美洲至南美洲最北部，以及西印度群岛",
+    "env": "城市人居",
+    "size": "体长约95到130毫米，翼展约330毫米，体重14到31克",
+    "life": "野外最长约19年，但多数个体在第一个冬天死亡",
+    "diet": "肉食：飞行中捕食昆虫",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种，不涉及",
+    "src": [
+      [
+        "Animal Diversity Web：Eptesicus fuscus",
+        "https://animaldiversity.org/accounts/Eptesicus_fuscus/"
+      ],
+      [
+        "密歇根大学BioKIDS：Big brown bat",
+        "https://biokids.umich.edu/critters/Eptesicus_fuscus"
+      ],
+      [
+        "密苏里州自然保护局：Big brown bat",
+        "https://mdc.mo.gov/discover-nature/field-guide/big-brown-bat"
+      ]
+    ],
+    "upd": "2026-12-07"
   }
 ]

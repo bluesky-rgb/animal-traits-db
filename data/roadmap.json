@@ -7,9 +7,18 @@
       "goal": "定好数据结构和核实规则，做出样板，网页上线",
       "status": "已完成",
       "tasks": [
-        ["确定动物档案、特点条目两张表和核实规则", true],
-        ["三种样板动物建档", true],
-        ["建立 GitHub 仓库和自动部署网页", true]
+        [
+          "确定动物档案、特点条目两张表和核实规则",
+          true
+        ],
+        [
+          "三种样板动物建档",
+          true
+        ],
+        [
+          "建立 GitHub 仓库和自动部署网页",
+          true
+        ]
       ]
     },
     {
@@ -17,13 +26,32 @@
       "name": "阶段1：数据底座 v1",
       "goal": "50 种动物、约 200 条特点，已核实率不低于 80%，8 个类群全部覆盖",
       "status": "进行中",
-      "target": {"animals": 50, "traits": 200, "verified_rate": 0.8},
+      "target": {
+        "animals": 50,
+        "traits": 200,
+        "verified_rate": 0.8
+      },
       "tasks": [
-        ["第1批：哺乳纲 10 种", false],
-        ["第2批：鸟纲和爬行纲，补齐 11 种", false],
-        ["第3批：鱼类和两栖类 11 种", false],
-        ["第4批：昆虫纲和蛛形纲 10 种", false],
-        ["第5批：其他无脊椎动物 5 种，并清理全部待核实条目", false]
+        [
+          "第1批：哺乳纲 10 种",
+          true
+        ],
+        [
+          "第2批：鸟纲和爬行纲，补齐 11 种",
+          false
+        ],
+        [
+          "第3批：鱼类和两栖类 11 种",
+          false
+        ],
+        [
+          "第4批：昆虫纲和蛛形纲 10 种",
+          false
+        ],
+        [
+          "第5批：其他无脊椎动物 5 种，并清理全部待核实条目",
+          false
+        ]
       ]
     },
     {
@@ -31,11 +59,22 @@
       "name": "阶段2：小规模产品试验",
       "goal": "建到约 30 种时启动，用真实反馈决定后面补什么、做什么",
       "status": "未开始",
-      "start_when": {"animals": 30},
+      "start_when": {
+        "animals": 30
+      },
       "tasks": [
-        ["回答产品探索中的四个问题（受众、能力、画面来源、目标）", false],
-        ["挑 3 条特点试做短视频或卡片", false],
-        ["记录播放、互动等数据，选出最受欢迎的角度", false]
+        [
+          "回答产品探索中的四个问题（受众、能力、画面来源、目标）",
+          false
+        ],
+        [
+          "挑 3 条特点试做短视频或卡片",
+          false
+        ],
+        [
+          "记录播放、互动等数据，选出最受欢迎的角度",
+          false
+        ]
       ]
     },
     {
@@ -44,9 +83,18 @@
       "goal": "网页支持多角度浏览和配图，能直接给外人看",
       "status": "未开始",
       "tasks": [
-        ["按栖息环境、和人类对比、误区、进化原因切换浏览", false],
-        ["每种动物配一张注明授权的图片", false],
-        ["两种动物并排对比", false]
+        [
+          "按栖息环境、和人类对比、误区、进化原因切换浏览",
+          false
+        ],
+        [
+          "每种动物配一张注明授权的图片",
+          false
+        ],
+        [
+          "两种动物并排对比",
+          false
+        ]
       ]
     },
     {
@@ -55,47 +103,335 @@
       "goal": "扩到 100 种以上，根据试验结果确定主产品形态",
       "status": "未开始",
       "tasks": [
-        ["按试验反馈优先补充受欢迎的类群和角度", false],
-        ["确定主产品形态并制定计划", false]
+        [
+          "按试验反馈优先补充受欢迎的类群和角度",
+          false
+        ],
+        [
+          "确定主产品形态并制定计划",
+          false
+        ]
       ]
     }
   ],
   "groups": [
-    {"name": "哺乳纲", "classes": ["哺乳纲"], "target": 10, "batch": 1, "candidates": [
-      ["宽吻海豚", "Tursiops truncatus"], ["长颈鹿", "Giraffa camelopardalis"], ["褐喉树懒", "Bradypus variegatus"],
-      ["鸭嘴兽", "Ornithorhynchus anatinus"], ["单峰驼", "Camelus dromedarius"], ["非洲草原象", "Loxodonta africana"],
-      ["裸鼹鼠", "Heterocephalus glaber"], ["北极熊", "Ursus maritimus"], ["猎豹", "Acinonyx jubatus"],
-      ["大棕蝠", "Eptesicus fuscus"], ["抹香鲸", "Physeter macrocephalus"], ["中华穿山甲", "Manis pentadactyla"]]},
-    {"name": "鸟纲", "classes": ["鸟纲"], "target": 7, "batch": 2, "candidates": [
-      ["仓鸮", "Tyto alba"], ["红喉北蜂鸟", "Archilochus colubris"], ["原鸽", "Columba livia"],
-      ["美洲红鹳", "Phoenicopterus ruber"], ["北极燕鸥", "Sterna paradisaea"], ["新喀鸦", "Corvus moneduloides"],
-      ["鸵鸟", "Struthio camelus"]]},
-    {"name": "爬行纲", "classes": ["爬行纲"], "target": 6, "batch": 2, "candidates": [
-      ["豹纹守宫", "Eublepharis macularius"], ["绿海龟", "Chelonia mydas"], ["高冠变色龙", "Chamaeleo calyptratus"],
-      ["尼罗鳄", "Crocodylus niloticus"], ["科莫多巨蜥", "Varanus komodoensis"]]},
-    {"name": "鱼类", "classes": ["辐鳍鱼纲", "软骨鱼纲"], "target": 7, "batch": 3, "candidates": [
-      ["大白鲨", "Carcharodon carcharias"], ["电鳗", "Electrophorus electricus"], ["射水鱼", "Toxotes jaculatrix"],
-      ["大弹涂鱼", "Boleophthalmus pectinirostris"], ["眼斑双锯鱼", "Amphiprion ocellaris"], ["膨腹海马", "Hippocampus abdominalis"],
-      ["红鳍东方鲀", "Takifugu rubripes"]]},
-    {"name": "两栖纲", "classes": ["两栖纲"], "target": 4, "batch": 3, "candidates": [
-      ["墨西哥钝口螈", "Ambystoma mexicanum"], ["林蛙", "Lithobates sylvaticus"], ["金色箭毒蛙", "Phyllobates terribilis"],
-      ["中国大鲵", "Andrias davidianus"]]},
-    {"name": "昆虫纲", "classes": ["昆虫纲"], "target": 7, "batch": 4, "candidates": [
-      ["美洲大蠊", "Periplaneta americana"], ["西方蜜蜂", "Apis mellifera"], ["君主斑蝶", "Danaus plexippus"],
-      ["切叶蚁", "Atta cephalotes"], ["埃及伊蚊", "Aedes aegypti"], ["一种蜣螂", "Scarabaeus satyrus"],
-      ["北美萤火虫", "Photinus pyralis"]]},
-    {"name": "蛛形纲", "classes": ["蛛形纲"], "target": 3, "batch": 4, "candidates": [
-      ["大胆跳蛛", "Phidippus audax"], ["黑寡妇蜘蛛", "Latrodectus mactans"], ["以色列金蝎", "Leiurus quinquestriatus"]]},
-    {"name": "其他无脊椎动物", "classes": ["头足纲", "软甲纲", "水螅纲", "涡虫纲", "真缓步纲", "肢口纲", "寡毛纲", "海参纲"], "target": 6, "batch": 5, "candidates": [
-      ["普通乌贼", "Sepia officinalis"], ["雀尾螳螂虾", "Odontodactylus scyllarus"], ["道恩灯塔水母", "Turritopsis dohrnii"],
-      ["地中海涡虫", "Schmidtea mediterranea"], ["一种水熊虫", "Hypsibius exemplaris"], ["美洲鲎", "Limulus polyphemus"]]}
+    {
+      "name": "哺乳纲",
+      "classes": [
+        "哺乳纲"
+      ],
+      "target": 10,
+      "batch": 1,
+      "candidates": [
+        [
+          "宽吻海豚",
+          "Tursiops truncatus"
+        ],
+        [
+          "长颈鹿",
+          "Giraffa camelopardalis"
+        ],
+        [
+          "褐喉树懒",
+          "Bradypus variegatus"
+        ],
+        [
+          "鸭嘴兽",
+          "Ornithorhynchus anatinus"
+        ],
+        [
+          "单峰驼",
+          "Camelus dromedarius"
+        ],
+        [
+          "非洲草原象",
+          "Loxodonta africana"
+        ],
+        [
+          "裸鼹鼠",
+          "Heterocephalus glaber"
+        ],
+        [
+          "北极熊",
+          "Ursus maritimus"
+        ],
+        [
+          "猎豹",
+          "Acinonyx jubatus"
+        ],
+        [
+          "大棕蝠",
+          "Eptesicus fuscus"
+        ],
+        [
+          "抹香鲸",
+          "Physeter macrocephalus"
+        ],
+        [
+          "中华穿山甲",
+          "Manis pentadactyla"
+        ]
+      ]
+    },
+    {
+      "name": "鸟纲",
+      "classes": [
+        "鸟纲"
+      ],
+      "target": 7,
+      "batch": 2,
+      "candidates": [
+        [
+          "仓鸮",
+          "Tyto alba"
+        ],
+        [
+          "红喉北蜂鸟",
+          "Archilochus colubris"
+        ],
+        [
+          "原鸽",
+          "Columba livia"
+        ],
+        [
+          "美洲红鹳",
+          "Phoenicopterus ruber"
+        ],
+        [
+          "北极燕鸥",
+          "Sterna paradisaea"
+        ],
+        [
+          "新喀鸦",
+          "Corvus moneduloides"
+        ],
+        [
+          "鸵鸟",
+          "Struthio camelus"
+        ]
+      ]
+    },
+    {
+      "name": "爬行纲",
+      "classes": [
+        "爬行纲"
+      ],
+      "target": 6,
+      "batch": 2,
+      "candidates": [
+        [
+          "豹纹守宫",
+          "Eublepharis macularius"
+        ],
+        [
+          "绿海龟",
+          "Chelonia mydas"
+        ],
+        [
+          "高冠变色龙",
+          "Chamaeleo calyptratus"
+        ],
+        [
+          "尼罗鳄",
+          "Crocodylus niloticus"
+        ],
+        [
+          "科莫多巨蜥",
+          "Varanus komodoensis"
+        ]
+      ]
+    },
+    {
+      "name": "鱼类",
+      "classes": [
+        "辐鳍鱼纲",
+        "软骨鱼纲"
+      ],
+      "target": 7,
+      "batch": 3,
+      "candidates": [
+        [
+          "大白鲨",
+          "Carcharodon carcharias"
+        ],
+        [
+          "电鳗",
+          "Electrophorus electricus"
+        ],
+        [
+          "射水鱼",
+          "Toxotes jaculatrix"
+        ],
+        [
+          "大弹涂鱼",
+          "Boleophthalmus pectinirostris"
+        ],
+        [
+          "眼斑双锯鱼",
+          "Amphiprion ocellaris"
+        ],
+        [
+          "膨腹海马",
+          "Hippocampus abdominalis"
+        ],
+        [
+          "红鳍东方鲀",
+          "Takifugu rubripes"
+        ]
+      ]
+    },
+    {
+      "name": "两栖纲",
+      "classes": [
+        "两栖纲"
+      ],
+      "target": 4,
+      "batch": 3,
+      "candidates": [
+        [
+          "墨西哥钝口螈",
+          "Ambystoma mexicanum"
+        ],
+        [
+          "林蛙",
+          "Lithobates sylvaticus"
+        ],
+        [
+          "金色箭毒蛙",
+          "Phyllobates terribilis"
+        ],
+        [
+          "中国大鲵",
+          "Andrias davidianus"
+        ]
+      ]
+    },
+    {
+      "name": "昆虫纲",
+      "classes": [
+        "昆虫纲"
+      ],
+      "target": 7,
+      "batch": 4,
+      "candidates": [
+        [
+          "美洲大蠊",
+          "Periplaneta americana"
+        ],
+        [
+          "西方蜜蜂",
+          "Apis mellifera"
+        ],
+        [
+          "君主斑蝶",
+          "Danaus plexippus"
+        ],
+        [
+          "切叶蚁",
+          "Atta cephalotes"
+        ],
+        [
+          "埃及伊蚊",
+          "Aedes aegypti"
+        ],
+        [
+          "一种蜣螂",
+          "Scarabaeus satyrus"
+        ],
+        [
+          "北美萤火虫",
+          "Photinus pyralis"
+        ]
+      ]
+    },
+    {
+      "name": "蛛形纲",
+      "classes": [
+        "蛛形纲"
+      ],
+      "target": 3,
+      "batch": 4,
+      "candidates": [
+        [
+          "大胆跳蛛",
+          "Phidippus audax"
+        ],
+        [
+          "黑寡妇蜘蛛",
+          "Latrodectus mactans"
+        ],
+        [
+          "以色列金蝎",
+          "Leiurus quinquestriatus"
+        ]
+      ]
+    },
+    {
+      "name": "其他无脊椎动物",
+      "classes": [
+        "头足纲",
+        "软甲纲",
+        "水螅纲",
+        "涡虫纲",
+        "真缓步纲",
+        "肢口纲",
+        "寡毛纲",
+        "海参纲"
+      ],
+      "target": 6,
+      "batch": 5,
+      "candidates": [
+        [
+          "普通乌贼",
+          "Sepia officinalis"
+        ],
+        [
+          "雀尾螳螂虾",
+          "Odontodactylus scyllarus"
+        ],
+        [
+          "道恩灯塔水母",
+          "Turritopsis dohrnii"
+        ],
+        [
+          "地中海涡虫",
+          "Schmidtea mediterranea"
+        ],
+        [
+          "一种水熊虫",
+          "Hypsibius exemplaris"
+        ],
+        [
+          "美洲鲎",
+          "Limulus polyphemus"
+        ]
+      ]
+    }
   ],
   "loop": [
-    ["选", "按批次从候选名单选定物种，大类先定到具体种"],
-    ["建", "填写动物档案，每种收 3 到 5 条特点"],
-    ["核", "逐条找一级来源；只有媒体来源的标待核实"],
-    ["发", "推送到仓库，生成脚本校验后网页自动更新"],
-    ["看", "你在网页上抽查，提出修改"],
-    ["复盘", "对照目标看进度，调整下一批的优先级"]
+    [
+      "选",
+      "按批次从候选名单选定物种，大类先定到具体种"
+    ],
+    [
+      "建",
+      "填写动物档案，每种收 3 到 5 条特点"
+    ],
+    [
+      "核",
+      "逐条找一级来源；只有媒体来源的标待核实"
+    ],
+    [
+      "发",
+      "推送到仓库，生成脚本校验后网页自动更新"
+    ],
+    [
+      "看",
+      "你在网页上抽查，提出修改"
+    ],
+    [
+      "复盘",
+      "对照目标看进度，调整下一批的优先级"
+    ]
   ]
 }
