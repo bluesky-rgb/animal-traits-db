@@ -12598,5 +12598,790 @@
     "st": "已核实",
     "note": "“吞固体食物”的说法见 Opiliones 通用资料，未专门针对普通盲蛛。",
     "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0489",
+    "aid": "MAM-021",
+    "sys": "代谢",
+    "f": "每天要睡18到22个小时，因为吃的桉树叶营养太少、还有毒。",
+    "d": "树袋熊几乎只吃桉树叶。桉树叶纤维多、营养低，对大多数动物还有毒，消化起来很费能量，加上树袋熊本身代谢率低，所以它们每天要睡18到22个小时来节省能量。",
+    "h": "",
+    "m": "以为树袋熊睡这么久是因为桉树叶让它“醉了”。",
+    "w": "",
+    "src": [
+      [
+        "澳大利亚旅游局：10 fun facts about koalas",
+        "https://www.australia.com/en/things-to-do/wildlife/facts-about-koalas.html",
+        "政府机构"
+      ],
+      [
+        "美国PBS Nature：Koala fact sheet",
+        "https://www.pbs.org/wnet/nature/cracking-the-koala-code-koala-fact-sheet/7681",
+        "媒体"
+      ],
+      [
+        "国家地理：Koala",
+        "https://nationalgeographic.com/animals/mammals/facts/koala",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0490",
+    "aid": "MAM-021",
+    "sys": "皮肤与体色",
+    "f": "指纹和人类的极其相似，在显微镜下都很难分辨。",
+    "d": "树袋熊和人一样有指纹，每只都独一无二，而且纹路和人的指纹非常接近，即使在显微镜下也很难区分。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "澳大利亚旅游局：10 fun facts about koalas",
+        "https://www.australia.com/en/things-to-do/wildlife/facts-about-koalas.html",
+        "政府机构"
+      ],
+      [
+        "圣地亚哥动物园野生动物联盟图书馆：Koala fact sheet",
+        "https://ielc.libguides.com/sdzg/factsheets/koala/characteristics",
+        "动物园/水族馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "指纹相似是趋同演化，可能与抓握有关；本条来源未解释原因。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0491",
+    "aid": "MAM-021",
+    "sys": "运动",
+    "f": "前爪有两根能对握的“拇指”，方便牢牢抓住树枝。",
+    "d": "树袋熊前爪有五指，其中两指可以与其余三指对握，相当于人有两个拇指，让它在树间移动时能牢牢抓住树枝。后脚有两趾并生在一起，用来梳理毛发。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "美国PBS Nature：Koala fact sheet",
+        "https://www.pbs.org/wnet/nature/cracking-the-koala-code-koala-fact-sheet/7681",
+        "媒体"
+      ],
+      [
+        "国家地理：Koala",
+        "https://nationalgeographic.com/animals/mammals/facts/koala",
+        "媒体"
+      ],
+      [
+        "圣地亚哥动物园：Koala",
+        "https://animals.sandiegozoo.org/node/93",
+        "动物园/水族馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0492",
+    "aid": "MAM-021",
+    "sys": "代谢",
+    "f": "名字的意思是“不喝水”，大部分水分来自树叶。",
+    "d": "“考拉”一名来自澳大利亚原住民的达鲁格语，意思是“不喝水”。树袋熊很少喝水，大部分水分来自桉树叶。它们很挑食：在700多种桉树中只吃不到50种，并且偏爱高处含水和营养较多的叶子。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "澳大利亚旅游局：10 fun facts about koalas",
+        "https://www.australia.com/en/things-to-do/wildlife/facts-about-koalas.html",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "野外观察发现树袋熊在干旱时也会喝水或舔树干上的水。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0493",
+    "aid": "MAM-022",
+    "sys": "防御",
+    "f": "“装死”其实不是装的：受到惊吓会不由自主地昏过去。",
+    "d": "北美负鼠受到威胁时会倒地不动，露出牙齿，从肛门排出有腐尸味的液体，看上去像死了一样。这不是有意的表演，而是一种不受控制的生理反应，更像是吓晕了。它会保持这种状态几分钟到几小时，然后醒来悄悄溜走。",
+    "h": "英语俗语“playing possum（装负鼠）”就是“装死”的意思。",
+    "m": "以为负鼠是故意装死骗敌人。",
+    "w": "捕食者往往不愿吃看起来已经死掉、发臭的猎物。",
+    "src": [
+      [
+        "圣地亚哥动物园：Opossum",
+        "https://animals.sandiegozoo.org/node/509",
+        "动物园/水族馆"
+      ],
+      [
+        "大自然保护协会博客：Strange and surprising facts about opossums",
+        "https://blog.nature.org/2021/05/11/strange-and-surprising-facts-about-opossums",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0494",
+    "aid": "MAM-022",
+    "sys": "繁殖",
+    "f": "孕期只有12到13天，刚出生的幼崽只有蜜蜂大小。",
+    "d": "北美负鼠的孕期只有12到13天，幼崽出生时只有蜜蜂大小，没有视力也没有毛，要自己爬进母亲的育儿袋。一窝最多可有约25只，但母亲只有13个乳头，抢不到乳头的幼崽就会死去。约两个月后幼崽才能短暂离开育儿袋。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "马萨诸塞州渔业与野生动物局：Opossum? More like Op-awesome",
+        "https://www.mass.gov/news/opossum-more-like-op-awesome",
+        "政府机构"
+      ],
+      [
+        "加拿大百科全书：Opossum",
+        "https://thecanadianencyclopedia.ca/en/article/opossum",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0495",
+    "aid": "MAM-022",
+    "sys": "代谢",
+    "f": "牙齿多达50颗，是北美陆生哺乳动物中最多的。",
+    "d": "成年北美负鼠有50颗牙齿，是北美陆生哺乳动物中牙齿最多的，许多牙齿呈尖形，适合撕切和压碎食物。传言负鼠会大量吃蜱虫，但研究显示它们其实并不怎么吃蜱虫。",
+    "h": "",
+    "m": "以为负鼠能帮忙大量消灭蜱虫。",
+    "w": "",
+    "src": [
+      [
+        "马萨诸塞州渔业与野生动物局：Opossum? More like Op-awesome",
+        "https://www.mass.gov/news/opossum-more-like-op-awesome",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0496",
+    "aid": "MAM-022",
+    "sys": "运动",
+    "f": "只有小负鼠才能用尾巴倒挂，大负鼠太重了挂不住。",
+    "d": "北美负鼠的尾巴没有毛、覆盖鳞片，能卷握东西，帮助攀爬。但与流行印象相反，只有体重轻的幼年负鼠才能用尾巴把自己倒挂起来，成年负鼠太重。",
+    "h": "",
+    "m": "以为负鼠喜欢用尾巴倒挂着睡觉。",
+    "w": "",
+    "src": [
+      [
+        "加拿大百科全书：Opossum",
+        "https://thecanadianencyclopedia.ca/index.php/en/article/opossum",
+        "媒体"
+      ],
+      [
+        "马萨诸塞州渔业与野生动物局：Opossum? More like Op-awesome",
+        "https://www.mass.gov/news/opossum-more-like-op-awesome",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0497",
+    "aid": "AVE-016",
+    "sys": "防御",
+    "f": "世界上最早被科学确认的有毒鸟：皮肤和羽毛里含箭毒蛙同款毒素。",
+    "d": "1992年，研究者从黑头林鵙鹟的羽毛和皮肤中分离出毒素，发现主要是高箭毒蛙毒素（homobatrachotoxin），与南美箭毒蛙的毒素属于同一类。这是第一项关于有毒鸟类的科学研究。此后又在新几内亚其他林鵙鹟和蓝冠鹛鸫等鸟中发现了同类毒素。",
+    "h": "",
+    "m": "以为鸟类不会有毒。",
+    "w": "",
+    "src": [
+      [
+        "Weldon 2000，PNAS：Avian chemical defense（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC34071/",
+        "论文"
+      ],
+      [
+        "Dumbacher et al. 2004，PNAS 101:15857（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC528779",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0498",
+    "aid": "AVE-016",
+    "sys": "防御",
+    "f": "发现过程很偶然：研究者被它抓伤后手指发麻、嘴里火辣辣的。",
+    "d": "研究者邓巴赫在新几内亚用雾网捕鸟时，被一只黑头林鵙鹟抓伤，把伤口放进嘴里后感到嘴唇刺痛麻木。另一名助手也有同样的经历，由此引出对它毒性的研究。当地人早就知道这种鸟不能吃。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "American Birds 1992：The Hooded Pitohui's discovery（新墨西哥大学 SORA 存档）",
+        "https://sora.unm.edu/sites/default/files/journals/nab/v046n05/p01084-p01087.pdf",
+        "科研机构"
+      ],
+      [
+        "国家地理（2025）：These birds carry a toxin deadlier than cyanide",
+        "https://www.nationalgeographic.com/animals/article/poisonous-birds-new-guinea",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0499",
+    "aid": "AVE-016",
+    "sys": "皮肤与体色",
+    "f": "橙黑相间的醒目羽色可能是在警告“我有毒”。",
+    "d": "黑头林鵙鹟是所检测的鸟中毒性最强的，研究者认为它醒目的橙色和黑色羽毛是一种警戒色；在部分分布区，同属的变色林鵙鹟外形与它相似，可能是一种模仿。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Weldon 2000，PNAS：Avian chemical defense（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC34071/",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0500",
+    "aid": "AVE-016",
+    "sys": "代谢",
+    "f": "毒素很可能来自它吃的一种小甲虫。",
+    "d": "箭毒蛙并不自己合成毒素，而是从食物中获取。2004年研究者在新几内亚发现，一类约7毫米长的拟花萤科甲虫（Choresine属）含有大量箭毒蛙毒素，当地人说碰到这种甲虫和林鵙鹟羽毛都会让嘴唇发麻；在林鵙鹟胃里也发现了这类甲虫。不过毒素是否真的由甲虫传给鸟，至今仍未完全证实。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Dumbacher et al. 2004，PNAS 101:15857（史密森学会存档）",
+        "https://repository.si.edu/server/api/core/bitstreams/d5718d16-9c42-4755-8c07-d090dc1464d9/content",
+        "论文"
+      ],
+      [
+        "Science News：Toxic birds may get chemical from beetle",
+        "https://sciencenews.org/?p=37143",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0501",
+    "aid": "REP-016",
+    "sys": "代谢",
+    "f": "住在海里却会“渴死”：它不喝海水，只喝浮在海面的雨水。",
+    "d": "教科书曾说海蛇喝海水，再用舌下的盐腺排出多余盐分。佛罗里达大学的研究发现，他们测试过的海蛇没有一条喝海水。长吻海蛇的唯一淡水来源是降雨：大雨时，较轻的淡水会浮在海面形成一层“淡水透镜”，海蛇会浮上来喝。在哥斯达黎加，经过6个月旱季的海蛇严重脱水，第一场大雨后便大量饮水。",
+    "h": "",
+    "m": "以为海蛇靠喝海水、排盐就能活。",
+    "w": "海蛇的盐腺很小，排盐很慢，不足以让它从海水中获得足够的淡水。",
+    "src": [
+      [
+        "Lillywhite et al. 2019，PLoS ONE 14:e0212099（PMC）",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6366689/",
+        "论文"
+      ],
+      [
+        "佛罗里达大学新闻：Sea snakes need fresh water for drinking",
+        "https://news.ufl.edu/archive/2014/03/sea-snakes-need-fresh-water-for-drinking-uf-researcher-finds.html",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0502",
+    "aid": "REP-016",
+    "sys": "生存",
+    "f": "唯一在开阔大洋中生活的有鳞类，分布范围是脊椎动物中最广之一。",
+    "d": "长吻海蛇是有鳞目（蛇和蜥蜴）中唯一的远洋物种，随洋流和环流长距离漂移，分布横跨印度洋和太平洋，是分布最广的脊椎动物之一，也是唯一抵达美洲的海蛇。它一生几乎都在海上度过，在海里捕食、在海里产下幼蛇。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Lillywhite et al. 2019，PLoS ONE 14:e0212099（PMC）",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6366689/",
+        "论文"
+      ],
+      [
+        "佛罗里达大学文理学院新闻：Sea snakes that can't drink seawater",
+        "https://news.clas.ufl.edu/?p=9134",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0503",
+    "aid": "REP-016",
+    "sys": "运动",
+    "f": "尾巴扁平像桨，在水里灵活，上了岸却几乎爬不动。",
+    "d": "长吻海蛇有桨状的扁尾巴和有棱的腹部，适合游泳，但在陆地上几乎无法爬行。它很少上岸，被冲上海滩时非常脆弱。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "国家地理：How sea snakes quench their thirst",
+        "https://www.nationalgeographic.com/animals/article/how-do-yellow-bellied-sea-snakes-drink-water",
+        "媒体"
+      ],
+      [
+        "Lillywhite et al. 2019，PLoS ONE 14:e0212099（PMC）",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6366689/",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“上岸几乎爬不动”来自国家地理报道。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0504",
+    "aid": "REP-016",
+    "sys": "生存",
+    "f": "能忍受长达数月的脱水，可能靠身体本来就储水较多。",
+    "d": "研究者发现，长吻海蛇在旱季可以连续数月处于口渴脱水的状态。研究推测，它们体内本来含水量就异常高，也可能有减缓失水和耐受脱水的适应。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "佛罗里达大学新闻：Sea snakes need fresh water for drinking",
+        "https://news.ufl.edu/archive/2014/03/sea-snakes-need-fresh-water-for-drinking-uf-researcher-finds.html",
+        "大学"
+      ],
+      [
+        "国家地理（2014）：The sad tale of the thirsty, dehydrated sea snake",
+        "https://www.nationalgeographic.com/science/article/the-sad-tale-of-the-thirsty-dehydrated-sea-snake",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“体内储水多”是研究者的推测，尚待验证。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0505",
+    "aid": "AMP-014",
+    "sys": "生存",
+    "f": "1935年引进102只来治甘蔗害虫，结果自己成了澳大利亚最臭名昭著的入侵物种。",
+    "d": "1935年6月，澳大利亚从夏威夷引进102只蔗蟾，想用它们控制危害甘蔗的甲虫。它们在试验农场迅速繁殖，两个月后就超过2000只并被放归野外。结果它们并没有有效控制甲虫，自己却扩散到澳大利亚北部超过100万平方公里。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Phillips et al. 2006，Nature 439:803",
+        "https://www.nature.com/articles/439803a",
+        "论文"
+      ],
+      [
+        "EBSCO Research Starters：Cane toads in Australia",
+        "https://ebsco.com/research-starters/zoology/cane-toads-australia",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0506",
+    "aid": "AMP-014",
+    "sys": "运动",
+    "f": "入侵前线的蟾蜍腿越来越长，扩散速度提高了约5倍。",
+    "d": "研究发现，蔗蟾入侵前线每年推进的速度比刚引入时提高了约5倍。处在最前线的个体腿更长，能跑得更快、更早到达新地区；一个晚上最远可移动约1.8公里。不过长腿也带来了副作用：关节炎增多。",
+    "h": "这是在几十年内就能观察到的快速演化实例。",
+    "m": "",
+    "w": "长腿个体总是最先抵达新地区，并在前线彼此繁殖，使长腿特征不断累积。",
+    "src": [
+      [
+        "Phillips et al. 2006，Nature 439:803",
+        "https://www.nature.com/articles/439803a",
+        "论文"
+      ],
+      [
+        "西澳大学教学资料：Cane toads",
+        "https://uwa.edu.au/science/-/media/Faculties/Science/Docs/cane-toads.Pdf",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0507",
+    "aid": "AMP-014",
+    "sys": "防御",
+    "f": "全身有毒，从卵到成蟾都有毒，吃了它的本土捕食者大批死亡。",
+    "d": "蔗蟾的卵毒性特别强，会让水体也带毒；蝌蚪体内也有毒。袋鼬、伞蜥、巨蜥、部分蛇类甚至鳄鱼吃了蔗蟾都可能中毒死亡，蔗蟾入侵前线经过后，北袋鼬等本土捕食者在当地变成受威胁物种。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "西澳大学教学资料：Cane toads",
+        "https://uwa.edu.au/science/-/media/Faculties/Science/Docs/cane-toads.Pdf",
+        "大学"
+      ],
+      [
+        "西澳大学教学资料：Cane toads background sheet",
+        "https://www.uwa.edu.au/study/-/media/faculties/science/docs/cane-toads_w.docx",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0508",
+    "aid": "AMP-014",
+    "sys": "繁殖",
+    "f": "一只雌蟾一次可产约3万枚卵，耐受5到46℃。",
+    "d": "蔗蟾繁殖力极强，成年雌蟾一窝可产约3万枚卵，卵呈长条状。它们适应力也很强，能在5到46℃的温度范围内生存，从沙丘到农田都能生活。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "西澳大学教学资料：Cane toads",
+        "https://uwa.edu.au/science/-/media/Faculties/Science/Docs/cane-toads.Pdf",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0509",
+    "aid": "FIS-014",
+    "sys": "繁殖",
+    "f": "一次能产约3亿枚卵，是已知产卵最多的脊椎动物。",
+    "d": "翻车鲀雌鱼一次可产多达约3亿枚卵，远多于其他已知鱼类，也是产卵最多的脊椎动物。刚孵出的幼鱼看起来像小河豚，长有大胸鳍、尾鳍和身体棘刺，与成鱼差别很大。",
+    "h": "",
+    "m": "",
+    "w": "海中卵和幼鱼死亡率极高，大量产卵是用数量弥补存活率。",
+    "src": [
+      [
+        "德州大学海洋科学研究所 Science and the Sea：Mola mola",
+        "https://utmsi.utexas.edu/?p=2004",
+        "大学"
+      ],
+      [
+        "Bay Nature：Ocean sunfish",
+        "https://baynature.org/?p=69827",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0510",
+    "aid": "FIS-014",
+    "sys": "运动",
+    "f": "生来有尾鳍，但长大后尾鳍不再生长，变成一个圆形“舵”。",
+    "d": "翻车鲀出生时有尾鳍，但随着生长，尾鳍并不跟着长，而是折叠收缩成一个圆形的“舵鳍”（clavus），身体看起来像被截掉了后半段。它主要靠拍动高高的背鳍和臀鳍游泳，舵鳍用来转向。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "国家地理：Ocean sunfish",
+        "https://www.nationalgeographic.com/animals/fish/facts/ocean-sunfish",
+        "媒体"
+      ],
+      [
+        "德州大学海洋科学研究所 Science and the Sea：Mola mola",
+        "https://utmsi.utexas.edu/science-and-the-sea/radio-program/mola-mola/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0511",
+    "aid": "FIS-014",
+    "sys": "生存",
+    "f": "身上寄生虫太多，会浮到海面侧躺，请鸟和小鱼帮忙清理。",
+    "d": "翻车鲀体表和体内可寄生40多种寄生虫。它们常侧躺在海面晒太阳，让海鸟啄食身上的寄生虫，一侧清理完再翻到另一侧；在海藻丛中也会请清洁鱼帮忙。在海面露出的高背鳍常被误认为是鲨鱼。",
+    "h": "",
+    "m": "以为翻车鱼侧躺在海面是生病或死了。",
+    "w": "",
+    "src": [
+      [
+        "国家地理少儿版：Mola",
+        "https://kids.nationalgeographic.com/animals/mola/",
+        "媒体"
+      ],
+      [
+        "Bay Nature：Ocean sunfish",
+        "https://baynature.org/?p=69827",
+        "媒体"
+      ]
+    ],
+    "st": "待核实",
+    "note": "目前来源均为媒体；“晒太阳”也可能是深潜觅食后回暖，学界有不同解释。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0512",
+    "aid": "FIS-014",
+    "sys": "代谢",
+    "f": "靠吃营养很低的水母长成一吨多重的大鱼。",
+    "d": "翻车鲀最爱吃水母，也吃小鱼和浮游生物。水母营养很低，翻车鲀必须吃大量食物才能维持巨大体型。它的牙齿愈合成喙状，嘴很小且合不拢，进食时反复吸入、吐出，把食物撕成小块。成体通常约1.8米长、1吨重，最大记录超过2吨。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "德州大学海洋科学研究所 Science and the Sea：Mola mola",
+        "https://utmsi.utexas.edu/science-and-the-sea/radio-program/mola-mola/",
+        "大学"
+      ],
+      [
+        "国家地理：Ocean sunfish",
+        "https://www.nationalgeographic.com/animals/fish/facts/ocean-sunfish",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "翻车鲀长期被称为最重的硬骨鱼，但有研究指出最重记录（约2.3吨）可能属于近缘种拟翻车鲀（Mola alexandrini）。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0513",
+    "aid": "INS-016",
+    "sys": "防御",
+    "f": "被称为世界上蜇人最痛的昆虫，痛感可持续24小时。",
+    "d": "子弹蚁的蜇刺被形容像中枪一样痛，因此得名，在委内瑞拉也被叫作“24小时蚁”，指被蜇后疼痛可持续约一整天。昆虫学家贾斯汀·施密特亲自被各种膜翅目昆虫蜇过并编成“施密特蜇痛指数”，子弹蚁得到最高的4级。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "大英百科全书：Bullet ant",
+        "https://WWW.Britannica.com/animal/bullet-insect",
+        "媒体"
+      ],
+      [
+        "Discover Wildlife：Bullet ant initiation ritual",
+        "https://www.discoverwildlife.com/wildlife/insects-invertebrates/bullet-ant-initiation-ritual",
+        "媒体"
+      ],
+      [
+        "英国自然历史博物馆：The Schmidt sting pain index",
+        "https://www.nhm.ac.uk/discover/schmidt-pain-index-insect-stings.html",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "施密特在1990年的原始论文中只给子弹蚁评了4级，后来版本又加入了沙漠蛛蜂和战士胡蜂。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0514",
+    "aid": "INS-016",
+    "sys": "防御",
+    "f": "毒液里的“子弹蚁毒素”会让神经钠通道持续开放。",
+    "d": "子弹蚁毒液中的主要成分叫 poneratoxin，是一种作用于神经和肌肉钠离子通道的肽类毒素，会造成剧痛、麻木、颤抖等症状。研究者认为它有可能用于开发生物杀虫剂。",
+    "h": "",
+    "m": "",
+    "w": "钠通道不能正常关闭，神经持续放电，导致剧痛和不受控制的颤抖。",
+    "src": [
+      [
+        "圣保罗热带医学研究所杂志：巨蚁蜇伤综述",
+        "https://revistas.usp.br/rimtsp/article/download/30928/32812/35798",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0515",
+    "aid": "INS-016",
+    "sys": "沟通",
+    "f": "亚马孙萨特雷-马韦人的成年礼：戴上装满子弹蚁的手套。",
+    "d": "巴西亚马孙地区的萨特雷-马韦人在男孩成年礼中，把几十只子弹蚁倒插编进棕榈叶手套，让男孩戴上忍受蜇刺。该部族约7000人，子弹蚁在当地文化中有特殊地位。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "圣保罗热带医学研究所杂志：巨蚁蜇伤综述",
+        "https://revistas.usp.br/rimtsp/article/download/30928/32812/35798",
+        "论文"
+      ],
+      [
+        "Discover Wildlife：Bullet ant initiation ritual",
+        "https://www.discoverwildlife.com/wildlife/insects-invertebrates/bullet-ant-initiation-ritual",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0516",
+    "aid": "INS-016",
+    "sys": "沟通",
+    "f": "受伤的子弹蚁会散发气味，结果引来专吃伤员的寄生蝇。",
+    "d": "子弹蚁群体之间的冲突常导致许多个体受伤。受伤的蚂蚁会散发气味，这种气味吸引一种蚤蝇（Apocephalus paraponerae），它会取食受伤的蚂蚁并在其体内产卵。子弹蚁是其所在亚科和属中唯一现存的物种。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "大英百科全书：Bullet ant",
+        "https://WWW.Britannica.com/animal/bullet-insect",
+        "媒体"
+      ]
+    ],
+    "st": "待核实",
+    "note": "目前只有大英百科来源，待补原始研究。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0517",
+    "aid": "ECH-001",
+    "sys": "生存",
+    "f": "生态学“关键物种”概念就是从它身上提出的。",
+    "d": "生态学家罗伯特·佩恩从1963年起在美国华盛顿州的潮间带不断把赭色海星移走。结果被海星控制的贻贝迅速扩张，排挤掉其他物种：实验区从16个物种减少到8个，几年后几乎只剩贻贝。佩恩据此在1966年和1969年提出“关键物种”概念：某些物种对群落的影响远超其数量。",
+    "h": "关键物种概念后来被推广到海獭、狼等许多生态系统。",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "俄勒冈州野生动物行动计划：Sea star wasting syndrome",
+        "https://swap.oregon.gov/?p=5138",
+        "政府机构"
+      ],
+      [
+        "霍华德·休斯医学研究所 BioInteractive：Purple sea star",
+        "https://media.hhmi.org/biointeractive/click/keystone/sea-star.html",
+        "科研机构"
+      ],
+      [
+        "Scientific American：The man whose dynasty changed ecology",
+        "https://www.scientificamerican.com/article/the-man-whose-dynasty-changed-ecology/",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0518",
+    "aid": "ECH-001",
+    "sys": "代谢",
+    "f": "能把自己的胃翻出体外，塞进贻贝壳里消化。",
+    "d": "赭色海星用管足拉开贻贝的两片壳，再把胃从嘴里翻出来，塞进壳缝中，在壳外直接消化贻贝的软组织。贻贝是它的主要食物，它也吃藤壶、螺、帽贝和石鳖。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "加州大学圣克鲁兹分校 MARINe：Pisaster (Ochre Star)",
+        "https://marine.ucsc.edu/?p=984",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0519",
+    "aid": "ECH-001",
+    "sys": "生存",
+    "f": "2013年起的海星消瘦病让北美太平洋沿岸的赭色海星大批死亡。",
+    "d": "2013年夏天开始，一场海星消瘦综合征疫情席卷北美太平洋沿岸，从阿拉斯加到下加利福尼亚的多种海星大量死亡，赭色海星是主要受害者之一。病海星先出现体表病变，然后组织溃烂、身体崩解。疫情的确切病因至今仍有争议。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Menge 等 2016（PMC）：海星消瘦综合征后赭色海星的种群变化",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5916292",
+        "论文"
+      ],
+      [
+        "俄勒冈州野生动物行动计划：Sea star wasting syndrome",
+        "https://swap.oregon.gov/?p=5138",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "PMC5916292 作者署名待核对。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0520",
+    "aid": "ECH-001",
+    "sys": "皮肤与体色",
+    "f": "同一个物种有紫色和橙色两种颜色。",
+    "d": "赭色海星有紫色和橙黄色等不同色型，所以也常被叫作“紫海星”。另一种外形相近的巨型海星（Pisaster giganteus）背棘更少、更大，周围有蓝色环纹，可以借此区分。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Science News：Cause of mass starfish die-offs is still a mystery",
+        "https://sciencenews.org/?p=39641",
+        "媒体"
+      ],
+      [
+        "加州大学圣克鲁兹分校 MARINe：Pisaster (Ochre Star)",
+        "https://marine.ucsc.edu/?p=984",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
   }
 ]

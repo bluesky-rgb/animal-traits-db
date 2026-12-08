@@ -115,6 +115,10 @@
         [
           "第14批：新增 8 种（蓝鲸、大斑啄木鸟、加蓬咝蝰、红眼树蛙、霍氏角鮟鱇、米氏大白蚁、欧洲医蛭、普通盲蛛），32 条特点",
           true
+        ],
+        [
+          "第15批：新增 8 种（树袋熊、北美负鼠、黑头林鵙鹟、长吻海蛇、蔗蟾、翻车鲀、子弹蚁、赭色海星），32 条特点（2 条待核实）",
+          true
         ]
       ]
     },
@@ -188,7 +192,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 20,
+      "target": 22,
       "batch": 1,
       "candidates": [
         [
@@ -270,6 +274,14 @@
         [
           "蓝鲸",
           "Balaenoptera musculus"
+        ],
+        [
+          "树袋熊",
+          "Phascolarctos cinereus"
+        ],
+        [
+          "北美负鼠",
+          "Didelphis virginiana"
         ]
       ]
     },
@@ -278,7 +290,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 15,
+      "target": 16,
       "batch": 2,
       "candidates": [
         [
@@ -336,6 +348,10 @@
         [
           "大斑啄木鸟",
           "Dendrocopos major"
+        ],
+        [
+          "黑头林鵙鹟",
+          "Pitohui dichrous"
         ]
       ]
     },
@@ -344,7 +360,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 15,
+      "target": 16,
       "batch": 2,
       "candidates": [
         [
@@ -402,6 +418,10 @@
         [
           "加蓬咝蝰",
           "Bitis gabonica"
+        ],
+        [
+          "长吻海蛇",
+          "Hydrophis platurus"
         ]
       ]
     },
@@ -413,7 +433,7 @@
         "盲鳗纲",
         "肺鱼纲"
       ],
-      "target": 13,
+      "target": 14,
       "batch": 3,
       "candidates": [
         [
@@ -467,6 +487,10 @@
         [
           "霍氏角鮟鱇",
           "Ceratias holboelli"
+        ],
+        [
+          "翻车鲀",
+          "Mola mola"
         ]
       ]
     },
@@ -475,7 +499,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 13,
+      "target": 14,
       "batch": 3,
       "candidates": [
         [
@@ -529,6 +553,10 @@
         [
           "红眼树蛙",
           "Agalychnis callidryas"
+        ],
+        [
+          "蔗蟾",
+          "Rhinella marina"
         ]
       ]
     },
@@ -537,7 +565,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 15,
+      "target": 16,
       "batch": 4,
       "candidates": [
         [
@@ -599,6 +627,10 @@
         [
           "米氏大白蚁",
           "Macrotermes michaelseni"
+        ],
+        [
+          "子弹蚁",
+          "Paraponera clavata"
         ]
       ]
     },
@@ -666,9 +698,10 @@
         "多毛纲",
         "腹足纲",
         "立方水母纲",
-        "环带纲（蛭亚纲）"
+        "环带纲（蛭亚纲）",
+        "海星纲"
       ],
-      "target": 15,
+      "target": 16,
       "batch": 5,
       "candidates": [
         [
@@ -726,6 +759,10 @@
         [
           "欧洲医蛭",
           "Hirudo medicinalis"
+        ],
+        [
+          "赭色海星",
+          "Pisaster ochraceus"
         ]
       ]
     }

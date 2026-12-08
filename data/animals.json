@@ -3810,5 +3810,229 @@
       ]
     ],
     "upd": "2026-12-08"
+  },
+  {
+    "aid": "MAM-021",
+    "cn": "树袋熊",
+    "alias": "考拉、无尾熊",
+    "en": "Koala",
+    "sci": "Phascolarctos cinereus",
+    "cls": "哺乳纲",
+    "ord": "双门齿目",
+    "fam": "树袋熊科",
+    "range": "澳大利亚东部和东南部",
+    "env": "陆地（桉树林和林地）",
+    "size": "体长约60到85厘米，体重约9千克",
+    "life": "野外雌性最长约18年",
+    "diet": "几乎只吃桉树叶，每天最多约1千克",
+    "iucn": "易危（VU）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "澳大利亚旅游局：10 fun facts about koalas",
+        "https://www.australia.com/en/things-to-do/wildlife/facts-about-koalas.html"
+      ],
+      [
+        "美国PBS Nature：Koala fact sheet",
+        "https://www.pbs.org/wnet/nature/cracking-the-koala-code-koala-fact-sheet/7681"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "MAM-022",
+    "cn": "北美负鼠",
+    "alias": "弗吉尼亚负鼠",
+    "en": "Virginia opossum",
+    "sci": "Didelphis virginiana",
+    "cls": "哺乳纲",
+    "ord": "负鼠目",
+    "fam": "负鼠科",
+    "range": "北美洲，从中美洲到加拿大南部，是墨西哥以北唯一的有袋类",
+    "env": "陆地（森林、农田、城郊）",
+    "size": "头体长约33到55厘米，尾长约25到54厘米，体型如家猫",
+    "life": "野外约2到4年",
+    "diet": "杂食",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "马萨诸塞州渔业与野生动物局：Opossum? More like Op-awesome",
+        "https://www.mass.gov/news/opossum-more-like-op-awesome"
+      ],
+      [
+        "加拿大百科全书：Opossum",
+        "https://thecanadianencyclopedia.ca/en/article/opossum"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "AVE-016",
+    "cn": "黑头林鵙鹟",
+    "alias": "冠林鵙鹟",
+    "en": "Hooded pitohui",
+    "sci": "Pitohui dichrous",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "黄鹂科",
+    "range": "新几内亚特有",
+    "env": "陆地（茂密森林）",
+    "size": "约与松鸦一般大",
+    "life": "资料不详",
+    "diet": "以昆虫等小型节肢动物为主",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Dumbacher et al. 2004，PNAS 101:15857（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC528779"
+      ],
+      [
+        "Weldon 2000，PNAS：Avian chemical defense（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC34071/"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "REP-016",
+    "cn": "长吻海蛇",
+    "alias": "黄腹海蛇",
+    "en": "Yellow-bellied sea snake",
+    "sci": "Hydrophis platurus",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "眼镜蛇科（海蛇亚科）",
+    "range": "印度洋和太平洋热带海域，是唯一到达美洲的海蛇",
+    "env": "海洋（开阔大洋表层）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "捕食小鱼",
+    "iucn": "无危（LC）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "Lillywhite et al. 2019，PLoS ONE 14:e0212099（PMC）",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6366689/"
+      ],
+      [
+        "佛罗里达大学新闻：Sea snakes need fresh water for drinking",
+        "https://news.ufl.edu/archive/2014/03/sea-snakes-need-fresh-water-for-drinking-uf-researcher-finds.html"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "AMP-014",
+    "cn": "蔗蟾",
+    "alias": "海蟾蜍、甘蔗蟾蜍",
+    "en": "Cane toad",
+    "sci": "Rhinella marina",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "蟾蜍科",
+    "range": "原产中美洲和南美洲；1935年被引入澳大利亚，现遍布澳大利亚北部",
+    "env": "陆地与淡水（适应性极强，从沙丘到农田）",
+    "size": "体重可达约2千克",
+    "life": "资料不详",
+    "diet": "几乎什么都吃",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Phillips et al. 2006，Nature 439:803",
+        "https://www.nature.com/articles/439803a"
+      ],
+      [
+        "西澳大学教学资料：Cane toads",
+        "https://uwa.edu.au/science/-/media/Faculties/Science/Docs/cane-toads.Pdf"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "FIS-014",
+    "cn": "翻车鲀",
+    "alias": "翻车鱼、曼波鱼",
+    "en": "Ocean sunfish",
+    "sci": "Mola mola",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲀形目",
+    "fam": "翻车鲀科",
+    "range": "全球热带和温带海洋",
+    "env": "海洋（开阔大洋，常在表层晒太阳）",
+    "size": "成体通常约1.8米、1吨；大个体高约4米，重近2.3吨",
+    "life": "人工饲养最长约10年，野外资料不详",
+    "diet": "以水母为主，也吃小鱼和浮游生物",
+    "iucn": "易危（VU）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "德州大学海洋科学研究所 Science and the Sea：Mola mola",
+        "https://utmsi.utexas.edu/science-and-the-sea/radio-program/mola-mola/"
+      ],
+      [
+        "国家地理：Ocean sunfish",
+        "https://www.nationalgeographic.com/animals/fish/facts/ocean-sunfish"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "INS-016",
+    "cn": "子弹蚁",
+    "alias": "大黑蚁",
+    "en": "Bullet ant",
+    "sci": "Paraponera clavata",
+    "cls": "昆虫纲",
+    "ord": "膜翅目",
+    "fam": "蚁科",
+    "range": "中美洲和南美洲的湿润低地雨林",
+    "env": "陆地（雨林，巢筑在树基部）",
+    "size": "工蚁体长超过2厘米",
+    "life": "资料不详",
+    "diet": "捕食性，也采食花外蜜",
+    "iucn": "资料不详（很可能未评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "大英百科全书：Bullet ant",
+        "https://WWW.Britannica.com/animal/bullet-insect"
+      ],
+      [
+        "圣保罗热带医学研究所杂志：巨蚁蜇伤综述",
+        "https://revistas.usp.br/rimtsp/article/download/30928/32812/35798"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "ECH-001",
+    "cn": "赭色海星",
+    "alias": "紫海星",
+    "en": "Ochre sea star",
+    "sci": "Pisaster ochraceus",
+    "cls": "海星纲",
+    "ord": "钳棘目",
+    "fam": "海盘车科",
+    "range": "北美太平洋沿岸，从阿拉斯加到下加利福尼亚",
+    "env": "海洋（岩石潮间带）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以贻贝为主，也吃藤壶、螺、帽贝和石鳖",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "加州大学圣克鲁兹分校 MARINe：Pisaster (Ochre Star)",
+        "https://marine.ucsc.edu/?p=984"
+      ],
+      [
+        "俄勒冈州野生动物行动计划：Sea star wasting syndrome",
+        "https://swap.oregon.gov/?p=5138"
+      ]
+    ],
+    "upd": "2026-12-08"
   }
 ]
