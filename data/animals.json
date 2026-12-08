@@ -2506,5 +2506,173 @@
       ]
     ],
     "upd": "2026-12-07"
+  },
+  {
+    "aid": "INS-009",
+    "cn": "非洲投弹手甲虫",
+    "alias": "放屁虫、气步甲",
+    "en": "African bombardier beetle",
+    "sci": "Stenaptinus insignis",
+    "cls": "昆虫纲",
+    "ord": "鞘翅目",
+    "fam": "步甲科",
+    "range": "非洲",
+    "env": "陆地",
+    "size": "约1厘米多",
+    "life": "资料不详",
+    "diet": "捕食小型无脊椎动物",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Arndt et al. 2015，Science 348:563（投稿稿，CORE）",
+        "https://core.ac.uk/download/78062114.pdf"
+      ],
+      [
+        "麻省理工学院：How some beetles produce a scalding defensive spray",
+        "https://news.mit.edu/2015/how-bombardier-beetles-produce-defensive-spray-0430"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "INS-010",
+    "cn": "沙漠蝗",
+    "alias": "沙漠飞蝗",
+    "en": "Desert locust",
+    "sci": "Schistocerca gregaria",
+    "cls": "昆虫纲",
+    "ord": "直翅目",
+    "fam": "蝗科",
+    "range": "非洲北部、中东到南亚的干旱地区，影响约全球陆地面积的20%",
+    "env": "陆地（荒漠、草原）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "植食，群居型几乎什么植物都吃",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Anstey et al. 2009，Science 323:627",
+        "https://courses.washington.edu/ccab/Science-2009-Anstey.pdf"
+      ],
+      [
+        "剑桥大学：A brain chemical changes locusts from harmless grasshoppers to swarming pests",
+        "https://www.cam.ac.uk/research/news/a-brain-chemical-changes-locusts-from-harmless-grasshoppers-to-swarming-pests"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "INS-011",
+    "cn": "兰花螳螂",
+    "alias": "冠花螳螂",
+    "en": "Orchid mantis",
+    "sci": "Hymenopus coronatus",
+    "cls": "昆虫纲",
+    "ord": "螳螂目",
+    "fam": "花螳科",
+    "range": "东南亚热带地区，如马来西亚",
+    "env": "陆地（雨林）",
+    "size": "雌雄差异极大，雄性可能不到雌性一半大",
+    "life": "资料不详",
+    "diet": "捕食蜂、蝶等传粉昆虫",
+    "iucn": "资料不详",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "O'Hanlon et al. 2014，American Naturalist 183:126",
+        "https://www.journals.uchicago.edu/doi/10.1086/673858"
+      ],
+      [
+        "麦考瑞大学：Study shows orchid mantis more attractive to their prey than real orchids",
+        "https://lighthouse.mq.edu.au/media-releases/study-shows-orchid-mantis-more-attractive-to-their-prey-than-real-orchids"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "MOL-003",
+    "cn": "鹦鹉螺",
+    "alias": "珍珠鹦鹉螺、腔室鹦鹉螺",
+    "en": "Chambered nautilus",
+    "sci": "Nautilus pompilius",
+    "cls": "头足纲",
+    "ord": "鹦鹉螺目",
+    "fam": "鹦鹉螺科",
+    "range": "西太平洋和印度洋沿岸的珊瑚礁深水区",
+    "env": "海洋",
+    "size": "壳径约20到25厘米，体重约1千克",
+    "life": "15到20年或更长，10到15岁才成熟",
+    "diet": "食腐为主，也吃甲壳类",
+    "iucn": "资料不详",
+    "cn_protect": "国家一级",
+    "src": [
+      [
+        "NOAA Fisheries：Chambered Nautilus",
+        "https://www.fisheries.noaa.gov/species/chambered-nautilus/science"
+      ],
+      [
+        "NOAA 海洋局：What is a nautilus?",
+        "https://oceanservice.noaa.gov:443/facts/nautilus.html"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "ANN-001",
+    "cn": "巨型管虫",
+    "alias": "巨型管栖蠕虫",
+    "en": "Giant tube worm",
+    "sci": "Riftia pachyptila",
+    "cls": "多毛纲",
+    "ord": "缨鳃虫目",
+    "fam": "西伯加虫科",
+    "range": "东太平洋海隆和加拉帕戈斯裂谷的深海热液喷口",
+    "env": "海洋（深海热液区）",
+    "size": "管长可超过2米",
+    "life": "资料不详",
+    "diet": "没有嘴和消化道，靠体内共生细菌提供营养",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Animal Diversity Web：Riftia pachyptila（密歇根大学）",
+        "https://animaldiversity.org/accounts/Riftia_pachyptila/"
+      ],
+      [
+        "美国自然历史博物馆：Giant tubeworms",
+        "https://www.amnh.org/explore/ology/ology-cards/186-giant-tubeworms"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "MOL-004",
+    "cn": "鳞角腹足蜗牛",
+    "alias": "鳞足螺、海洋穿山甲",
+    "en": "Scaly-foot snail",
+    "sci": "Chrysomallon squamiferum",
+    "cls": "腹足纲",
+    "ord": "新进腹足目",
+    "fam": "缝脐螺科",
+    "range": "印度洋仅3处深海热液喷口区，水深约1700到2800米",
+    "env": "海洋（深海热液区）",
+    "size": "壳径最大约45毫米",
+    "life": "资料不详",
+    "diet": "依靠体内共生细菌获得营养",
+    "iucn": "濒危（EN，2019年）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "澳大利亚博物馆：First animal officially endangered by deep-sea mining",
+        "https://australian.museum/learn/news/blog/first-animal-officially-endangered-by-deep-sea-mining/"
+      ],
+      [
+        "南安普顿大学：Deep-sea snail makes Red list of Endangered Species（2019）",
+        "https://www.southampton.ac.uk/news/2019/07/scaly-foot-snail.page"
+      ]
+    ],
+    "upd": "2026-12-07"
   }
 ]

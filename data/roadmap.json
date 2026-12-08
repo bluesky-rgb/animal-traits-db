@@ -83,6 +83,10 @@
         [
           "第9批：蛛形纲新增 4 种（水蛛、达尔文树皮蛛、孔雀跳蛛、亚马逊巨人食鸟蛛），鸟纲新增华丽琴鸟，9 条特点",
           true
+        ],
+        [
+          "第10批：昆虫纲新增 3 种（非洲投弹手甲虫、沙漠蝗、兰花螳螂），其他无脊椎动物新增 3 种（鹦鹉螺、巨型管虫、鳞角腹足蜗牛），11 条特点",
+          true
         ]
       ]
     },
@@ -420,7 +424,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 8,
+      "target": 11,
       "batch": 4,
       "candidates": [
         [
@@ -454,6 +458,18 @@
         [
           "黄蜻",
           "Pantala flavescens"
+        ],
+        [
+          "非洲投弹手甲虫",
+          "Stenaptinus insignis"
+        ],
+        [
+          "沙漠蝗",
+          "Schistocerca gregaria"
+        ],
+        [
+          "兰花螳螂",
+          "Hymenopus coronatus"
         ]
       ]
     },
@@ -505,9 +521,11 @@
         "真缓步纲",
         "肢口纲",
         "寡毛纲",
-        "海参纲"
+        "海参纲",
+        "多毛纲",
+        "腹足纲"
       ],
-      "target": 8,
+      "target": 11,
       "batch": 5,
       "candidates": [
         [
@@ -537,6 +555,18 @@
         [
           "椰子蟹",
           "Birgus latro"
+        ],
+        [
+          "鹦鹉螺",
+          "Nautilus pompilius"
+        ],
+        [
+          "巨型管虫",
+          "Riftia pachyptila"
+        ],
+        [
+          "鳞角腹足蜗牛",
+          "Chrysomallon squamiferum"
         ]
       ]
     }
