@@ -119,6 +119,10 @@
         [
           "第15批：新增 8 种（树袋熊、北美负鼠、黑头林鵙鹟、长吻海蛇、蔗蟾、翻车鲀、子弹蚁、赭色海星），32 条特点（2 条待核实）",
           true
+        ],
+        [
+          "第16批：新增 8 种（斑鬣狗、指猴、大军舰鸟、真鳄龟、鮣鱼、欧洲火蝾螈、草地沫蝉、大西洋海神海蛞蝓），32 条特点",
+          true
         ]
       ]
     },
@@ -192,7 +196,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 22,
+      "target": 24,
       "batch": 1,
       "candidates": [
         [
@@ -282,6 +286,14 @@
         [
           "北美负鼠",
           "Didelphis virginiana"
+        ],
+        [
+          "斑鬣狗",
+          "Crocuta crocuta"
+        ],
+        [
+          "指猴",
+          "Daubentonia madagascariensis"
         ]
       ]
     },
@@ -290,7 +302,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 16,
+      "target": 17,
       "batch": 2,
       "candidates": [
         [
@@ -352,6 +364,10 @@
         [
           "黑头林鵙鹟",
           "Pitohui dichrous"
+        ],
+        [
+          "大军舰鸟",
+          "Fregata minor"
         ]
       ]
     },
@@ -360,7 +376,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 16,
+      "target": 17,
       "batch": 2,
       "candidates": [
         [
@@ -422,6 +438,10 @@
         [
           "长吻海蛇",
           "Hydrophis platurus"
+        ],
+        [
+          "真鳄龟",
+          "Macrochelys temminckii"
         ]
       ]
     },
@@ -433,7 +453,7 @@
         "盲鳗纲",
         "肺鱼纲"
       ],
-      "target": 14,
+      "target": 15,
       "batch": 3,
       "candidates": [
         [
@@ -491,6 +511,10 @@
         [
           "翻车鲀",
           "Mola mola"
+        ],
+        [
+          "鮣鱼",
+          "Echeneis naucrates"
         ]
       ]
     },
@@ -499,7 +523,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 14,
+      "target": 15,
       "batch": 3,
       "candidates": [
         [
@@ -557,6 +581,10 @@
         [
           "蔗蟾",
           "Rhinella marina"
+        ],
+        [
+          "欧洲火蝾螈",
+          "Salamandra salamandra"
         ]
       ]
     },
@@ -565,7 +593,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 16,
+      "target": 17,
       "batch": 4,
       "candidates": [
         [
@@ -631,6 +659,10 @@
         [
           "子弹蚁",
           "Paraponera clavata"
+        ],
+        [
+          "草地沫蝉",
+          "Philaenus spumarius"
         ]
       ]
     },
@@ -701,7 +733,7 @@
         "环带纲（蛭亚纲）",
         "海星纲"
       ],
-      "target": 16,
+      "target": 17,
       "batch": 5,
       "candidates": [
         [
@@ -763,6 +795,10 @@
         [
           "赭色海星",
           "Pisaster ochraceus"
+        ],
+        [
+          "大西洋海神海蛞蝓",
+          "Glaucus atlanticus"
         ]
       ]
     }

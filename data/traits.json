@@ -13383,5 +13383,805 @@
     "st": "已核实",
     "note": "",
     "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0521",
+    "aid": "MAM-023",
+    "sys": "繁殖",
+    "f": "雌性有“假阴茎”，通过它排尿、交配和分娩。",
+    "d": "雌性斑鬣狗的阴蒂极度延长，外观与雄性的阴茎几乎无法分辨，内部只有一条泌尿生殖道，用于排尿、交配和分娩。它是唯一通过这种“假阴茎”分娩的雌性哺乳动物。产道直径只有约2.5厘米，而幼崽出生时重1到1.5千克，初产雌性常严重撕裂，分娩死亡率异常高。",
+    "h": "",
+    "m": "以为这是雌雄同体，或者以为斑鬣狗能变性。",
+    "w": "高雄激素水平曾被认为是主因，目前也有“性模仿”等假说，尚无定论。",
+    "src": [
+      [
+        "Animal Diversity Web：Crocuta crocuta（密歇根大学）",
+        "https://animaldiversity.org/site/accounts/information/Crocuta_crocuta.html",
+        "大学"
+      ],
+      [
+        "哈佛大学 SITN：Spotted hyena social hierarchies",
+        "https://sitn.hms.harvard.edu/flash/2019/hyenas-probably-have-more-friends-than-you-spotted-hyena-social-hierarchie",
+        "大学"
+      ],
+      [
+        "美国PBS Nature：For some species, the girls come with boy bits",
+        "https://www.pbs.org/wnet/nature/blog/girls-boy-bits-pseudopenis-hyena-elephant",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0522",
+    "aid": "MAM-023",
+    "sys": "沟通",
+    "f": "雌性当家：族群里地位最高的雌性及其后代统治所有成员。",
+    "d": "斑鬣狗生活在由雌性主导的族群中，规模从几只到100多只。雌性终生留在出生的族群，雄性成年后离开去加入别的族群。最高等级雌性及其后代的地位高于所有其他成员，幼崽的地位直接继承自母亲。研究发现，决定个体在冲突中能否获胜的，主要是它能获得多少同伴支持，而不是体型或攻击性。",
+    "h": "",
+    "m": "以为雌性当家是因为雌性更大更凶。",
+    "w": "",
+    "src": [
+      [
+        "丹佛动物园：Spotted hyena",
+        "https://denverzoo.org/animals/spotted-hyena/",
+        "动物园/水族馆"
+      ],
+      [
+        "哈佛大学 SITN：Spotted hyena social hierarchies",
+        "https://sitn.hms.harvard.edu/flash/2019/hyenas-probably-have-more-friends-than-you-spotted-hyena-social-hierarchie",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0523",
+    "aid": "MAM-023",
+    "sys": "代谢",
+    "f": "连骨头、蹄子、角和毛都能吃下去消化掉。",
+    "d": "斑鬣狗有强壮的颌骨、牙齿和消化系统，可以吃掉整具尸体，包括皮、蹄、韧带、角、毛和骨头。一群斑鬣狗能在25分钟内吃完一头约180千克的斑马，一只成年斑鬣狗一顿可吞下约14到18千克肉。",
+    "h": "",
+    "m": "以为鬣狗只会捡别人吃剩的；它们其实是高效的猎手，大部分食物是自己捕获的。",
+    "w": "",
+    "src": [
+      [
+        "丹佛动物园：Spotted hyena",
+        "https://denverzoo.org/animals/spotted-hyena/",
+        "动物园/水族馆"
+      ],
+      [
+        "哥伦布动物园：Spotted hyena",
+        "https://columbuszoo.org/animals/spotted-hyena",
+        "动物园/水族馆"
+      ],
+      [
+        "Smithsonian 杂志：Who's laughing now?",
+        "https://www.smithsonianmag.com/science-nature/whos-laughing-now-38529396/",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0524",
+    "aid": "MAM-023",
+    "sys": "遗传",
+    "f": "长得像狗，其实和猫、獴、灵猫的亲缘关系更近。",
+    "d": "全世界有4种鬣狗：斑鬣狗、条纹鬣狗、棕鬣狗和土狼。它们外形像犬，但在分类上属于猫型亚目，与猫的亲缘更近，与獴和灵猫最近。斑鬣狗是其中体型最大的。",
+    "h": "",
+    "m": "以为鬣狗是一种狗。",
+    "w": "",
+    "src": [
+      [
+        "Smithsonian 杂志：Who's laughing now?",
+        "https://www.smithsonianmag.com/science-nature/whos-laughing-now-38529396/?page=4",
+        "媒体"
+      ],
+      [
+        "丹佛动物园：Spotted hyena",
+        "https://denverzoo.org/animals/spotted-hyena/",
+        "动物园/水族馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0525",
+    "aid": "MAM-024",
+    "sys": "感官",
+    "f": "用细长的中指敲树，竖起大耳朵听回声，找到树里的虫子。",
+    "d": "指猴的食物很大一部分是藏在树干里的昆虫幼虫。它沿着树枝快速连续地用中指敲击，同时把巨大的耳朵向前张开，聆听回声的变化，判断木头下面是否有虫子钻出的空洞。研究者发现它能隔着将近1英寸厚的木头听出空洞。这种觅食方式叫“敲击觅食”。",
+    "h": "工程师正借鉴这一行为改进用敲击和声波检测材料内部缺陷的无损检测技术。",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "杜克狐猴中心：Aye-aye",
+        "https://lemur.duke.edu/discover/meet-the-lemurs/aye-aye",
+        "动物园/水族馆"
+      ],
+      [
+        "杜克狐猴中心杂志：Tapping into nature",
+        "https://lemur.duke.edu/?p=35131",
+        "动物园/水族馆"
+      ],
+      [
+        "Erickson 1994 等：Percussive foraging（杜克大学学者库）",
+        "https://scholars.duke.edu/individual/pub651143",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0526",
+    "aid": "MAM-024",
+    "sys": "运动",
+    "f": "中指细得像骨头，能伸进洞里把幼虫钩出来，还会被用来挖鼻孔。",
+    "d": "找到空洞后，指猴用像啮齿动物一样不断生长的门齿啃开木头，再把又细又灵活的中指伸进去，用指尖把幼虫钩出来。2022年英国自然历史博物馆的研究者还拍到指猴把中指深深伸进鼻孔挖鼻屎并舔掉。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "杜克狐猴中心：Aye-aye",
+        "https://lemur.duke.edu/discover/meet-the-lemurs/aye-aye",
+        "动物园/水族馆"
+      ],
+      [
+        "英国自然历史博物馆新闻：Aye-aye's highly specialised finger is snot just for finding grubs",
+        "https://nhm.ac.uk/press-office/press-releases/aye-aye-s-highly-specialised-finger-is-snot-just-for-finding-gru.html",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0527",
+    "aid": "MAM-024",
+    "sys": "运动",
+    "f": "第一种被发现有“第六指”的灵长类。",
+    "d": "2019年北卡罗来纳州立大学的研究者在指猴手腕处发现一个“伪拇指”：由一块桡侧籽骨和软骨延伸组成，有三块独立肌肉控制，还带有自己的指纹，能施加相当于约一半体重的力，可能用于抓握。研究者认为，这是为了弥补其他手指过度特化、抓握能力下降。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "北卡罗来纳州立大学新闻：Aye-aye's extra finger",
+        "https://news.ncsu.edu/2019/10/aye-aye-extra-finger",
+        "大学"
+      ],
+      [
+        "Hartstone-Rose et al. 2019，American Journal of Physical Anthropology（PubMed）",
+        "https://pubmed.ncbi.nlm.nih.gov/31633197",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0528",
+    "aid": "MAM-024",
+    "sys": "代谢",
+    "f": "门齿终生生长，在灵长类中独一无二。",
+    "d": "指猴的门齿会持续生长，这在灵长类中是独一无二的，更像啮齿动物。它用这对门齿啃开树皮和木头寻找幼虫。早期博物学家甚至曾把它误归为啮齿类。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "杜克狐猴中心：Aye-aye",
+        "https://lemur.duke.edu/discover/meet-the-lemurs/aye-aye",
+        "动物园/水族馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“曾被误归为啮齿类”为通行科普说法，本条来源未提及。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0529",
+    "aid": "AVE-017",
+    "sys": "神经",
+    "f": "首次证实鸟类能边飞边睡：可以只睡半个脑，也能整个脑一起睡。",
+    "d": "研究者给加拉帕戈斯群岛的大军舰鸟戴上脑电记录仪，记录它们在海上连续飞行长达10天的脑电。结果首次证明鸟类能在飞行中睡觉：既有一侧大脑半球睡、另一侧醒的“半脑睡眠”，也有两侧同时入睡的情况。睡眠多发生在夜间、乘上升气流盘旋时。",
+    "h": "",
+    "m": "以为飞鸟只能靠半脑睡眠才能保持飞行。",
+    "w": "",
+    "src": [
+      [
+        "Rattenborg et al. 2016，Nature Communications 7:12468（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4976198",
+        "论文"
+      ],
+      [
+        "马克斯·普朗克学会：First evidence of sleep in flight",
+        "https://www.mpg.de/10673637/frigatebirds-sleep",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0530",
+    "aid": "AVE-017",
+    "sys": "神经",
+    "f": "在空中每天只睡约42分钟，一次只睡十几秒。",
+    "d": "大军舰鸟在飞行中平均每天只睡约42分钟，单次睡眠很短，常只有约12秒，而且比在陆地上睡得浅。回到巢里后，它们每天可睡12小时以上。研究者认为它们在海上处于“睡眠剥夺”状态，但为什么能保持正常表现仍是谜。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Rattenborg et al. 2016，Nature Communications 7:12468（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4976198",
+        "论文"
+      ],
+      [
+        "EurekAlert（马普学会新闻稿）：Birds engage in all types of sleep in flight",
+        "https://www.eurekalert.org/news-releases/572273",
+        "科研机构"
+      ],
+      [
+        "美国PBS NOVA：Huge seabird flies for months at a time by napping in 12-second bursts",
+        "https://www.pbs.org/wgbh/nova/article/huge-seabird-flies-for-months-at-a-time-by-napping-in-12-second-bursts/?amp=1",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0531",
+    "aid": "AVE-017",
+    "sys": "感官",
+    "f": "半脑睡觉时，醒着的那只眼睛总是朝着飞行方向。",
+    "d": "研究发现，大军舰鸟在飞行中进行半脑睡眠时，与清醒半球相连的那只眼睛通常朝向飞行方向，而不是像鸭子那样朝向可能的捕食者。研究者认为它们是在“看路”，避免与其他鸟相撞。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Rattenborg et al. 2016，Nature Communications 7:12468（Springer）",
+        "https://link.springer.com/10.1038/ncomms12468",
+        "论文"
+      ],
+      [
+        "马克斯·普朗克学会：First evidence of sleep in flight",
+        "https://www.mpg.de/10673637/frigatebirds-sleep",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0532",
+    "aid": "AVE-017",
+    "sys": "运动",
+    "f": "能在海上连续飞行数周不落地。",
+    "d": "大军舰鸟是翼展超过2米的大型海鸟，擅长滑翔，会在海洋上空不着陆连续飞行数周，寻找被掠食性鱼类和鲸豚驱赶到海面的飞鱼和鱿鱼。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "马克斯·普朗克学会：First evidence of sleep in flight",
+        "https://www.mpg.de/10673637/frigatebirds-sleep",
+        "科研机构"
+      ],
+      [
+        "phys.org（马普学会新闻稿）：Birds engage in all types of sleep in flight",
+        "https://phys.org/news/2016-08-birds-engage-flight-remarkably-small.pdf",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0533",
+    "aid": "REP-017",
+    "sys": "生存",
+    "f": "舌头上长着一条会扭动的“假虫子”，张着嘴等鱼自己游进来。",
+    "d": "真鳄龟的舌头上有一个鲜红色、像蠕虫一样的附属物。它静静趴在河底，张开嘴扭动这条“虫子”，好奇的鱼或蛙靠近时便一口咬住。这是北美唯一会用诱饵引鱼进嘴的龟。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "密苏里州自然保护局：Western alligator snapping turtle",
+        "https://mdc.mo.gov/discover-nature/field-guide/alligator-snapping-turtle",
+        "政府机构"
+      ],
+      [
+        "美国国家野生动物联合会：Alligator Snapping Turtle",
+        "https://nwf.org/Educational-Resources/Wildlife-Guide/Reptiles/Alligator-Snapping-Turtle",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0534",
+    "aid": "REP-017",
+    "sys": "生存",
+    "f": "美国最大的淡水龟，被称为“龟中的恐龙”。",
+    "d": "真鳄龟是美国最大的淡水龟，外形像史前动物，背甲上有三条明显的棱脊。雄龟背甲平均约66厘米、体重约80千克，有的超过100千克；雌龟明显较小。它们几乎一生都在水里，只有雌龟会上岸约50米去产卵，能在水下憋气40到50分钟。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "美国鱼类及野生动物管理局：Alligator snapping turtle",
+        "https://www.fws.gov/species/alligator-snapping-turtle-macrochelys-temminckii",
+        "政府机构"
+      ],
+      [
+        "国家地理：Alligator snapping turtle",
+        "https://www.nationalgeographic.com/animals/reptiles/facts/alligator-snapping-turtle?loggedin=true",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0535",
+    "aid": "REP-017",
+    "sys": "生存",
+    "f": "上世纪60到70年代被大量捕捞，一条河一天被抓走三四吨。",
+    "d": "20世纪60年代末到70年代的商业捕捞让真鳄龟种群大幅下降，佐治亚州弗林特河曾一天被捕捞三到四吨。如今其分布区内所有州都禁止商业捕捞，但禁捕22年后的调查显示种群仍未恢复。美国鱼类及野生动物管理局已提议将其列为受威胁物种。",
+    "h": "",
+    "m": "",
+    "w": "成熟晚（11到13岁，甚至21岁才繁殖）、幼龟存活率低，捕捉成年雌龟对种群打击特别大。",
+    "src": [
+      [
+        "美国鱼类及野生动物管理局：Alligator snapping turtle",
+        "https://www.fws.gov/species/alligator-snapping-turtle-macrochelys-temminckii",
+        "政府机构"
+      ],
+      [
+        "美国国家野生与风景河流系统：Alligator snapping turtle",
+        "https://rivers.gov/node/42580",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0536",
+    "aid": "REP-017",
+    "sys": "繁殖",
+    "f": "每窝产10到52枚蛋，要孵化100到140天。",
+    "d": "真鳄龟在早春水下交配，约两个月后雌龟在河岸沙土中产下10到52枚蛋，经过100到140天孵化，通常在秋天出壳。它们11到13岁才性成熟，有的要到21岁。巢和幼龟会被天敌捕食，一种蚤蝇的幼虫也会破坏龟蛋。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "美国国家野生动物联合会：Alligator Snapping Turtle",
+        "https://nwf.org/Educational-Resources/Wildlife-Guide/Reptiles/Alligator-Snapping-Turtle",
+        "科研机构"
+      ],
+      [
+        "美国鱼类及野生动物管理局：Alligator snapping turtle（物种概述）",
+        "https://fws.gov/node/42580",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0537",
+    "aid": "FIS-015",
+    "sys": "运动",
+    "f": "头顶的吸盘是背鳍演化来的，能让它搭鲨鱼、鲸的“顺风车”。",
+    "d": "鮣鱼头顶有一个椭圆形吸盘，由背鳍的鳍棘演化而成，大约在3200万年前出现。吸盘外圈是柔软的唇，可以密封产生吸力；内部有多排可竖起的骨质板（鳍板），板上长着牙齿状的小刺。它靠吸盘吸附在鲨鱼、鲸、鳐、海龟甚至船体上，搭便车省力，还能吃宿主的残食。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Beckert, Flammang & Nadler 2015，Journal of Experimental Biology（佐治亚理工）",
+        "https://cbid.gatech.edu/wp-content/uploads/2018/05/remora-suction-2015.pdf",
+        "论文"
+      ],
+      [
+        "新泽西理工学院新闻：Bio-inspired disk mimics remora's suction ability",
+        "https://news.njit.edu/node/3078",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0538",
+    "aid": "FIS-015",
+    "sys": "运动",
+    "f": "吸盘上的小刺增加摩擦，让它在粗糙的鲨鱼皮上也不会滑脱。",
+    "d": "研究发现，鮣鱼吸盘鳍板上的牙状小刺主要起增大摩擦的作用，尤其是在鲨鱼皮这种粗糙表面上，防止被高速游动的宿主甩下来。鮣鱼可以通过竖起或放平鳍板来调节吸力。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Beckert, Flammang & Nadler 2015，Journal of Experimental Biology（佐治亚理工）",
+        "https://cbid.gatech.edu/wp-content/uploads/2018/05/remora-suction-2015.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0539",
+    "aid": "FIS-015",
+    "sys": "运动",
+    "f": "吸得牢也脱得快：不到四分之一秒就能离开宿主。",
+    "d": "高速视频显示，活鮣鱼脱离宿主的过程非常快，可在约240毫秒内完成，分三步：先放平鳍板、卷起软唇破坏密封，再抬起吸盘，最后完全脱离。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Wang et al. 2020，Bioinspiration & Biomimetics 15:056018（MIT 存档）",
+        "https://smrl.mit.edu/wp-content/uploads/2021/02/Wang_2020_Bioinspir._Biomim._15_056018.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0540",
+    "aid": "FIS-015",
+    "sys": "运动",
+    "f": "仿生吸盘能吸住自身重量340倍的拉力，已用于水下机器人。",
+    "d": "2017年中美研究团队以鮣鱼吸盘为原型，用多材料3D打印制造仿生吸盘，产生的拉脱力可达吸盘自身重量的340倍，并据此做出能吸附在光滑、粗糙、柔软表面乃至鲨鱼皮上的水下“搭便车”机器人。",
+    "h": "可用于水下长期监测设备、动物追踪标签等。",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Wang et al. 2017，Science Robotics（PubMed）",
+        "https://www.pubmed.gov/33157888/",
+        "论文"
+      ],
+      [
+        "波士顿学院生物系新闻：A biorobotic adhesive disc inspired by the remora",
+        "https://www.bc.edu/content/bc-web/schools/morrissey/departments/biology/about/news-notes/kenaley-suckerfish.html",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0541",
+    "aid": "AMP-015",
+    "sys": "生存",
+    "f": "一种新发现的真菌让荷兰的火蝾螈几乎灭绝。",
+    "d": "2008年起荷兰陆续发现火蝾螈无伤死亡，到2011年数量下降了约96%。2013年研究者从中分离出一种此前未知的壶菌——蝾螈壶菌（Bsal），它会造成致命的皮肤感染。比利时一个种群在首次出现感染迹象后，估计在短时间内下降了约90%。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Martel et al. 2013，PNAS 110:15325（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3780879",
+        "论文"
+      ],
+      [
+        "Stegen et al. 2017，Nature 544:353",
+        "https://link.springer.com/10.1038/nature22059",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0542",
+    "aid": "AMP-015",
+    "sys": "生存",
+    "f": "研究者警告蝾螈壶菌在欧洲是一场“完美风暴”。",
+    "d": "火蝾螈醒目的黑黄配色被认为是一种警戒色，向捕食者表明它的皮肤分泌物有毒。不同种群的花纹差异很大，有斑点、条纹，也有几乎全黑或全黄的个体，研究者用它来研究警戒色为何会出现这么多变化。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Burgon 2018 格拉斯哥大学博士论文：Salamandra 色型与繁殖方式演化",
+        "https://theses.gla.ac.uk/9029/1/2018BurgonPhD.pdf",
+        "大学"
+      ],
+      [
+        "Scientific Reports 2022：火蝾螈警戒色变异研究",
+        "https://link.springer.com/10.1038/s41598-022-19466-0",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "毒素成分（蝾螈碱类生物碱）为通行说法，本条来源未详述。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0543",
+    "aid": "AMP-015",
+    "sys": "皮肤与体色",
+    "f": "黑底黄斑是在警告“我有毒”。",
+    "d": "火蝾螈醒目的黑黄配色被认为是一种警戒色，向捕食者表明它的皮肤分泌物有毒。不同种群的花纹差异很大，有斑点、条纹，也有几乎全黑或全黄的个体，研究者用它来研究警戒色为何会出现这么多变化。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Burgon 2018 格拉斯哥大学博士论文：Salamandra 色型与繁殖方式演化",
+        "https://theses.gla.ac.uk/9029/1/2018BurgonPhD.pdf",
+        "大学"
+      ],
+      [
+        "Scientific Reports 2022：火蝾螈警戒色变异研究",
+        "https://link.springer.com/10.1038/s41598-022-19466-0",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "毒素成分（蝾螈碱类生物碱）为通行说法，本条来源未详述。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0544",
+    "aid": "AMP-015",
+    "sys": "繁殖",
+    "f": "大多数亚种生出幼体，有的亚种甚至直接生出小蝾螈。",
+    "d": "大多数火蝾螈种群把在母体内孵化的幼体产到溪水中继续发育（产幼体）。但在伊比利亚半岛北部和西北海岸的两个岛屿上，有些种群直接产下已经完成变态、能在陆地生活的小蝾螈（产仔），这种方式至少独立演化了两次。产仔种群的雌性体型和每窝数量与产幼体种群不同。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Velo-Antón 等 2015，Evolutionary Ecology：火蝾螈产幼体与产小蝾螈种群的生活史比较",
+        "https://link.springer.com/doi/10.1007/s10682-014-9720-0",
+        "论文"
+      ],
+      [
+        "Lourenço et al. 2018，Evolutionary Ecology（加州大学伯克利存档）",
+        "https://nature.berkeley.edu/wanglab/wp-content/uploads/2019/07/Lourenco_et_al-2018-EvolutionaryEcology.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "2015年论文作者署名待核对。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0545",
+    "aid": "INS-017",
+    "sys": "运动",
+    "f": "真正的跳高冠军：能跳到70厘米高，超过体长的100倍。",
+    "d": "2003年剑桥大学研究发现，体长约6毫米、体重约12毫克的草地沫蝉是昆虫中的跳高冠军，最高可跳到70厘米，是体长的100多倍，比跳蚤还高。起跳时加速度可达约400倍重力加速度，而人在火箭发射时只承受约3倍，到5倍左右通常就会昏迷。",
+    "h": "相当于一个人跳过约210米高的大拱门。",
+    "m": "以为跳蚤是跳得最高的昆虫。",
+    "w": "",
+    "src": [
+      [
+        "Burrows 2003，Nature 424:509",
+        "https://doi.org//10.1038/424509a",
+        "论文"
+      ],
+      [
+        "剑桥大学新闻：Froghoppers jump using a bow-like structure",
+        "https://cam.ac.uk/node/25757",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0546",
+    "aid": "INS-017",
+    "sys": "运动",
+    "f": "起跳像拉弓射箭：先慢慢把胸部的弓形结构弯曲储能。",
+    "d": "草地沫蝉起跳前，会先用肌肉慢慢收缩，把胸部两侧的弓形结构（侧板弓）弯曲，像复合弓一样储存能量，同时用锁扣把后腿固定在身体下方；锁扣一松，能量在约1毫秒内释放。它的后腿高度特化于跳跃，走路时会在地上拖着。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Burrows et al. 2008，BMC Biology（ScienceDaily 摘要）",
+        "https://www.sciencedaily.com/releases/2008/09/080929212928.htm",
+        "论文"
+      ],
+      [
+        "剑桥大学新闻：Froghoppers jump using a bow-like structure",
+        "https://cam.ac.uk/node/25757",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0547",
+    "aid": "INS-017",
+    "sys": "防御",
+    "f": "若虫藏在自己吹出来的泡沫里，所以叫“吹泡虫”。",
+    "d": "草地沫蝉的若虫春天在杂草上发育，会把自己包裹在一团白色泡沫里，看起来像植物上沾了唾沫，所以英文俗称“吐沫虫”（spittlebug）。",
+    "h": "",
+    "m": "以为植物上的“唾沫”是人或别的动物吐的。",
+    "w": "",
+    "src": [
+      [
+        "NPR：Spittle bug named highest insect jumper",
+        "https://www.npr.org/2003/08/01/1382734/spittle-bug-named-highest-insect-jumper",
+        "媒体"
+      ],
+      [
+        "Cornara et al. 2017，Journal of Pest Science（PMC）",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5320020/",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0548",
+    "aid": "INS-017",
+    "sys": "生存",
+    "f": "会传播让橄榄树大片枯死的细菌。",
+    "d": "2013年，叶缘焦枯病菌（Xylella fastidiosa）在意大利南部普利亚大区的橄榄树上暴发，引起“橄榄速衰综合征”，大批百年老橄榄树枯死。调查发现，草地沫蝉是当地橄榄园中最常见的吸食木质部汁液的昆虫，实验证明它能在橄榄树之间传播这种细菌，目前被认为是欧洲各次疫情中唯一在流行病学上起作用的传播媒介。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Cornara et al. 2017，Journal of Pest Science：Spittlebugs as vectors of Xylella fastidiosa in olive orchards（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5320020",
+        "论文"
+      ],
+      [
+        "Saponari et al. 2014，Journal of Economic Entomology 107:1316",
+        "https://academic.oup.com/jee/article-pdf/107/4/1316/19292373/jee107-1316.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "Cornara 2017 作者署名据 DOI 记录，待核对。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0549",
+    "aid": "MOL-007",
+    "sys": "防御",
+    "f": "吃掉剧毒的僧帽水母，再把对方的刺细胞“偷”来武装自己。",
+    "d": "大西洋海神海蛞蝓以僧帽水母等漂浮刺胞动物为食。吃的时候，它会把对方未发射的刺细胞完整保存下来，转移到身体两侧“指状突起”（露鳃）末端的刺囊里，用来防御捕食者。1970年的研究最早描述了这种“盗刺”现象。",
+    "h": "",
+    "m": "以为它自己能产生毒液；其实毒刺全是偷来的。",
+    "w": "",
+    "src": [
+      [
+        "Yamamoto et al. 2025，Ecology 106:e70062（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11912302/",
+        "论文"
+      ],
+      [
+        "Ross & Quetin：两种漂浮裸鳃类的交配与产卵（生物多样性遗产图书馆存档）",
+        "https://archive.org/download/biostor-143279/biostor-143279.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0550",
+    "aid": "MOL-007",
+    "sys": "防御",
+    "f": "只挑最大最毒的那一种刺细胞来储存。",
+    "d": "僧帽水母有两种大小不同的刺细胞。大西洋海神海蛞蝓很挑剔，只储存其中较大的那一种。由于刺细胞被集中储存在刺囊中，有说法认为它蜇人可能比僧帽水母本身更痛；人用手触碰它可能被严重蜇伤。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "英国自然历史博物馆：Nudibranchs — psychedelic thieves of the sea",
+        "https://www.nhm.ac.uk/discover/nudibranchs-psychedelic-thieves-of-the-sea.html",
+        "博物馆"
+      ],
+      [
+        "PADI：Blue sea dragon facts",
+        "https://www.padi.com/ar/en/blog/blue-sea-dragon-facts",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“比僧帽水母更痛”来自潜水组织 PADI，未见实验证据。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0551",
+    "aid": "MOL-007",
+    "sys": "皮肤与体色",
+    "f": "肚皮朝天漂在海面：蓝色腹面朝上，银色背面朝下。",
+    "d": "大西洋海神海蛞蝓胃里存着气泡，能肚皮朝上漂浮在海面，随风和洋流移动。朝上的腹面是蓝色，从空中看与海水融为一体；朝下的背面是银白色，从水下往上看与明亮的海面融为一体。这是典型的“反荫蔽”伪装。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Yamamoto et al. 2025，Ecology 106:e70062（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11912302/",
+        "论文"
+      ],
+      [
+        "Ross & Quetin：两种漂浮裸鳃类的交配与产卵（生物多样性遗产图书馆存档）",
+        "https://archive.org/download/biostor-143279/biostor-143279.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0552",
+    "aid": "MOL-007",
+    "sys": "运动",
+    "f": "会用身体两侧的“手指”抓住猎物，像一双“恶魔之手”。",
+    "d": "2025年日本江之岛水族馆等机构的研究观察到，大西洋海神海蛞蝓会主动用身体两侧的指状突起（露鳃）包裹、抓住猎物，例如僧帽水母和帆水母，甚至可能捕捉白鱼苗等游动较快的动物。论文标题称之为“蓝天使有一双恶魔之手”。",
+    "h": "",
+    "m": "以为它只能被动地漂着碰到什么吃什么。",
+    "w": "",
+    "src": [
+      [
+        "Yamamoto et al. 2025，Ecology 106:e70062（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11912302/",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
   }
 ]

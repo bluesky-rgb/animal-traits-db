@@ -4034,5 +4034,229 @@
       ]
     ],
     "upd": "2026-12-08"
+  },
+  {
+    "aid": "MAM-023",
+    "cn": "斑鬣狗",
+    "alias": "笑鬣狗",
+    "en": "Spotted hyena",
+    "sci": "Crocuta crocuta",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "鬣狗科",
+    "range": "撒哈拉以南非洲（热带雨林除外）；更新世时曾分布到整个欧亚大陆",
+    "env": "陆地（稀树草原、半荒漠等开阔地带）",
+    "size": "体重约34到86千克，雌性比雄性大约10%",
+    "life": "野外平均约19年",
+    "diet": "主要捕猎羚羊等大型有蹄类，也吃腐肉、骨髓和骨头",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "美国PBS Nature：Animal guide — Spotted hyena",
+        "https://www.pbs.org/wnet/nature/animal-guide-spotted-hyena"
+      ],
+      [
+        "丹佛动物园：Spotted hyena",
+        "https://denverzoo.org/animals/spotted-hyena/"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "MAM-024",
+    "cn": "指猴",
+    "alias": "狐猴、阿伊阿伊",
+    "en": "Aye-aye",
+    "sci": "Daubentonia madagascariensis",
+    "cls": "哺乳纲",
+    "ord": "灵长目",
+    "fam": "指猴科",
+    "range": "马达加斯加特有",
+    "env": "陆地（热带森林树上，夜行）",
+    "size": "约家猫大小",
+    "life": "资料不详",
+    "diet": "以树干内的昆虫幼虫为主，也吃果实、种子和花蜜",
+    "iucn": "濒危（EN）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "杜克狐猴中心：Aye-aye",
+        "https://lemur.duke.edu/discover/meet-the-lemurs/aye-aye"
+      ],
+      [
+        "北卡罗来纳州立大学新闻：Aye-aye's extra finger",
+        "https://news.ncsu.edu/2019/10/aye-aye-extra-finger"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "AVE-017",
+    "cn": "大军舰鸟",
+    "alias": "黑腹军舰鸟",
+    "en": "Great frigatebird",
+    "sci": "Fregata minor",
+    "cls": "鸟纲",
+    "ord": "鲣鸟目",
+    "fam": "军舰鸟科",
+    "range": "热带太平洋和印度洋，以及南大西洋的岛屿",
+    "env": "海洋（在海岛繁殖，在大洋上空觅食）",
+    "size": "翼展超过2米",
+    "life": "资料不详",
+    "diet": "飞鱼和被掠食性鱼类、鲸豚驱赶到海面的鱿鱼",
+    "iucn": "无危（LC）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "Rattenborg et al. 2016，Nature Communications 7:12468（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4976198"
+      ],
+      [
+        "马克斯·普朗克学会：First evidence of sleep in flight",
+        "https://www.mpg.de/10673637/frigatebirds-sleep"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "REP-017",
+    "cn": "真鳄龟",
+    "alias": "大鳄龟、鳄甲龟",
+    "en": "Alligator snapping turtle",
+    "sci": "Macrochelys temminckii",
+    "cls": "爬行纲",
+    "ord": "龟鳖目",
+    "fam": "鳄龟科",
+    "range": "美国东南部和中西部的河流、运河与湖泊",
+    "env": "淡水（河流底部）",
+    "size": "雄性背甲平均约66厘米、体重约80千克，可超过100千克；雌性较小",
+    "life": "野外平均约20年，范围11到45年；也有更长寿的估计",
+    "diet": "鱼、蛙、甲壳类、软体动物等",
+    "iucn": "易危（VU）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "美国鱼类及野生动物管理局：Alligator snapping turtle",
+        "https://www.fws.gov/species/alligator-snapping-turtle-macrochelys-temminckii"
+      ],
+      [
+        "美国国家野生动物联合会：Alligator Snapping Turtle",
+        "https://nwf.org/Educational-Resources/Wildlife-Guide/Reptiles/Alligator-Snapping-Turtle"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "FIS-015",
+    "cn": "鮣鱼",
+    "alias": "长印鱼、吸盘鱼",
+    "en": "Live sharksucker",
+    "sci": "Echeneis naucrates",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲈形目",
+    "fam": "鮣科",
+    "range": "全球热带和温带海域",
+    "env": "海洋（常吸附在鲨鱼、鲸、海龟或船体上）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "吃宿主的残食、宿主体表寄生虫和小鱼",
+    "iucn": "无危（LC）",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "Beckert, Flammang & Nadler 2015，Journal of Experimental Biology（佐治亚理工）",
+        "https://cbid.gatech.edu/wp-content/uploads/2018/05/remora-suction-2015.pdf"
+      ],
+      [
+        "Wang et al. 2017，Science Robotics（MIT 存档）",
+        "https://smrl.mit.edu/wp-content/uploads/2019/10/science_robotics_suction_disk.pdf"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "AMP-015",
+    "cn": "欧洲火蝾螈",
+    "alias": "火蝾螈",
+    "en": "Fire salamander",
+    "sci": "Salamandra salamandra",
+    "cls": "两栖纲",
+    "ord": "有尾目",
+    "fam": "蝾螈科",
+    "range": "欧洲中部和南部",
+    "env": "陆地（潮湿落叶林，幼体在溪流中发育）",
+    "size": "资料不详",
+    "life": "长寿，有个体在博物馆饲养中活了50多年",
+    "diet": "资料不详",
+    "iucn": "易危（VU）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Martel et al. 2013，PNAS 110:15325（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3780879"
+      ],
+      [
+        "Stegen et al. 2017，Nature 544:353",
+        "https://link.springer.com/10.1038/nature22059"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "INS-017",
+    "cn": "草地沫蝉",
+    "alias": "牧草沫蝉、吹泡虫",
+    "en": "Meadow froghopper",
+    "sci": "Philaenus spumarius",
+    "cls": "昆虫纲",
+    "ord": "半翅目",
+    "fam": "尖胸沫蝉科",
+    "range": "全北界广布，并被带到北美、新西兰等地",
+    "env": "陆地（草地、农田、花园）",
+    "size": "体长约6毫米，体重约12毫克",
+    "life": "资料不详",
+    "diet": "吸食植物木质部汁液",
+    "iucn": "资料不详（很可能未评估）",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "Burrows 2003，Nature 424:509",
+        "https://doi.org//10.1038/424509a"
+      ],
+      [
+        "剑桥大学新闻：Froghoppers jump using a bow-like structure",
+        "https://cam.ac.uk/node/25757"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "MOL-007",
+    "cn": "大西洋海神海蛞蝓",
+    "alias": "蓝龙、海燕",
+    "en": "Blue dragon",
+    "sci": "Glaucus atlanticus",
+    "cls": "腹足纲",
+    "ord": "裸鳃目",
+    "fam": "海神鳃科",
+    "range": "大西洋、太平洋和印度洋的热带和温带海面",
+    "env": "海洋（漂浮在海面）",
+    "size": "很少超过3厘米",
+    "life": "资料不详",
+    "diet": "捕食僧帽水母、帆水母、银币水母等漂浮的刺胞动物",
+    "iucn": "资料不详",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "Yamamoto et al. 2025，Ecology 106:e70062（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11912302/"
+      ],
+      [
+        "英国自然历史博物馆：Nudibranchs — psychedelic thieves of the sea",
+        "https://www.nhm.ac.uk/discover/nudibranchs-psychedelic-thieves-of-the-sea.html"
+      ]
+    ],
+    "upd": "2026-12-08"
   }
 ]
