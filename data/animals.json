@@ -3586,5 +3586,229 @@
       ]
     ],
     "upd": "2026-12-08"
+  },
+  {
+    "aid": "MAM-020",
+    "cn": "蓝鲸",
+    "alias": "",
+    "en": "Blue whale",
+    "sci": "Balaenoptera musculus",
+    "cls": "哺乳纲",
+    "ord": "鲸偶蹄目（鲸下目）",
+    "fam": "须鲸科",
+    "range": "世界各大洋",
+    "env": "海洋",
+    "size": "可超过30米，体重可达约150到180吨；有准确测量的最大个体为29.5米、180吨的雌鲸",
+    "life": "资料不详",
+    "diet": "几乎只吃磷虾",
+    "iucn": "濒危（EN）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "NOAA Fisheries：Big-hearted blue whale",
+        "https://www.fisheries.noaa.gov/feature-story/big-hearted-blue-whale"
+      ],
+      [
+        "大英百科全书：Blue whale",
+        "https://www.britannica.com/animal/blue-whale"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "AVE-015",
+    "cn": "大斑啄木鸟",
+    "alias": "赤䴕、花啄木鸟",
+    "en": "Great spotted woodpecker",
+    "sci": "Dendrocopos major",
+    "cls": "鸟纲",
+    "ord": "啄木鸟目",
+    "fam": "啄木鸟科",
+    "range": "欧亚大陆广布，包括中国大部分地区",
+    "env": "陆地（阔叶林、公园、花园）",
+    "size": "体长约21到26厘米，翼展约34到38厘米，体重约70到98克",
+    "life": "平均约2年，最长记录11年",
+    "diet": "主要吃昆虫和幼虫，秋冬也吃种子、坚果和浆果，偶尔吃小鸟的蛋和雏鸟",
+    "iucn": "无危（LC）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "英国野生动物信托：Great spotted woodpecker",
+        "https://wildlifetrusts.org/node/88"
+      ],
+      [
+        "英国林地信托：Great spotted woodpecker",
+        "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/animals/birds/great-spotted-woodpecker/"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "REP-015",
+    "cn": "加蓬咝蝰",
+    "alias": "加蓬蝰蛇",
+    "en": "Gaboon viper",
+    "sci": "Bitis gabonica",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "蝰科",
+    "range": "撒哈拉以南非洲的雨林和林地",
+    "env": "陆地（雨林地面落叶层）",
+    "size": "全长一般80到130厘米，可达约2米；体重可达约8千克",
+    "life": "资料不详",
+    "diet": "伏击小型哺乳动物和鸟类",
+    "iucn": "易危（VU）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "大英百科全书：Gaboon viper",
+        "https://www.britannica.com/animal/Gaboon-viper"
+      ],
+      [
+        "挪威大百科全书：Gabonviper",
+        "https://snl.no/gabonviper"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "AMP-013",
+    "cn": "红眼树蛙",
+    "alias": "红眼叶蛙",
+    "en": "Red-eyed treefrog",
+    "sci": "Agalychnis callidryas",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "叶泡蛙科",
+    "range": "墨西哥南部经中美洲到南美洲西北部的热带雨林",
+    "env": "陆地（雨林树冠，靠近水体）",
+    "size": "雌蛙约7.5厘米，雄蛙约5厘米",
+    "life": "野外平均约5年，人工饲养可超过8年",
+    "diet": "夜间捕食蟋蟀、蛾、蝇等昆虫，偶尔吃小蛙",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Animal Diversity Web：Agalychnis callidryas（密歇根大学）",
+        "https://animaldiversity.org/accounts/Agalychnis_callidryas/"
+      ],
+      [
+        "波士顿大学 Bostonia：Escape Hatch",
+        "https://www.bu.edu/bostonia/summer15/escape-hatch"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "FIS-013",
+    "cn": "霍氏角鮟鱇",
+    "alias": "克氏角鮟鱇、北方巨海魔",
+    "en": "Krøyer's deep sea angler fish",
+    "sci": "Ceratias holboelli",
+    "cls": "辐鳍鱼纲",
+    "ord": "鮟鱇目",
+    "fam": "角鮟鱇科",
+    "range": "全球热带到温带海洋深处，包括南海和东海",
+    "env": "海洋（深海，通常400到2000米）",
+    "size": "雌鱼常见约77厘米，最长约1.2米；雄鱼最长约16厘米",
+    "life": "资料不详",
+    "diet": "资料不详（雌鱼用头顶发光的“钓竿”诱捕猎物）",
+    "iucn": "无危（LC）",
+    "cn_protect": "资料不详",
+    "src": [
+      [
+        "FishBase：Ceratias holboelli",
+        "https://fishbase.se/summary/4572"
+      ],
+      [
+        "吉尼斯世界纪录：Largest sexual dimorphism in the same species",
+        "https://www.guinnessworldrecords.com/world-records/84475-largest-sexual-dimorphism-in-the-same-species"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "INS-015",
+    "cn": "米氏大白蚁",
+    "alias": "大白蚁",
+    "en": "Mound-building termite",
+    "sci": "Macrotermes michaelseni",
+    "cls": "昆虫纲",
+    "ord": "蜚蠊目（等翅类）",
+    "fam": "白蚁科",
+    "range": "撒哈拉以南非洲南部，如纳米比亚",
+    "env": "陆地（草原、稀树草原）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "在巢内培养蚁巢伞菌（Termitomyces），靠真菌分解枯死植物获得营养",
+    "iucn": "资料不详（很可能未评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Journal of Experimental Biology 2019：两种大白蚁筑巢行为比较",
+        "https://cob.silverchair.com/jeb/article-pdf/222/20/jeb212274/1978220/jeb212274.pdf"
+      ],
+      [
+        "Frontiers 新闻：Termite mounds reveal secret to 'living and breathing' buildings",
+        "https://frontiersin.org/news/2023/05/26/frontiers-materials-egress-complex-termite-mounds-ventilation"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "ANN-002",
+    "cn": "欧洲医蛭",
+    "alias": "医用水蛭、药用水蛭",
+    "en": "European medicinal leech",
+    "sci": "Hirudo medicinalis",
+    "cls": "环带纲（蛭亚纲）",
+    "ord": "无吻蛭目",
+    "fam": "医蛭科",
+    "range": "欧洲大部分地区的淡水水域",
+    "env": "淡水（芦苇丛生的泥底小水塘、沟渠）",
+    "size": "可长到约20厘米",
+    "life": "可活10年以上，有资料称可达20年",
+    "diet": "吸食哺乳动物和两栖动物的血",
+    "iucn": "近危（NT）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Animal Diversity Web：Hirudo medicinalis（密歇根大学）",
+        "https://animaldiversity.org/accounts/Hirudo_medicinalis/"
+      ],
+      [
+        "Buglife：Medicinal Leech",
+        "https://buglife.org.uk/bugs/bug-directory/medicinal-leech"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "ARA-010",
+    "cn": "普通盲蛛",
+    "alias": "长脚爸爸",
+    "en": "Common harvestman",
+    "sci": "Phalangium opilio",
+    "cls": "蛛形纲",
+    "ord": "盲蛛目",
+    "fam": "长奇盲蛛科",
+    "range": "原产欧洲、北亚和中亚，是分布最广的盲蛛，已被带到北美等地",
+    "env": "陆地（草地、农田、花园）",
+    "size": "体长约3.5到9毫米，腿极长",
+    "life": "资料不详",
+    "diet": "杂食，吃小型节肢动物、腐肉和植物碎屑，能吞下固体食物块",
+    "iucn": "资料不详（很可能未评估）",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "俄亥俄州立大学推广站：Harvestmen",
+        "https://ohioline.osu.edu/factsheet/ent-68"
+      ],
+      [
+        "加拿大百科全书：Harvestmen",
+        "https://www.thecanadianencyclopedia.ca/en/article/harvestmen"
+      ]
+    ],
+    "upd": "2026-12-08"
   }
 ]

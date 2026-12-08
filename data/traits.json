@@ -11778,5 +11778,825 @@
     "st": "已核实",
     "note": "“儿童三四岁”为通行的发展心理学说法，本条来源未提及。",
     "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0457",
+    "aid": "MAM-020",
+    "sys": "生存",
+    "f": "地球上出现过的最大动物，比所有已知恐龙都大。",
+    "d": "蓝鲸是地球上有史以来最大的动物。它可以超过30米长，有准确测量的最大个体是一头29.5米、180吨的雌鲸，另有33米个体的捕获报告。目前所知最大的恐龙体重只有约75吨，不到蓝鲸的一半。",
+    "h": "",
+    "m": "",
+    "w": "海水的浮力承担了体重，陆地动物长到这么大，骨骼会承受不住。",
+    "src": [
+      [
+        "NOAA Fisheries：Big-hearted blue whale",
+        "https://www.fisheries.noaa.gov/feature-story/big-hearted-blue-whale",
+        "政府机构"
+      ],
+      [
+        "大英百科全书：Blue whale",
+        "https://www.britannica.com/animal/blue-whale",
+        "媒体"
+      ],
+      [
+        "美国自然历史博物馆视频：How did blue whales get so big?",
+        "https://www.amnh.org/explore/videos/oceans/why-are-blue-whales-so-big",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0458",
+    "aid": "MAM-020",
+    "sys": "循环",
+    "f": "心脏约180千克重，跳一下泵出约227升血，心跳声2英里外都能听到。",
+    "d": "蓝鲸拥有地球上最大的心脏，重约400磅（约180千克），相当于一架立式钢琴。每次跳动泵出约60加仑（约227升）血液，而人的心脏每次只泵出约2.4盎司（约70毫升）。有记录的一颗蓝鲸心脏重近700千克。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "NOAA Fisheries：Big-hearted blue whale",
+        "https://www.fisheries.noaa.gov/feature-story/big-hearted-blue-whale",
+        "政府机构"
+      ],
+      [
+        "大英百科全书：Blue whale",
+        "https://www.britannica.com/animal/blue-whale",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“2英里外听得到心跳”来自 NOAA 科普文章，具体测量条件未说明。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0459",
+    "aid": "MAM-020",
+    "sys": "代谢",
+    "f": "靠吃几厘米长的磷虾长成巨无霸，一口能吞下约360千克磷虾。",
+    "d": "蓝鲸是须鲸，用“冲刺滤食”的方式进食：张开巨口冲向密集的磷虾群，可扩张的喉囊一次吞进大量海水和磷虾，再用鲸须把水滤出去。一口可吞下约794磅（约360千克）磷虾，一些季节里一头成年蓝鲸一天能吃约4吨。研究认为，只有体型足够大，这种耗能的进食方式才划算。",
+    "h": "",
+    "m": "",
+    "w": "密集成群、游得慢的磷虾让“大口吞”的收益足够高，推动了体型越长越大。",
+    "src": [
+      [
+        "美国自然历史博物馆视频：How did blue whales get so big?",
+        "https://www.amnh.org/explore/videos/oceans/why-are-blue-whales-so-big",
+        "博物馆"
+      ],
+      [
+        "Popular Science：How blue whales became Earth's largest creature",
+        "https://www.popsci.com/environment/why-blue-whales-largest-animal/",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0460",
+    "aid": "MAM-020",
+    "sys": "沟通",
+    "f": "地球上最响的动物之一，叫声可达188分贝，而且越唱越低。",
+    "d": "蓝鲸的叫声可达188分贝，比喷气发动机还响，但频率太低，人耳大多听不到，能在海中传播很远。只有雄性蓝鲸会“唱歌”，科学家认为这是求偶信号。研究发现，过去50年来蓝鲸的歌声频率一直在下降，比钢琴最低的音还低。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "NOAA Fisheries：Big-hearted blue whale",
+        "https://www.fisheries.noaa.gov/feature-story/big-hearted-blue-whale",
+        "政府机构"
+      ],
+      [
+        "世界自然基金会：Blue whale facts",
+        "https://www.worldwildlife.org/resources/facts/whats-the-biggest-animal-that-has-ever-lived-and-other-blue-whale-facts/",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "分贝数在水中和空气中的参照标准不同，不能直接与喷气发动机比较；这一类比来自科普资料。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0461",
+    "aid": "AVE-015",
+    "sys": "生存",
+    "f": "啄木鸟的头不是“减震头盔”，而是一把硬锤子。",
+    "d": "长期流传的说法认为啄木鸟头骨里有海绵状结构能缓冲撞击、保护大脑，甚至启发了运动头盔设计。2022年比利时安特卫普大学的研究用高速摄像分析黑啄木鸟、北美黑啄木鸟和大斑啄木鸟的100多次啄击，发现喙和大脑减速几乎同步，头部并不吸收冲击，而是像一把硬锤子。",
+    "h": "",
+    "m": "以为啄木鸟靠头骨里的减震结构保护大脑。",
+    "w": "如果头骨能吸收冲击，啄击力量就会被浪费，啄木鸟要花更多力气才能啄开树木。",
+    "src": [
+      [
+        "Van Wassenbergh et al. 2022，Current Biology 新闻稿（EurekAlert）",
+        "https://www.eurekalert.org/news-releases/957444",
+        "大学"
+      ],
+      [
+        "Biewener 2022，Current Biology：Woodpecker skulls are not shock absorbers（哈佛大学）",
+        "https://biewenerlab.oeb.harvard.edu/publications/physiology-%E2%80%93-woodpecker-skulls-are-not-shock-absorbers",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0462",
+    "aid": "AVE-015",
+    "sys": "神经",
+    "f": "大脑小，所以即使不减震也不会脑震荡。",
+    "d": "研究计算发现，即使是分析过的最强啄击，产生的冲击对啄木鸟的大脑来说仍然是安全的。原因主要在于它们的大脑很小：同样的减速度，小脑袋承受的应力远小于人类的大脑。",
+    "h": "",
+    "m": "",
+    "w": "大脑越小，同样冲击下脑组织承受的压力越低，这是尺寸效应。",
+    "src": [
+      [
+        "Van Wassenbergh et al. 2022，Current Biology 新闻稿（EurekAlert）",
+        "https://www.eurekalert.org/news-releases/957444",
+        "大学"
+      ],
+      [
+        "Physics Today 2024：Why woodpeckers don't get concussions",
+        "https://physicstoday.aip.org/quick-study/why-woodpeckers-dont-get-concussions",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0463",
+    "aid": "AVE-015",
+    "sys": "沟通",
+    "f": "“敲树”不只是找虫，也是在“打鼓”宣示领地。",
+    "d": "大斑啄木鸟在树干上快速连续敲击发出“打鼓”声，这是一种交流方式，主要用于宣示领地和春季求偶。它们有时也会在人造结构上打鼓，因为那里声音更响。",
+    "h": "",
+    "m": "以为啄木鸟敲树都是在找虫子。",
+    "w": "",
+    "src": [
+      [
+        "英国野生动物信托：Great spotted woodpecker",
+        "https://wildlifetrusts.org/node/88",
+        "科研机构"
+      ],
+      [
+        "英国林地信托：Great spotted woodpecker",
+        "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/animals/birds/great-spotted-woodpecker/",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0464",
+    "aid": "AVE-015",
+    "sys": "运动",
+    "f": "舌头又长又黏，能伸进树洞把甲虫幼虫钩出来。",
+    "d": "大斑啄木鸟用有力的喙在树皮上凿洞，再用又长又灵活、非常黏的舌头伸进去把甲虫幼虫取出来。啄木鸟的舌根连着一套舌骨，不用时绕在头骨后方收起。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "英国林地信托：Great spotted woodpecker",
+        "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/animals/birds/great-spotted-woodpecker/",
+        "科研机构"
+      ],
+      [
+        "什罗普郡野生动物信托：Great spotted woodpecker",
+        "https://www.shropshirewildlifetrust.org.uk/wildlife-explorer-197",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“舌骨绕在头骨后方”为啄木鸟类通行解剖描述，本条来源未详述。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0465",
+    "aid": "REP-015",
+    "sys": "防御",
+    "f": "拥有所有毒蛇中最长的毒牙，可达约5厘米。",
+    "d": "加蓬咝蝰的毒牙可长达约5厘米（2英寸），是所有毒蛇中最长的。它也是非洲最重的毒蛇，体重可达约8千克，全长可达约2米。它的毒性并不是最强的，但毒牙能穿透皮靴，咬伤可能致命。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "大英百科全书：Gaboon viper",
+        "https://www.britannica.com/animal/Gaboon-viper",
+        "媒体"
+      ],
+      [
+        "慕尼黑海拉布伦动物园：Gaboon viper",
+        "https://www.hellabrunn.de/en/animals/world-of-reptiles/gaboon-viper",
+        "动物园/水族馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "海拉布伦动物园介绍的是西非亚种/近缘种 Bitis rhinoceros。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0466",
+    "aid": "REP-015",
+    "sys": "防御",
+    "f": "一次咬伤注入的毒液量是所有蛇中最大的。",
+    "d": "加蓬咝蝰一次咬伤可注入多达约2克毒液，是已知毒蛇中毒液产量最高的。毒液含细胞毒素、血液毒素和心脏毒素，会引起起泡、组织坏死、凝血障碍和心脏损伤。所幸它性情温和，很少主动咬人。",
+    "h": "",
+    "m": "以为毒性越强的蛇越危险；它毒性中等，但毒量巨大。",
+    "w": "",
+    "src": [
+      [
+        "IFLScience：This chunky snake has a record-breaking bite",
+        "https://www.iflscience.com/plants-and-animals/this-chunky-snake-has-a-record-breaking-bite/",
+        "媒体"
+      ],
+      [
+        "慕尼黑海拉布伦动物园：Gaboon viper",
+        "https://www.hellabrunn.de/en/animals/world-of-reptiles/gaboon-viper",
+        "动物园/水族馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“约2克”的具体数字来自 IFLScience，动物园来源只说“毒液量很大”。本条仅为科普，被蛇咬伤应立即就医。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0467",
+    "aid": "REP-015",
+    "sys": "皮肤与体色",
+    "f": "花纹在空地上很醒目，躺进落叶堆就几乎隐形。",
+    "d": "加蓬咝蝰背部有复杂的几何花纹，放在开阔处很显眼，但在雨林地面的枯叶堆里与落叶融为一体。它是典型的伏击型捕食者，长时间一动不动地等猎物靠近。",
+    "h": "",
+    "m": "以为色彩鲜艳的动物一定很显眼。",
+    "w": "破碎的几何图案打乱了身体轮廓，让捕食者和猎物都难以辨认出蛇形。",
+    "src": [
+      [
+        "慕尼黑海拉布伦动物园：Gaboon viper",
+        "https://www.hellabrunn.de/en/animals/world-of-reptiles/gaboon-viper",
+        "动物园/水族馆"
+      ],
+      [
+        "大英百科全书：Gaboon viper",
+        "https://www.britannica.com/animal/Gaboon-viper",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0468",
+    "aid": "REP-015",
+    "sys": "生存",
+    "f": "是非洲最重的毒蛇，体型粗壮得像一截木头。",
+    "d": "加蓬咝蝰体型异常粗壮，是咝蝰属中最大的种，也是非洲最重的毒蛇，体重可达约8千克。它多在夜间活动，常见于森林附近的农田和夜间的道路上。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "大英百科全书：Gaboon viper",
+        "https://www.britannica.com/animal/Gaboon-viper",
+        "媒体"
+      ],
+      [
+        "挪威大百科全书：Gabonviper",
+        "https://snl.no/gabonviper",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0469",
+    "aid": "AMP-013",
+    "sys": "繁殖",
+    "f": "还在卵里的胚胎能“听出”蛇在吃卵，于是提前孵化逃走。",
+    "d": "红眼树蛙把卵产在悬于水面的叶片上，通常6到7天孵化。但如果蛇来吃卵，胚胎能分辨出蛇咬卵团造成的振动和风雨引起的振动，破卵而出，掉进下面的水里逃生，最多可提前约30%孵化。研究者用录下的振动回放实验证实：越像蛇咬的振动，提前孵化的胚胎越多。",
+    "h": "",
+    "m": "以为卵什么时候孵化是固定的。",
+    "w": "胚胎在提前孵化（蝌蚪更小更弱）和留在卵里（可能被吃）之间权衡，只在真正遭到攻击时才逃。",
+    "src": [
+      [
+        "波士顿大学 Bostonia：Escape Hatch",
+        "https://www.bu.edu/bostonia/summer15/escape-hatch",
+        "大学"
+      ],
+      [
+        "史密森学会 Insider：Treefrog embryos can evaluate different features of vibrations",
+        "https://insider.si.edu/?p=3061",
+        "科研机构"
+      ],
+      [
+        "亚利桑那州立大学胚胎项目百科：Warkentin 2005 振动线索研究",
+        "https://embryo.asu.edu/pages/how-do-embryos-assess-risk-vibrational-cues-predator-induced-hatching-red-eyed-treefrogs-2005",
+        "大学"
+      ],
+      [
+        "Scientific American：Faced with danger, embryonic frogs hatch early",
+        "https://www.scientificamerican.com/article/faced-with-danger-embryon/",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0470",
+    "aid": "AMP-013",
+    "sys": "防御",
+    "f": "白天闭眼贴叶睡觉，受惊时猛地亮出红眼和彩色腿脚吓退敌人。",
+    "d": "红眼树蛙白天趴在叶子背面睡觉，闭上眼睛、收起四肢，绿色身体与叶子融为一体。受到打扰时，它会突然睁开鲜红的大眼，露出橙色的蹼脚和蓝黄相间的体侧，这叫“惊吓色”，可能让鸟或蛇愣一下，给它争取跳走的时间。",
+    "h": "",
+    "m": "以为颜色鲜艳的蛙都有毒；红眼树蛙并没有毒。",
+    "w": "",
+    "src": [
+      [
+        "Animal Diversity Web：Agalychnis callidryas（密歇根大学）",
+        "https://animaldiversity.org/accounts/Agalychnis_callidryas/",
+        "大学"
+      ],
+      [
+        "国家地理：Red-eyed tree frog",
+        "https://www.nationalgeographic.com/animals/amphibians/facts/red-eyed-tree-frog",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0471",
+    "aid": "AMP-013",
+    "sys": "繁殖",
+    "f": "缺氧、卵团变干或天太热，胚胎也会提前孵化。",
+    "d": "除了捕食者的振动，缺氧、卵团脱水和高温也能触发红眼树蛙胚胎提前孵化。研究者认为，这类“看环境决定何时孵化”的能力在许多动物的卵中都存在，胚胎并不是被动等待的。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "波士顿大学 Bostonia：Escape Hatch",
+        "https://www.bu.edu/bostonia/summer15/escape-hatch",
+        "大学"
+      ],
+      [
+        "Salica, Vonesh & Warkentin 2017，PeerJ 5:e3549：Egg clutch dehydration induces early hatching",
+        "https://doi.org/10.7717/peerj.3549",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0472",
+    "aid": "AMP-013",
+    "sys": "运动",
+    "f": "脚趾上有吸盘般的大肉垫，能牢牢扒住树叶和树枝。",
+    "d": "红眼树蛙的脚趾末端有很大的吸盘状肉垫，让它能攀爬并贴附在树枝、树干和叶片上。它们大部分时间生活在树上，后腿长而有力，善于跳跃，只在繁殖时下到水边。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "美国阿肯色州迪士尼野生动物园（DWA Zoo）：Red-eyed tree frog",
+        "https://dwazoo.com/animal/red-eyed-tree-frog/",
+        "动物园/水族馆"
+      ],
+      [
+        "Animal Diversity Web：Agalychnis callidryas（密歇根大学）",
+        "https://animaldiversity.org/accounts/Agalychnis_callidryas/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0473",
+    "aid": "FIS-013",
+    "sys": "繁殖",
+    "f": "雌雄体型差距动物界之最：雌鱼比雄鱼长60倍、重50万倍。",
+    "d": "霍氏角鮟鱇的雌鱼最长约1.2米，而成熟的雄鱼只有十几厘米。吉尼斯世界纪录将它列为雌雄体型差异最大的动物：雌鱼长度约为雄鱼的60倍，体重约为50万倍。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "吉尼斯世界纪录：Largest sexual dimorphism in the same species",
+        "https://www.guinnessworldrecords.com/world-records/84475-largest-sexual-dimorphism-in-the-same-species",
+        "媒体"
+      ],
+      [
+        "FishBase：Ceratias holboelli",
+        "https://fishbase.se/summary/4572",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0474",
+    "aid": "FIS-013",
+    "sys": "繁殖",
+    "f": "雄鱼咬住雌鱼后与她融为一体，血管相连，变成一个“精子袋”。",
+    "d": "在一望无际的深海里很难找到配偶。角鮟鱇科的雄鱼一旦找到雌鱼，就永久附着在她身上，组织逐渐融合，血液循环相连，雄鱼完全依靠雌鱼供养，身体其他部分萎缩，只剩发达的精巢。一条雌鱼身上最多记录到8条雄鱼。",
+    "h": "",
+    "m": "以为附着的小鱼是寄生虫；早期研究者确实这样误认过。",
+    "w": "",
+    "src": [
+      [
+        "英国自然历史博物馆：The bizarre love life of the anglerfish",
+        "https://www.nhm.ac.uk/discover/bizarre-love-life-of-the-anglerfish.html",
+        "博物馆"
+      ],
+      [
+        "华盛顿大学新闻：Why female anglerfishes accept their male mates",
+        "https://www.washington.edu/news/?p=69716",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0475",
+    "aid": "FIS-013",
+    "sys": "遗传",
+    "f": "为了能和雄鱼“合体”，免疫系统丢掉了排斥外来组织的关键基因。",
+    "d": "器官移植会被免疫系统排斥，雌雄角鮟鱇融合却不会。2020年《科学》论文发现，雄鱼会暂时附着的物种已缺失抗体亲和力成熟所需的基因；永久融合的物种进一步改变，部分甚至丢失了RAG基因，失去了经典的适应性免疫。研究者推测它们改靠增强的先天免疫抵御病原体。",
+    "h": "这一发现可能为治疗免疫缺陷提供新思路。",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Swann et al. 2020，Science（PubMed）",
+        "https://pubmed.ncbi.nlm.nih.gov/32732279/",
+        "论文"
+      ],
+      [
+        "马克斯·普朗克学会：Immune functions traded in for reproductive success",
+        "https://www.mpg.de/15212439/0728-immu-110988-immune-functions-traded-in-for-reproductive-success",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "研究覆盖多个深海鮟鱇物种，霍氏角鮟鱇所在的角鮟鱇科属永久附着类型；该种具体缺失哪些基因需查论文原文。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0476",
+    "aid": "FIS-013",
+    "sys": "感官",
+    "f": "雄鱼一出生就有超大的嗅觉器官，靠闻雌鱼的气味找对象。",
+    "d": "角鮟鱇科雄鱼生来就有极其发达的嗅觉器官，能探测水中雌鱼释放的信息素；它们的眼睛也较发达，用来寻找雌鱼头上发光“钓竿”的光点。有些种类的雄鱼肠道会停止发育，几乎不能进食，所以必须尽快找到雌鱼。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "英国自然历史博物馆：The bizarre love life of the anglerfish",
+        "https://www.nhm.ac.uk/discover/bizarre-love-life-of-the-anglerfish.html",
+        "博物馆"
+      ],
+      [
+        "国家地理：Anglerfish, taking romantic attachment to a whole new level",
+        "https://www.nationalgeographic.com/magazine/article/basic-instincts-ceratioid-anglerfish",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0477",
+    "aid": "INS-015",
+    "sys": "代谢",
+    "f": "在巢里种蘑菇：靠真菌帮它们消化枯草烂木。",
+    "d": "大白蚁属于培菌白蚁，在巢内用咀嚼过的植物材料搭建菌圃，培养蚁巢伞属真菌（Termitomyces）。真菌把难以消化的枯死植物分解，白蚁再取食菌圃和真菌。每个巢里通常只培养一种真菌。",
+    "h": "",
+    "m": "以为白蚁全靠自己消化木头。",
+    "w": "",
+    "src": [
+      [
+        "Vesala et al. 2019，PeerJ：Termite mound architecture regulates nest temperature and correlates with symbiotic fungi",
+        "https://peerj.com/articles/6237",
+        "论文"
+      ],
+      [
+        "Bardunias et al. 2020（PMC）：Macrotermes 蚁丘扩张研究",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7423481",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0478",
+    "aid": "INS-015",
+    "sys": "生存",
+    "f": "蚁丘高2到3米，像一个会“呼吸”的外置肺。",
+    "d": "米氏大白蚁会建造高2到3米的塔状蚁丘，蚁群主体住在地下的巢里，上方的蚁丘是中空多孔的结构。研究发现，蚁丘利用昼夜日照造成的温差驱动内部气流，进行气体交换，就像一个外置的肺；有研究还认为风的扰动也参与其中。",
+    "h": "这一原理被建筑师研究，用来设计少耗能的自然通风建筑。",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Journal of Experimental Biology 2019：两种大白蚁筑巢行为比较",
+        "https://cob.silverchair.com/jeb/article-pdf/222/20/jeb212274/1978220/jeb212274.pdf",
+        "论文"
+      ],
+      [
+        "隆德大学研究存档：太阳能驱动的白蚁丘通风",
+        "https://lup.lub.lu.se/record/8f21f90b-6a4e-4248-9316-772314398564",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "蚁丘通风的主导机制（日照温差还是风）在不同研究中结论不同。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0479",
+    "aid": "INS-015",
+    "sys": "生存",
+    "f": "蚁丘表层的“迷宫隧道”能截住风，帮助调节湿度和换气。",
+    "d": "2023年的研究分析了纳米比亚米氏大白蚁蚁丘外层的格子状隧道网络，发现它能拦截蚁丘周围的风，在内部产生湍流，从而驱动通风、调节内部气候和湿度。研究者认为这可以启发“会呼吸”的节能建筑。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Andréen & Soar 2023，Frontiers in Materials（Frontiers 新闻）",
+        "https://frontiersin.org/news/2023/05/26/frontiers-materials-egress-complex-termite-mounds-ventilation",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0480",
+    "aid": "INS-015",
+    "sys": "生存",
+    "f": "身体很怕干，只能活在巢内的潮湿空气里。",
+    "d": "大白蚁的体表角质层透水，容易脱水，离开巢内的高湿度环境存活不久。研究发现，工蚁搬运湿土到巢外缘，会把高湿度区域一步步向外扩展，这是蚁丘不断长大的机制之一。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Journal of Experimental Biology 2019：两种大白蚁筑巢行为比较",
+        "https://cob.silverchair.com/jeb/article-pdf/222/20/jeb212274/1978220/jeb212274.pdf",
+        "论文"
+      ],
+      [
+        "Bardunias et al. 2020（PMC）：Macrotermes 蚁丘扩张研究",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7423481",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0481",
+    "aid": "ANN-002",
+    "sys": "循环",
+    "f": "唾液里的水蛭素能让伤口持续出血，已被美国FDA批准作为医疗器械。",
+    "d": "医蛭咬破皮肤时会同时注入麻醉物质和抗凝血物质（水蛭素），让伤口在它离开后仍持续缓慢出血。2004年6月，美国FDA首次批准医用水蛭作为医疗器械上市，用于皮瓣移植、断指再植等手术后静脉淤血的辅助治疗。",
+    "h": "医蛭和医用蛆虫是最早被FDA批准为医疗器械的活体生物。",
+    "m": "以为水蛭疗法只是中世纪的放血迷信。",
+    "w": "皮瓣移植后动脉供血恢复了，静脉回流却跟不上，血液淤积会让组织坏死；水蛭造成的持续出血相当于临时的“排水口”。",
+    "src": [
+      [
+        "美国FDA 2004年医用水蛭批准文件（K040187）",
+        "https://www.fda.gov/media/188158/download",
+        "政府机构"
+      ],
+      [
+        "Animal Diversity Web：Hirudo medicinalis（密歇根大学）",
+        "https://animaldiversity.org/accounts/Hirudo_medicinalis/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0482",
+    "aid": "ANN-002",
+    "sys": "代谢",
+    "f": "吸一顿血能撑大8到11倍，之后可以一年不吃。",
+    "d": "医蛭一顿可吸10到15毫升血，身体膨胀到原来的8到11倍。消化一顿血需要大约半年，成体吃饱后可能12到18个月都不再进食。肠道里的特定细菌帮助血液在长时间储存中不腐败。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Animal Diversity Web：Hirudo medicinalis（密歇根大学）",
+        "https://animaldiversity.org/accounts/Hirudo_medicinalis/",
+        "大学"
+      ],
+      [
+        "Buglife：Medicinal Leech",
+        "https://buglife.org.uk/bugs/bug-directory/medicinal-leech",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0483",
+    "aid": "ANN-002",
+    "sys": "感官",
+    "f": "头部有5对眼睛。",
+    "d": "医蛭身体前端有5对眼睛，前后两端各有一个吸盘。前吸盘包围着口，口里有切割皮肤用的颚和齿。它通过两个吸盘附着在宿主身上。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Animal Diversity Web：Hirudo medicinalis（密歇根大学）",
+        "https://animaldiversity.org/accounts/Hirudo_medicinalis/",
+        "大学"
+      ],
+      [
+        "Buglife：Medicinal Leech",
+        "https://buglife.org.uk/bugs/bug-directory/medicinal-leech",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0484",
+    "aid": "ANN-002",
+    "sys": "生存",
+    "f": "19世纪的“水蛭热”几乎把它们抓绝了，如今仍是近危物种。",
+    "d": "19世纪欧洲医疗大量使用水蛭放血，一些法国医院每年用掉5000到60000条，野生医蛭因此在欧洲各地变得稀少。如今它被IUCN列为近危，湿地丧失和两栖动物减少（它的食物来源之一）仍在威胁其种群。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Buglife：Medicinal Leech",
+        "https://buglife.org.uk/bugs/bug-directory/medicinal-leech",
+        "科研机构"
+      ],
+      [
+        "国家地理（2024）：A bloody 19th-century health craze almost drove these creatures extinct",
+        "https://www.nationalgeographic.com/premium/article/leech-blood-health-craze-extinct",
+        "媒体"
+      ],
+      [
+        "欧洲环境署 EUNIS：Hirudo medicinalis",
+        "https://eunis.eea.europa.eu/species/185",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0485",
+    "aid": "ARA-010",
+    "sys": "防御",
+    "f": "不是蜘蛛，也没有毒：“世界上最毒但咬不穿人皮”是谣言。",
+    "d": "流传很广的说法是“长脚爸爸是世界上最毒的蜘蛛，只是牙太小咬不穿人的皮肤”。事实上，盲蛛根本不是蜘蛛，而是蛛形纲下的另一个目，它们没有毒腺，也不会产生毒液，对人完全无害。",
+    "h": "",
+    "m": "以为盲蛛是剧毒蜘蛛。",
+    "w": "",
+    "src": [
+      [
+        "俄亥俄州立大学推广站：Harvestmen",
+        "https://ohioline.osu.edu/factsheet/ent-68",
+        "大学"
+      ],
+      [
+        "加拿大百科全书：Harvestmen",
+        "https://www.thecanadianencyclopedia.ca/en/article/harvestmen",
+        "媒体"
+      ],
+      [
+        "国家地理：Why daddy longlegs are one of the most misunderstood creatures",
+        "https://www.nationalgeographic.com/animals/article/daddy-long-legs-opiliones-arachnids",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0486",
+    "aid": "ARA-010",
+    "sys": "皮肤与体色",
+    "f": "身体看起来只有一节，只有两只眼，也不会吐丝结网。",
+    "d": "蜘蛛的头胸部和腹部之间有明显的“细腰”，通常有6到8只眼，能产丝。盲蛛的头胸部和腹部宽阔相连，看起来像一个椭圆形整体，身体中央凸起的“眼丘”上只有2只眼，没有丝腺，所以不结网。",
+    "h": "",
+    "m": "以为盲蛛是一种长腿蜘蛛。",
+    "w": "",
+    "src": [
+      [
+        "俄亥俄州立大学推广站：Harvestmen",
+        "https://ohioline.osu.edu/factsheet/ent-68",
+        "大学"
+      ],
+      [
+        "加拿大百科全书：Harvestmen",
+        "https://www.thecanadianencyclopedia.ca/en/article/harvestmen",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0487",
+    "aid": "ARA-010",
+    "sys": "防御",
+    "f": "被抓住腿时会主动断腿逃跑，断腿还会继续抽动吸引敌人注意。",
+    "d": "捕食者抓住盲蛛的腿时，腿上特定的关节会断开（附肢自切），让盲蛛脱身。断下的腿还会继续抽动，分散捕食者的注意力。与一些节肢动物不同，盲蛛断掉的腿不会再长出来。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "加拿大百科全书：Harvestmen",
+        "https://www.thecanadianencyclopedia.ca/en/article/harvestmen",
+        "媒体"
+      ],
+      [
+        "密歇根大学 BioKIDS：Harvestmen",
+        "https://biokids.umich.edu/critters/Opiliones",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0488",
+    "aid": "ARA-010",
+    "sys": "代谢",
+    "f": "能直接吞下固体食物块，这在蛛形纲中很少见。",
+    "d": "大多数蛛形纲动物（如蜘蛛）只能吸食液化的食物，盲蛛却能吞下小块固体食物，它们用螯肢像钳子一样夹取食物，而不是像蜘蛛那样注入毒液。盲蛛的交配也很特别：雄性有阴茎，直接交配，这在蛛形纲中也很少见。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Encyclopedia of Life：Opiliones",
+        "https://eol.org/pages/249/articles",
+        "科研机构"
+      ],
+      [
+        "俄亥俄州立大学推广站：Harvestmen",
+        "https://ohioline.osu.edu/factsheet/ent-68",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“吞固体食物”的说法见 Opiliones 通用资料，未专门针对普通盲蛛。",
+    "upd": "2026-12-07"
   }
 ]
