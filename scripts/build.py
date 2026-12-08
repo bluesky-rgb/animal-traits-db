@@ -18,7 +18,7 @@ def load(name):
 def main():
     animals = load("animals.json")
     traits = load("traits.json")
-    queue = load("queue.json")
+    roadmap = load("roadmap.json")
 
     ids = {a["aid"] for a in animals}
     for t in traits:
@@ -32,7 +32,7 @@ def main():
     js = (
         "var ANIMALS=" + json.dumps(animals, ensure_ascii=False) + ";\n"
         "var TRAITS=" + json.dumps(traits, ensure_ascii=False) + ";\n"
-        "var QUEUE=" + json.dumps(queue, ensure_ascii=False) + ";\n"
+        "var ROADMAP=" + json.dumps(roadmap, ensure_ascii=False) + ";\n"
     )
     html = (ROOT / "web" / "template.html").read_text(encoding="utf-8").replace("/*DATA*/", js)
     out = ROOT / "site"
@@ -57,7 +57,34 @@ def main():
                         "；".join(f"[{s[2]}] {s[0]} {s[1]}" for s in t["src"]),
                         t["st"], t["note"], t["upd"]])
 
+    write_roadmap(animals, traits, roadmap)
     print(f"已生成：{len(animals)} 种动物，{len(traits)} 条特点")
+
+
+def write_roadmap(animals, traits, roadmap):
+    """根据 data/roadmap.json 和当前数据生成 docs/roadmap.md。"""
+    p1 = next(p for p in roadmap["phases"] if p["id"] == "P1")
+    tg = p1["target"]
+    nv = sum(t["st"] == "已核实" for t in traits)
+    rate = round(nv / len(traits) * 100) if traits else 0
+    lines = ["# 进展与规划", "", f"> 由 `scripts/build.py` 根据 `data/roadmap.json` 自动生成，请勿手改。规划更新于 {roadmap['updated']}。", "",
+             "## 阶段1 目标进度", "",
+             "| 指标 | 当前 | 目标 |", "| --- | --- | --- |",
+             f"| 动物 | {len(animals)} | {tg['animals']} |",
+             f"| 特点 | {len(traits)} | {tg['traits']} |",
+             f"| 已核实率 | {rate}% | {round(tg['verified_rate'] * 100)}% |", ""]
+    for p in roadmap["phases"]:
+        lines += [f"## {p['name']}（{p['status']}）", "", p["goal"], ""]
+        lines += [f"- [{'x' if done else ' '}] {name}" for name, done in p["tasks"]] + [""]
+    lines += ["## 按类群划分", "", "| 类群 | 批次 | 已建档 / 目标 | 候选物种 |", "| --- | --- | --- | --- |"]
+    for g in roadmap["groups"]:
+        mine = [a for a in animals if a["cls"] in g["classes"]]
+        have = {a["sci"] for a in mine}
+        names = [f"**{a['cn']}**" for a in mine] + [c[0] for c in g["candidates"] if c[1] not in have]
+        lines.append(f"| {g['name']} | 第{g['batch']}批 | {len(mine)} / {g['target']} | {'、'.join(names)} |")
+    lines += ["", "## 每一批的迭代流程", ""]
+    lines += [f"{i}. **{a}**：{b}" for i, (a, b) in enumerate(roadmap["loop"], 1)]
+    (ROOT / "docs" / "roadmap.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":

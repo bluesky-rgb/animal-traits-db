@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>动物特点数据库</title>
-<meta name="claude:search" content="一个动物特点数据库网页，分为动物档案和特点条目两张表，每条特点都附有来源链接和核实状态。可以按纲、身体系统、核实状态筛选和搜索，查看每种动物的学名、分类、分布、体型、寿命、保护等级，并能复制表格数据。像博物馆的标本档案柜。">
+<meta name="claude:search" content="一个动物特点数据库网页，分为动物档案和特点条目两张表，每条特点都附有来源链接和核实状态。可以按纲、身体系统、核实状态筛选和搜索，查看每种动物的学名、分类、分布、体型、寿命、保护等级，并能复制表格数据。还有项目进展与规划：分阶段目标、按类群的建档进度和候选物种。像博物馆的标本档案柜。">
 <style>
 /* VOICE work: a reference database, calm and exact
    IDEA a museum specimen register: each animal a ledger page, each fact a catalogued slip with its citation
    PICTURE the register itself: animal list beside an open ledger page
    COLOUR white paper, deep ink, specimen-label ochre accent, green/amber/red status marks
    TYPE Songti titles + system sans text
-   LAYOUT progress strip, filters, list + ledger side by side on wide screens, stacked on phone; queue and data rules below */
+   LAYOUT progress strip, filters, list + ledger side by side on wide screens, stacked on phone; roadmap and data rules below */
 :root{color-scheme:light;--bg:#ffffff;--ink:#17201b;--mute:#5b665f;--line:#dfe4e0;--card:#f6f7f4;--acc:#a8650f;--ok:#2e7d4f;--wait:#b07a12;--bad:#b23a32}
 @media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#121513;--ink:#e9eee9;--mute:#9aa59e;--line:#2a302c;--card:#1a1f1c;--acc:#e3a34a;--ok:#5cc28a;--wait:#e0b04a;--bad:#e07a72}}
 :root[data-theme=light]{color-scheme:light;--bg:#ffffff;--ink:#17201b;--mute:#5b665f;--line:#dfe4e0;--card:#f6f7f4;--acc:#a8650f;--ok:#2e7d4f;--wait:#b07a12;--bad:#b23a32}
@@ -34,6 +34,8 @@ button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{ou
 .top .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px 48px;align-items:end}
 h1{font-size:clamp(30px,4.6vw,46px)}
 .lede{margin:10px 0 0;color:var(--mute);max-width:38em}
+.nav{margin-top:12px;display:flex;gap:18px;flex-wrap:wrap}
+.nav a{font-weight:600;text-decoration:none;min-height:32px;display:inline-flex;align-items:center}
 .prog{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 .prog div{border-top:2px solid var(--ink);padding-top:8px}
 .prog b{display:block;font-size:clamp(26px,3.6vw,36px);line-height:1}
@@ -45,10 +47,11 @@ h1{font-size:clamp(30px,4.6vw,46px)}
 <header class="band top"><div class="wrap">
   <div>
     <h1>动物特点数据库</h1>
-    <p class="lede">先把底子打好：每种动物一份档案，每条特点都附来源和核实状态。现在是三种动物的样板，确认格式后再逐步铺开。</p>
+    <p class="lede">先把底子打好：每种动物一份档案，每条特点都附来源和核实状态。<span id="phaseNow"></span></p>
+    <nav class="nav"><a href="#db">数据库</a><a href="#plan">进展与规划</a><a href="#rules">数据规范</a></nav>
   </div>
   <div class="prog">
-    <div><b id="pA">0</b><span id="pAl">种已建档</span></div>
+    <div><b id="pA">0</b><span id="pAl">种已建档（阶段1目标）</span></div>
     <div><b id="pT">0</b><span>条特点</span></div>
     <div><b id="pV">0</b><span>条已核实</span></div>
     <div class="meter" aria-hidden="true"><i id="pBar"></i></div>
@@ -61,7 +64,7 @@ h1{font-size:clamp(30px,4.6vw,46px)}
 #q{flex:1 1 220px;height:44px;padding:0 14px;border:1px solid var(--line);border-radius:8px;background:var(--card);font-size:16px;-webkit-appearance:none}
 .ctl select{height:44px;padding:0 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);font-size:16px}
 </style>
-<div class="band ctl"><div class="wrap">
+<div class="band ctl" id="db"><div class="wrap">
   <input id="q" type="search" placeholder="搜中文名、学名、特点或来源" aria-label="搜索">
   <select id="fc" aria-label="按纲筛选"></select>
   <select id="fs" aria-label="按身体系统筛选"></select>
@@ -109,19 +112,52 @@ h1{font-size:clamp(30px,4.6vw,46px)}
 </style>
 
 <style>
-.q{border-top:1px solid var(--line);background:var(--card)}
-.q h2,.rules h2{font-size:clamp(22px,3vw,28px);margin-bottom:6px}
-.q .note,.rules .note{color:var(--mute);font-size:14px;margin:0 0 18px}
-.qg{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
-.qc{background:var(--bg);border-radius:10px;padding:14px 16px}
-.qc b{display:flex;justify-content:space-between;font-size:16px;margin-bottom:6px}
-.qc b span{color:var(--mute);font-weight:400;font-size:14px}
-.qc p{margin:0;font-size:14px;color:var(--mute);line-height:1.8}
+.plan{border-top:1px solid var(--line);background:var(--card)}
+.plan h2{font-size:clamp(24px,3vw,32px);margin-bottom:6px}
+.plan .note{color:var(--mute);font-size:14px;margin:0 0 20px}
+.plan h3{font-size:19px;margin:28px 0 12px}
+.phases{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.ph{background:var(--bg);border-radius:10px;padding:14px;border-top:4px solid var(--line)}
+.ph.done{border-top-color:var(--ok)}.ph.now{border-top-color:var(--acc);box-shadow:0 0 0 1px var(--acc)}
+.ph .s{font-size:13px;font-weight:700;color:var(--mute)}
+.ph.done .s{color:var(--ok)}.ph.now .s{color:var(--acc)}
+.ph b{display:block;font-size:16px;margin:4px 0}
+.ph p{margin:0 0 8px;font-size:14px;color:var(--mute)}
+.ph ul{margin:0;padding:0;list-style:none;font-size:14px}
+.ph li{padding-left:1.4em;text-indent:-1.4em;margin-bottom:4px}
+.ph li::before{content:"○ ";color:var(--mute)}
+.ph li.y::before{content:"● ";color:var(--ok)}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.kpi{background:var(--bg);border-radius:10px;padding:14px}
+.kpi span{font-size:13px;color:var(--mute)}
+.kpi b{display:block;font-size:26px;line-height:1.2}
+.kpi i{display:block;height:6px;background:var(--line);border-radius:3px;margin-top:8px;overflow:hidden;font-style:normal}
+.kpi i em{display:block;height:100%;background:var(--acc)}
+.grp{display:grid;grid-template-columns:7.5em minmax(0,1fr) 4.5em;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.grp .n{font-weight:700;white-space:nowrap}
+.grp .n small{display:block;font-weight:400;font-size:12px;color:var(--mute)}
+.grp .v{text-align:right;white-space:nowrap;font-size:14px}
+.cands{display:flex;flex-wrap:wrap;gap:6px}
+.cand{font-size:13px;border:1px solid var(--line);border-radius:12px;padding:1px 9px;background:var(--bg);white-space:nowrap}
+.cand.y{border-color:var(--ok);color:var(--ok);font-weight:600}
+.loop{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;counter-reset:l}
+.lp{background:var(--bg);border-radius:10px;padding:12px}
+.lp b{display:block;font-size:18px;color:var(--acc)}
+.lp p{margin:4px 0 0;font-size:13px;color:var(--mute)}
+@media(max-width:980px){.phases{grid-template-columns:repeat(2,minmax(0,1fr))}.loop{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.phases,.kpis{grid-template-columns:minmax(0,1fr)}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.loop{grid-template-columns:repeat(2,minmax(0,1fr))}.grp{grid-template-columns:minmax(0,1fr) 4.5em}.grp .cands{grid-column:1/-1}}
 </style>
-<section class="band q"><div class="wrap">
-  <h2>待建档队列</h2>
-  <p class="note">这些动物来自早期草稿，特点还没有核实，暂不展示。按纲逐批建档，每建一种就从这里移到上方。</p>
-  <div class="qg" id="queue"></div>
+<section class="band plan" id="plan"><div class="wrap">
+  <h2>进展与规划</h2>
+  <p class="note" id="planNote"></p>
+  <div class="phases" id="phases"></div>
+  <h3>阶段1 目标进度</h3>
+  <div class="kpis" id="kpis"></div>
+  <h3>按类群划分</h3>
+  <p class="note">每个类群有建档目标和候选物种，绿色是已建档的。候选名单可以随时调整。</p>
+  <div id="groups"></div>
+  <h3>每一批的迭代流程</h3>
+  <div class="loop" id="loop"></div>
 </div></section>
 
 <style>
@@ -138,7 +174,7 @@ h1{font-size:clamp(30px,4.6vw,46px)}
 #msg{font-size:14px;color:var(--mute)}
 @media(max-width:760px){.cols{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="band rules"><div class="wrap">
+<section class="band rules" id="rules"><div class="wrap">
   <h2>数据规范</h2>
   <p class="note">新增动物和特点都按这套规范填写，保证以后筛选、统计和扩展不乱。</p>
   <div class="cols">
@@ -201,10 +237,10 @@ function esc(t){return String(t==null?"":t).replace(/[&<>"']/g,function(c){retur
 function uniq(a){var o={},r=[];a.forEach(function(x){if(!o[x]){o[x]=1;r.push(x)}});return r}
 $("fc").innerHTML='<option value="">全部纲</option>'+uniq(ANIMALS.map(function(a){return a.cls})).map(function(c){return"<option>"+esc(c)+"</option>"}).join("");
 $("fs").innerHTML='<option value="">全部身体系统</option>'+Object.keys(SYSC).map(function(s){return"<option>"+s+"</option>"}).join("");
-var queued=QUEUE.reduce(function(n,g){return n+g[1].length},0),total=ANIMALS.length+queued;
+var P1=ROADMAP.phases.filter(function(p){return p.id==="P1"})[0],total=P1.target.animals;
 $("pA").textContent=ANIMALS.length+" / "+total;$("pT").textContent=TRAITS.length;
 $("pV").textContent=TRAITS.filter(function(t){return t.st==="已核实"}).length;
-$("pBar").style.width=(ANIMALS.length/total*100)+"%";
+$("pBar").style.width=Math.min(100,ANIMALS.length/total*100)+"%";
 function aText(a){return[a.cn,a.alias,a.en,a.sci,a.cls,a.ord,a.fam,a.range].join(" ")}
 function tText(t){return[t.f,t.d,t.h,t.m,t.w,t.sys,t.src.map(function(s){return s[0]}).join(" ")].join(" ")}
 function traitsOf(a){var q=st.q.trim().toLowerCase(),aHit=q&&aText(a).toLowerCase().indexOf(q)>-1;
@@ -224,7 +260,22 @@ function render(){
     var dl=[["详细解释",t.d],["和人类对比",t.h],["常见误区",t.m],["为什么会这样",t.w]].filter(function(r){return r[1]});
     return'<article class="slip" style="--c:'+(SYSC[t.sys]||"#888")+'"><div class="hd">'+badge(t.st)+'<span class="sysTag">'+esc(t.sys)+"</span><span>"+esc(t.tid)+'</span></div><p class="f">'+esc(t.f)+"</p><dl>"+dl.map(function(r){return"<dt>"+r[0]+"</dt><dd>"+esc(r[1])+"</dd>"}).join("")+"</dl>"+(t.note?'<p class="note">待办：'+esc(t.note)+"</p>":"")+'<ul class="srcs">'+t.src.map(function(s){return'<li><span class="ty">'+esc(s[2])+'</span><a href="'+esc(s[1])+'">'+esc(s[0])+"</a></li>"}).join("")+"</ul></article>"}).join("");
 }
-$("queue").innerHTML=QUEUE.map(function(g){return'<div class="qc"><b>'+esc(g[0])+"<span>"+g[1].length+" 种</span></b><p>"+g[1].map(esc).join("、")+"</p></div>"}).join("");
+(function(){
+  var R=ROADMAP,nT=TRAITS.length,nV=TRAITS.filter(function(t){return t.st==="已核实"}).length,nA=ANIMALS.length;
+  var cur=R.phases.filter(function(p){return p.status==="进行中"})[0];
+  $("phaseNow").textContent=cur?"当前处于"+cur.name.replace("：","：")+"。":"";
+  $("planNote").textContent="规划更新于 "+R.updated+"。阶段1完成前，阶段2在建到 "+R.phases.filter(function(p){return p.id==="P2"})[0].start_when.animals+" 种时提前启动。";
+  $("phases").innerHTML=R.phases.map(function(p){var c=p.status==="已完成"?"done":p.status==="进行中"?"now":"";
+    return'<div class="ph '+c+'"><span class="s">'+esc(p.status)+"</span><b>"+esc(p.name)+"</b><p>"+esc(p.goal)+"</p><ul>"+p.tasks.map(function(t){return'<li class="'+(t[1]?"y":"")+'">'+esc(t[0])+"</li>"}).join("")+"</ul></div>"}).join("");
+  var tg=P1.target,covered=R.groups.filter(function(g){return ANIMALS.some(function(a){return g.classes.indexOf(a.cls)>-1})}).length;
+  var K=[["动物",nA,tg.animals,nA+" / "+tg.animals],["特点",nT,tg.traits,nT+" / "+tg.traits],["已核实率",nT?nV/nT:0,tg.verified_rate,(nT?Math.round(nV/nT*100):0)+"%（目标 "+Math.round(tg.verified_rate*100)+"%）"],["类群覆盖",covered,R.groups.length,covered+" / "+R.groups.length]];
+  $("kpis").innerHTML=K.map(function(k){return'<div class="kpi"><span>'+k[0]+"</span><b>"+k[3]+'</b><i><em style="width:'+Math.min(100,k[1]/k[2]*100)+'%"></em></i></div>'}).join("");
+  $("groups").innerHTML=R.groups.map(function(g){
+    var mine=ANIMALS.filter(function(a){return g.classes.indexOf(a.cls)>-1}),have={};mine.forEach(function(a){have[a.sci]=1});
+    var chips=mine.map(function(a){return'<span class="cand y">'+esc(a.cn)+"</span>"}).concat(g.candidates.filter(function(c){return!have[c[1]]}).map(function(c){return'<span class="cand" title="'+esc(c[1])+'">'+esc(c[0])+"</span>"}));
+    return'<div class="grp"><span class="n">'+esc(g.name)+"<small>第"+g.batch+'批</small></span><div class="cands">'+chips.join("")+'</div><span class="v">'+mine.length+" / "+g.target+"</span></div>"}).join("");
+  $("loop").innerHTML=R.loop.map(function(l,i){return'<div class="lp"><b>'+(i+1)+" "+esc(l[0])+"</b><p>"+esc(l[1])+"</p></div>"}).join("");
+})();
 $("list").addEventListener("click",function(e){var b=e.target.closest(".item");if(!b)return;st.cur=b.dataset.a;render()});
 $("q").addEventListener("input",function(e){st.q=e.target.value;render()});
 $("fc").addEventListener("change",function(e){st.c=e.target.value;render()});
