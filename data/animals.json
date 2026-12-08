@@ -5729,7 +5729,7 @@
     "size": "NOAA：通常8到12磅，最大约30磅",
     "life": "NOAA：约3到7年",
     "diet": "幼鱼吃水生昆虫；在海中吃鱼类和甲壳类",
-    "iucn": "近危（NT，2023年由无危上调）",
+    "iucn": "近危（NT，2023年12月由无危上调）",
     "cn_protect": "非中国原生物种",
     "src": [
       [
@@ -5739,6 +5739,10 @@
       [
         "NOAA 渔业局：Atlantic Salmon（科学）",
         "https://www.fisheries.noaa.gov/species/atlantic-salmon/science"
+      ],
+      [
+        "世界自然保护联盟新闻稿（2023年12月）：Freshwater fish highlight escalating climate impacts on species",
+        "https://iucn.org/press-release/202312/freshwater-fish-highlight-escalating-climate-impacts-species-iucn-red-list"
       ]
     ],
     "upd": "2026-12-08"
@@ -5823,6 +5827,230 @@
       [
         "Scientific Reports 2019：Marine heat wave and multiple stressors tip bull kelp forest to sea urchin barrens（PMC）",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC6803666"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "MAM-039",
+    "cn": "蜜獾",
+    "alias": "平头哥（网络俗称）、獾蜜",
+    "en": "Honey badger / Ratel",
+    "sci": "Mellivora capensis",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "鼬科",
+    "range": "撒哈拉以南非洲大部分地区，北达摩洛哥南部；也见于阿拉伯半岛、伊朗、西亚和印度半岛",
+    "env": "陆地（草原、林地、半荒漠等多种生境）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以肉食为主：小型哺乳动物、爬行动物（包括毒蛇）、昆虫，也吃蜂巢中的幼虫和蜂蜜",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "南非国家生物多样性研究所：Honey badger",
+        "https://www.sanbi.org/animal-of-the-week/honey-badger/"
+      ],
+      [
+        "Journal of Zoology 2023：Do honey badgers and greater honeyguide birds cooperate to access bees' nests?（东英吉利大学）",
+        "https://ueaeprints.uea.ac.uk/97629/1/vanderWal_etal_2023_JZoology.pdf"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "MAM-040",
+    "cn": "大食蚁兽",
+    "alias": "大食蚁兽、蚁熊",
+    "en": "Giant anteater",
+    "sci": "Myrmecophaga tridactyla",
+    "cls": "哺乳纲",
+    "ord": "披毛目",
+    "fam": "食蚁兽科",
+    "range": "中美洲至南美洲，从洪都拉斯、危地马拉一带到阿根廷北部；在部分国家已消失",
+    "env": "陆地（稀树草原、草地、林地）",
+    "size": "连尾长约1.8到2.4米，体重约27到45千克（史密森尼动物园）",
+    "life": "资料不详",
+    "diet": "几乎只吃蚂蚁和白蚁",
+    "iucn": "易危（VU）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "史密森尼国家动物园：Giant anteater",
+        "https://nationalzoo.si.edu/node/6870"
+      ],
+      [
+        "圣地亚哥动物园：Giant anteater",
+        "https://animals.sandiegozoo.org/node/174"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "AVE-025",
+    "cn": "北岛褐几维",
+    "alias": "几维鸟、奇异鸟",
+    "en": "North Island brown kiwi",
+    "sci": "Apteryx mantelli",
+    "cls": "鸟纲",
+    "ord": "无翼鸟目",
+    "fam": "无翼鸟科",
+    "range": "新西兰北岛",
+    "env": "陆地（森林、灌丛，部分在人工林和农地边缘）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "蚯蚓、昆虫幼虫等无脊椎动物，也吃落果和种子",
+    "iucn": "未核实（各几维物种等级不同）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "新西兰百科全书 Te Ara：Kiwi",
+        "https://teara.govt.nz/mi/kiwi/print"
+      ],
+      [
+        "新西兰科学学习中心：Conserving our native kiwi",
+        "https://www.sciencelearn.org.nz/resources/conserving-our-native-kiwi"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "REP-025",
+    "cn": "鳄蜥",
+    "alias": "瑶山鳄蜥、大睡蜥",
+    "en": "Chinese crocodile lizard",
+    "sci": "Shinisaurus crocodilurus",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "鳄蜥科",
+    "range": "中国广西、广东的山区溪流；越南北部有少量分布",
+    "env": "陆地和水边（山地森林中溪流两侧，常栖息在水面上方的枝条上）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "肉食：昆虫、蝌蚪、小鱼等",
+    "iucn": "濒危（EN）",
+    "cn_protect": "国家一级",
+    "src": [
+      [
+        "生物多样性 2026：濒危物种鳄蜥的研究进展与保护展望",
+        "https://www.biodiversity-science.net/CN/abstract/abstract103756.shtml"
+      ],
+      [
+        "Animal Biodiversity and Conservation 2008：Population and conservation strategies for the Chinese crocodile lizard in China",
+        "https://www.raco.cat/index.php/ABC/article/view/123101"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "FIS-023",
+    "cn": "大西洋鳕",
+    "alias": "鳕鱼、真鳕",
+    "en": "Atlantic cod",
+    "sci": "Gadus morhua",
+    "cls": "辐鳍鱼纲",
+    "ord": "鳕形目",
+    "fam": "鳕科",
+    "range": "北大西洋两岸，从北美东北部到欧洲北部、巴伦支海",
+    "env": "海洋（大陆架冷水海域）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "鱼类、甲壳类等",
+    "iucn": "易危（VU，1996年评估，较旧）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Nature 2011：The genome sequence of Atlantic cod reveals a unique immune system（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3537168"
+      ],
+      [
+        "加拿大百科全书：Cod Moratorium of 1992",
+        "https://thecanadianencyclopedia.ca/index.php/en/article/cod-moratorium-of-1992"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "AMP-023",
+    "cn": "非洲牛蛙",
+    "alias": "非洲巨型牛蛙、皮克西蛙",
+    "en": "African bullfrog / Giant bullfrog",
+    "sci": "Pyxicephalus adspersus",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "箱头蛙科",
+    "range": "撒哈拉以南非洲的干旱和半干旱地区",
+    "env": "水陆两栖（旱季埋在地下休眠，雨后在浅水塘繁殖）",
+    "size": "雄性体长可超过约23厘米、体重超过约0.9千克，雌性明显较小",
+    "life": "资料不详",
+    "diet": "肉食：昆虫、小型哺乳动物、爬行动物、鸟类、其他蛙类等",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "密歇根大学 Animal Diversity Web：Pyxicephalus adspersus",
+        "https://animaldiversity.org/accounts/Pyxicephalus_adspersus"
+      ],
+      [
+        "期刊论文：非洲牛蛙雄性挖水道的亲代照料研究（ProQuest 摘要）",
+        "https://www.proquest.com/docview/212149300"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "INS-025",
+    "cn": "蚁蛉",
+    "alias": "幼虫称“蚁狮”“倒退虫”",
+    "en": "Antlion",
+    "sci": "Myrmeleon formicarius",
+    "cls": "昆虫纲",
+    "ord": "脉翅目",
+    "fam": "蚁蛉科",
+    "range": "欧亚大陆广布（蚁蛉科全球约2000种）",
+    "env": "陆地（幼虫生活在干燥松散的沙土中）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "幼虫捕食蚂蚁等小型节肢动物；成虫捕食小昆虫或取食花粉花蜜",
+    "iucn": "未评估（NE）",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "佛罗里达大学 IFAS：Antlions（IN760）",
+        "https://ask.ifas.ufl.edu/in760"
+      ],
+      [
+        "科罗拉多大学博尔德分校：An ingenious predator digs pit traps",
+        "https://www.colorado.edu/asmagazine/2017/06/02/ingenious-predator-digs-pit-traps"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "BRA-001",
+    "cn": "盐湖卤虫",
+    "alias": "丰年虾、盐水丰年虫",
+    "en": "Brine shrimp",
+    "sci": "Artemia franciscana",
+    "cls": "鳃足纲",
+    "ord": "无甲目",
+    "fam": "卤虫科",
+    "range": "美洲的盐湖和盐田，以美国犹他州大盐湖最著名；已被引入其他地区",
+    "env": "高盐水体（盐度约3%到33%）",
+    "size": "成体约0.8到1.3厘米",
+    "life": "资料不详",
+    "diet": "滤食藻类等微小颗粒",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "犹他州野生动物资源部大盐湖生态项目：Brine shrimp",
+        "https://wildlife.utah.gov/gslep/wildlife/brine-shrimp.html"
+      ],
+      [
+        "犹他州野生动物资源部：Brine shrimp harvests",
+        "https://wildlife.utah.gov/gslep/industries/brine-shrimp-harvests.html"
       ]
     ],
     "upd": "2026-12-08"

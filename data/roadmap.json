@@ -151,6 +151,10 @@
         [
           "第23批：新增 8 种（苏门答腊猩猩、西印度海牛、安第斯神鹫、绿鬣蜥、大西洋鲑、墨西哥锄足蟾、豪勋爵岛竹节虫、紫海胆），32 条特点",
           true
+        ],
+        [
+          "第24批：新增 8 种（蜜獾、大食蚁兽、北岛褐几维、鳄蜥、大西洋鳕、非洲牛蛙、蚁蛉、盐湖卤虫），32 条特点；核实大西洋鲑 IUCN 等级",
+          true
         ]
       ]
     },
@@ -224,7 +228,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 38,
+      "target": 40,
       "batch": 1,
       "candidates": [
         [
@@ -378,6 +382,14 @@
         [
           "西印度海牛",
           "Trichechus manatus"
+        ],
+        [
+          "蜜獾",
+          "Mellivora capensis"
+        ],
+        [
+          "大食蚁兽",
+          "Myrmecophaga tridactyla"
         ]
       ]
     },
@@ -386,7 +398,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 24,
+      "target": 25,
       "batch": 2,
       "candidates": [
         [
@@ -480,6 +492,10 @@
         [
           "安第斯神鹫",
           "Vultur gryphus"
+        ],
+        [
+          "北岛褐几维",
+          "Apteryx mantelli"
         ]
       ]
     },
@@ -488,7 +504,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 24,
+      "target": 25,
       "batch": 2,
       "candidates": [
         [
@@ -582,6 +598,10 @@
         [
           "绿鬣蜥",
           "Iguana iguana"
+        ],
+        [
+          "鳄蜥",
+          "Shinisaurus crocodilurus"
         ]
       ]
     },
@@ -594,7 +614,7 @@
         "肺鱼纲",
         "腔棘鱼纲"
       ],
-      "target": 22,
+      "target": 23,
       "batch": 3,
       "candidates": [
         [
@@ -684,6 +704,10 @@
         [
           "大西洋鲑",
           "Salmo salar"
+        ],
+        [
+          "大西洋鳕",
+          "Gadus morhua"
         ]
       ]
     },
@@ -692,7 +716,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 22,
+      "target": 23,
       "batch": 3,
       "candidates": [
         [
@@ -782,6 +806,10 @@
         [
           "墨西哥锄足蟾",
           "Spea multiplicata"
+        ],
+        [
+          "非洲牛蛙",
+          "Pyxicephalus adspersus"
         ]
       ]
     },
@@ -790,7 +818,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 24,
+      "target": 25,
       "batch": 4,
       "candidates": [
         [
@@ -888,6 +916,10 @@
         [
           "豪勋爵岛竹节虫",
           "Dryococelus australis"
+        ],
+        [
+          "蚁蛉",
+          "Myrmeleon formicarius"
         ]
       ]
     },
@@ -964,9 +996,10 @@
         "双壳纲",
         "色矛纲",
         "珊瑚纲",
-        "海胆纲"
+        "海胆纲",
+        "鳃足纲"
       ],
-      "target": 23,
+      "target": 24,
       "batch": 5,
       "candidates": [
         [
@@ -1056,6 +1089,10 @@
         [
           "紫海胆",
           "Strongylocentrotus purpuratus"
+        ],
+        [
+          "盐湖卤虫",
+          "Artemia franciscana"
         ]
       ]
     }
