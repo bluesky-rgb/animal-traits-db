@@ -1730,5 +1730,309 @@
       ]
     ],
     "upd": "2026-12-07"
+  },
+  {
+    "aid": "MAM-011",
+    "cn": "抹香鲸",
+    "alias": "巨头鲸（旧称）",
+    "en": "Sperm whale",
+    "sci": "Physeter macrocephalus",
+    "cls": "哺乳纲",
+    "ord": "鲸目",
+    "fam": "抹香鲸科",
+    "range": "全球各大洋的深水区，从赤道到南北极浮冰边缘",
+    "env": "海洋",
+    "size": "最大的齿鲸，体长约15到18米，体重约35到45吨；雄性明显大于雌性",
+    "life": "寿命尚无定论；雌性约30岁身体发育成熟，雄性约50岁",
+    "diet": "肉食：以深海鱿鱼为主，也吃鲨鱼、鳐鱼和鱼类，每天约吃下体重的3%到3.5%",
+    "iucn": "易危（VU）",
+    "cn_protect": "国家一级",
+    "src": [
+      [
+        "NOAA Fisheries：Sperm Whale",
+        "https://www.fisheries.noaa.gov/species/sperm-whale"
+      ],
+      [
+        "马萨诸塞州渔业与野生动物局：Sperm Whale",
+        "https://www.mass.gov/info-details/sperm-whale"
+      ],
+      [
+        "国家地理：Sperm Whale",
+        "https://www.nationalgeographic.com/animals/mammals/facts/sperm-whale"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "MAM-012",
+    "cn": "中华穿山甲",
+    "alias": "穿山甲、鲮鲤",
+    "en": "Chinese pangolin",
+    "sci": "Manis pentadactyla",
+    "cls": "哺乳纲",
+    "ord": "鳞甲目",
+    "fam": "穿山甲科",
+    "range": "尼泊尔向东经印度东北部、缅甸到中国南方，包括台湾和海南",
+    "env": "陆地（亚热带森林、草地）",
+    "size": "连尾巴约80到90厘米，体重约2到7千克；雄性比雌性重最多30%",
+    "life": "野外寿命资料不详",
+    "diet": "只吃蚂蚁和白蚁",
+    "iucn": "极危（CR，2019年评估）",
+    "cn_protect": "国家一级（2020年6月由二级升为一级）",
+    "src": [
+      [
+        "Animal Diversity Web：Manis pentadactyla（密歇根大学）",
+        "https://animaldiversity.org/accounts/Manis_pentadactyla"
+      ],
+      [
+        "Wu et al. 2020，Oryx：Last chance to prevent the extinction of the Chinese pangolin",
+        "https://resolve.cambridge.org/core/journals/oryx/article/last-chance-to-prevent-the-extinction-of-the-chinese-pangolin/DE00C659E43001824FA6E0B7A1A664BD"
+      ],
+      [
+        "国家地理：Chinese Pangolin",
+        "https://www.nationalgeographic.com/animals/mammals/facts/chinese-pangolin"
+      ],
+      [
+        "IFAW：China moves to protect the pangolin in 2020",
+        "https://www.ifaw.org/international/news/china-pangolin-protections-2020"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "MAM-013",
+    "cn": "大熊猫",
+    "alias": "熊猫、猫熊",
+    "en": "Giant panda",
+    "sci": "Ailuropoda melanoleuca",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "熊科",
+    "range": "中国特有，分布在四川、陕西、甘肃的山地竹林",
+    "env": "陆地（温带山地竹林）",
+    "size": "成年约90千克上下；新生幼崽约100克，约为母亲体重的九百分之一",
+    "life": "圈养下常见20到30年",
+    "diet": "几乎只吃竹子（约占99%），偶尔吃小动物或腐肉",
+    "iucn": "易危（VU，2016年由濒危降级）",
+    "cn_protect": "国家一级",
+    "src": [
+      [
+        "史密森尼国家动物园：50 Panda Facts",
+        "https://nationalzoo.si.edu/animals/news/50-panda-facts-celebrate-50-years-giant-pandas-smithsonians-national-zoo"
+      ],
+      [
+        "Nie et al. 2015，Science 349:171（中科院遗传所页面）",
+        "https://genetics.cas.cn/sourcedb/zw/kycg/fblw/202112/t20211221_6323836.html"
+      ],
+      [
+        "中国新闻网：大熊猫受威胁程度等级由濒危降为易危（2021）",
+        "https://www.chinanews.com/sh/2021/07-10/9516893.shtml"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "AVE-008",
+    "cn": "原鸽",
+    "alias": "野鸽；城市里的家鸽、信鸽是它的驯化后代",
+    "en": "Rock dove / Rock pigeon",
+    "sci": "Columba livia",
+    "cls": "鸟纲",
+    "ord": "鸽形目",
+    "fam": "鸠鸽科",
+    "range": "野生种原产欧洲、北非和西南亚；野化家鸽遍布全球城市",
+    "env": "陆地（悬崖、城市建筑）",
+    "size": "平均体重约360克",
+    "life": "野外约6年；圈养最长记录约35年",
+    "diet": "以种子为主，城市个体也吃面包、花生等人类食物",
+    "iucn": "无危（LC）",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "Animal Diversity Web：Columba livia（密歇根大学）",
+        "https://animaldiversity.org/accounts/Columba_livia/"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "AVE-009",
+    "cn": "斑头雁",
+    "alias": "白头雁",
+    "en": "Bar-headed goose",
+    "sci": "Anser indicus",
+    "cls": "鸟纲",
+    "ord": "雁形目",
+    "fam": "鸭科",
+    "range": "繁殖于青藏高原、蒙古和中亚高原湖泊，越冬于印度、孟加拉国、尼泊尔和西藏南部",
+    "env": "陆地和淡水（高原湖泊湿地）",
+    "size": "体长约70到76厘米，体重约2到3千克，翼展约1.4到1.6米",
+    "life": "资料较少；动物园资料多记为15到20年",
+    "diet": "植食：高原草类、根茎、叶和种子",
+    "iucn": "无危（LC）",
+    "cn_protect": "国家二级",
+    "src": [
+      [
+        "Animal Diversity Web：Anser indicus（密歇根大学）",
+        "https://animaldiversity.org/accounts/Anser_indicus"
+      ],
+      [
+        "SeaWorld：Bar-headed goose",
+        "https://seaworld.org/animals/facts/birds/bar-headed-goose/"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "FIS-008",
+    "cn": "路氏双髻鲨",
+    "alias": "锤头鲨、红肉丫髻鲛",
+    "en": "Scalloped hammerhead",
+    "sci": "Sphyrna lewini",
+    "cls": "软骨鱼纲",
+    "ord": "真鲨目",
+    "fam": "双髻鲨科",
+    "range": "全球温带和热带近岸及近海水域",
+    "env": "海洋",
+    "size": "最长约3.5米",
+    "life": "约15到30年",
+    "diet": "肉食：鱼类、头足类、甲壳类和鳐类",
+    "iucn": "极危（CR）",
+    "cn_protect": "未见于国家重点保护野生动物名录（2021）；列入CITES附录II",
+    "src": [
+      [
+        "NOAA Fisheries：Scalloped Hammerhead Shark",
+        "https://fisheries.noaa.gov/species/scalloped-hammerhead-shark"
+      ],
+      [
+        "新南威尔士州第一产业部：Scalloped Hammerhead Shark",
+        "https://www.dpi.nsw.gov.au/fishing/threatened-species/what-current/endangered-species2/scalloped-hammerhead-shark"
+      ],
+      [
+        "澳大利亚FRDC：Scalloped Hammerhead 报告卡（2023）",
+        "https://fish.gov.au/docs/SharkReport/2023_FRDC_Sphyrna_lewini_Final.pdf"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "FIS-009",
+    "cn": "小头睡鲨",
+    "alias": "格陵兰睡鲨、格陵兰鲨",
+    "en": "Greenland shark",
+    "sci": "Somniosus microcephalus",
+    "cls": "软骨鱼纲",
+    "ord": "角鲨目",
+    "fam": "睡鲨科",
+    "range": "北大西洋和北冰洋的冷水深海",
+    "env": "海洋",
+    "size": "可长到5米以上；研究中最大的一条为502厘米",
+    "life": "至少272年，已知最长寿的脊椎动物；最大个体估计约392岁（误差±120年）",
+    "diet": "肉食：鱼类、海豹、腐肉等",
+    "iucn": "资料不详（待核实）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Nielsen et al. 2016，Science 353:702（牛津大学存档）",
+        "https://ora.ox.ac.uk/objects/pubs:633506"
+      ],
+      [
+        "牛津大学新闻：Greenland shark",
+        "https://www.ox.ac.uk/node/510994"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "FIS-010",
+    "cn": "大西洋盲鳗",
+    "alias": "盲鳗、黏鳗",
+    "en": "Atlantic hagfish",
+    "sci": "Myxine glutinosa",
+    "cls": "盲鳗纲",
+    "ord": "盲鳗目",
+    "fam": "盲鳗科",
+    "range": "大西洋两岸：西起格陵兰到墨西哥湾，东起挪威到摩洛哥",
+    "env": "海洋（20到1000米深的泥底）",
+    "size": "通常45到60厘米",
+    "life": "资料不详",
+    "diet": "食腐为主，也吃蠕虫、甲壳类和鱼",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "加拿大渔业与海洋部：Atlantic Hagfish",
+        "https://www.dfo-mpo.gc.ca/species-especes/profiles-profils/atl-hagfish-myxine-du-nord-eng.html"
+      ],
+      [
+        "FishBase：Myxine glutinosa",
+        "https://fishbase.se/summary/2513"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "INS-008",
+    "cn": "黄蜻",
+    "alias": "全球漫游蜻蜓、台风蜻蜓",
+    "en": "Wandering glider / Globe skimmer",
+    "sci": "Pantala flavescens",
+    "cls": "昆虫纲",
+    "ord": "蜻蜓目",
+    "fam": "蜻科",
+    "range": "除南极洲外各大洲都有，中国广布",
+    "env": "陆地和淡水（临时水塘、稻田）",
+    "size": "体长约47到50毫米",
+    "life": "幼虫约38到65天发育完成；成虫寿命资料不详",
+    "diet": "幼虫吃水生昆虫幼虫、小虾、蝌蚪；成虫吃蚊子、飞蚁等小昆虫",
+    "iucn": "无危（LC）",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "内布拉斯加大学州立博物馆：Wandering Glider",
+        "https://unsm-ento.unl.edu/Odonata/pafl.html"
+      ],
+      [
+        "Troast et al. 2016，PLOS ONE：A Global Population Genetic Study of Pantala flavescens",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4775058/"
+      ],
+      [
+        "中国蜻蜓名录：黄蜻",
+        "https://china-odonata.top/list/leaf/316.html"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "CRU-002",
+    "cn": "椰子蟹",
+    "alias": "椰子盗蟹、强盗蟹",
+    "en": "Coconut crab",
+    "sci": "Birgus latro",
+    "cls": "软甲纲",
+    "ord": "十足目",
+    "fam": "陆寄居蟹科",
+    "range": "印度洋和太平洋的热带岛屿，西到桑给巴尔，东到皮特凯恩群岛；中国见于台湾和南海岛屿",
+    "env": "陆地（海岛海岸林）；幼体在海里",
+    "size": "最重约4.1千克，足展可达约1米，是最大的陆生节肢动物",
+    "life": "约5年性成熟，寿命可能超过60年",
+    "diet": "杂食：果实、坚果、种子、腐肉，也捕食其他蟹类甚至鸟类",
+    "iucn": "易危（VU）",
+    "cn_protect": "待核实",
+    "src": [
+      [
+        "伦敦自然历史博物馆：Coconut crabs",
+        "https://nhm.ac.uk/discover/coconut-crabs-bird-eating-giants-on-tropical-islands.html"
+      ],
+      [
+        "Animal Diversity Web：Birgus latro（密歇根大学）",
+        "https://animaldiversity.org/accounts/Birgus_latro"
+      ],
+      [
+        "Cumberlidge et al. 2022，Raffles Bulletin of Zoology 70：Troubled giants",
+        "https://treatment.plazi.org/GgServer/html/03A887F2FFC03E41FC47F899491D2C1F"
+      ]
+    ],
+    "upd": "2026-12-07"
   }
 ]

@@ -6073,5 +6073,880 @@
     "st": "已核实",
     "note": "",
     "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0225",
+    "aid": "MAM-011",
+    "sys": "沟通",
+    "f": "发出的“咔哒”声是动物界最响的声音，可达约230分贝。",
+    "d": "抹香鲸靠头部巨大的鲸蜡器官把气流变成强有力的定向脉冲声，用来回声定位找深海鱿鱼。吉尼斯世界纪录记载其测得的最高值为236分贝。水下分贝和空气中的分贝不能直接比较，两者相差约61.5分贝。",
+    "h": "喷气发动机约150分贝（空气中），但水下和空气中的数值不能直接相比。",
+    "m": "",
+    "w": "深海一片漆黑，只能靠声音“看见”猎物。",
+    "src": [
+      [
+        "吉尼斯世界纪录：Loudest animal sound",
+        "https://www.guinnessworldrecords.com/world-records/70669-loudest-animal-sound",
+        "媒体"
+      ],
+      [
+        "IFAW：These are the loudest animals on Earth",
+        "https://www.ifaw.org/international/journal/loudest-animals-on-earth",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0226",
+    "aid": "MAM-011",
+    "sys": "生存",
+    "f": "会竖直地悬在海面下“站着睡觉”，一次只睡十几分钟。",
+    "d": "圣安德鲁斯大学团队给59头抹香鲸装上吸盘记录仪，发现它们会做被动的“漂浮潜水”：头朝上或朝下竖直悬停在海面下不动。这类行为占记录时间的7.1%，多发生在傍晚到午夜。一群竖着漂浮的鲸对靠近的船毫无反应，直到船碰到它们才惊醒，说明它们可能真的睡着了，而且可能两个脑半球同时睡。",
+    "h": "",
+    "m": "常有人以为鲸类都只能“半脑睡觉”；抹香鲸的这种休息可能是全脑睡眠。",
+    "w": "研究者推测它们可能是睡眠时间最少的哺乳动物之一。",
+    "src": [
+      [
+        "Miller et al. 2008，Current Biology 18:R21（PubMed）",
+        "https://pubmed.ncbi.nlm.nih.gov/18177706/",
+        "论文"
+      ],
+      [
+        "圣安德鲁斯大学：Stereotypical resting behavior of the sperm whale",
+        "https://research-portal.st-andrews.ac.uk/en/publications/stereotypical-resting-behavior-of-the-sperm-whale/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0227",
+    "aid": "MAM-011",
+    "sys": "沟通",
+    "f": "不同“部落”的抹香鲸说不同的“方言”，靠学习代代相传。",
+    "d": "雌性抹香鲸在社交时会发出叫作coda的固定节奏咔哒声。研究者分析1985到2000年太平洋和加勒比海的录音，发现鲸群可分为6个声学“部落”，每个部落的coda组合不同，跨越几千公里、包含成千上万头鲸，而且鲸群更爱和同部落的群体结伴。研究者认为这很可能是文化传承的结果。",
+    "h": "像人类不同地区的方言。",
+    "m": "",
+    "w": "共同的叫声可能帮助鲸群识别“自己人”，合作照顾幼鲸。",
+    "src": [
+      [
+        "Rendell & Whitehead 2003，Proc. R. Soc. B 270:225",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1691237",
+        "论文"
+      ],
+      [
+        "NOAA Fisheries：Sperm Whales: Revealing the Mysteries of the Deep",
+        "https://www.fisheries.noaa.gov/feature-story/sperm-whales-revealing-mysteries-deep",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0228",
+    "aid": "MAM-011",
+    "sys": "神经",
+    "f": "拥有动物界最大的脑，成年雄鲸的脑约7.7千克。",
+    "d": "抹香鲸是最大的齿鲸，它的脑也是已知动物中最大的，成熟雄性约7.7到7.8千克。不过脑占体重的比例并不高。",
+    "h": "人脑约1.3到1.4千克，抹香鲸的脑约是人脑的5到6倍重。",
+    "m": "脑最大不等于最聪明，脑和体重的比例、脑结构同样重要。",
+    "w": "",
+    "src": [
+      [
+        "马萨诸塞州渔业与野生动物局：Sperm Whale",
+        "https://www.mass.gov/info-details/sperm-whale",
+        "政府机构"
+      ],
+      [
+        "国家地理：Sperm Whale",
+        "https://www.nationalgeographic.com/animals/mammals/facts/sperm-whale",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0229",
+    "aid": "MAM-012",
+    "sys": "防御",
+    "f": "全身鳞片和人的指甲是同一种材料——角蛋白，遇险时缩成一个鳞片球。",
+    "d": "穿山甲是唯一真正长满鳞片的哺乳动物，中华穿山甲约有18排相互覆盖的鳞片，鳞片间还夹着毛。鳞片由角蛋白构成。受到威胁时它会迅速卷成一个紧实的球，把柔软的肚子和脸护在里面。",
+    "h": "成分和人的指甲、头发相同。",
+    "m": "鳞片的成分就是角蛋白，所谓药用价值缺乏科学依据；2020年中国已将穿山甲片移出《中国药典》。",
+    "w": "卷成球后，大型猫科动物也很难下嘴。",
+    "src": [
+      [
+        "Animal Diversity Web：Manis pentadactyla（密歇根大学）",
+        "https://animaldiversity.org/accounts/Manis_pentadactyla",
+        "大学"
+      ],
+      [
+        "伦敦自然历史博物馆：China removes pangolin scales from list of official medicines",
+        "https://www.nhm.ac.uk/discover/news/2020/june/china-removes-pangolin-scale-from-list-of-official-medicines.html",
+        "博物馆"
+      ],
+      [
+        "国家地理：Chinese Pangolin",
+        "https://www.nationalgeographic.com/animals/mammals/facts/chinese-pangolin",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0230",
+    "aid": "MAM-012",
+    "sys": "运动",
+    "f": "挖洞高手：几分钟就能挖出深约2.4米的洞，进去后还会把洞口堵上。",
+    "d": "中华穿山甲用有力的带爪前肢挖掘，可在3到5分钟内挖出深达约8英尺（约2.4米）的洞穴，钻进去后会把入口封住；有时也直接占用其他动物的洞。",
+    "h": "",
+    "m": "",
+    "w": "洞穴既是躲避天敌的庇护所，也方便它在白蚁丘附近觅食。",
+    "src": [
+      [
+        "Animal Diversity Web：Manis pentadactyla（密歇根大学）",
+        "https://animaldiversity.org/accounts/Manis_pentadactyla",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0231",
+    "aid": "MAM-012",
+    "sys": "代谢",
+    "f": "舌头极长，舌根不连在舌骨上，而是藏在胸腔里。",
+    "d": "穿山甲夜间用利爪刨开蚁巢或白蚁丘，再把又长又黏的舌头伸进隧道里粘食昆虫，一天能吃掉成千上万只。和大食蚁兽类似，它的舌根不附着在舌骨上，而是位于胸骨和气管之间的胸腔内。",
+    "h": "",
+    "m": "",
+    "w": "超长的舌头才能伸进蚁巢深处的隧道。",
+    "src": [
+      [
+        "国家地理：Chinese Pangolin",
+        "https://www.nationalgeographic.com/animals/mammals/facts/chinese-pangolin",
+        "媒体"
+      ],
+      [
+        "IFAW：China moves to protect the pangolin in 2020",
+        "https://www.ifaw.org/international/news/china-pangolin-protections-2020",
+        "科研机构"
+      ]
+    ],
+    "st": "待核实",
+    "note": "舌根位于胸腔的说法目前只找到维基百科（泛指穿山甲类），需要补一条针对中华穿山甲的一级来源。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0232",
+    "aid": "MAM-012",
+    "sys": "生存",
+    "f": "世界上被走私最多的哺乳动物之一；中华穿山甲被IUCN列为极危。",
+    "d": "中华穿山甲在三代时间内被怀疑下降了80%以上，主要原因是为本地和国际市场而进行的捕猎和盗猎，部分地区已经消失，IUCN评为极危。2020年6月，中国把穿山甲从国家二级保护升为一级，并把穿山甲片移出药典。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Wu et al. 2020，Oryx：Last chance to prevent the extinction of the Chinese pangolin",
+        "https://resolve.cambridge.org/core/journals/oryx/article/last-chance-to-prevent-the-extinction-of-the-chinese-pangolin/DE00C659E43001824FA6E0B7A1A664BD",
+        "论文"
+      ],
+      [
+        "IFAW：China moves to protect the pangolin in 2020",
+        "https://www.ifaw.org/international/news/china-pangolin-protections-2020",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0233",
+    "aid": "MAM-013",
+    "sys": "代谢",
+    "f": "每天消耗的能量只有同体型哺乳动物预期的约38%，接近树懒的水平。",
+    "d": "研究者用双标水法测量了5只圈养和3只野生大熊猫，日均能量消耗约5.2兆焦，只有同体重哺乳动物预测值的37.7%。省能的办法包括：活动量很低、几个重要器官偏小、甲状腺激素水平低——后者可能与大熊猫特有的DUOX2基因突变有关。",
+    "h": "中科院把它形容为：代谢水平更接近一只90千克的爬行动物，而不是90千克的哺乳动物。",
+    "m": "",
+    "w": "竹子营养很低，省着花能量才能靠吃竹子活下去。",
+    "src": [
+      [
+        "Nie et al. 2015，Science 349:171（中科院遗传所页面）",
+        "https://genetics.cas.cn/sourcedb/zw/kycg/fblw/202112/t20211221_6323836.html",
+        "论文"
+      ],
+      [
+        "中国科学院：Exceptionally Low Metabolism of Panda Linked to Mutation in Thyroid Production System",
+        "https://english.cas.cn/newsroom/archive/research_archive/rp2015/201507/t20150715_150387.shtml",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0234",
+    "aid": "MAM-013",
+    "sys": "遗传",
+    "f": "尝不出肉的“鲜味”：鲜味受体基因Tas1r1已经失效。",
+    "d": "大熊猫基因组中，编码鲜味受体的Tas1r1基因变成了假基因（不能产生功能蛋白）。在其他测序的食肉目动物中这个基因都是完好的。研究估计它失效的时间大约和大熊猫转向吃竹子的时间相同。小熊猫也独立出现了同样的失效。",
+    "h": "",
+    "m": "常有人说大熊猫“因为尝不到肉味才吃竹子”；更准确的说法是两者大致同时发生，因果关系仍有争议。",
+    "w": "不再依赖肉类后，鲜味感知不再必要，基因便逐渐失去功能。",
+    "src": [
+      [
+        "Zhao et al. 2010，Molecular Biology and Evolution 27:2669",
+        "https://scilit.com/publications/6bbb2734bff003f4deca166aba156786",
+        "论文"
+      ],
+      [
+        "Hu et al. 2017，PNAS：Comparative genomics reveals convergent evolution between the bamboo-eating giant and red pandas",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5293045",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0235",
+    "aid": "MAM-013",
+    "sys": "运动",
+    "f": "有一根“第六指”：由腕部籽骨增大形成的伪拇指，用来握住竹子。",
+    "d": "除了正常的五根指头，大熊猫的桡侧籽骨（腕骨的一部分）明显变长变大，外面覆着肉垫，像一根可对握的“拇指”，帮它抓握竹子。化石显示，约600万年前的祖先熊猫已有这样的伪拇指，此后没有再继续变大，可能是因为它还要承担走路时的承重。",
+    "h": "",
+    "m": "伪拇指不是真正的手指，没有指节，也不能弯曲。",
+    "w": "",
+    "src": [
+      [
+        "史密森尼国家动物园：50 Panda Facts",
+        "https://nationalzoo.si.edu/animals/news/50-panda-facts-celebrate-50-years-giant-pandas-smithsonians-national-zoo",
+        "动物园/水族馆"
+      ],
+      [
+        "Wang et al. 2022，Scientific Reports：Earliest giant panda false thumb",
+        "https://ui.adsabs.harvard.edu/abs/2022NatSR..1210538W",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0236",
+    "aid": "MAM-013",
+    "sys": "繁殖",
+    "f": "刚出生的幼崽约100克，只有母亲体重的九百分之一。",
+    "d": "大熊猫幼崽出生时粉红、无毛、看不见，重约85到140克，母亲大约是它的900倍重。除有袋类外，很少有哺乳动物的新生儿相对母亲这么小。头几周母亲几乎寸步不离，连吃喝都顾不上。",
+    "h": "人类新生儿约为母亲体重的二十分之一左右。",
+    "m": "",
+    "w": "研究者提出过多种解释，例如母熊妊娠后期营养供给有限，目前尚无定论。",
+    "src": [
+      [
+        "杜克大学：Why Are Giant Pandas Born So Tiny?",
+        "https://today.duke.edu/2019/12/why-are-giant-pandas-born-so-tiny",
+        "大学"
+      ],
+      [
+        "史密森尼国家动物园：50 Panda Facts",
+        "https://nationalzoo.si.edu/animals/news/50-panda-facts-celebrate-50-years-giant-pandas-smithsonians-national-zoo",
+        "动物园/水族馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0237",
+    "aid": "AVE-008",
+    "sys": "感官",
+    "f": "经过训练，鸽子能区分良性和恶性乳腺癌病理切片，准确率接近人类。",
+    "d": "加州大学戴维斯分校和爱荷华大学的研究者用食物奖励训练鸽子看数字化的乳腺病理切片和乳腺X光片。鸽子学会了区分良性和恶性组织，换成从没见过的新图片也能认对；把4只鸽子的判断合起来（“鸽群投票”），准确率达到99%。不过面对X光片中可疑肿块这类难题，它们表现较差。",
+    "h": "",
+    "m": "这不代表鸽子能替代医生，研究目的是用鸽子帮助研究人类如何学会看医学影像。",
+    "w": "鸽子的视觉系统和人有许多共同特性，擅长分辨复杂图像。",
+    "src": [
+      [
+        "Levenson et al. 2015，PLOS ONE 10:e0141357",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4651348",
+        "论文"
+      ],
+      [
+        "爱荷华大学：Study finds pigeons uncommonly good at distinguishing cancerous from normal breast tissue",
+        "https://now.uiowa.edu/2015/11/one-very-brainy-bird",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0238",
+    "aid": "AVE-008",
+    "sys": "繁殖",
+    "f": "公鸽和母鸽都能“产奶”——从嗉囊分泌鸽乳喂雏鸟。",
+    "d": "雏鸽孵出前约两天，亲鸟嗉囊内壁开始增厚，脱落出富含蛋白质和脂肪的细胞，形成米粒状的“鸽乳”，再吐出来喂给雏鸟。雌雄双亲都会分泌，控制这一过程的激素是催乳素——和哺乳动物泌乳是同一种激素。雏鸽没有鸽乳就长不好。",
+    "h": "哺乳动物只有雌性泌乳，鸽子父母都能。",
+    "m": "鸽乳不是液体奶，而是脱落细胞形成的糊状物，也不含糖类。",
+    "w": "父母都能喂食，雏鸟能更快长大。",
+    "src": [
+      [
+        "Gillespie et al. 2011，BMC Genomics 12:452",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3191541",
+        "论文"
+      ],
+      [
+        "斯坦福大学：Bird Milk",
+        "https://web.stanford.edu/group/stanfordbirds/text/uessays/uBird_Milk.html",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0239",
+    "aid": "AVE-008",
+    "sys": "感官",
+    "f": "熟悉路线的信鸽会沿着高速公路飞，甚至在路口“转弯”。",
+    "d": "苏黎世大学团队在罗马附近分析了216条信鸽的GPS飞行轨迹：从熟悉地点放飞的有经验信鸽，明显偏爱沿着通往家方向的高速公路和铁路飞，常常在公路偏离方向时离开，但也有不少会一直跟到大路口才转向，哪怕这样要多绕远路。",
+    "h": "像人开车跟着导航走大路。",
+    "m": "",
+    "w": "研究者认为在飞行早中段，沿醒目的道路飞可以帮助稳定方向，减轻导航负担。",
+    "src": [
+      [
+        "Lipp et al. 2004，Current Biology 14:1239",
+        "https://www.vyssotski.ch/Publications/CurrBiol2004.pdf",
+        "论文"
+      ],
+      [
+        "EurekAlert（Cell Press）：Road-following by pigeons",
+        "https://www.eurekalert.org/news-releases/713442",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0240",
+    "aid": "AVE-009",
+    "sys": "运动",
+    "f": "飞越喜马拉雅时不是一直高飞，而是贴着山势“坐过山车”。",
+    "d": "研究者在蒙古给斑头雁植入记录仪，测量高度、振翅频率和心率。结果发现高空飞行的耗能随空气变稀薄而急剧上升，所以斑头雁宁愿顺着地形上下起伏，反复丢掉辛苦爬升的高度再爬回来，整体反而更省力。",
+    "h": "",
+    "m": "过去常说斑头雁会一直保持在8000多米高空飞越珠峰，追踪数据显示它们通常贴着地形飞。",
+    "w": "高海拔空气稀薄，同样的振翅产生的升力更小、更费劲。",
+    "src": [
+      [
+        "Bishop et al. 2015，Science 347:250（美国地质调查局页面）",
+        "https://www.usgs.gov/publications/roller-coaster-flight-strategy-bar-headed-geese-conserves-energy-during-himalayan",
+        "政府机构"
+      ],
+      [
+        "埃克塞特大学：Study reveals why geese adopt a ‘roller coaster strategy’",
+        "https://news-archive.exeter.ac.uk/2015/january/title_430059_en.html",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0241",
+    "aid": "AVE-009",
+    "sys": "循环",
+    "f": "血红蛋白天生“抓氧”更牢：一个关键氨基酸替换提高了携氧能力。",
+    "d": "斑头雁主要血红蛋白的氧亲和力明显高于生活在低地的灰雁。实验重建了祖先蛋白，发现α链第119位的一个氨基酸替换（脯氨酸变丙氨酸）是影响最大的突变，在所有遗传背景下都能提高血红蛋白与氧的结合力，另外两个突变影响较小。",
+    "h": "",
+    "m": "",
+    "w": "高原空气稀薄，血液更能“抓住”氧气，才能支撑高海拔飞行。",
+    "src": [
+      [
+        "Natarajan et al. 2018，PLOS Genetics 14:e1007331",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5903655",
+        "论文"
+      ],
+      [
+        "Jendroszek et al. 2018，Journal of Experimental Biology",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6176913",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0242",
+    "aid": "AVE-009",
+    "sys": "繁殖",
+    "f": "在海拔4000米以上的高原湖泊边成群筑巢繁殖。",
+    "d": "斑头雁在青藏高原、蒙古和中亚的高原湖泊和沼泽繁殖，在地面浅坑中成群筑巢，每年繁殖一次，每窝3到8枚卵；冬季飞越喜马拉雅到印度等低地越冬。青海湖是它们最重要的繁殖地之一。",
+    "h": "",
+    "m": "",
+    "w": "高原湖泊夏季食物丰富、天敌相对较少。",
+    "src": [
+      [
+        "Animal Diversity Web：Anser indicus（密歇根大学）",
+        "https://animaldiversity.org/accounts/Anser_indicus",
+        "大学"
+      ],
+      [
+        "青海湖斑头雁繁殖期家域与生境选择研究（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6209964",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0243",
+    "aid": "FIS-008",
+    "sys": "感官",
+    "f": "锤子形的头让两眼视野重叠更多，立体视觉比普通鲨鱼好。",
+    "d": "研究者用电极测量三种双髻鲨和两种普通鲨鱼的视野。路氏双髻鲨两眼前方的双眼重叠约34度，而柠檬鲨和黑鼻鲨只有约10到11度；再加上转动眼睛和左右摆头，重叠还会更大。代价是头部正上方和正下方有明显盲区。",
+    "h": "",
+    "m": "研究者原本打算“破除”双髻鲨视力更好的说法，结果反而证实了它。",
+    "w": "更好的立体视觉有助于判断距离、追捕猎物。",
+    "src": [
+      [
+        "McComb et al. 2009，Journal of Experimental Biology 212:4010",
+        "https://www.fau.edu/science/documents/mtk09.pdf",
+        "论文"
+      ],
+      [
+        "国家地理：Widely set eyes give hammerhead sharks exceptional binocular vision",
+        "https://www.nationalgeographic.com/science/article/widely-set-eyes-give-hammerhead-sharks-exceptional-binocular-vision",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0244",
+    "aid": "FIS-008",
+    "sys": "生存",
+    "f": "被IUCN列为极危，鱼翅贸易是主要威胁。",
+    "d": "路氏双髻鲨的鳍大、鳍条多，在鱼翅贸易中很受欢迎，常被延绳钓、刺网等捕获，包括作为兼捕。澳大利亚部分海域在1998到2006年间下降了58%到76%。IUCN全球评估为极危，已列入CITES附录II。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "澳大利亚FRDC：Scalloped Hammerhead 报告卡（2023）",
+        "https://fish.gov.au/docs/SharkReport/2023_FRDC_Sphyrna_lewini_Final.pdf",
+        "政府机构"
+      ],
+      [
+        "NOAA Fisheries：Scalloped Hammerhead Shark（存档页）",
+        "https://webarchive.library.unt.edu/web/20170118203725/http://www.fisheries.noaa.gov/pr/species/fish/scalloped-hammerhead-shark.html",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0245",
+    "aid": "FIS-008",
+    "sys": "繁殖",
+    "f": "胎生，一胎可产12到31条小鲨。",
+    "d": "路氏双髻鲨直接产下幼鲨，每胎约12到31条，寿命约15到30年。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "NOAA Fisheries：Scalloped Hammerhead Shark（存档页）",
+        "https://webarchive.library.unt.edu/web/20170118203725/http://www.fisheries.noaa.gov/pr/species/fish/scalloped-hammerhead-shark.html",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0246",
+    "aid": "FIS-009",
+    "sys": "生存",
+    "f": "已知最长寿的脊椎动物：寿命至少272年。",
+    "d": "睡鲨的脊椎太软，无法像其他鱼那样数年轮。研究者改用眼球晶状体核心——这部分组织出生后基本不再更新——做放射性碳测年，分析了28条雌鲨，得出寿命至少272年，最大的一条（502厘米）估计约392岁，误差±120年。",
+    "h": "比弓头鲸、加拉帕戈斯象龟等长寿动物还要长。",
+    "m": "“能活500岁”只是置信区间上限，不是测定值。",
+    "w": "冰冷海水让新陈代谢和生长都极慢，每年只长约1厘米。",
+    "src": [
+      [
+        "Nielsen et al. 2016，Science 353:702（牛津大学存档）",
+        "https://ora.ox.ac.uk/objects/pubs:633506",
+        "论文"
+      ],
+      [
+        "牛津大学新闻：Greenland shark",
+        "https://www.ox.ac.uk/node/510994",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0247",
+    "aid": "FIS-009",
+    "sys": "繁殖",
+    "f": "大约要到150岁左右才性成熟。",
+    "d": "同一研究推算，雌性小头睡鲨的性成熟年龄至少为156±22岁。也就是说，一条雌鲨要活一个半世纪才可能第一次繁殖。",
+    "h": "",
+    "m": "",
+    "w": "成熟太晚意味着种群一旦被过度捕捞，恢复会极其缓慢。",
+    "src": [
+      [
+        "Nielsen et al. 2016，Science 353:702（牛津大学存档）",
+        "https://ora.ox.ac.uk/objects/pubs:633506",
+        "论文"
+      ],
+      [
+        "PBS NOVA：Greenland shark is officially the longest-living vertebrate on Earth",
+        "https://www.pbs.org/wgbh/nova/article/greenland-shark-is-officially-the-longest-living-vertebrate-on-earth",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0248",
+    "aid": "FIS-009",
+    "sys": "运动",
+    "f": "按体型算最慢的鱼：巡游速度约每秒0.34米，摆一次尾要约7秒。",
+    "d": "日本国立极地研究所等团队给6条自由游动的小头睡鲨装上记录仪，测得巡游速度约0.34米/秒（约1.2公里/小时），摆尾频率约0.15赫兹，两项都是同体型鱼类中最低的；最高速度也只有约0.74米/秒，比海豹慢得多。",
+    "h": "大约是人慢慢散步的速度。",
+    "m": "",
+    "w": "研究者推测它靠偷袭在水中睡觉的海豹来捕食，而不是追赶。",
+    "src": [
+      [
+        "Watanabe et al. 2012，J. Exp. Mar. Biol. Ecol. 426-427:5（温莎大学）",
+        "https://scholar.uwindsor.ca/glierpub/385",
+        "论文"
+      ],
+      [
+        "Live Science：Presenting the World's Slowest Shark",
+        "https://www.livescience.com/21987-slowest-shark-greenland.html",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0249",
+    "aid": "FIS-010",
+    "sys": "防御",
+    "f": "受攻击时瞬间喷出大量黏液，体积可膨胀到约一万倍，能糊住捕食者的鳃。",
+    "d": "盲鳗体侧有成排的黏液腺。受刺激时，浓缩的黏液和卷成小团的蛋白丝一起喷出，遇海水迅速展开，在不到一秒内形成一大团黏液。这团黏液99.996%是海水，靠细长的蛋白丝撑起结构，可能堵住鱼类捕食者的鳃。",
+    "h": "每根黏液丝长10到17厘米，粗细只有头发的百分之一。",
+    "m": "",
+    "w": "让捕食者“吃一嘴黏液”，被迫松口。",
+    "src": [
+      [
+        "伦敦自然历史博物馆：How much slime can a hagfish make?",
+        "https://nhm.ac.uk/discover/how-much-slime-can-a-hagfish-make.html",
+        "博物馆"
+      ],
+      [
+        "英属哥伦比亚大学 Fudge 实验室：Hagfish slime",
+        "https://www.zoology.ubc.ca/labs/biomaterials/slime.html",
+        "大学"
+      ],
+      [
+        "伊利诺伊大学：Unraveling the mysteries of the hagfish's slimy defense",
+        "https://grainger.illinois.edu/news/stories/29812",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0250",
+    "aid": "FIS-010",
+    "sys": "运动",
+    "f": "会把自己打成结，再把结从头滑到尾，刮掉身上的黏液。",
+    "d": "盲鳗不会被自己的黏液闷死，是因为危险过后它会把身体打个结，再让这个结沿身体滑过去，把黏液擦掉。打结也能帮它在啃食尸体时借力撕下肉来。",
+    "h": "",
+    "m": "",
+    "w": "没有颌和成对的鳍，打结是它借力的独特方式。",
+    "src": [
+      [
+        "英属哥伦比亚大学 Fudge 实验室：Hagfish slime",
+        "https://www.zoology.ubc.ca/labs/biomaterials/slime.html",
+        "大学"
+      ],
+      [
+        "KQED Deep Look：Have You Met a Hagfish?",
+        "https://www.kqed.org/science/1981309/how-hagfish-unleash-a-torrent-of-slime",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0251",
+    "aid": "FIS-010",
+    "sys": "循环",
+    "f": "心脏缺氧也能跳很久：近亲太平洋盲鳗能熬过36小时完全无氧。",
+    "d": "盲鳗常钻在泥里或动物尸体中，环境缺氧。圭尔夫大学和英属哥伦比亚大学的研究表明，太平洋盲鳗可以在完全无氧36小时后完全恢复，离体心脏在无氧条件下靠糖原等燃料继续跳动。盲鳗除主心脏外还有位于静脉一侧的辅助“心脏”帮血液回流。",
+    "h": "人的心脏缺氧几分钟就会受到永久损伤。",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "太平洋盲鳗离体心脏无氧代谢研究，Journal of Experimental Biology（UBC Brauner 实验室）",
+        "https://brauner-home.zoology.ubc.ca/files/2008/06/114.pdf",
+        "论文"
+      ],
+      [
+        "圭尔夫大学：Hagfish heart offers cardiovascular health insight",
+        "https://news.uoguelph.ca/2015/12/hagfish-heart-offers-cardiovascular-health-insight-study",
+        "大学"
+      ]
+    ],
+    "st": "待核实",
+    "note": "缺氧数据来自太平洋盲鳗（Eptatretus stoutii），与本条大西洋盲鳗不是同一物种；辅助心脏数量各家说法不一。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0252",
+    "aid": "FIS-010",
+    "sys": "代谢",
+    "f": "没有颌，靠两排横向开合的角质“牙板”撕下食物。",
+    "d": "盲鳗属于无颌类，没有上下开合的颌，而是用一对左右开合、带角质齿的结构拉扯食物。它主要吃落到海底的尸体，也会钻进濒死或死亡的鱼体内取食。",
+    "h": "人的牙齿是骨质，盲鳗的“牙”是角质，和指甲成分相近。",
+    "m": "盲鳗虽叫“鳗”，但不是鳗鱼，甚至不是硬骨鱼。",
+    "w": "",
+    "src": [
+      [
+        "Encyclopedia.com（Grzimek's Animal Life Encyclopedia）：Myxiniformes",
+        "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/myxiniformes-hagfishes",
+        "博物馆"
+      ],
+      [
+        "大英百科：Hagfish",
+        "https://www.britannica.com/animal/hagfish",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0253",
+    "aid": "INS-008",
+    "sys": "运动",
+    "f": "可能是迁飞最远的昆虫：会借季风跨越印度洋。",
+    "d": "黄蜻被认为每年秋季从印度经马尔代夫飞越印度洋到东非，下一代再在春季飞回，多代接力的往返路线可达约1.8万公里，超过帝王斑蝶。模拟研究认为，单靠自身飞行很难完成跨洋，必须借助顺风。",
+    "h": "",
+    "m": "",
+    "w": "追随季风雨，在雨后形成的临时水塘里繁殖。",
+    "src": [
+      [
+        "Hedlund et al. 2021，Frontiers in Ecology and Evolution",
+        "https://www.frontiersin.org/articles/10.3389/fevo.2021.698128/full",
+        "论文"
+      ],
+      [
+        "黄蜻首个完整线粒体基因组（PMC）",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7971328/",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0254",
+    "aid": "INS-008",
+    "sys": "遗传",
+    "f": "全世界的黄蜻几乎是“一个大家族”：各大洲种群的基因高度相似。",
+    "d": "罗格斯大学研究者比较了北美、南美和亚洲黄蜻的线粒体DNA，发现相隔万里的种群基因差异很小，最合理的解释是它们一直在跨大洋迁飞并相互交配，接近一个全球混合的种群。",
+    "h": "",
+    "m": "",
+    "w": "强大的迁飞能力让不同大陆的个体有机会相遇。",
+    "src": [
+      [
+        "Troast et al. 2016，PLOS ONE 11:e0148949",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4775058/",
+        "论文"
+      ],
+      [
+        "罗格斯大学：A small dragonfly is found to be the world's longest-distance flyer",
+        "https://www.rutgers.edu/news/small-dragonfly-found-be-worlds-longest-distance-flyer",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0255",
+    "aid": "INS-008",
+    "sys": "繁殖",
+    "f": "专挑雨后的临时水塘产卵，幼虫一两个月就能长成。",
+    "d": "黄蜻在临时水塘、水坑、稻田等新形成的水体中产卵，一只雌虫可产约2000枚卵。卵和幼虫发育非常快，约38到65天就能羽化，赶在水塘干涸之前离开。",
+    "h": "",
+    "m": "",
+    "w": "临时水体里天敌（如鱼）少，但随时会干，必须快速长大。",
+    "src": [
+      [
+        "内布拉斯加大学州立博物馆：Wandering Glider",
+        "https://unsm-ento.unl.edu/Odonata/pafl.html",
+        "博物馆"
+      ],
+      [
+        "威斯康星大学密尔沃基分校：Wandering Glider",
+        "https://uwm.edu/field-station/wandering-glider/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0256",
+    "aid": "CRU-002",
+    "sys": "防御",
+    "f": "钳子夹力是甲壳动物之最，最大个体推算可达约3300牛顿。",
+    "d": "研究者在冲绳野外测了29只椰子蟹的夹力，发现夹力随体重增加。按已知最大个体（约4千克）推算，最大夹力约3300牛顿，超过其他甲壳动物，也超过除鳄鱼外所有陆生动物的咬合力。实测中最大的一只（约2.1千克）夹力约1765牛顿。",
+    "h": "人类的咬合力约750牛顿。",
+    "m": "3300牛顿是根据回归关系推算的，不是实测值。",
+    "w": "夹开椰子等硬壳食物，也用于打斗和防御。",
+    "src": [
+      [
+        "Oka et al. 2016，PLOS ONE 11:e0166108",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5120803",
+        "论文"
+      ],
+      [
+        "EurekAlert（PLOS）：Coconut crab claws pinch with the strongest force of any crustacean",
+        "https://www.eurekalert.org/news-releases/545425",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0257",
+    "aid": "CRU-002",
+    "sys": "生存",
+    "f": "最大的陆生节肢动物，成年后泡在水里太久会淹死。",
+    "d": "椰子蟹最重约4公斤，体长超过半米。除了幼体在海里漂流的阶段，它完全生活在陆地上，用特化的鳃室在空气中呼吸，若被长时间浸在水里会溺死。",
+    "h": "",
+    "m": "虽然叫“蟹”，它其实是寄居蟹的近亲。",
+    "w": "",
+    "src": [
+      [
+        "Stensmyr et al. 2005，Current Biology（隆德大学页面）",
+        "https://lup.lub.lu.se/refmole/detail/f0fd845c-577d-48d1-9a15-ca1b69bfd7d8",
+        "大学"
+      ],
+      [
+        "伦敦自然历史博物馆：Coconut crabs",
+        "https://nhm.ac.uk/discover/coconut-crabs-bird-eating-giants-on-tropical-islands.html",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0258",
+    "aid": "CRU-002",
+    "sys": "感官",
+    "f": "上陆后进化出了“昆虫式鼻子”，嗅觉结构和昆虫惊人相似。",
+    "d": "在水中闻的是溶于水的分子，上岸后要闻空气中的挥发性分子。研究发现，椰子蟹的嗅觉感受器结构和行为反应都与昆虫类似，是趋同进化的例子；脑成像也显示它的中枢嗅觉通路格外发达。",
+    "h": "",
+    "m": "",
+    "w": "在海岛上靠嗅觉远距离找到果实和腐肉。",
+    "src": [
+      [
+        "Stensmyr et al. 2005，Current Biology（隆德大学页面）",
+        "https://www.lu.se/lup/publication/f0fd845c-577d-48d1-9a15-ca1b69bfd7d8",
+        "大学"
+      ],
+      [
+        "Krieger et al. 2010，Frontiers in Zoology 7:25",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2945339",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0259",
+    "aid": "CRU-002",
+    "sys": "繁殖",
+    "f": "小时候背螺壳，长大后“搬出”壳，腹部自己长出硬甲。",
+    "d": "椰子蟹幼体在海里漂浮约3到4周，然后钻进空的螺壳回到陆地，像其他寄居蟹一样背着壳生活。长大后腹部逐渐钙化变硬，就不再需要螺壳。它约5岁性成熟，寿命可能超过60年。",
+    "h": "",
+    "m": "",
+    "w": "长到螺壳背不动的体型，就改用自己的硬壳保护。",
+    "src": [
+      [
+        "Animal Diversity Web：Birgus latro（密歇根大学）",
+        "https://animaldiversity.org/accounts/Birgus_latro",
+        "大学"
+      ],
+      [
+        "伦敦自然历史博物馆：Coconut crabs",
+        "https://nhm.ac.uk/discover/coconut-crabs-bird-eating-giants-on-tropical-islands.html",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
   }
 ]

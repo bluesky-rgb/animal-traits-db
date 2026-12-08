@@ -63,6 +63,10 @@
         [
           "补薄弱处：每种动物至少 4 条特点；再生、遗传各 9 条，沟通 13 条，循环 10 条；单一来源条目补第二来源",
           true
+        ],
+        [
+          "第6批：新增 10 种（抹香鲸、中华穿山甲、大熊猫、原鸽、斑头雁、路氏双髻鲨、小头睡鲨、大西洋盲鳗、黄蜻、椰子蟹），35 条特点",
+          true
         ]
       ]
     },
@@ -82,6 +86,10 @@
         [
           "挑 3 条特点试做短视频或卡片（已做 3 条竖屏视频：林蛙、螳螂虾、单峰驼）",
           true
+        ],
+        [
+          "优化视频效果（首批 3 条试做视频画面太简陋，需重做：更好的画面素材、动效和节奏）",
+          false
         ],
         [
           "记录播放、互动等数据，选出最受欢迎的角度",
@@ -132,7 +140,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 10,
+      "target": 13,
       "batch": 1,
       "candidates": [
         [
@@ -182,6 +190,10 @@
         [
           "中华穿山甲",
           "Manis pentadactyla"
+        ],
+        [
+          "大熊猫",
+          "Ailuropoda melanoleuca"
         ]
       ]
     },
@@ -190,7 +202,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 7,
+      "target": 9,
       "batch": 2,
       "candidates": [
         [
@@ -220,6 +232,10 @@
         [
           "鸵鸟",
           "Struthio camelus"
+        ],
+        [
+          "斑头雁",
+          "Anser indicus"
         ]
       ]
     },
@@ -257,9 +273,10 @@
       "name": "鱼类",
       "classes": [
         "辐鳍鱼纲",
-        "软骨鱼纲"
+        "软骨鱼纲",
+        "盲鳗纲"
       ],
-      "target": 7,
+      "target": 10,
       "batch": 3,
       "candidates": [
         [
@@ -289,6 +306,18 @@
         [
           "伏打电鳗",
           "Electrophorus voltai"
+        ],
+        [
+          "路氏双髻鲨",
+          "Sphyrna lewini"
+        ],
+        [
+          "小头睡鲨",
+          "Somniosus microcephalus"
+        ],
+        [
+          "大西洋盲鳗",
+          "Myxine glutinosa"
         ]
       ]
     },
@@ -323,7 +352,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 7,
+      "target": 8,
       "batch": 4,
       "candidates": [
         [
@@ -353,6 +382,10 @@
         [
           "北美萤火虫",
           "Photinus pyralis"
+        ],
+        [
+          "黄蜻",
+          "Pantala flavescens"
         ]
       ]
     },
@@ -390,7 +423,7 @@
         "寡毛纲",
         "海参纲"
       ],
-      "target": 7,
+      "target": 8,
       "batch": 5,
       "candidates": [
         [
@@ -416,6 +449,10 @@
         [
           "美洲鲎",
           "Limulus polyphemus"
+        ],
+        [
+          "椰子蟹",
+          "Birgus latro"
         ]
       ]
     }
