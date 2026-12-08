@@ -139,6 +139,10 @@
         [
           "第20批：新增 8 种（欧亚河狸、北象海豹、普通雨燕、内陆太攀蛇、欧洲鳗鲡、产婆蟾、欧洲熊蜂、基氏巴希拉跳蛛），32 条特点",
           true
+        ],
+        [
+          "第21批：新增 8 种（虎鲸、灰狼、北美星鸦、网纹蟒、剑鱼、东部红点蝾螈、长戟大兜虫、千孔鹿角珊瑚），32 条特点",
+          true
         ]
       ]
     },
@@ -212,7 +216,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 32,
+      "target": 34,
       "batch": 1,
       "candidates": [
         [
@@ -342,6 +346,14 @@
         [
           "北象海豹",
           "Mirounga angustirostris"
+        ],
+        [
+          "虎鲸",
+          "Orcinus orca"
+        ],
+        [
+          "灰狼",
+          "Canis lupus"
         ]
       ]
     },
@@ -350,7 +362,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 21,
+      "target": 22,
       "batch": 2,
       "candidates": [
         [
@@ -432,6 +444,10 @@
         [
           "普通雨燕",
           "Apus apus"
+        ],
+        [
+          "北美星鸦",
+          "Nucifraga columbiana"
         ]
       ]
     },
@@ -440,7 +456,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 21,
+      "target": 22,
       "batch": 2,
       "candidates": [
         [
@@ -522,6 +538,10 @@
         [
           "内陆太攀蛇",
           "Oxyuranus microlepidotus"
+        ],
+        [
+          "网纹蟒",
+          "Malayopython reticulatus"
         ]
       ]
     },
@@ -534,7 +554,7 @@
         "肺鱼纲",
         "腔棘鱼纲"
       ],
-      "target": 19,
+      "target": 20,
       "batch": 3,
       "candidates": [
         [
@@ -612,6 +632,10 @@
         [
           "欧洲鳗鲡",
           "Anguilla anguilla"
+        ],
+        [
+          "剑鱼",
+          "Xiphias gladius"
         ]
       ]
     },
@@ -620,7 +644,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 19,
+      "target": 20,
       "batch": 3,
       "candidates": [
         [
@@ -698,6 +722,10 @@
         [
           "产婆蟾",
           "Alytes obstetricans"
+        ],
+        [
+          "东部红点蝾螈",
+          "Notophthalmus viridescens"
         ]
       ]
     },
@@ -706,7 +734,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 21,
+      "target": 22,
       "batch": 4,
       "candidates": [
         [
@@ -792,6 +820,10 @@
         [
           "欧洲熊蜂",
           "Bombus terrestris"
+        ],
+        [
+          "长戟大兜虫",
+          "Dynastes hercules"
         ]
       ]
     },
@@ -866,9 +898,10 @@
         "环带纲（蛭亚纲）",
         "海星纲",
         "双壳纲",
-        "色矛纲"
+        "色矛纲",
+        "珊瑚纲"
       ],
-      "target": 20,
+      "target": 21,
       "batch": 5,
       "candidates": [
         [
@@ -946,6 +979,10 @@
         [
           "加州海兔",
           "Aplysia californica"
+        ],
+        [
+          "千孔鹿角珊瑚",
+          "Acropora millepora"
         ]
       ]
     }

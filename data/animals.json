@@ -5154,5 +5154,229 @@
       ]
     ],
     "upd": "2026-12-08"
+  },
+  {
+    "aid": "MAM-033",
+    "cn": "虎鲸",
+    "alias": "逆戟鲸、杀人鲸",
+    "en": "Killer whale / Orca",
+    "sci": "Orcinus orca",
+    "cls": "哺乳纲",
+    "ord": "鲸目",
+    "fam": "海豚科",
+    "range": "全球各大洋，从极地到热带都有，寒冷高产海域最常见",
+    "env": "海洋",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "因生态型而异：鱼类（如鲑鱼）、海洋哺乳动物、鲨鱼等",
+    "iucn": "数据缺乏（DD）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "NOAA 渔业局：Killer whale 种群评估报告（2024）",
+        "https://www.fisheries.noaa.gov/s3/2026-04/final_2024-mmsar_killer-whale.pdf"
+      ],
+      [
+        "埃克塞特大学新闻：绝经后雌鲸领导鲸群（2015）",
+        "https://news-archive.exeter.ac.uk/2015/march/title_438490_en.html"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "MAM-034",
+    "cn": "灰狼",
+    "alias": "狼",
+    "en": "Gray wolf",
+    "sci": "Canis lupus",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "犬科",
+    "range": "北美、欧亚大陆的大部分地区，包括中国",
+    "env": "陆地（森林、草原、荒漠、苔原等）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以鹿、驼鹿、野牛等有蹄类为主，也吃小型动物和腐肉",
+    "iucn": "无危（LC）",
+    "cn_protect": "国家二级（2021年名录新增）",
+    "src": [
+      [
+        "美国地质调查局：Alpha status, dominance, and division of labor in wolf packs",
+        "https://www.usgs.gov/publications/alpha-status-dominance-leadership-and-division-labor-wolf-packs"
+      ],
+      [
+        "新华网：2021年新版国家重点保护野生动物名录公布",
+        "https://www.xinhuanet.com/politics/2021-02/05/c_1127068073.htm"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "AVE-022",
+    "cn": "北美星鸦",
+    "alias": "克拉克星鸦",
+    "en": "Clark's nutcracker",
+    "sci": "Nucifraga columbiana",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "鸦科",
+    "range": "北美西部山区，从加拿大不列颠哥伦比亚到美国亚利桑那、墨西哥北部",
+    "env": "陆地（高山针叶林，尤其白皮松、柔枝松林带）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以松子为主，也吃昆虫等",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "康奈尔鸟类学实验室 All About Birds：How Clark's Nutcrackers Find Buried Seeds",
+        "https://www.allaboutbirds.org/news/?p=15921"
+      ],
+      [
+        "Condor 82:10-19（1980）：星鸦贮藏与找回种子",
+        "https://sora.unm.edu/sites/default/files/journals/condor/v082n01/p0010-p0019.pdf"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "REP-022",
+    "cn": "网纹蟒",
+    "alias": "网斑蟒",
+    "en": "Reticulated python",
+    "sci": "Malayopython reticulatus",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "蟒科",
+    "range": "东南亚和南亚东部，包括中南半岛、马来群岛、菲律宾",
+    "env": "陆地和水边（热带雨林、林地、河流附近，也进入农田和城镇）",
+    "size": "世界上最长的蛇，康奈尔大学资料称可长到约8.5米（28英尺）",
+    "life": "资料不详",
+    "diet": "哺乳动物和鸟类，大个体可吃鹿、野猪、猴子",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "PNAS 2011：Hunter–gatherers and other primates as prey, predators, and competitors of snakes",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3248510"
+      ],
+      [
+        "路易斯维尔动物园：A Virgin Snake Birth",
+        "https://louisvillezoo.org/virginsnakebirth"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "FIS-020",
+    "cn": "剑鱼",
+    "alias": "剑旗鱼、箭鱼",
+    "en": "Swordfish / Broadbill",
+    "sci": "Xiphias gladius",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲈形目",
+    "fam": "剑鱼科",
+    "range": "全球热带、亚热带和温带海洋",
+    "env": "海洋（大洋上层，白天常下潜到数百米深的冷水中捕食）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以头足类（鱿鱼等）为主，也吃中上层和中层鱼类",
+    "iucn": "无危（LC，据欧洲环境署 EUNIS 引用的 IUCN 全球评估）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "Current Biology 2005：Warm eyes provide superior vision in swordfishes",
+        "https://pubmed.ncbi.nlm.nih.gov/15649365/"
+      ],
+      [
+        "欧洲环境署 EUNIS：Xiphias gladius",
+        "https://eunis.eea.europa.eu/species/124899"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "AMP-020",
+    "cn": "东部红点蝾螈",
+    "alias": "东部蝾螈、红点蝾螈（幼体称“红蝾”red eft）",
+    "en": "Eastern newt / Red-spotted newt",
+    "sci": "Notophthalmus viridescens",
+    "cls": "两栖纲",
+    "ord": "有尾目",
+    "fam": "蝾螈科",
+    "range": "北美东部，从加拿大东南部到美国墨西哥湾沿岸",
+    "env": "水陆两栖（池塘、湖泊、沼泽及周边林地）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "肉食：昆虫、小型甲壳类、软体动物、蛙卵等",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "史密森尼国家动物园：Eastern newt",
+        "https://www.nationalzoo.si.edu/animals/eastern-newt"
+      ],
+      [
+        "康涅狄格州能源与环境保护部：Red-Spotted Newt",
+        "https://portal.ct.gov/DEEP/Wildlife/Fact-Sheets/Red-Spotted-Newt"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "INS-022",
+    "cn": "长戟大兜虫",
+    "alias": "赫克力士长戟大兜虫、海格力斯甲虫",
+    "en": "Hercules beetle",
+    "sci": "Dynastes hercules",
+    "cls": "昆虫纲",
+    "ord": "鞘翅目",
+    "fam": "金龟科",
+    "range": "墨西哥南部、中美洲、南美洲北部和小安的列斯群岛的雨林",
+    "env": "陆地（热带雨林）",
+    "size": "雄虫连角可达约17厘米，是连角计算时世界最长的甲虫",
+    "life": "资料不详",
+    "diet": "幼虫吃朽木；成虫吃新鲜或腐烂的水果和树汁",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "佛罗里达大学 IFAS：Hercules Beetle Dynastes hercules",
+        "https://ask.ifas.ufl.edu/publication/IN1142"
+      ],
+      [
+        "密歇根大学 Animal Diversity Web：Dynastes hercules",
+        "https://animaldiversity.org/accounts/Dynastes_hercules"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "ANT-001",
+    "cn": "千孔鹿角珊瑚",
+    "alias": "中文名不统一；“鹿角珊瑚”是 Acropora 属的通称",
+    "en": "Acropora millepora (a staghorn/branching coral)",
+    "sci": "Acropora millepora",
+    "cls": "珊瑚纲",
+    "ord": "石珊瑚目",
+    "fam": "鹿角珊瑚科",
+    "range": "印度洋—太平洋热带浅海，包括澳大利亚大堡礁",
+    "env": "海洋（热带浅水珊瑚礁）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "主要依靠体内共生虫黄藻的光合产物，也能捕食浮游生物",
+    "iucn": "近危（NT）",
+    "cn_protect": "国家二级（2021年名录“石珊瑚目所有种”）",
+    "src": [
+      [
+        "Science 2007：Light-responsive cryptochromes from a simple multicellular animal, the coral Acropora millepora",
+        "https://digital.library.adelaide.edu.au/items/4810b0c0-0c6d-4ddf-b8ba-89b688c27eb8/full"
+      ],
+      [
+        "生物多样性 2023：《国家重点保护野生动物名录》和其他保护名录对比分析（表1）",
+        "https://www.biodiversity-science.net/article/2023/1005-0094/1005-0094-31-6-22639/T1.html"
+      ]
+    ],
+    "upd": "2026-12-08"
   }
 ]
