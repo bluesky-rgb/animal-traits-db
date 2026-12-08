@@ -18243,5 +18243,790 @@
     "st": "已核实",
     "note": "",
     "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0713",
+    "aid": "MAM-035",
+    "sys": "生存",
+    "f": "雌性当家",
+    "d": "环尾狐猴群由一只占支配地位的雌性带领。和大多数狐猴一样，雌性在取食、晒太阳的位置甚至配偶选择上都优先于雄性。在灵长类中，雌性普遍占优势的情况很少见，狐猴是突出的例外。",
+    "h": "狐猴为研究“为什么雌性占主导”提供了对照，有助于理解灵长类（包括人类）社会结构的多样性。",
+    "m": "常见误解是灵长类群体都由强壮的雄性统治。环尾狐猴群里，雄性通常要给雌性让路。",
+    "w": "研究者提出的解释之一是：马达加斯加食物季节性强，雌性怀孕哺乳的能量需求高，优先获取资源有利于后代存活。",
+    "src": [
+      [
+        "杜克狐猴中心：Leading Ladies: Female Dominance in the Lemur World",
+        "https://lemur.duke.edu/engage/virtual-programs/subscription/03-2022-ll1",
+        "科研机构"
+      ],
+      [
+        "杜克狐猴中心：Ring-tailed lemur",
+        "https://lemur.duke.edu/discover/meet-the-lemurs/ring-tailed-lemur",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "雌性主导的演化原因仍有多种假说，本条“能量需求”只是其中之一。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0714",
+    "aid": "MAM-035",
+    "sys": "沟通",
+    "f": "用尾巴扇气味“打臭仗”",
+    "d": "雄性环尾狐猴手腕和肩部有气味腺。两只雄性对峙时，会把尾巴从腺体间拉过、沾满气味，再朝对方摇晃扇动，直到一方退让，这被称为“臭仗”。这种对抗通常很快结束，但也有持续近一小时的记录。",
+    "h": "用气味代替肢体冲突，可以减少受伤，是动物“仪式化争斗”的例子。",
+    "m": "黑白相间的长尾巴不只是好看或用来平衡，它还是传播气味的工具。",
+    "w": "研究者分析发现，气味中含有大量化学信息，能表明个体身份、性别和状态。",
+    "src": [
+      [
+        "杜克狐猴中心：Stink Fight",
+        "https://lemur.duke.edu/?p=1982",
+        "科研机构"
+      ],
+      [
+        "杜克大学新闻：Biologist Deciphering Complex Lemur Scent Language（2004）",
+        "https://today.duke.edu/2004/08/DreaLemurscent_0804.html",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0715",
+    "aid": "MAM-035",
+    "sys": "沟通",
+    "f": "受伤的狐猴“闻起来更弱”",
+    "d": "杜克狐猴中心持续约十年的研究发现，雄性环尾狐猴受伤后，体味中的化学信号会明显减弱，其他个体可能据此察觉，并趁机争夺配偶或地盘。",
+    "h": "说明健康状态可以通过气味被感知，这与人类研究中“能闻出生病”的发现相呼应。",
+    "m": "常见误解是动物只能通过外表判断对手强弱。狐猴即使“装作很强”，气味也会暴露真实状态。",
+    "w": "受伤会影响生理状态，进而改变气味腺分泌物的化学组成。",
+    "src": [
+      [
+        "杜克大学新闻：Biologist Deciphering Complex Lemur Scent Language（2004）",
+        "https://today.duke.edu/2004/08/DreaLemurscent_0804.html",
+        "大学"
+      ],
+      [
+        "美国国家地理：Is It Possible to Smell Weakness? Lemurs Can.（2018）",
+        "https://www.nationalgeographic.com/animals/article/smell-behavior-lemurs-health-communication-animals",
+        "媒体"
+      ]
+    ],
+    "st": "待核实",
+    "note": "杜克新闻稿是2004年的气味研究，没有直接涉及“受伤后气味减弱”；需补充2018年的论文原文。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0716",
+    "aid": "MAM-035",
+    "sys": "生存",
+    "f": "动物园里常见，野外却在锐减",
+    "d": "2016年的两项调查认为，野生环尾狐猴可能只剩约2000到2400只，比2000年减少约95%，甚至少于全世界动物园里的数量。另一些研究者批评调查样点不足，认为下降幅度被高估；圣地亚哥动物园的资料把约2200只作为已调查地点的最低数量，全球总数仍不确定。主要威胁是栖息地丧失、捕猎和非法宠物贸易。",
+    "h": "因为在动物园和影视中常见，公众往往以为它们很安全。",
+    "m": "“到处都能看到”不代表野外数量多；动物园里的个体不能代替野外种群。",
+    "w": "环尾狐猴生活的干燥森林容易被砍伐，残存的林地又被分割成小块。",
+    "src": [
+      [
+        "圣地亚哥动物园野生动物联盟：Ring-tailed Lemur Fact Sheet: Population & Conservation Status",
+        "https://ielc.libguides.com/sdzg/factsheets/ringtailedlemur/population",
+        "动物园/水族馆"
+      ],
+      [
+        "Folia Primatologica 2018：Restating the Case for a Sharp Population Decline in Lemur catta",
+        "https://pesquisa.bvsalud.org/portal/resource/en/mdl-30045037",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "野外数量和下降幅度存在学术争议，各方估计不一。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0717",
+    "aid": "MAM-036",
+    "sys": "沟通",
+    "f": "用“打喷嚏”投票决定去不去狩猎",
+    "d": "在博茨瓦纳对5个野犬群68次集群“动员”的观察发现，喷嚏越多，狗群越可能出发狩猎。投票并不完全平等：如果首领雌雄参与发起，几声喷嚏就够；如果是地位低的个体发起，大约需要10声。",
+    "h": "这是动物“群体决策”的生动例子，说明群体成员可以通过简单信号表达意愿。",
+    "m": "常见看法是打喷嚏只是清理鼻腔。研究显示，在非洲野犬中，喷嚏还可能是一种社交信号。",
+    "w": "动员时的喷嚏数量相当于“赞成票”，超过一定门槛，全群就会行动。",
+    "src": [
+      [
+        "Proceedings B 2017：Sneeze to leave（作者稿，纽芬兰纪念大学）",
+        "https://www.mun.ca/serg/sneeze.pdf",
+        "论文"
+      ],
+      [
+        "新南威尔士大学新闻：Something to sneeze about（2017）",
+        "https://www.unsw.edu.au/newsroom/news/2017/09/something-to-sneeze-about--democratic-voting-in-african-wild-dog",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0718",
+    "aid": "MAM-036",
+    "sys": "生存",
+    "f": "狩猎成功率很高",
+    "d": "非洲野犬靠耐力和分工狩猎，能长距离追赶猎物，成员之间还会轮流接力。常被引用的数据是狩猎成功率超过80%，而狮子约为30%。",
+    "h": "高效的合作狩猎让野犬成为研究动物协作的典型对象。",
+    "m": "非洲野犬和家犬、狼不是同一属，不能被驯化成宠物狗。",
+    "w": "团队协作和长距离追逐使猎物逐渐耗尽体力，提高了捕获率。",
+    "src": [
+      [
+        "国际野生生物保护学会（布朗克斯动物园）：African Wild Dogs: Cunning Canines",
+        "https://blog.wcs.org/photo/2020/07/25/african-wild-dogs-cunning-canines-national-zookeeper-week-bronx-zoo/",
+        "动物园/水族馆"
+      ],
+      [
+        "PBS Nature：African Wild Dog Fact Sheet",
+        "https://www.pbs.org/wnet/nature/blog/african-wild-dog-fact-sheet",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“80%”是科普资料常用数字，不同地区、不同研究的测量方法差别较大。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0719",
+    "aid": "MAM-036",
+    "sys": "繁殖",
+    "f": "雌性长大后离家，狗群共同养育幼崽",
+    "d": "非洲野犬群由一对占支配地位的繁殖个体带领，一窝通常10到12只幼崽。与多数群居动物不同，成年后离开原群去加入新群的通常是雌性。狩猎归来的成员会把食物带回给哺乳的母亲和幼崽，也会照顾受伤、生病的同伴。",
+    "h": "共同育幼和照顾弱者是合作社会的典型特征。",
+    "m": "常见误解是野犬“凶残、只顾自己”。实际上它们群内很少争斗，分享食物的行为很突出。",
+    "w": "群体共同承担育幼，让繁殖对可以生下很大的窝，提高种群增长潜力。",
+    "src": [
+      [
+        "国际爱护动物基金会：African wild dogs",
+        "https://www.ifaw.org/international/animals/african-wild-dogs",
+        "媒体"
+      ],
+      [
+        "PBS Nature：African Wild Dog Fact Sheet",
+        "https://www.pbs.org/wnet/nature/blog/african-wild-dog-fact-sheet",
+        "媒体"
+      ]
+    ],
+    "st": "待核实",
+    "note": "目前只有科普和保护组织资料，需补充研究论文。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0720",
+    "aid": "MAM-036",
+    "sys": "生存",
+    "f": "濒危：野外仅约6600只",
+    "d": "非洲野犬自1990年起被IUCN列为濒危，野外约6600只，分散在撒哈拉以南非洲的零碎种群中。威胁包括栖息地破碎、与人类冲突，以及从家犬传来的狂犬病、犬瘟热等疾病。",
+    "h": "保护野犬需要大面积连通的栖息地，也需要给周边家犬接种疫苗。",
+    "m": "野犬曾广泛分布于撒哈拉以南非洲的大部分地区，现在已从多数原有分布区消失。",
+    "w": "野犬群居、紧密接触，一旦传入疾病，可能整群死亡。",
+    "src": [
+      [
+        "国际野生生物保护学会（布朗克斯动物园）：African Wild Dogs: Cunning Canines",
+        "https://blog.wcs.org/photo/2020/07/25/african-wild-dogs-cunning-canines-national-zookeeper-week-bronx-zoo/",
+        "动物园/水族馆"
+      ],
+      [
+        "国际爱护动物基金会：African wild dogs",
+        "https://www.ifaw.org/uk/animals/african-wild-dogs",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0721",
+    "aid": "AVE-023",
+    "sys": "沟通",
+    "f": "“dee”越多，敌人越危险",
+    "d": "黑顶山雀发现停在树上的猛禽或地面捕食者时，会发出“chick-a-dee”报警叫声，召集同伴围攻。研究者用15种活体捕食者测试发现，叫声特征随捕食者大小变化：小而灵活、对山雀威胁更大的捕食者，会引来更多“dee”音节。回放实验表明，其他山雀能理解这些信息。",
+    "h": "这是鸟类叫声能编码具体信息的经典证据，说明“鸟语”比想象中复杂。",
+    "m": "常见误解是“越大的捕食者越危险”。对小型山雀来说，小型猛禽更灵活，威胁反而更大。",
+    "w": "山雀对飞行中的猛禽用另一种高频、低音量的“seet”叫声，提醒同伴立即躲避。",
+    "src": [
+      [
+        "Science 2005：Allometry of alarm calls（圣安德鲁斯大学）",
+        "https://research-portal.st-andrews.ac.uk/en/publications/allometry-of-alarm-calls-black-capped-chickadees-encode-informati/",
+        "论文"
+      ],
+      [
+        "华盛顿大学新闻（2005）",
+        "https://www.washington.edu/news/2005/06/23/chickadees-alarm-calls-carry-information-about-size-threat-of-predator/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0722",
+    "aid": "AVE-023",
+    "sys": "沟通",
+    "f": "别的鸟也在“偷听”山雀",
+    "d": "北美冬季的混合鸟群中，黑顶山雀是主要的“哨兵”，已知有24到50种鸟会对它的报警叫声作出反应。实验显示，红胸䴓不仅能听懂山雀的警报，还能分辨叫声中捕食者大小的信息：播放“小型捕食者”版本时，92%的试验中䴓会靠近扬声器。",
+    "h": "说明不同物种之间也能共享和利用信息，形成跨物种的“预警网络”。",
+    "m": "报警叫声不只是给同类听的；其他物种从中获益，也会影响山雀的社会关系。",
+    "w": "混合鸟群中的物种面对相同的捕食者，学会理解山雀的警报能提高自身生存率。",
+    "src": [
+      [
+        "PNAS 2007：Nuthatches eavesdrop on variations in heterospecific chickadee mobbing alarm calls（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1838489",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0723",
+    "aid": "AVE-023",
+    "sys": "神经",
+    "f": "秋天大脑里长出新神经元",
+    "d": "1994年对野生黑顶山雀的研究发现，海马体全年都有新神经元产生，但在秋季（10月）明显达到高峰，正好是它们大量贮藏食物的季节。研究者认为，新神经元可能帮助记住新的藏食地点。",
+    "h": "成年鸟脑中的神经再生研究，推动了人们对成年哺乳动物（包括人）神经再生的认识。",
+    "m": "“成年后大脑不再长新神经元”的旧观点，在鸟类研究中最早被动摇。",
+    "w": "神经元替换可能让大脑在需要大量新空间记忆时更新相关神经回路。",
+    "src": [
+      [
+        "PNAS 1994：Seasonal recruitment of hippocampal neurons in adult free-ranging black-capped chickadees（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC45198",
+        "论文"
+      ],
+      [
+        "Animal Behaviour 2022：贮食鸟海马体季节变化证据的评述",
+        "https://par.nsf.gov/servlets/purl/10388983",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "后续研究对海马体体积和神经元总数是否随季节变化结论不一，本条只采用“秋季新神经元增多”的发现。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0724",
+    "aid": "AVE-023",
+    "sys": "代谢",
+    "f": "冬夜主动降低体温省能量",
+    "d": "黑顶山雀体重只有10到12克，冬季不迁徙。为熬过寒冷的长夜，它们白天要大量进食积累脂肪，夜里则进入“受调节的低体温”状态，主动把体温降低约10°C，从而大幅减少夜间能量消耗。",
+    "h": "说明小型恒温动物在极端寒冷中也有灵活的生理调节手段。",
+    "m": "常见误解是喂鸟器对山雀过冬至关重要。一项长期研究发现，能吃到喂鸟器食物的山雀并不会因此依赖它，过冬存活率也没有明显差别。",
+    "w": "低体温类似一种浅度蛰伏，但体温被控制在一定水平，能在需要时恢复。",
+    "src": [
+      [
+        "Journal of Comparative Physiology：黑顶山雀的颤抖、体温与代谢研究",
+        "https://link.springer.com/doi/10.1007/BF00692303",
+        "论文"
+      ],
+      [
+        "汉密尔顿学院：Black Capped Chickadee（冬季物种）",
+        "https://courses.hamilton.edu/winter-species/black-capped-chickadee",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0725",
+    "aid": "REP-023",
+    "sys": "繁殖",
+    "f": "高温能让“基因上的雄性”变成雌性",
+    "d": "鬃狮蜥的性别通常由性染色体决定：ZZ为雄性，ZW为雌性。但如果卵在约34°C下孵化，即使是ZZ个体也会全部孵成雌性。2015年的研究在野外捕获的131只鬃狮蜥中，发现11只是这种“性反转”的ZZ雌性，主要来自分布区较热的北部。这是首次在野外证实爬行动物发生性反转。",
+    "h": "气候变暖可能改变这类爬行动物的性别比例，进而影响种群前景。",
+    "m": "常见误解是爬行动物要么完全由基因决定性别，要么完全由温度决定。鬃狮蜥两种机制同时存在，温度可以“覆盖”基因。",
+    "w": "高温干扰了由Z染色体剂量决定的发育途径，使胚胎朝雌性方向发育。",
+    "src": [
+      [
+        "Nature 2015：Sex reversal triggers the rapid transition from genetic to temperature-dependent sex（澳大利亚国立大学）",
+        "https://researchportalplus.anu.edu.au/en/publications/sex-reversal-triggers-the-rapid-transition-fromgenetic-to-tempera/",
+        "论文"
+      ],
+      [
+        "Nature Reviews Genetics 2015：研究要点",
+        "https://www.nature.com/articles/nrg3977",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0726",
+    "aid": "REP-023",
+    "sys": "遗传",
+    "f": "一代之内从“基因定性别”变成“温度定性别”",
+    "d": "研究者让野外发现的性反转雌性（ZZ）与普通雄性（ZZ）交配，后代全都是ZZ，没有W染色体，这些后代的性别就完全由孵化温度决定：温度高的窝孵出雌性，低的窝孵出雄性。研究还发现，性反转的母亲产卵比普通母亲更多。",
+    "h": "这为“性别决定机制如何在演化中快速切换”提供了实验证据。",
+    "m": "人们常以为性别决定机制的演化需要漫长时间；鬃狮蜥显示，在合适条件下一代就能发生转换。",
+    "w": "当W染色体从种群中消失，温度就成为唯一的决定因素。",
+    "src": [
+      [
+        "堪培拉大学新闻：Reptile sex switch in the wild（2015）",
+        "https://canberra.edu.au/about-uc/media/monitor/2015/july/reptile-sex-switch-in-the-wild",
+        "大学"
+      ],
+      [
+        "Nature 2015：Sex reversal triggers the rapid transition from genetic to temperature-dependent sex（澳大利亚国立大学）",
+        "https://researchportalplus.anu.edu.au/en/publications/sex-reversal-triggers-the-rapid-transition-fromgenetic-to-tempera/",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0727",
+    "aid": "REP-023",
+    "sys": "神经",
+    "f": "睡觉时也有“快速眼动睡眠”",
+    "d": "过去认为慢波睡眠和快速眼动（REM）睡眠只存在于哺乳动物和鸟类。2016年研究者记录鬃狮蜥睡眠时的脑电，发现它也有类似的两种睡眠状态，并且以约80秒为周期非常规律地交替，持续6到10小时。",
+    "h": "这说明两种睡眠状态可能在哺乳类、鸟类和爬行类的共同祖先中就已出现，有助于理解睡眠的演化起源。",
+    "m": "常见误解是爬行动物的睡眠只是简单的“不动”。鬃狮蜥的大脑在睡眠中有复杂的节律活动。",
+    "w": "后续对另一种蜥蜴（阿根廷黑白泰加蜥）的研究也找到两种睡眠状态，但没有如此规律的周期，说明不同蜥蜴之间存在差异。",
+    "src": [
+      [
+        "Science 2016：Slow waves, sharp waves, ripples, and REM in sleeping dragons（PubMed）",
+        "https://pubmed.ncbi.nlm.nih.gov/27126045/",
+        "论文"
+      ],
+      [
+        "PMC 2018：两种蜥蜴睡眠状态的比较",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6181266",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0728",
+    "aid": "REP-023",
+    "sys": "神经",
+    "f": "爬行动物也有“屏状核”",
+    "d": "2020年的研究在鬃狮蜥脑中找到了与哺乳动物屏状核相对应的结构，并发现它是慢波睡眠中“尖波—涟漪”信号的来源；损毁这一区域，尖波—涟漪就会减少。2023年的研究进一步发现，在REM样睡眠中，左右两侧大脑会出现一种由中脑产生的“竞争”节律。",
+    "h": "屏状核在哺乳动物中被认为与意识和注意有关，爬行动物中的发现为比较不同动物的大脑提供了线索。",
+    "m": "人们常以为爬行动物大脑结构“原始简单”。研究显示，它们的大脑中有许多与哺乳动物对应的结构。",
+    "w": "屏状核接受中脑和后脑的输入，并广泛投射到前脑，适合作为同步全脑活动的“节拍器”。",
+    "src": [
+      [
+        "Nature 2020：A claustrum in reptiles and its role in slow-wave sleep（马普学会）",
+        "https://pure.mpg.de/pubman/item/item_3284919_1/component/file_3287320/s41586-020-1993-6.pdf",
+        "论文"
+      ],
+      [
+        "Nature 2023：Interhemispheric competition during sleep（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10097603",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0729",
+    "aid": "FIS-021",
+    "sys": "遗传",
+    "f": "进入淡水后，“盔甲”反复消失",
+    "d": "海洋中的三刺鱼身体两侧通常有一排32到36块骨板。约1万到2万年前冰川融化后，海洋三刺鱼进入无数新形成的湖泊和溪流，许多淡水种群独立地失去了大部分骨板。研究发现，这主要由同一个基因Eda决定，而且各地淡水种群用的是同一个古老的低骨板等位基因。",
+    "h": "Eda基因在人类中参与毛发和牙齿发育，三刺鱼研究帮助理解这类基因如何影响形态。",
+    "m": "常见误解是平行演化需要每次都出现新突变。三刺鱼显示，海洋种群中早已低频存在的变异，可以在各地淡水环境中被反复选择。",
+    "w": "后续研究发现，变化主要发生在调控Eda表达的DNA区域，而不是蛋白质本身。",
+    "src": [
+      [
+        "Science 2005：Widespread Parallel Evolution in Sticklebacks by Repeated Fixation of Ectodysplasin Alleles（美国国家人类基因组研究所）",
+        "https://www.genome.gov/Pages/About/NACHGR/Feb2006NACHGRAgenda/ScienceKingsley.pdf",
+        "论文"
+      ],
+      [
+        "eLife 2015：A recurrent regulatory change underlying altered expression of the stickleback armor plates gene EDA（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4384742",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0730",
+    "aid": "FIS-021",
+    "sys": "遗传",
+    "f": "丢掉腹棘：删掉一段“开关”DNA",
+    "d": "大多数三刺鱼腹部有一对骨质腹棘，但二十多个独立的淡水种群部分或完全失去了腹部骨骼。2010年的研究发现，原因是Pitx1基因附近一段只在腹部起作用的增强子被删除；Pitx1蛋白本身没变，只是在腹部不再表达。把完整的增强子重新导入后，腹棘又长了回来。",
+    "h": "这是“只改调控区就能带来大幅形态变化”的经典例子，Pitx1在哺乳动物中也与后肢发育有关。",
+    "m": "常见误解是重大形态变化需要很多基因的累积改变。这个例子说明，一次调控突变就可能产生显著且有利的变化。",
+    "w": "Pitx1完全失活在实验动物中是致死的；只删掉腹部的“开关”，可以避免影响其他器官。",
+    "src": [
+      [
+        "Science 2010：Adaptive evolution of pelvic reduction in sticklebacks by recurrent deletion of a Pitx1 enhancer（PubMed）",
+        "https://pubmed.ncbi.nlm.nih.gov/20007865/",
+        "论文"
+      ],
+      [
+        "同一论文 PMC 全文",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3109066",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0731",
+    "aid": "FIS-021",
+    "sys": "繁殖",
+    "f": "雄鱼用肾脏分泌的“胶水”筑巢",
+    "d": "繁殖季节，雄性三刺鱼喉部变红，用植物碎屑和沙子搭成隧道状的巢，再用肾脏分泌的一种叫“spiggin”的蛋白胶把材料粘牢。研究发现，巢的整洁程度与雄鱼肾脏的相对大小有关，雌鱼可能通过“看巢”了解雄鱼的健康状况。",
+    "h": "这是少见的由动物自身分泌物制作的建筑材料，水流越急，雄鱼分泌的胶越多。",
+    "m": "人们常以为鱼类很少有复杂的筑巢行为，三刺鱼的巢甚至比一些鸟巢还精细。",
+    "w": "肾脏分泌胶的能力受雄激素调节，因而与雄鱼的繁殖状态相关联。",
+    "src": [
+      [
+        "Behavioral Ecology 2001：Nests as ornaments: Revealing construction by male sticklebacks（阿伯里斯特威斯大学）",
+        "https://research.aber.ac.uk/en/publications/nests-as-ornaments-revealing-construction-by-male-sticklebacks/",
+        "论文"
+      ],
+      [
+        "PMC 2014：三刺鱼 spiggin 胶基因表达与水流",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4020685",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0732",
+    "aid": "FIS-021",
+    "sys": "繁殖",
+    "f": "由爸爸独自照顾鱼卵",
+    "d": "雌鱼在巢中产卵后，由雄鱼单独照料：它守卫鱼卵、驱赶靠近的鱼，并用胸鳍扇动水流给鱼卵供氧、清除废物，持续约6到7天直到孵化，之后还会保护幼鱼一段时间。研究还发现，筑巢用的胶有抑制细菌和真菌生长的作用，接触过父亲胶液的鱼卵更容易发育孵化。",
+    "h": "三刺鱼被用来研究“父亲育幼如何改变雄性生理和后代行为”。",
+    "m": "常见误解是动物中照顾后代的总是母亲。在许多鱼类中，父亲承担全部育幼工作。",
+    "w": "扇水能保证巢内水流和氧气供应，抗菌胶则减少鱼卵感染。",
+    "src": [
+      [
+        "美国国立综合医学科学研究所：雄性三刺鱼的父亲育幼研究",
+        "https://www.nigms.nih.gov/node/144606",
+        "政府机构"
+      ],
+      [
+        "Male three-spined sticklebacks make antibiotic nests（宾州州立大学学术库）",
+        "https://pure.psu.edu/en/publications/male-three-spined-sticklebacks-gasterosteus-aculeatus-make-antibi/",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0733",
+    "aid": "AMP-021",
+    "sys": "生存",
+    "f": "冬天能被冻住再复活",
+    "d": "灰树蛙是少数能耐受身体部分结冰的蛙类之一。秋冬气温下降时，它们会在体内积累甘油等抗冻物质（同属的科普灰树蛙还积累葡萄糖和尿素），帮助细胞在体液结冰时存活。",
+    "h": "研究这类冻融耐受机制，可能对器官低温保存等医学技术有启发。",
+    "m": "常见误解是所有蛙类冬天都在水底冬眠。灰树蛙在陆地落叶层下过冬，会经历真正的冰冻。",
+    "w": "甘油等小分子能降低细胞内的冰点并减少细胞脱水和损伤。",
+    "src": [
+      [
+        "Journal of Experimental Biology 2003：灰树蛙两个物种的能量储备与冷冻反应",
+        "https://cob.silverchair.com/jeb/article/206/16/2859/13723/Geographic-variation-in-energy-storage-and",
+        "论文"
+      ],
+      [
+        "Journal of Comparative Physiology B 2018：The cryoprotectant system of Cope's gray treefrog（PMC）",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6006228/",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0734",
+    "aid": "AMP-021",
+    "sys": "遗传",
+    "f": "一个“双倍染色体”的物种，独立起源至少三次",
+    "d": "灰树蛙是四倍体，染色体数量是近缘的科普灰树蛙（二倍体）的两倍。两者外形几乎无法区分，常同域分布。研究认为，四倍体的灰树蛙至少三次独立地从二倍体祖先演化而来。",
+    "h": "这是脊椎动物中通过染色体加倍形成新物种的少见例子。",
+    "m": "人们常以为多倍体只在植物中常见。灰树蛙说明动物中也可以通过多倍化形成新物种。",
+    "w": "染色体加倍改变了细胞大小，也改变了雄蛙叫声的节奏，使两个物种的雌蛙能区分同类。",
+    "src": [
+      [
+        "Journal of Experimental Biology 2003（PDF）：灰树蛙物种复合体与四倍体起源",
+        "https://cob.silverchair.com/jeb/article-pdf/206/16/2859/1245644/2859.pdf",
+        "论文"
+      ],
+      [
+        "弗吉尼亚大学山湖生物站：Hyla versicolor",
+        "https://mlbs.virginia.edu/organism/hyla_versicolor",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0735",
+    "aid": "AMP-021",
+    "sys": "沟通",
+    "f": "靠叫声节奏分辨同类",
+    "d": "两种灰树蛙叫声的频率范围大致重叠，主要区别在于脉冲速率：科普灰树蛙每秒约35到70个脉冲，灰树蛙每秒约10到35个（未按温度校正）。雌蛙会根据脉冲速率选择同种雄蛙；在同种之中，雌蛙还明显偏好叫声更长的雄蛙。",
+    "h": "这是研究声音信号如何维持物种界限、驱动性选择的经典系统。",
+    "m": "看起来一模一样的蛙，可能是两个物种；分辨它们最可靠的方法是听叫声。",
+    "w": "叫声更长需要更多能量，可能反映雄蛙的体能状况。",
+    "src": [
+      [
+        "PMC 2008：Phonotactic selectivity in two cryptic species of gray treefrogs",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2559977",
+        "论文"
+      ],
+      [
+        "PMC 2009：Experimental analysis of multivariate female choice in gray treefrogs",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2763017",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0736",
+    "aid": "AMP-021",
+    "sys": "皮肤与体色",
+    "f": "皮肤颜色随环境在灰、绿、褐之间变化",
+    "d": "灰树蛙粗糙的皮肤可以在灰色、褐色、绿色或珍珠灰之间变化，与季节和湿度等有关，能很好地融入树皮或树叶背景。只有雄蛙会鸣叫，这让雄蛙更容易被捕食者发现。",
+    "h": "它们常在住宅附近出现，了解变色可避免把同一只蛙误认成不同物种。",
+    "m": "常见误解是“灰树蛙一定是灰色的”。它可能是绿色的，变色速度比变色龙慢。",
+    "w": "皮肤中的色素细胞会根据环境条件调整色素分布。",
+    "src": [
+      [
+        "弗吉尼亚大学山湖生物站：Hyla versicolor",
+        "https://mlbs.virginia.edu/organism/hyla_versicolor",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0737",
+    "aid": "INS-023",
+    "sys": "繁殖",
+    "f": "用幼虫吐的丝把树叶“缝”成巢",
+    "d": "黄猄蚁在树上筑巢：工蚁先把树叶拉拢，再叼着即将化蛹的幼虫在叶缘间来回移动，用幼虫吐出的丝把叶片粘合起来。工蚁轻轻挤压幼虫，提示它吐丝。",
+    "h": "这是社会昆虫合作的经典例子，也被用来研究集体行为和群体机器人。",
+    "m": "人们常以为只有蚕、蜘蛛等会利用丝。黄猄蚁把“自己做茧用的丝”变成了全群的建筑材料。",
+    "w": "黄猄蚁的幼虫不为自己做茧，丝全部用于筑巢，蛹在巢内裸露发育。",
+    "src": [
+      [
+        "Gadagkar 2021（印度科学研究所）：Weaving with Silk, the Ant Way",
+        "https://eprints.iisc.ac.in/69575/1/Gadagkar%20-%202021%20-%20More%20Fun%20Than%20Fun%20-%20Weaving%20with%20Silk%2C%20the%20Ant%20Way.pdf",
+        "大学"
+      ],
+      [
+        "Hölldobler & Wilson《The Ants》第19章（AntWiki）",
+        "https://antwiki.org/wiki/The_Ants_Chapter_19",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0738",
+    "aid": "INS-023",
+    "sys": "运动",
+    "f": "工蚁连成“活链条”拉拢树叶",
+    "d": "当两片叶子距离太远时，黄猄蚁工蚁会一只抓住另一只的腰部，连成长链，跨过空隙后一起用力把叶缘拉到一起；多条平行链还会相互加固。在会编织巢的四个蚂蚁属中，只有织叶蚁属在铺丝前会先主动弯折叶片形成巢室。",
+    "h": "这种自组织协作被工程师用来研究分布式机器人和群体决策。",
+    "m": "这些“链条”没有指挥者，是每只蚂蚁按简单规则行动的结果。",
+    "w": "部分蚂蚁负责拉、部分负责固定，像棘轮一样逐步把叶片拉近。",
+    "src": [
+      [
+        "PLOS ONE 2014：Pulling Chain Formation in the Nest-Weaving Ant Oecophylla smaragdina（詹姆斯库克大学）",
+        "https://researchonline.jcu.edu.au/32841/1/Bochynek%202014%20Plos%20One-2.pdf",
+        "论文"
+      ],
+      [
+        "密歇根大学 Animal Diversity Web：Oecophylla longinoda",
+        "https://animaldiversity.org/accounts/Oecophylla_longinoda/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0739",
+    "aid": "INS-023",
+    "sys": "生存",
+    "f": "最早有文字记载的生物防治",
+    "d": "晋代嵇含所著《南方草木状》（约公元304年）记载，交趾人出售装在袋中的蚁巢，柑橘园没有这种蚂蚁就会被害虫严重危害。这被认为是世界上最早的生物防治文字记录，后世多部农书也有类似记载。",
+    "h": "直到今天，越南、中国、澳大利亚等地仍在柑橘、芒果等果园中利用黄猄蚁控制害虫，减少农药使用。",
+    "m": "常见误解是生物防治是现代发明。中国古代果农一千七百多年前就在利用天敌防虫。",
+    "w": "黄猄蚁占据树冠、捕食多种害虫并驱赶其他昆虫；果农用竹竿等搭“桥”，帮助蚂蚁在果树之间移动。",
+    "src": [
+      [
+        "Agricultural and Forest Entomology 2008：A historical review of research on the weaver ant Oecophylla in biological control",
+        "https://agroinsight.com/downloads/Articles-Sustainable-Agriculture/7_AFE%20Review%20paper%20Oecophylla%20in%20biological%20control%20-%20Van%20Mele%202008.pdf",
+        "论文"
+      ],
+      [
+        "Biological Control 2014：Biological control of arthropod pests in citrus orchards in China（佛罗里达大学存档）",
+        "https://swfrec.ifas.ufl.edu/hlb/database/pdf/25_Niu_14.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0740",
+    "aid": "INS-023",
+    "sys": "代谢",
+    "f": "会“养”介壳虫取蜜露",
+    "d": "黄猄蚁除了捕食其他昆虫，还会照看介壳虫、粉蚧等吸食植物汁液的昆虫，取食它们分泌的蜜露，并把其他蚂蚁赶出这些区域。",
+    "h": "这意味着在果园利用黄猄蚁时，要留意它可能保护某些刺吸式害虫。",
+    "m": "“益虫”和“害虫”的界限并不绝对：黄猄蚁既控制很多害虫，也可能间接帮助介壳虫。",
+    "w": "蜜露为蚁群提供糖分，介壳虫则得到保护，二者形成互利关系。",
+    "src": [
+      [
+        "Frontiers in Ecology and Evolution 2019：Weaver Ants Provide Ecosystem Services to Tropical Tree Crops",
+        "https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2019.00120/full",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0741",
+    "aid": "ANN-003",
+    "sys": "生存",
+    "f": "达尔文最后一本书写的就是蚯蚓",
+    "d": "1881年，达尔文出版了最后一本科学著作《腐殖土的形成与蚯蚓的作用》，总结了四十多年的观察和实验。书中第一次系统证明，蚯蚓在分解有机物、翻动和更新表层土壤方面作用巨大，甚至能让地面上的石块和古建筑遗迹慢慢下沉、被土覆盖。",
+    "h": "这本书奠定了土壤生物扰动研究的基础，也让人们认识到蚯蚓对农业的价值。",
+    "m": "常见误解是达尔文只研究演化。他从职业生涯开始到结束都在研究蚯蚓，这本书在当时还很畅销。",
+    "w": "蚯蚓吞下泥土和落叶，排出细碎的粪粒（蚓粪），长年累月把深层土壤带到地表。",
+    "src": [
+      [
+        "Nature 1981：Charles Darwin and earthworms",
+        "https://www.nature.com/articles/293429b0.pdf",
+        "论文"
+      ],
+      [
+        "Applied and Environmental Soil Science 2010：达尔文对蚯蚓行为的观察",
+        "https://doaj.org/article/2f90f2c537fa491181fc1d634489a3bf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0742",
+    "aid": "ANN-003",
+    "sys": "生存",
+    "f": "在北美北部森林，它是外来入侵者",
+    "d": "北美五大湖地区等曾被冰川覆盖的地方，原生蚯蚓在1万多年前的冰期中消失，此后森林在没有蚯蚓的情况下演化。欧洲移民带来的蚯蚓（包括这种常被用作钓饵的“夜爬蚯蚓”）进入后，吃掉森林地表的落叶层，使一些硬木林下的植物和树苗大幅减少。",
+    "h": "对农田有益的蚯蚓，放到原本没有蚯蚓的森林中可能造成破坏；钓鱼者不要随意丢弃剩余的蚯蚓。",
+    "m": "“蚯蚓总是对土壤有益”并不绝对；是否有益取决于生态系统原本是否适应蚯蚓。",
+    "w": "落叶层是许多林下植物种子萌发和幼苗生长的环境，蚯蚓快速消耗落叶层，改变了土壤结构和养分循环。",
+    "src": [
+      [
+        "明尼苏达大学 Great Lakes Worm Watch：About the Forest",
+        "https://wormwatch.d.umn.edu/forest-ecology-and-worms/forest-ecology/about-forest",
+        "大学"
+      ],
+      [
+        "明尼苏达州自然资源部：Earthworms",
+        "https://dnr.state.mn.us/invasives/terrestrialanimals/earthworms/index.html",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0743",
+    "aid": "ANN-003",
+    "sys": "运动",
+    "f": "挖垂直深洞，夜里把落叶拖进洞里",
+    "d": "欧洲普通蚯蚓会挖较深的垂直洞穴，夜里爬到地面，把落叶等拖进洞口。达尔文观察到它们拖拽叶片时常常选择叶片较尖的一端，认为这显示出某种“看似有智力”的行为。",
+    "h": "这种行为把地表有机物带入土壤深处，促进养分循环。",
+    "m": "常见误解是蚯蚓只会在土里漫无目的地钻。它们的取食和挖洞行为有一定规律。",
+    "w": "蚯蚓用体表的刚毛固定身体、借体壁肌肉收缩前进，并通过吞食泥土开路。",
+    "src": [
+      [
+        "Nature 1981：Charles Darwin and earthworms",
+        "https://www.nature.com/articles/293429b0.pdf",
+        "论文"
+      ],
+      [
+        "达尔文《The Formation of Vegetable Mould through the Action of Worms》（古腾堡计划）",
+        "https://gutenberg.org/files/2355/2355-h/2355-h.htm",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“常从叶片较尖的一端拖拽”来自达尔文原书的观察，未在其他来源中复核。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0744",
+    "aid": "ANN-003",
+    "sys": "生存",
+    "f": "在北美多个州被列为入侵物种",
+    "d": "明尼苏达州的陆生蚯蚓全部是来自欧洲和亚洲的外来种，至少已有15种。在美国南部和太平洋西北部等未被冰川覆盖的地区，则有100多种原生蚯蚓。研究发现，离道路越近的森林，蚯蚓入侵越严重，说明人类活动是主要传播途径。",
+    "h": "防止蚯蚓扩散的建议包括：不要把钓饵蚯蚓丢在野外，转移土壤和堆肥时多加注意。",
+    "m": "“北美本来就有蚯蚓”只对南部未冰封地区成立；北方的蚯蚓几乎都是外来的。",
+    "w": "蚯蚓自身扩散很慢，长距离传播主要依靠人类搬运。",
+    "src": [
+      [
+        "明尼苏达州自然资源部：Earthworms",
+        "https://dnr.state.mn.us/invasives/terrestrialanimals/earthworms/index.html",
+        "政府机构"
+      ],
+      [
+        "Holdsworth 等 2007：北方硬木林蚯蚓入侵的区域调查（明尼苏达大学学术库）",
+        "https://conservancy.umn.edu/bitstream/11299/174626/1/Holdsworth%20et%20al%202007.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
   }
 ]

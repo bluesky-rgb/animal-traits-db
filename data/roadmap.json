@@ -143,6 +143,10 @@
         [
           "第21批：新增 8 种（虎鲸、灰狼、北美星鸦、网纹蟒、剑鱼、东部红点蝾螈、长戟大兜虫、千孔鹿角珊瑚），32 条特点",
           true
+        ],
+        [
+          "第22批：新增 8 种（环尾狐猴、非洲野犬、黑顶山雀、中部鬃狮蜥、三刺鱼、灰树蛙、黄猄蚁、欧洲普通蚯蚓），32 条特点",
+          true
         ]
       ]
     },
@@ -216,7 +220,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 34,
+      "target": 36,
       "batch": 1,
       "candidates": [
         [
@@ -354,6 +358,14 @@
         [
           "灰狼",
           "Canis lupus"
+        ],
+        [
+          "环尾狐猴",
+          "Lemur catta"
+        ],
+        [
+          "非洲野犬",
+          "Lycaon pictus"
         ]
       ]
     },
@@ -362,7 +374,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 22,
+      "target": 23,
       "batch": 2,
       "candidates": [
         [
@@ -448,6 +460,10 @@
         [
           "北美星鸦",
           "Nucifraga columbiana"
+        ],
+        [
+          "黑顶山雀",
+          "Poecile atricapillus"
         ]
       ]
     },
@@ -456,7 +472,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 22,
+      "target": 23,
       "batch": 2,
       "candidates": [
         [
@@ -542,6 +558,10 @@
         [
           "网纹蟒",
           "Malayopython reticulatus"
+        ],
+        [
+          "中部鬃狮蜥",
+          "Pogona vitticeps"
         ]
       ]
     },
@@ -554,7 +574,7 @@
         "肺鱼纲",
         "腔棘鱼纲"
       ],
-      "target": 20,
+      "target": 21,
       "batch": 3,
       "candidates": [
         [
@@ -636,6 +656,10 @@
         [
           "剑鱼",
           "Xiphias gladius"
+        ],
+        [
+          "三刺鱼",
+          "Gasterosteus aculeatus"
         ]
       ]
     },
@@ -644,7 +668,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 20,
+      "target": 21,
       "batch": 3,
       "candidates": [
         [
@@ -726,6 +750,10 @@
         [
           "东部红点蝾螈",
           "Notophthalmus viridescens"
+        ],
+        [
+          "灰树蛙",
+          "Dryophytes versicolor"
         ]
       ]
     },
@@ -734,7 +762,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 22,
+      "target": 23,
       "batch": 4,
       "candidates": [
         [
@@ -824,6 +852,10 @@
         [
           "长戟大兜虫",
           "Dynastes hercules"
+        ],
+        [
+          "黄猄蚁",
+          "Oecophylla smaragdina"
         ]
       ]
     },
@@ -901,7 +933,7 @@
         "色矛纲",
         "珊瑚纲"
       ],
-      "target": 21,
+      "target": 22,
       "batch": 5,
       "candidates": [
         [
@@ -983,6 +1015,10 @@
         [
           "千孔鹿角珊瑚",
           "Acropora millepora"
+        ],
+        [
+          "欧洲普通蚯蚓",
+          "Lumbricus terrestris"
         ]
       ]
     }

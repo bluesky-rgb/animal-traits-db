@@ -5378,5 +5378,229 @@
       ]
     ],
     "upd": "2026-12-08"
+  },
+  {
+    "aid": "MAM-035",
+    "cn": "环尾狐猴",
+    "alias": "节尾狐猴",
+    "en": "Ring-tailed lemur",
+    "sci": "Lemur catta",
+    "cls": "哺乳纲",
+    "ord": "灵长目",
+    "fam": "狐猴科",
+    "range": "马达加斯加南部和西南部",
+    "env": "陆地（干燥森林、灌丛、河岸林）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "果实、树叶、花等，以植物为主",
+    "iucn": "濒危（EN）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "杜克狐猴中心：Ring-tailed lemur",
+        "https://lemur.duke.edu/discover/meet-the-lemurs/ring-tailed-lemur"
+      ],
+      [
+        "圣地亚哥动物园野生动物联盟：Ring-tailed Lemur Fact Sheet: Population & Conservation Status",
+        "https://ielc.libguides.com/sdzg/factsheets/ringtailedlemur/population"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "MAM-036",
+    "cn": "非洲野犬",
+    "alias": "非洲猎犬、杂色狼",
+    "en": "African wild dog / Painted dog",
+    "sci": "Lycaon pictus",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "犬科",
+    "range": "撒哈拉以南非洲，现仅存于分散的保护区和偏远地区",
+    "env": "陆地（草原、林地、灌丛）",
+    "size": "体长约75到110厘米，体重约18到36千克",
+    "life": "资料不详",
+    "diet": "以中型羚羊等有蹄类为主",
+    "iucn": "濒危（EN）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Proceedings B 2017：Sneeze to leave: African wild dogs use variable quorum thresholds（作者稿）",
+        "https://www.mun.ca/serg/sneeze.pdf"
+      ],
+      [
+        "国际野生生物保护学会（布朗克斯动物园）：African Wild Dogs: Cunning Canines",
+        "https://blog.wcs.org/photo/2020/07/25/african-wild-dogs-cunning-canines-national-zookeeper-week-bronx-zoo/"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "AVE-023",
+    "cn": "黑顶山雀",
+    "alias": "黑帽山雀",
+    "en": "Black-capped chickadee",
+    "sci": "Poecile atricapillus",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "山雀科",
+    "range": "北美洲北部，从阿拉斯加、加拿大到美国北半部",
+    "env": "陆地（落叶林、混交林、林缘和城镇庭院）",
+    "size": "体长约13厘米，体重约10到12克",
+    "life": "资料不详",
+    "diet": "昆虫、蜘蛛、种子和浆果；秋冬会贮藏食物",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Science 2005：Allometry of alarm calls: Black-capped chickadees encode information about predator size（圣安德鲁斯大学）",
+        "https://research-portal.st-andrews.ac.uk/en/publications/allometry-of-alarm-calls-black-capped-chickadees-encode-informati/"
+      ],
+      [
+        "PNAS 1994：Seasonal recruitment of hippocampal neurons in adult free-ranging black-capped chickadees（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC45198"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "REP-023",
+    "cn": "中部鬃狮蜥",
+    "alias": "鬃狮蜥、内陆鬃狮蜥",
+    "en": "Central bearded dragon",
+    "sci": "Pogona vitticeps",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "鬣蜥科",
+    "range": "澳大利亚东部和中部内陆",
+    "env": "陆地（干旱和半干旱的林地、灌丛、荒漠）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "杂食：昆虫和植物",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Nature 2015：Sex reversal triggers the rapid transition from genetic to temperature-dependent sex（澳大利亚国立大学）",
+        "https://researchportalplus.anu.edu.au/en/publications/sex-reversal-triggers-the-rapid-transition-fromgenetic-to-tempera/"
+      ],
+      [
+        "Science 2016：Slow waves, sharp waves, ripples, and REM in sleeping dragons（PubMed）",
+        "https://pubmed.ncbi.nlm.nih.gov/27126045/"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "FIS-021",
+    "cn": "三刺鱼",
+    "alias": "三棘刺鱼",
+    "en": "Three-spined stickleback",
+    "sci": "Gasterosteus aculeatus",
+    "cls": "辐鳍鱼纲",
+    "ord": "刺鱼目",
+    "fam": "刺鱼科",
+    "range": "北半球温带和寒带的沿海、河口及淡水湖泊、溪流",
+    "env": "海水、半咸水和淡水",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "小型无脊椎动物",
+    "iucn": "无危（LC）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "Science 2005：Widespread Parallel Evolution in Sticklebacks by Repeated Fixation of Ectodysplasin Alleles（美国国家人类基因组研究所）",
+        "https://www.genome.gov/Pages/About/NACHGR/Feb2006NACHGRAgenda/ScienceKingsley.pdf"
+      ],
+      [
+        "Science 2010：Adaptive evolution of pelvic reduction in sticklebacks by recurrent deletion of a Pitx1 enhancer（PubMed）",
+        "https://pubmed.ncbi.nlm.nih.gov/20007865/"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "AMP-021",
+    "cn": "灰树蛙",
+    "alias": "东部灰树蛙、四倍体灰树蛙",
+    "en": "Gray treefrog",
+    "sci": "Dryophytes versicolor",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "雨蛙科",
+    "range": "美国东部大部分地区和加拿大东南部",
+    "env": "水陆两栖（林地树上，繁殖期到池塘）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "昆虫等小型无脊椎动物",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "弗吉尼亚大学山湖生物站：Hyla versicolor",
+        "https://mlbs.virginia.edu/organism/hyla_versicolor"
+      ],
+      [
+        "Journal of Experimental Biology 2003：灰树蛙两个物种的能量储备与冷冻反应",
+        "https://cob.silverchair.com/jeb/article/206/16/2859/13723/Geographic-variation-in-energy-storage-and"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "INS-023",
+    "cn": "黄猄蚁",
+    "alias": "织叶蚁、黄柑蚁",
+    "en": "Asian weaver ant",
+    "sci": "Oecophylla smaragdina",
+    "cls": "昆虫纲",
+    "ord": "膜翅目",
+    "fam": "蚁科",
+    "range": "南亚、东南亚、中国南方及澳大利亚北部",
+    "env": "陆地（专门在树上用叶片筑巢）",
+    "size": "工蚁约5到7毫米",
+    "life": "资料不详",
+    "diet": "捕食其他昆虫，也取食蚜虫、介壳虫分泌的蜜露",
+    "iucn": "未评估（NE）",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "Agricultural and Forest Entomology 2008：A historical review of research on the weaver ant Oecophylla in biological control",
+        "https://agroinsight.com/downloads/Articles-Sustainable-Agriculture/7_AFE%20Review%20paper%20Oecophylla%20in%20biological%20control%20-%20Van%20Mele%202008.pdf"
+      ],
+      [
+        "PLOS ONE 2014：黄猄蚁筑巢拉链行为研究（詹姆斯库克大学）",
+        "https://researchonline.jcu.edu.au/32841/1/Bochynek%202014%20Plos%20One-2.pdf"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "ANN-003",
+    "cn": "欧洲普通蚯蚓",
+    "alias": "陆正蚓、夜爬蚯蚓",
+    "en": "Common earthworm / Nightcrawler",
+    "sci": "Lumbricus terrestris",
+    "cls": "寡毛纲",
+    "ord": "后孔寡毛目",
+    "fam": "正蚓科",
+    "range": "原产欧洲，随农业和钓饵贸易传播到世界多地，包括北美",
+    "env": "陆地（土壤中，挖深的垂直洞穴）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "落叶等有机物和土壤",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "明尼苏达大学 Great Lakes Worm Watch：About the Forest",
+        "https://wormwatch.d.umn.edu/forest-ecology-and-worms/forest-ecology/about-forest"
+      ],
+      [
+        "Applied and Environmental Soil Science 2010：达尔文对蚯蚓行为的观察",
+        "https://doaj.org/article/2f90f2c537fa491181fc1d634489a3bf"
+      ]
+    ],
+    "upd": "2026-12-08"
   }
 ]
