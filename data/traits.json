@@ -8233,5 +8233,1135 @@
     "st": "已核实",
     "note": "",
     "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0308",
+    "aid": "AVE-010",
+    "sys": "繁殖",
+    "f": "一窝只下1枚蛋，孵50天；雌鸟5到6岁、雄鸟6到8岁才开始繁殖。",
+    "d": "华丽琴鸟每窝只产1枚卵，孵化期约50天，雏鸟在巢中再待约47天，离巢后8到9个月才独立。雌鸟5到6岁才第一次繁殖，雄鸟要到6到8岁。繁殖成功率波动很大（约11%到64%），主要失败原因是被捕食，但成鸟寿命长。",
+    "h": "",
+    "m": "",
+    "w": "产得少、长得慢，但活得久——用长寿来弥补低繁殖率。",
+    "src": [
+      [
+        "Birds of the World（康奈尔鸟类学实验室）：Superb Lyrebird",
+        "https://www.hbw.com/node/57584",
+        "大学"
+      ],
+      [
+        "PBS Nature：Superb Lyrebird Fact Sheet",
+        "https://www.pbs.org/wnet/nature/blog/superb-lyrebird-fact-sheet",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0309",
+    "aid": "AVE-010",
+    "sys": "皮肤与体色",
+    "f": "雄鸟要到3到4岁才长出标志性的“竖琴”尾羽。",
+    "d": "成年雄鸟的尾羽中有两根宽大的S形外侧羽，求偶时翻到头顶，形似竖琴，因此得名。雌鸟和年轻雄鸟的尾巴虽长却没有这些装饰羽。年轻雄鸟要到3到4岁才开始长出竖琴形尾羽，之后每年换羽逐渐变得完整。",
+    "h": "",
+    "m": "",
+    "w": "装饰尾羽是求偶信号，要等雄鸟接近成熟才值得投入。",
+    "src": [
+      [
+        "维多利亚州政府 Wildlife Victoria：Superb Lyrebird 物种简介",
+        "https://www.wildlife.vic.gov.au/__data/assets/pdf_file/0027/91395/Superb-Lyrebird.pdf",
+        "政府机构"
+      ],
+      [
+        "澳大利亚博物馆：Superb Lyrebird",
+        "https://australian.museum/learn/animals/birds/superb-lyrebird/",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0310",
+    "aid": "AVE-010",
+    "sys": "沟通",
+    "f": "不只雄鸟，雌鸟也是模仿高手，觅食和护巢时都会模仿。",
+    "d": "研究发现，华丽琴鸟雌雄两性都能准确而多样地模仿其他声音。雌鸟在求偶期间保持安静，但在觅食和保卫巢穴时，会发出复杂的鸣唱，其中包含模仿声。过去人们多把注意力放在雄鸟身上。",
+    "h": "",
+    "m": "常以为只有雄鸟会模仿。",
+    "w": "",
+    "src": [
+      [
+        "Dalziell et al. 2022，Animal Behaviour（NSF 存档）",
+        "https://par.nsf.gov/servlets/purl/10378331",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0311",
+    "aid": "INS-011",
+    "sys": "防御",
+    "f": "幼虫不仅长得像花，还会释放模仿蜜蜂信息素的化学物质来“钓”蜜蜂。",
+    "d": "日本京都工艺纤维大学的研究发现，雌性兰花螳螂若虫的口器中含有3-羟基辛酸和10-羟基-2-癸烯酸，这两种物质也是东方蜜蜂信息素的成分。野外试验中，东方蜜蜂明显偏爱访问涂有这两种物质混合物的假螳螂。研究者称之为视觉加化学的“双重骗术”，而成年雌螳螂捕蜂常常失败。",
+    "h": "",
+    "m": "",
+    "w": "单靠外形不够，再加上气味，蜜蜂会主动飞过来。",
+    "src": [
+      [
+        "Mizuno et al. 2014，Zoological Science 31:795（BioOne）",
+        "https://bioone.org/journals/zoological-science/volume-31/issue-12/zs140126/Double-Trick-Visual-and-Chemical-Mimicry-by-the-Juvenile-Orchid/10.2108/zs140126.short",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0312",
+    "aid": "INS-011",
+    "sys": "繁殖",
+    "f": "雌雄体型差距极大：雄性可能不到雌性的一半大。",
+    "d": "兰花螳螂是螳螂中雌雄体型差异最显著的物种之一。研究者认为，雌性为了伏击体型较大的传粉昆虫而变大，并发展出花朵般的外形；雄性则保持小而灵活，便于寻找配偶，保留了祖先的生活方式。",
+    "h": "",
+    "m": "",
+    "w": "雌性靠“当花”捕大猎物，雄性靠“跑得快”找对象，两者被不同方向的选择塑造。",
+    "src": [
+      [
+        "Svenson et al. 2016，Scientific Reports 6:37753",
+        "https://doi.org/10.1038/srep37753",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0313",
+    "aid": "INS-011",
+    "sys": "代谢",
+    "f": "也会伏击蝴蝶：抓住后吃掉腹部，丢掉翅膀。",
+    "d": "中国科学院西双版纳热带植物园的观察记录到，兰花螳螂会伏击来访的蝴蝶，也捕食蟋蟀、蜂、蝇和蚱蜢等。它通常扑上去抓住猎物，吃掉蝴蝶的腹部，把翅膀丢掉。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "中国科学院：Orchid Mantis Ambushes Foraging Butterflies（2020）",
+        "https://english.cas.cn/newsroom/research_news/life/202003/t20200312_231167.shtml",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0314",
+    "aid": "AMP-010",
+    "sys": "繁殖",
+    "f": "每窝平均只产5枚卵，是已知蚓螈中最少的。",
+    "d": "泰塔山蚓螈是卵生、直接发育的蚓螈，平均每窝约5枚卵，是目前记录到的蚓螈中平均窝卵数最少的。刚孵出的幼体约28毫米长，骨骼骨化程度很低，需要母亲照顾。",
+    "h": "",
+    "m": "",
+    "w": "卵少，但母亲投入大量照料（包括让幼体吃自己的皮）。",
+    "src": [
+      [
+        "AmphibiaWeb：Boulengerula taitana",
+        "https://amphibiaweb.org/species/1837",
+        "大学"
+      ],
+      [
+        "维基百科：Boulengerula taitana",
+        "https://en.wikipedia.org/wiki/Boulengerula_taitana",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0315",
+    "aid": "AMP-010",
+    "sys": "运动",
+    "f": "没有四肢、身体分成一圈圈环节，长得像蚯蚓，当地人也叫它“蚯蚓”。",
+    "d": "蚓螈是没有四肢的两栖动物，皮肤分成一节节环纹，外形很像蚯蚓。泰塔山区的人把它叫作“ming'ori”，这个词通常也用来称呼蚯蚓。它生活在土壤里，是泰塔山区唯一的蚓螈。",
+    "h": "",
+    "m": "蚓螈不是蚯蚓，也不是蛇，而是两栖动物。",
+    "w": "",
+    "src": [
+      [
+        "AmphibiaWeb：Boulengerula taitana",
+        "https://amphibiaweb.org/species/1837",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0316",
+    "aid": "AMP-010",
+    "sys": "生存",
+    "f": "在森林里长得比在农田里大：平均全长约28.6厘米对21.9厘米。",
+    "d": "研究发现，生活在森林里的泰塔山蚓螈平均全长约286毫米，生活在农田里的约219毫米。它能忍受低强度的耕作，但农业集约化和毁林是主要威胁，IUCN评为濒危。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "维基百科：Boulengerula taitana",
+        "https://en.wikipedia.org/wiki/Boulengerula_taitana",
+        "媒体"
+      ],
+      [
+        "AmphibiaWeb：Boulengerula taitana",
+        "https://amphibiaweb.org/species/1837",
+        "大学"
+      ]
+    ],
+    "st": "待核实",
+    "note": "森林/农田体长数据目前只见于维基百科转述，需补原始研究。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0317",
+    "aid": "REP-009",
+    "sys": "代谢",
+    "f": "主食是蚂蚁，血液里让捕食者反感的苦味成分可能就来自蚂蚁。",
+    "d": "得州角蜥以收获蚁等蚂蚁为主食。俄克拉何马州野生动物保护局指出，它射出的血里那些让犬科动物反感的苦味化学物质，可能来源于它吃下的蚂蚁。",
+    "h": "",
+    "m": "",
+    "w": "把猎物的化学防御“转化”成自己的武器。",
+    "src": [
+      [
+        "俄克拉何马州野生动物保护局：Texas Horned Lizard",
+        "https://wildlifedepartment.com/wildlife/field-guide/reptiles/texas-horned-lizard",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0318",
+    "aid": "REP-009",
+    "sys": "防御",
+    "f": "遇险时能把身体鼓起来，让自己显得更大、更难吞下。",
+    "d": "得州角蜥的防御手段不止射血：体色和带刺的外形让它融入稀疏植被，头上的角可能让它更难下咽，必要时还会把身体鼓起来，看上去更大。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "得州公园与野生动物局：Horned Lizard Facts",
+        "https://tpwd.texas.gov/huntwild/wild/wildlife_diversity/texas_nature_trackers/horned_lizard/facts/",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0319",
+    "aid": "REP-009",
+    "sys": "生存",
+    "f": "在得克萨斯州被列为受威胁物种，已从原分布区近一半的地方消失。",
+    "d": "得州角蜥数量明显下降，在得克萨斯州被列为受威胁物种。得州公园与野生动物局自1991年起研究如何恢复其种群，还发动公众参与“得州角蜥观察”项目。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "得州公园与野生动物局：Texas Horned Lizard",
+        "https://tpwd.texas.gov/huntwild/wild/species/thlizard/",
+        "政府机构"
+      ],
+      [
+        "德州农工大学金斯维尔分校 CKWRI：Management of Texas Horned Lizards",
+        "https://www.ckwri.tamuk.edu/sites/default/files/publication/pdfs/2022/bulletin2.pdf",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“消失于近一半分布区”的说法来自维基百科，正文主要依据得州官方资料。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0320",
+    "aid": "REP-010",
+    "sys": "运动",
+    "f": "尾巴占全长的70%到75%，奔跑时用来保持平衡。",
+    "d": "普通双冠蜥吻肛长最长约20厘米，但加上尾巴全长可达约80厘米，尾巴占了70%到75%。这条长尾在两腿奔跑（包括在水面上跑）时起平衡作用。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Animal Diversity Web：Basiliscus basiliscus（密歇根大学）",
+        "https://animaldiversity.org/accounts/Basiliscus_basiliscus",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0321",
+    "aid": "REP-010",
+    "sys": "沟通",
+    "f": "雄性头上、背上、尾上都长着高冠，会用“点头”来宣示领地。",
+    "d": "成年雄性双冠蜥头部、背部和尾部有高耸的冠，雌性不明显。雄性有领地性，会用快速点头作为威胁信号。明显的雌雄差异说明视觉信号在它们的交流中很重要。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Animal Diversity Web：Basiliscus basiliscus（密歇根大学）",
+        "https://animaldiversity.org/accounts/Basiliscus_basiliscus",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0322",
+    "aid": "REP-011",
+    "sys": "运动",
+    "f": "空中能控制方向，转弯可达90度。",
+    "d": "在新加坡动物园的实验中，天堂金花蛇一边滑翔一边摆动身体，能在空中转弯，最多约90度，滑出20多米后安全落地。它不像其他滑翔动物那样侧身倾斜来转弯，而是靠身体左右波动。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Socha 2002，Nature 418:603",
+        "https://www.nature.com/articles/418603a",
+        "论文"
+      ],
+      [
+        "美国国家野生动物联合会：Look, Up in the Air（2002）",
+        "https://www.nwf.org/Magazines/National-Wildlife/2003/Look-Up-in-the-Air",
+        "媒体"
+      ],
+      [
+        "芝加哥大学医学中心：U of C researcher tracks path of flying snake（2002）",
+        "https://www.uchicagomedicine.org/forefront/news/2002/august/u-of-c-researcher-tracks-path-of-flying-snake",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0323",
+    "aid": "AMP-005",
+    "sys": "繁殖",
+    "f": "爸爸守护卵；如果爸爸离开，胚胎会提前孵化逃命。",
+    "d": "弗氏玻璃蛙由雄蛙守护产在叶片上的卵。研究者在野外把雄蛙移走做实验，发现失去父亲照料的胚胎会提前孵化，掉进下方的溪流；而父亲继续照料时，胚胎会在卵里多待一段时间再孵化。",
+    "h": "",
+    "m": "",
+    "w": "没有父亲保护，卵容易被吃掉或干死，提前离开更安全。",
+    "src": [
+      [
+        "Delia et al. 2014，Biology Letters：Glassfrog embryos hatch early after parental desertion（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4024282",
+        "论文"
+      ],
+      [
+        "Delia et al. 2010，South American Journal of Herpetology（BioOne）",
+        "https://bioone.org/journals/south-american-journal-of-herpetology/volume-5/issue-1/057.005.0101/Observations-on-the-Reproductive-Behavior-of-a-Neotropical-Glassfrog-Hyalinobatrachium/10.2994/057.005.0101.full",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0324",
+    "aid": "AMP-005",
+    "sys": "代谢",
+    "f": "白天睡觉时几乎“暂停”呼吸代谢，即使天气炎热也是如此。",
+    "d": "研究团队指出，玻璃蛙白天休息时几乎暂停了呼吸系统的活动，即使在高温下也是这样；同时把大部分红细胞撤出血液。这种状态下它们透明度最高，醒来活动时红细胞再回到循环中。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "美国自然历史博物馆：Glassfrogs Achieve Transparency By Packing Red Blood Cells Into Mirror-Coated Liver",
+        "https://www.amnh.org/about/press-center/glassfrogs-transparency",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0325",
+    "aid": "AMP-006",
+    "sys": "代谢",
+    "f": "没有舌头也没有牙齿，靠一口吞下猎物。",
+    "d": "苏里南负子蟾不像大多数蛙那样用舌头捕食。它没有牙齿也没有舌头，靠宽大的嘴巴把猎物整个吞下：用星状指尖感知到猎物移动后猛地扑过去，一口吞掉。",
+    "h": "",
+    "m": "",
+    "w": "在浑浊的水里，靠指尖触觉比靠眼睛更可靠。",
+    "src": [
+      [
+        "圣迭戈动物园：Surinam toad",
+        "https://animals.sandiegozoo.org/node/124",
+        "动物园/水族馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0326",
+    "aid": "AMP-006",
+    "sys": "沟通",
+    "f": "雄蛙在水下发出“咔哒”声呼唤雌蛙。",
+    "d": "苏里南负子蟾雄蛙在水中发出咔哒般的叫声，让雌蛙知道它在哪里。交配时雌雄在水中一起翻转，约15到18次，每次产下几枚卵。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "圣迭戈动物园：Surinam toad",
+        "https://animals.sandiegozoo.org/node/124",
+        "动物园/水族馆"
+      ],
+      [
+        "Animal Diversity Web：Pipa pipa（密歇根大学）",
+        "https://animaldiversity.org/accounts/Pipa_pipa",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0327",
+    "aid": "AMP-007",
+    "sys": "繁殖",
+    "f": "蝌蚪在爸爸的鸣囊里靠囊内分泌物获得营养，大约50天后变成小蛙。",
+    "d": "达尔文蛙的雌蛙在落叶层中产约40枚较大的卵。雄蛙把孵化的幼体纳入鸣囊，幼体在里面靠鸣囊内壁分泌的黏稠物质获得营养，直到变成小蛙，从雄蛙嘴里出来。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "AmphibiaWeb：Rhinoderma darwinii",
+        "https://amphibiaweb.org/species/4322",
+        "大学"
+      ],
+      [
+        "AmphibiaWeb：Rhinodermatidae",
+        "https://amphibiaweb.org/lists/Rhinodermatidae.shtml",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0328",
+    "aid": "AMP-007",
+    "sys": "皮肤与体色",
+    "f": "鼻尖长成一个肉质的小“象鼻”，头因此呈三角形。",
+    "d": "达尔文蛙的吻端延伸成一个肉质突起，使头部呈三角形，所属的属名Rhinoderma意思就是“犀牛鼻子般的皮肤”。体色从棕色到亮绿色，随所处环境而变。",
+    "h": "",
+    "m": "",
+    "w": "外形像一片落叶，便于伪装。",
+    "src": [
+      [
+        "AmphibiaWeb：Rhinodermatidae",
+        "https://amphibiaweb.org/lists/Rhinodermatidae.shtml",
+        "大学"
+      ],
+      [
+        "Animal Diversity Web：Rhinoderma darwinii（密歇根大学）",
+        "https://animaldiversity.org/accounts/Rhinoderma_darwinii",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0329",
+    "aid": "AMP-009",
+    "sys": "皮肤与体色",
+    "f": "同一个物种，在巴拿马的群岛上有15种以上的颜色和花纹。",
+    "d": "草莓箭毒蛙在大陆上基本是红身蓝腿，但在巴拿马博卡斯德尔托罗群岛，各个岛上的种群颜色差异惊人，有红、橙、黄、绿、蓝等15种以上的色型，几乎覆盖整个可见光谱，是地球上颜色变化最多的脊椎动物之一。研究认为性选择和较低的捕食压力都参与了这种分化。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Galeano & Harms 2016（路易斯安那州立大学）",
+        "https://faculty.lsu.edu/kharms/files/galeano_harms_2016_with_supplementary_material.pdf",
+        "论文"
+      ],
+      [
+        "Evolutionary Ecology（2013）：草莓箭毒蛙警戒色分化综述",
+        "https://link.springer.com/article/10.1007/s10682-013-9648-9",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0330",
+    "aid": "AMP-009",
+    "sys": "运动",
+    "f": "妈妈会背着蝌蚪爬上树，有的爬近12米、要花一个小时。",
+    "d": "草莓箭毒蛙母亲把孵出的蝌蚪背在背上，送到凤梨科植物叶腋里的小水坑中，每只蝌蚪单独一个坑。研究者在野外观察到，母蛙背着一只蝌蚪爬了近40英尺（约12米），用时约一小时。",
+    "h": "对一只2厘米的小蛙来说，12米相当于人爬上一千多米高。",
+    "m": "",
+    "w": "分开放能提高至少几只活下来的机会。",
+    "src": [
+      [
+        "史密森尼学会：Strawberry dart frogs bred at National Zoo for first time",
+        "https://insider.si.edu/?p=3265",
+        "动物园/水族馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0331",
+    "aid": "ARA-004",
+    "sys": "繁殖",
+    "f": "少见的“雄大雌小”：雄蛛比雌蛛大约三成。",
+    "d": "大多数蜘蛛雌大雄小，水蛛却相反，雄性比雌性大约30%。研究者认为，雄性更大便于在水下活动和捕猎、寻找配偶；而雌性要不断补充更大的气泡来育幼，能量消耗高，体型受到限制。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Schütz & Taborsky，Journal of Arachnology（BioStor）",
+        "https://archive.org/download/biostor-217024/biostor-217024.pdf",
+        "论文"
+      ],
+      [
+        "Animal Diversity Web：Argyroneta aquatica（密歇根大学）",
+        "https://animaldiversity.org/accounts/Argyroneta_aquatica",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0332",
+    "aid": "ARA-004",
+    "sys": "繁殖",
+    "f": "在水下气泡里产卵育幼，一次产30到70枚卵。",
+    "d": "雄蛛常把自己的气泡网建在雌蛛附近，再挖通进入雌蛛的网中交配。雌蛛一次产30到70枚卵，卵囊挂在气泡网的上部，雌蛛会守护卵囊。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "大英百科：Water spider",
+        "https://www.britannica.com/animal/water-spider",
+        "媒体"
+      ],
+      [
+        "Animal Diversity Web：Argyroneta aquatica（密歇根大学）",
+        "https://animaldiversity.org/accounts/Argyroneta_aquatica",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0333",
+    "aid": "ARA-005",
+    "sys": "繁殖",
+    "f": "雌大雄小到极端，还伴随护偶、生殖器自残、自我阉割等怪异行为。",
+    "d": "树皮蛛属雌雄体型差异极大，雌蛛巨大、雄蛛很小。研究者记录到一系列相关的奇特繁殖行为：雄蛛守护雌蛛、雄蛛之间激烈打斗、交配时毁损生殖器、堵塞雌蛛生殖孔，甚至自我阉割。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Kuntner & Agnarsson 2010，Journal of Arachnology（BioOne）",
+        "https://www.bioone.org/doi/full/10.1636/B09-113.1",
+        "论文"
+      ],
+      [
+        "史密森尼学会：Newly discovered Madagascar spider spins largest, toughest webs on record",
+        "https://insider.si.edu/2010/10/newly-named-spider-from-madagascar-spins-some-of-the-largest-webs-on-record",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0334",
+    "aid": "ARA-006",
+    "sys": "沟通",
+    "f": "求偶时竖起像孔雀开屏的腹部扇片，配合第三对足跳“扇子舞”。",
+    "d": "孔雀跳蛛（以Maratus volans为代表）的雄蛛求偶时会把彩色的腹部扇片竖起展开，像孔雀开屏，并与装饰过的第三对足同步挥动。研究者用高速摄像详细记录了这套求偶舞，认为它是节肢动物中最复杂的求偶展示之一。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Girard et al. 2011，PLOS ONE 6:e25390（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3181266",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "研究对象为 Maratus volans。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0335",
+    "aid": "ARA-006",
+    "sys": "沟通",
+    "f": "跳舞的同时还在“唱歌”：通过地面传递的振动信号也会影响雌蛛是否接受。",
+    "d": "除了视觉展示，雄性孔雀跳蛛在求偶时还会发出振动信号。用激光测振仪研究发现，扇片和第三对足的挥动幅度以及振动“歌声”的频率，都能预测雄蛛的交配成功率。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Girard et al. 2015，Proc. R. Soc. B：Female preference for multi-modal courtship（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4685782",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "研究对象为 Maratus volans。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0336",
+    "aid": "ARA-007",
+    "sys": "繁殖",
+    "f": "雌蛛能活20年左右，雄蛛只有3到6年，成熟后不久就会死。",
+    "d": "亚马逊巨人食鸟蛛雌雄寿命差异巨大：雌蛛平均可活约20年，雄蛛只有3到6年，成熟后不久死亡。雌蛛产50到150枚卵，幼蛛会在母亲身边待到两三年后成熟。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "国家地理：Goliath Birdeater",
+        "https://nationalgeographic.com/animals/invertebrates/facts/goliath-birdeater",
+        "媒体"
+      ],
+      [
+        "弗吉尼亚动物园：Goliath Birdeater",
+        "https://virginiazoo.org/animal/goliath-birdeater/",
+        "动物园/水族馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0337",
+    "aid": "ARA-007",
+    "sys": "防御",
+    "f": "毒牙能刺穿人的皮肤，但毒性大约只相当于被黄蜂蜇一下。",
+    "d": "亚马逊巨人食鸟蛛的毒牙长2到4厘米，足以刺穿人的皮肤，但毒液对人的作用大约与黄蜂蜇伤相当。对人来说，更麻烦的是它的螫毛。它的食物主要是蚯蚓，偶尔吃小型啮齿类、两栖类和爬行类。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "弗吉尼亚动物园：Goliath Birdeater",
+        "https://virginiazoo.org/animal/goliath-birdeater/",
+        "动物园/水族馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0338",
+    "aid": "INS-009",
+    "sys": "防御",
+    "f": "喷射几乎能瞄准任何方向，精确到对手的某一条腿、甚至某一节腿。",
+    "d": "康奈尔大学的Eisner用照片证明，非洲投弹手甲虫可以转动腹部末端，把喷射对准几乎任何方向，包括从身体下方或上方喷出。被夹住时，它能精确命中夹它的那条腿，甚至那条腿的某一节。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Eisner & Aneshansley 1999，PNAS 96:9705（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC22274",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0339",
+    "aid": "INS-010",
+    "sys": "代谢",
+    "f": "一只成虫每天吃掉约等于自身体重的食物；1平方公里的蝗群一天吃掉3.5万人的口粮。",
+    "d": "沙漠蝗成虫每天能吃掉约等于自身体重的新鲜植物，约2克。一个1平方公里的蝗群一天吃掉的食物，相当于3.5万人一天的口粮。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "联合国粮农组织 Locust Watch：FAQs about locusts",
+        "https://www.fao.org/locust-watch/resources/frequently-asked-questions-%28faqs%29-about-locusts/en",
+        "政府机构"
+      ],
+      [
+        "联合国粮农组织：Desert Locust",
+        "https://www.fao.org/locusts",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0340",
+    "aid": "INS-010",
+    "sys": "运动",
+    "f": "蝗群每平方公里可达4000万到8000万只，顺风一天能飞5到130公里。",
+    "d": "蝗群面积从不到1平方公里到几百平方公里不等，每平方公里至少有4000万只、有时多达8000万只成虫。它们通常顺风飞行，速度约每小时16到19公里，一天能移动5到130公里甚至更远。独居型成虫多在夜间飞，群居型在白天飞。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "联合国粮农组织 Locust Watch：FAQs about locusts",
+        "https://www.fao.org/locust-watch/resources/frequently-asked-questions-%28faqs%29-about-locusts/en",
+        "政府机构"
+      ],
+      [
+        "联合国粮农组织中部地区沙漠蝗防治委员会：FAQs",
+        "https://www.fao.org/crc/faqs/en",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0341",
+    "aid": "MOL-003",
+    "sys": "遗传",
+    "f": "“活化石”：类似的动物已在海洋中存在约5亿年。",
+    "d": "化石记录显示，与鹦鹉螺相似的动物已经存在了约5亿年。在章鱼、乌贼等头足类亲戚都放弃外壳的同时，鹦鹉螺保留了带气室的螺旋外壳。",
+    "h": "",
+    "m": "“活化石”不代表完全没变，现代鹦鹉螺的遗传多样性仍在变化。",
+    "w": "",
+    "src": [
+      [
+        "NOAA 海洋局：What is a nautilus?",
+        "https://oceanservice.noaa.gov:443/facts/nautilus.html",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0342",
+    "aid": "MOL-003",
+    "sys": "生存",
+    "f": "生活在0到750米深的珊瑚礁斜坡，通常在60到240米。",
+    "d": "鹦鹉螺分布于印度洋—太平洋热带海域的珊瑚礁深水区，水深可达750米，通常在60到240米之间。壳径最大约22厘米，最重约1.7千克。由于贝壳贸易过度捕捞，美国已将其列为受威胁物种。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "SeaLifeBase：Nautilus pompilius",
+        "https://www.sealifebase.ca/summary/SpeciesSummary.php?id=58002",
+        "科研机构"
+      ],
+      [
+        "NOAA Fisheries：Chambered Nautilus",
+        "https://www.fisheries.noaa.gov/species/chambered-nautilus",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0343",
+    "aid": "ANN-001",
+    "sys": "代谢",
+    "f": "幼虫本来有嘴有肠；共生细菌从皮肤“感染”进来后，消化道就消失了。",
+    "d": "巨型管虫的幼虫不带共生菌，有完整的消化系统，会游动、取食。定居到热液喷口附近后，环境中的细菌穿过皮肤侵入体内，伴随大量宿主组织的程序性死亡；随后幼虫的嘴消失、胃萎缩，同时长出容纳细菌的营养体。每一代都要重新从环境中获得细菌，拿不到就会死。",
+    "h": "",
+    "m": "过去认为幼虫是“吃”进细菌的，2006年的研究推翻了这一看法。",
+    "w": "",
+    "src": [
+      [
+        "Nussbaumer et al. 2006，Nature 441:345",
+        "https://www.nature.com/articles/nature04793",
+        "论文"
+      ],
+      [
+        "宾夕法尼亚州立大学：Giant Deep-Sea Tubeworm's Meal Ticket Comes in as a Skin Infection",
+        "https://science.psu.edu/news/giant-deep-sea-tubeworms-meal-ticket-comes-skin-infection",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0344",
+    "aid": "ANN-001",
+    "sys": "生存",
+    "f": "最大的环节动物之一，也是长得最快的海洋无脊椎动物。",
+    "d": "巨型管虫的管长可达约3米，是已知最大的环节动物。它的生长速度在海洋无脊椎动物中最快：不到两年就能在新的喷口定居、长到性成熟，体长达到约1.5米。",
+    "h": "",
+    "m": "",
+    "w": "热液喷口寿命短、环境多变，必须抢时间长大繁殖。",
+    "src": [
+      [
+        "McClain et al. 2015，PeerJ：Sizing ocean giants（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4304853",
+        "论文"
+      ],
+      [
+        "吉尼斯世界纪录：Fastest growth rate for a marine invertebrate",
+        "https://www.guinnessworldrecords.com/world-records/118571-fastest-growth-rate-for-a-marine-invertebrate",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0345",
+    "aid": "MOL-004",
+    "sys": "循环",
+    "f": "心脏大得出奇，约占身体体积的4%。",
+    "d": "三维解剖重建显示，鳞角腹足蜗牛的心脏（心耳加心室）约占身体体积的4%，按比例在动物中都算格外大。它主要把血液泵向血管极其丰富的食道腺，那里住着共生细菌。",
+    "h": "",
+    "m": "",
+    "w": "研究者推测，这套强大的循环系统是为了在缺氧环境中给共生菌供氧、输送硫化氢。",
+    "src": [
+      [
+        "Chen et al. 2015，Frontiers in Zoology 12:13（南安普顿大学存档）",
+        "https://eprints.soton.ac.uk/378306/",
+        "论文"
+      ],
+      [
+        "SICB 年会摘要：Dragon heart and dragon scales",
+        "https://sicb.org/abstracts/dragon-heart-and-dragon-scales-anatomy-of-the-scaly-foot-gastropod-chrysomallon-squamiferum/",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0346",
+    "aid": "MOL-004",
+    "sys": "代谢",
+    "f": "消化系统退化，靠食道腺里的共生细菌“养活”自己；还是雌雄同体。",
+    "d": "解剖研究发现，鳞角腹足蜗牛的消化系统简单且退化，从幼体定居后就依赖食道腺中的共生细菌获取营养；它同时是雌雄同体。研究者形容它已经变成了“运载细菌的容器”。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Chen et al. 2015（NERC 开放研究存档）",
+        "https://nora.nerc.ac.uk/id/eprint/509862",
+        "论文"
+      ],
+      [
+        "Chen et al. 2015，Frontiers in Zoology 12:13（南安普顿大学存档）",
+        "https://eprints.soton.ac.uk/378306/",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0347",
+    "aid": "AVE-008",
+    "sys": "神经",
+    "f": "视觉记忆力惊人：能记住1800多张图片。",
+    "d": "爱荷华大学心理与脑科学教授Wasserman介绍，过去50年的研究表明，鸽子能分辨人脸身份和表情、字母、有缺陷的药片胶囊，甚至能区分莫奈和毕加索的画作；它们的视觉记忆已被证实能记住1800张以上的图像。",
+    "h": "",
+    "m": "“鸟脑袋”并不笨。",
+    "w": "",
+    "src": [
+      [
+        "加州大学：Pigeons can distinguish cancerous breast tissue from normal（2015）",
+        "https://www.universityofcalifornia.edu/index%2Ephp/news/pigeons-can-distinguish-cancerous-breast-tissue-normal",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0348",
+    "aid": "AVE-009",
+    "sys": "生存",
+    "f": "西藏的越冬种群在1991到2017年间增加了一倍多，可能与气候变暖有关。",
+    "d": "对西藏斑头雁越冬种群26年的调查发现，数量增长了一倍多；增长最快的时期与1998年青藏高原的气候突变吻合——气温升高、降水增加、出现新湖泊、湖泊水位变化。约四分之一的全球种群在青藏高原南部越冬。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Bird Conservation International（剑桥大学出版社）：Rapid growth of the Bar-headed Goose wintering population in Tibet, 1991–2017",
+        "https://cambridge.org/core/services/aop-cambridge-core/content/view/S0959270921000265",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0349",
+    "aid": "FIS-008",
+    "sys": "生存",
+    "f": "曾是唯一被列入美国《濒危物种法》的鲨鱼。",
+    "d": "2014年，NOAA把路氏双髻鲨的两个“独特种群单元”列为濒危、两个列为受威胁，当时它是唯一被列入美国《濒危物种法》的鲨鱼。它常被延绳钓、刺网等兼捕，鳍在鱼翅贸易中价值很高。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "NOAA Fisheries：Scalloped Hammerhead Shark（存档页）",
+        "https://webarchive.library.unt.edu/web/20170118203725/http://www.fisheries.noaa.gov/pr/species/fish/scalloped-hammerhead-shark.html",
+        "政府机构"
+      ],
+      [
+        "NOAA Fisheries：Scalloped Hammerhead Shark",
+        "https://fisheries.noaa.gov/species/scalloped-hammerhead-shark",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0350",
+    "aid": "FIS-009",
+    "sys": "生存",
+    "f": "每年约3500条被误捕；2020年IUCN等级由近危上调为易危。",
+    "d": "小头睡鲨成熟极晚，种群难以承受损失。据IUCN估计，西北大西洋、北冰洋和巴伦支海每年约有3500条被底拖网、延绳钓和刺网误捕。2020年IUCN把它从近危上调为易危；加拿大2025年将其评为“特别关注”。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "加拿大环境与气候变化部：COSEWIC assessment and status report on the Greenland Shark（2025）",
+        "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/greenland-shark-2025.html",
+        "政府机构"
+      ],
+      [
+        "Mongabay（2022）：Greenland shark gets long-awaited protection",
+        "https://news.mongabay.com/2022/10/greenland-shark-worlds-longest-living-vertebrate-gets-long-awaited-protection/",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0351",
+    "aid": "INS-008",
+    "sys": "运动",
+    "f": "在中国也会跨海迁飞：渤海海峡中没有淡水的小岛上，每年都能诱捕到大量黄蜻。",
+    "d": "研究者在渤海海峡的北隍城岛（岛上没有淡水，黄蜻无法在此繁殖）用探照灯诱捕，2003到2016年连续14年都捕获到黄蜻，数量逐月变化。氢稳定同位素分析和气流轨迹模拟显示，这些黄蜻来自不同的繁殖地，正在跨海迁飞。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Environmental Entomology 47:2（BioOne）：Seasonal Migration of Pantala flavescens Across the Bohai Strait",
+        "https://bioone.org/journals/environmental-entomology/volume-47/issue-2/nvy017/Seasonal-Migration-of-Pantala-flavescens-Across-the-Bohai-Strait-in/10.1093/ee/nvy017.full",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0352",
+    "aid": "REP-007",
+    "sys": "遗传",
+    "f": "美国动物园里的扬子鳄，保存着在中国野外已经消失的遗传多样性。",
+    "d": "基因组研究分析了扬子鳄的种群历史，发现过去约100万年里一直在衰退。美国圈养种群并不来自中国现存的两个野生种群（宣城和长兴），代表了野外已经灭绝的遗传多样性，可为将来“遗传拯救”提供机会。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "扬子鳄基因组研究（2022）：Genomic investigation of the Chinese alligator（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10087395/",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0353",
+    "aid": "REP-011",
+    "sys": "运动",
+    "f": "是真正的滑翔者：水平滑行的距离比下降的高度还远。",
+    "d": "弗吉尼亚理工大学的Socha用多台摄像机重建了天堂金花蛇和金花蛇的三维滑翔轨迹，发现天堂金花蛇是真正的滑翔者，水平飞行的距离大于垂直下降的高度。有趣的是，身体波动的频率本身与滑翔表现无关。",
+    "h": "",
+    "m": "不是“坠落”，而是有控制的滑翔。",
+    "w": "",
+    "src": [
+      [
+        "阿贡国家实验室新闻稿（ScienceDaily 转载，2005）",
+        "https://www.sciencedaily.com/releases/2005/05/050512201549.htm",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0354",
+    "aid": "REP-012",
+    "sys": "代谢",
+    "f": "牙齿直接长在颌骨上，和所有现存有牙的爬行动物都不同；7℃左右仍能正常活动。",
+    "d": "楔齿蜥的牙齿与颌骨融合在一起（端生齿），这一点不同于所有其他现存有牙齿的爬行动物。它代谢很慢，即使在约7℃（45℉）的低温下也能维持正常活动，比大多数爬行动物耐冷得多，因此进食频率也比其他爬行动物低。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Animal Diversity Web：Sphenodon punctatus（密歇根大学）",
+        "https://animaldiversity.org/site/accounts/information/Sphenodon_punctatus.html",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0355",
+    "aid": "AMP-008",
+    "sys": "生存",
+    "f": "中世纪的人以为它是“小龙”：洪水把它从洞里冲出来时，被当成龙的幼崽。",
+    "d": "洞螈一辈子生活在迪纳拉山脉地下的暗河里。中世纪时，偶尔有洞螈在洪水中被冲出洞穴，当地人以为它们是住在洞里的龙的后代。它双眼退化，但仍能感知明暗。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "佛蒙特大学野外两栖爬行动物课程博客：Here be dragons",
+        "https://blog.uvm.edu/bmosher1-fieldherp/2020/08/05/here-be-dragons/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0356",
+    "aid": "ARA-005",
+    "sys": "生存",
+    "f": "巨网也养活了“蹭饭的”：其他蜘蛛和一种新发现的共生蝇住在它的网上。",
+    "d": "研究者记录到，达尔文树皮蛛的大网上常有寄居的蜘蛛（银蛛亚科，以偷食网中猎物为生），还有一种此前未被描述的共生蝇。大型圆网截获的猎物多，吸引了这些“食客”。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Kuntner & Agnarsson 2010，Journal of Arachnology 38:346（BioStor）",
+        "https://archive.org/download/biostor-217362/biostor-217362.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0357",
+    "aid": "INS-009",
+    "sys": "沟通",
+    "f": "每次喷射都伴随可以听见的“啪”声，“投弹手”的名字就是这么来的。",
+    "d": "投弹手甲虫的防御喷射伴随着能听见的爆裂声，英文名bombardier（炮手）由此而来。研究者正是通过录音，测出了非洲投弹手甲虫每秒368到735次的脉冲频率。喷液中的有效成分是对苯醌类物质，对节肢动物和脊椎动物捕食者都有驱避作用。",
+    "h": "",
+    "m": "",
+    "w": "响声本身也可能吓退捕食者。",
+    "src": [
+      [
+        "Eisner et al. 2000，Journal of Experimental Biology 203:1265",
+        "https://cob.silverchair.com/jeb/article-pdf/203/8/1265/3289533/jexbio_203_8_1265.pdf",
+        "论文"
+      ],
+      [
+        "Arndt et al. 2015，Science 348:563（投稿稿，CORE）",
+        "https://core.ac.uk/download/78062114.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“响声命名”与对苯醌成分为投弹手甲虫类群共性；脉冲频率为本种实测。",
+    "upd": "2026-12-07"
   }
 ]
