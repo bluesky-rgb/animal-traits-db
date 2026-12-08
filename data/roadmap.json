@@ -79,6 +79,10 @@
         [
           "第8批：两栖纲新增 6 种（弗氏玻璃蛙、苏里南负子蟾、达尔文蛙、洞螈、草莓箭毒蛙、泰塔山蚓螈），12 条特点",
           true
+        ],
+        [
+          "第9批：蛛形纲新增 4 种（水蛛、达尔文树皮蛛、孔雀跳蛛、亚马逊巨人食鸟蛛），鸟纲新增 2 种（华丽琴鸟、帝企鹅），12 条特点",
+          true
         ]
       ]
     },
@@ -214,7 +218,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 9,
+      "target": 11,
       "batch": 2,
       "candidates": [
         [
@@ -248,6 +252,14 @@
         [
           "斑头雁",
           "Anser indicus"
+        ],
+        [
+          "华丽琴鸟",
+          "Menura novaehollandiae"
+        ],
+        [
+          "帝企鹅",
+          "Aptenodytes forsteri"
         ]
       ]
     },
@@ -454,7 +466,7 @@
       "classes": [
         "蛛形纲"
       ],
-      "target": 3,
+      "target": 7,
       "batch": 4,
       "candidates": [
         [
@@ -468,6 +480,22 @@
         [
           "以色列金蝎",
           "Leiurus quinquestriatus"
+        ],
+        [
+          "水蛛",
+          "Argyroneta aquatica"
+        ],
+        [
+          "达尔文树皮蛛",
+          "Caerostris darwini"
+        ],
+        [
+          "孔雀跳蛛",
+          "Maratus spp."
+        ],
+        [
+          "亚马逊巨人食鸟蛛",
+          "Theraphosa blondi"
         ]
       ]
     },

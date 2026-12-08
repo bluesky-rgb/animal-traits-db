@@ -2374,5 +2374,165 @@
       ]
     ],
     "upd": "2026-12-07"
+  },
+  {
+    "aid": "ARA-004",
+    "cn": "水蛛",
+    "alias": "潜水钟蛛",
+    "en": "Diving bell spider",
+    "sci": "Argyroneta aquatica",
+    "cls": "蛛形纲",
+    "ord": "蜘蛛目",
+    "fam": "水蛛科",
+    "range": "欧洲和亚洲北部的池塘、沼泽等静水水域",
+    "env": "淡水",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "水生昆虫、小型甲壳类等",
+    "iucn": "资料不详",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "阿德莱德大学：How diving bell spiders can breathe under water（2011）",
+        "https://adelaide.edu.au/news/news46181.html"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "ARA-005",
+    "cn": "达尔文树皮蛛",
+    "alias": "达尔文吠蛛",
+    "en": "Darwin's bark spider",
+    "sci": "Caerostris darwini",
+    "cls": "蛛形纲",
+    "ord": "蜘蛛目",
+    "fam": "园蛛科",
+    "range": "马达加斯加特有，见于河流、湖泊上方",
+    "env": "陆地（河岸森林）",
+    "size": "雌大雄小，雌蛛明显大于雄蛛",
+    "life": "资料不详",
+    "diet": "飞越水面的昆虫",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Agnarsson et al. 2010，PLOS ONE 5:e11234（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2939878"
+      ],
+      [
+        "史密森尼学会：Newly discovered Madagascar spider spins largest, toughest webs on record",
+        "https://insider.si.edu/2010/10/newly-named-spider-from-madagascar-spins-some-of-the-largest-webs-on-record"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "ARA-006",
+    "cn": "孔雀跳蛛",
+    "alias": "孔雀蜘蛛",
+    "en": "Peacock spider",
+    "sci": "Maratus spp.",
+    "cls": "蛛形纲",
+    "ord": "蜘蛛目",
+    "fam": "跳蛛科",
+    "range": "澳大利亚",
+    "env": "陆地（灌丛、地面）",
+    "size": "体长仅约4到5毫米",
+    "life": "资料不详",
+    "diet": "小型昆虫等节肢动物",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "McCoy et al. 2019，Proc. R. Soc. B 286:20190589（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6532503"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "ARA-007",
+    "cn": "亚马逊巨人食鸟蛛",
+    "alias": "歌利亚食鸟蛛、巨人捕鸟蛛",
+    "en": "Goliath birdeater",
+    "sci": "Theraphosa blondi",
+    "cls": "蛛形纲",
+    "ord": "蜘蛛目",
+    "fam": "捕鸟蛛科",
+    "range": "南美洲北部的沿海雨林：苏里南、圭亚那、法属圭亚那、委内瑞拉南部和巴西北部",
+    "env": "陆地（雨林地洞）",
+    "size": "按体重算最大的蜘蛛：最重约175克，体长可达13厘米，足展近30厘米",
+    "life": "雌性约20年，雄性3到6年",
+    "diet": "以昆虫、蠕虫等为主，也吃青蛙、小型哺乳动物，极少数情况下捕食小鸟",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "吉尼斯世界纪录：Largest spider",
+        "https://guinnessworldrecords.com/world-records/largest-spider"
+      ],
+      [
+        "大英百科：Goliath birdeater",
+        "https://britannica.com/animal/goliath-birdeater-spider"
+      ],
+      [
+        "国家地理：Goliath Birdeater",
+        "https://nationalgeographic.com/animals/invertebrates/facts/goliath-birdeater"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "AVE-010",
+    "cn": "华丽琴鸟",
+    "alias": "琴鸟",
+    "en": "Superb lyrebird",
+    "sci": "Menura novaehollandiae",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "琴鸟科",
+    "range": "澳大利亚东南部森林",
+    "env": "陆地（森林）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "落叶层中的昆虫、蠕虫等无脊椎动物",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Dalziell et al. 2021，Current Biology 31:1970（澳大利亚国立大学存档）",
+        "https://openresearch-repository.anu.edu.au/items/27bf6ada-c549-4b4a-9386-45299d25c269/full"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "AVE-011",
+    "cn": "帝企鹅",
+    "alias": "皇帝企鹅",
+    "en": "Emperor penguin",
+    "sci": "Aptenodytes forsteri",
+    "cls": "鸟纲",
+    "ord": "企鹅目",
+    "fam": "企鹅科",
+    "range": "南极洲沿岸海冰；已知约66个繁殖群",
+    "env": "海洋和海冰",
+    "size": "最大的企鹅，平均身高约1.1米",
+    "life": "资料不详",
+    "diet": "鱼、磷虾、鱿鱼",
+    "iucn": "近危（NT）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "澳大利亚南极局：Emperor penguin",
+        "https://www.antarctica.gov.au/about-antarctica/animals/penguins/emperor-penguin/"
+      ],
+      [
+        "WWF英国：Top 10 facts about emperor penguins",
+        "https://www.wwf.org.uk/node/35036"
+      ]
+    ],
+    "upd": "2026-12-07"
   }
 ]
