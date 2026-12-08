@@ -4706,5 +4706,229 @@
       ]
     ],
     "upd": "2026-12-08"
+  },
+  {
+    "aid": "MAM-029",
+    "cn": "狐獴",
+    "alias": "细尾獴、猫鼬（俗称）",
+    "en": "Meerkat",
+    "sci": "Suricata suricatta",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "獴科",
+    "range": "非洲南部干旱地区（如卡拉哈里沙漠）",
+    "env": "陆地（干旱草原、半荒漠，住在地下洞穴）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以昆虫、蝎子、蜈蚣、蜥蜴、小型哺乳动物等为食",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "剑桥大学：Wild meerkats school their young",
+        "https://www.cam.ac.uk/research/news/wild-meerkats-school-their-young"
+      ],
+      [
+        "Animal Diversity Web：Suricata suricatta（密歇根大学）",
+        "https://animaldiversity.org/accounts/suricata_suricatta"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "MAM-030",
+    "cn": "黑猩猩",
+    "alias": "",
+    "en": "Chimpanzee",
+    "sci": "Pan troglodytes",
+    "cls": "哺乳纲",
+    "ord": "灵长目",
+    "fam": "人科",
+    "range": "赤道非洲的森林和林地，从西非到东非",
+    "env": "陆地（热带森林、林地和稀树草原）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以果实为主，也吃树叶、昆虫，偶尔捕猎猴子等小型哺乳动物",
+    "iucn": "濒危（EN）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "珍·古道尔研究会：How Jane changed science forever",
+        "https://janegoodall.org/?p=14407"
+      ],
+      [
+        "美国自然历史博物馆：DNA — comparing humans and chimps",
+        "https://www.amnh.org/exhibitions/permanent-exhibitions/anne-and-bernard-spitzer-hall-of-human-origins/understanding-our-past/dna-comparing-humans-and-chimps"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "AVE-020",
+    "cn": "大亭鸟",
+    "alias": "大园丁鸟（学名也作 Ptilonorhynchus nuchalis）",
+    "en": "Great bowerbird",
+    "sci": "Chlamydera nuchalis",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "园丁鸟科",
+    "range": "澳大利亚北部",
+    "env": "陆地（林地、灌丛）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "迪肯大学：Males up to their old tricks",
+        "https://deakin.edu.au/research/research-news-and-publications/articles/males-up-to-their-old-tricks"
+      ],
+      [
+        "Kelley & Endler 2012，PNAS（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3529017"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "REP-020",
+    "cn": "希拉毒蜥",
+    "alias": "吉拉毒蜥、钝尾毒蜥",
+    "en": "Gila monster",
+    "sci": "Heloderma suspectum",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "毒蜥科",
+    "range": "美国西南部（亚利桑那、新墨西哥、内华达、犹他、加利福尼亚部分地区）和墨西哥索诺拉州",
+    "env": "陆地（沙漠，一年中大部分时间躲在地下）",
+    "size": "体长约46到57厘米，体重约1.4到2.3千克",
+    "life": "资料不详",
+    "diet": "鸟蛋、雏鸟、小型哺乳动物和蜥蜴等",
+    "iucn": "近危（NT）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "美国国家公园管理局（萨瓜罗国家公园）：Gila monster",
+        "https://home.nps.gov/sagu/learn/nature/gila-monster.htm"
+      ],
+      [
+        "亚利桑那-索诺拉沙漠博物馆：Gila monster fact sheet",
+        "https://www.desertmuseum.org/kids/oz/long-fact-sheets/Gila Monster.php"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "FIS-018",
+    "cn": "裂唇鱼",
+    "alias": "蓝带裂唇鱼、医生鱼、清洁濑鱼",
+    "en": "Bluestreak cleaner wrasse",
+    "sci": "Labroides dimidiatus",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲈形目",
+    "fam": "隆头鱼科",
+    "range": "印度洋和太平洋的珊瑚礁",
+    "env": "海洋（珊瑚礁上的固定“清洁站”）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "其他鱼体表的寄生虫和坏死组织，也爱吃对方的体表黏液",
+    "iucn": "无危（LC）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "2010 年清洁鱼欺骗与惩罚研究（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2982249"
+      ],
+      [
+        "马克斯·普朗克学会：Are fish aware of themselves?",
+        "https://www.mpg.de/12704402/cleaner-wrasse-self-awareness"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "AMP-018",
+    "cn": "美洲牛蛙",
+    "alias": "牛蛙",
+    "en": "American bullfrog",
+    "sci": "Lithobates catesbeianus",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "蛙科",
+    "range": "原产北美东部和中部；因养殖逃逸等已入侵美国西部、欧洲、东亚（包括中国、日本）等地",
+    "env": "淡水（湖泊、池塘、河流等永久性水体）",
+    "size": "北美最大的蛙，体重可达约0.5千克，个别更重",
+    "life": "野外平均7到9年，饲养最长16年",
+    "diet": "几乎什么都吃：昆虫、螯虾、鱼、蛙（包括同类）、蛇、小鸟、小型哺乳动物甚至蝙蝠",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种（在中国为外来入侵物种）",
+    "src": [
+      [
+        "Animal Diversity Web：Lithobates catesbeianus（密歇根大学）",
+        "https://animaldiversity.org/accounts/Rana_catesbeiana"
+      ],
+      [
+        "世界自然保护联盟全球入侵物种数据库：Lithobates catesbeianus",
+        "https://iucngisd.org/gisd/pdf.php?sc=80"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "INS-020",
+    "cn": "扁头泥蜂",
+    "alias": "绿宝石蜂、蟑螂蜂",
+    "en": "Emerald cockroach wasp / Jewel wasp",
+    "sci": "Ampulex compressa",
+    "cls": "昆虫纲",
+    "ord": "膜翅目",
+    "fam": "长背泥蜂科",
+    "range": "非洲、南亚和太平洋岛屿的热带地区，曾被引入夏威夷",
+    "env": "陆地（热带地区）",
+    "size": "体长约2.5厘米，身体有金属绿色光泽",
+    "life": "资料不详",
+    "diet": "成虫吸食花蜜等；幼虫以美洲大蠊为食",
+    "iucn": "未评估（NE）",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "2021 年扁头泥蜂蛰刺行为研究（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7845449"
+      ],
+      [
+        "犹他自然历史博物馆：The zombie wasp's link to Parkinson's research",
+        "https://nhmu.utah.edu/articles/zombie-wasps-link-parkinsons-research"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "MOL-009",
+    "cn": "加州海兔",
+    "alias": "海蛞蝓、海兔",
+    "en": "California sea hare",
+    "sci": "Aplysia californica",
+    "cls": "腹足纲",
+    "ord": "海兔目",
+    "fam": "海兔科",
+    "range": "美国加利福尼亚和墨西哥西北部沿海",
+    "env": "海洋（潮间带到浅海海藻丛）",
+    "size": "一般约20厘米、1千克，可长到约一倍大",
+    "life": "资料不详",
+    "diet": "植食，吃海藻；体色随所吃海藻而变",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "迈阿密大学国家海兔资源中心：Scientific importance",
+        "https://aplysia.earth.miami.edu/mission-and-scientific-importance/scientific-importance/index.html"
+      ],
+      [
+        "海兔属研究综述（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4024469"
+      ]
+    ],
+    "upd": "2026-12-08"
   }
 ]

@@ -131,6 +131,10 @@
         [
           "第18批：新增 8 种（一角鲸、短吻针鼹、渡鸦、蠵龟、西印度洋矛尾鱼、斑点钝口螈、黑腹果蝇、秀丽隐杆线虫），32 条特点",
           true
+        ],
+        [
+          "第19批：新增 8 种（狐獴、黑猩猩、大亭鸟、希拉毒蜥、裂唇鱼、美洲牛蛙、扁头泥蜂、加州海兔），32 条特点",
+          true
         ]
       ]
     },
@@ -204,7 +208,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 28,
+      "target": 30,
       "batch": 1,
       "candidates": [
         [
@@ -318,6 +322,14 @@
         [
           "短吻针鼹",
           "Tachyglossus aculeatus"
+        ],
+        [
+          "狐獴",
+          "Suricata suricatta"
+        ],
+        [
+          "黑猩猩",
+          "Pan troglodytes"
         ]
       ]
     },
@@ -326,7 +338,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 19,
+      "target": 20,
       "batch": 2,
       "candidates": [
         [
@@ -400,6 +412,10 @@
         [
           "渡鸦",
           "Corvus corax"
+        ],
+        [
+          "大亭鸟",
+          "Chlamydera nuchalis"
         ]
       ]
     },
@@ -408,7 +424,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 19,
+      "target": 20,
       "batch": 2,
       "candidates": [
         [
@@ -482,6 +498,10 @@
         [
           "蠵龟",
           "Caretta caretta"
+        ],
+        [
+          "希拉毒蜥",
+          "Heloderma suspectum"
         ]
       ]
     },
@@ -494,7 +514,7 @@
         "肺鱼纲",
         "腔棘鱼纲"
       ],
-      "target": 17,
+      "target": 18,
       "batch": 3,
       "candidates": [
         [
@@ -564,6 +584,10 @@
         [
           "西印度洋矛尾鱼",
           "Latimeria chalumnae"
+        ],
+        [
+          "裂唇鱼",
+          "Labroides dimidiatus"
         ]
       ]
     },
@@ -572,7 +596,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 17,
+      "target": 18,
       "batch": 3,
       "candidates": [
         [
@@ -642,6 +666,10 @@
         [
           "斑点钝口螈",
           "Ambystoma maculatum"
+        ],
+        [
+          "美洲牛蛙",
+          "Lithobates catesbeianus"
         ]
       ]
     },
@@ -650,7 +678,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 19,
+      "target": 20,
       "batch": 4,
       "candidates": [
         [
@@ -728,6 +756,10 @@
         [
           "黑腹果蝇",
           "Drosophila melanogaster"
+        ],
+        [
+          "扁头泥蜂",
+          "Ampulex compressa"
         ]
       ]
     },
@@ -800,7 +832,7 @@
         "双壳纲",
         "色矛纲"
       ],
-      "target": 19,
+      "target": 20,
       "batch": 5,
       "candidates": [
         [
@@ -874,6 +906,10 @@
         [
           "秀丽隐杆线虫",
           "Caenorhabditis elegans"
+        ],
+        [
+          "加州海兔",
+          "Aplysia californica"
         ]
       ]
     }

@@ -15798,5 +15798,815 @@
     "st": "已核实",
     "note": "",
     "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0617",
+    "aid": "MAM-029",
+    "sys": "神经",
+    "f": "会“上课”：先给幼崽死蝎子，再给拔了毒刺的活蝎子。",
+    "d": "狐獴常吃蝎子等危险猎物，刚开始跟着觅食的幼崽还不会处理。2006年的研究发现，年长的帮手会根据幼崽的年龄循序渐进：先喂死猎物，再喂弄伤的猎物，最后才给活的；给幼崽蝎子时常先咬掉毒刺。猎物跑掉，帮手会把它抓回来再交给幼崽。研究者认为这符合动物“教学”的严格定义：教的一方付出代价，学的一方学得更快。",
+    "h": "",
+    "m": "以为动物幼崽只是靠模仿自己学会本领。",
+    "w": "",
+    "src": [
+      [
+        "剑桥大学：Wild meerkats school their young",
+        "https://www.cam.ac.uk/research/news/wild-meerkats-school-their-young",
+        "大学"
+      ],
+      [
+        "EurekAlert（剑桥大学新闻稿）：Wild meerkats school their young",
+        "https://www.eurekalert.org/news-releases/477591",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "论文为 Thornton & McAuliffe 2006，Science。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0618",
+    "aid": "MAM-029",
+    "sys": "沟通",
+    "f": "站岗的“哨兵”会用不同叫声区分天上和地上的敌人。",
+    "d": "狐獴觅食时低头刨土，很难同时留意周围，所以群体里常有一只爬到高处放哨。哨兵发现天敌时发出的警报叫声带有信息，能区分敌人来自空中（如猛禽）还是地面（如胡狼），并表达危险程度；没发现危险时，它还会持续发出六种不同的“哨兵叫声”，同伴据此调整自己的警惕程度，安心觅食。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Rauber, Kranstauber & Manser 2020，BMC Biology（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7488032",
+        "论文"
+      ],
+      [
+        "Rauber & Manser 2017，Scientific Reports",
+        "https://www.nature.com/articles/srep44436.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0619",
+    "aid": "MAM-029",
+    "sys": "繁殖",
+    "f": "一个群体通常只有一对在繁殖，其他成员帮忙带孩子。",
+    "d": "狐獴以3到40只左右的群体生活，群体由一只占统治地位的雌性及其配偶主导，它们生下80%以上的幼崽。其他成员作为“帮手”轮流照看幼崽、给幼崽喂食、站岗放哨。研究发现，帮手与幼崽的比例越高，幼崽长得越好、存活率越高。",
+    "h": "像蚂蚁和蜜蜂那样的“合作繁殖”在哺乳动物中很少见。",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "剑桥大学：Wild meerkats school their young",
+        "https://www.cam.ac.uk/research/news/wild-meerkats-school-their-young",
+        "大学"
+      ],
+      [
+        "剑桥大学：The meerkats of the Kalahari（Clutton-Brock 十个狐獴知识）",
+        "https://www.cam.ac.uk/stories/meerkats",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0620",
+    "aid": "MAM-029",
+    "sys": "生存",
+    "f": "最常“死于同类之手”的哺乳动物之一。",
+    "d": "2016年一项研究分析了1024种哺乳动物的400多万条死亡记录，发现狐獴死于同类攻击的比例最高，约五分之一。凶手常常是雌性：占统治地位的雌狐獴为了独占繁殖，会杀死并吃掉其他雌性生的幼崽；临产前，它还常把下属雌性赶出群体，以防它们伤害自己的幼崽。",
+    "h": "",
+    "m": "以为狐獴温和可爱、群体和睦。",
+    "w": "研究者认为，群居和领地性强的物种，同类之间致命冲突也更多。",
+    "src": [
+      [
+        "Gómez et al. 2016，Nature 538:233：The phylogenetic roots of human lethal violence",
+        "https://www.nature.com/articles/nature19758",
+        "论文"
+      ],
+      [
+        "Animal Diversity Web：Suricata suricatta（密歇根大学）",
+        "https://animaldiversity.org/accounts/suricata_suricatta",
+        "大学"
+      ],
+      [
+        "剑桥大学：Wild meerkats school their young（提及优势雌性杀死对手幼崽的研究）",
+        "https://cam.ac.uk/node/25509",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“约五分之一”的数字来自对该研究的媒体报道，论文原文数据有待核对。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0621",
+    "aid": "MAM-030",
+    "sys": "神经",
+    "f": "会制作工具：1960年的这个发现改写了“人”的定义。",
+    "d": "1960年秋，珍·古道尔在坦桑尼亚贡贝观察到一只她命名为“灰胡子大卫”的雄性黑猩猩，把草茎插进白蚁丘钓白蚁，还会折下树枝、捋掉叶子做成工具。当时人们认为只有人类会制作和使用工具。她的导师利基据此写道：要么重新定义人，要么重新定义工具，要么接受黑猩猩是人。",
+    "h": "",
+    "m": "以为制造工具是人类独有的能力。",
+    "w": "",
+    "src": [
+      [
+        "珍·古道尔研究会：How Jane changed science forever",
+        "https://janegoodall.org/?p=14407",
+        "科研机构"
+      ],
+      [
+        "华盛顿州立大学：Jane Goodall at Gombe",
+        "https://old-www.wsu.edu/goodall/gombe.html",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0622",
+    "aid": "MAM-030",
+    "sys": "沟通",
+    "f": "不同群体有不同的“文化”。",
+    "d": "1999年，九个长期研究点的科学家汇总了约150年的黑猩猩观察记录，发现39种行为（包括使用工具、理毛和求偶方式）在某些群体中很常见，在另一些群体中却完全没有，而这些差异无法用环境不同来解释。每个群体的行为组合都独一无二，研究者认为这类似人类不同文化之间的差异。例如西非的黑猩猩会用石头砸开坚果。",
+    "h": "",
+    "m": "",
+    "w": "这些行为被认为是通过社会学习一代代传下来的，而不是由基因决定。",
+    "src": [
+      [
+        "Whiten et al. 1999，Nature 399:682（埃默里大学存档）",
+        "https://www.emory.edu/LIVING_LINKS/publications/articles/Whiten_etal_1999.pdf",
+        "论文"
+      ],
+      [
+        "圣安德鲁斯大学：Cultures in chimpanzees",
+        "https://research-portal.st-andrews.ac.uk/en/publications/cultures-in-chimpanzees/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "也有研究认为群体间的部分行为差异与遗传差异相关，不能完全排除遗传作用。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0623",
+    "aid": "MAM-030",
+    "sys": "生存",
+    "f": "生病受伤时会去找有药效的植物吃。",
+    "d": "2024年，研究者在乌干达布东戈森林观察了51只黑猩猩，收集了生病或受伤个体吃下、但平时不吃的植物，并在实验室检测。结果发现其中多种植物有抗菌或抗炎作用。例如，一只手受伤的雄性黑猩猩专门去找一种蕨类的叶子吃，这种蕨类有很强的抗炎效果。",
+    "h": "许多人类药物也来自植物，观察动物的“用药”可能帮助发现新药。",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "牛津大学：Study shows wild chimpanzees seek out medicinal plants to treat illness and injuries",
+        "https://www.ox.ac.uk/news/2024-06-21-study-shows-wild-chimpanzees-seek-out-medicinal-plants-treat-illness-and-injuries",
+        "大学"
+      ],
+      [
+        "Freymann et al. 2024，PLOS ONE（圣安德鲁斯大学存档）",
+        "https://research-repository.st-andrews.ac.uk/handle/10023/30189?show=full",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0624",
+    "aid": "MAM-030",
+    "sys": "遗传",
+    "f": "和人类DNA约98.8%相同，但“相同”的含义要看怎么算。",
+    "d": "黑猩猩和倭黑猩猩是人类现存最近的亲戚。2005年黑猩猩基因组测序完成，比较能对齐的部分，两者的碱基差异约1.2%，这就是常说的“98.8%相同”；如果把插入、缺失的片段也算进去，完全相同的比例约为96%。造成两者差异的，很多是不编码蛋白质的调控区域。",
+    "h": "",
+    "m": "以为“相差1%”就意味着两者几乎一样；实际上30亿个碱基中1%也有约3500万处差异。",
+    "w": "",
+    "src": [
+      [
+        "美国自然历史博物馆：DNA — comparing humans and chimps",
+        "https://www.amnh.org/exhibitions/permanent-exhibitions/anne-and-bernard-spitzer-hall-of-human-origins/understanding-our-past/dna-comparing-humans-and-chimps",
+        "博物馆"
+      ],
+      [
+        "美国国家人类基因组研究所：New genome comparison finds chimps, humans very similar at the DNA level",
+        "https://genome.gov/15515096",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0625",
+    "aid": "AVE-020",
+    "sys": "繁殖",
+    "f": "雄鸟搭建的“亭子”不是鸟巢，而是求偶舞台。",
+    "d": "雄性大亭鸟用树枝搭出一条约60厘米长的通道，通道一端是一片“庭院”，上面铺满灰白色的石子、贝壳和骨头。雌鸟站在通道里看，雄鸟在庭院中鸣叫、跳动，亮出头后的紫色羽冠，并叼起彩色物品挥舞。交配后雌鸟会离开，到别处另筑巢独自育雏。",
+    "h": "",
+    "m": "以为园丁鸟的“亭子”是用来孵蛋的巢。",
+    "w": "",
+    "src": [
+      [
+        "迪肯大学：Males up to their old tricks",
+        "https://deakin.edu.au/research/research-news-and-publications/articles/males-up-to-their-old-tricks",
+        "大学"
+      ],
+      [
+        "Nature 研究亮点 2010：Bowerbirds create optical illusions",
+        "https://www.nature.com/articles/467255a",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“雌鸟另筑巢独自育雏”为园丁鸟科通行描述，本条来源未直接说明。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0626",
+    "aid": "AVE-020",
+    "sys": "皮肤与体色",
+    "f": "庭院里的石子按“近小远大”排列，制造透视错觉。",
+    "d": "研究者发现，雄鸟会把庭院里的物品按大小排列：离通道近的最小，越远越大。从雌鸟所站的通道口看过去，这种排列抵消了“近大远小”，让整片庭院看起来物品大小一致、面积更小，舞台上的雄鸟和他展示的物品可能因此显得更大。这种手法在建筑和电影中叫“强迫透视”。研究者把排列颠倒后，雄鸟在三天内就把它恢复了原样。",
+    "h": "迪士尼乐园的主街就用类似手法让远处的城堡显得更高大。",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Nature 研究亮点 2010：Bowerbirds create optical illusions（Endler et al., Current Biology）",
+        "https://www.nature.com/articles/467255a",
+        "论文"
+      ],
+      [
+        "迪肯大学：Visual illusion the key to mating success",
+        "https://www.deakin.edu.au/about-deakin/news-and-media-releases/articles/2012/visual-illusion-the-key-to-mating-success",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0627",
+    "aid": "AVE-020",
+    "sys": "繁殖",
+    "f": "错觉做得越好的雄鸟，交配机会越多。",
+    "d": "2012年的研究发现，从雌鸟视角看到的透视错觉越强，雄鸟的交配成功率越高，这比单纯的物品大小梯度更能解释交配成功率的差异。研究还发现，每只雄鸟维持的错觉水平在两个繁殖季中都很稳定；研究者把某只雄鸟的错觉“改好”后，它会在三天内主动改回自己原来的水平。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Kelley & Endler 2012，Science 335:335（詹姆斯库克大学存档）",
+        "https://researchonline.jcu.edu.au/27152/",
+        "论文"
+      ],
+      [
+        "Kelley & Endler 2012，PNAS（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3529017",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "有学者撰文质疑该结论的统计方法，认为交配成功可能与其他展示特征有关（Borgia et al. 2012，Science 评论）。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0628",
+    "aid": "AVE-020",
+    "sys": "神经",
+    "f": "搬空庭院后，雄鸟放下头十件物品时就开始排出大小梯度。",
+    "d": "2017年的实验把雄鸟庭院里的所有物品都移走，观察它们如何重建。结果所有雄鸟在放置前十件物品时就迅速做出了“近小远大”的梯度。研究者推测，雄鸟可能通过反复摆放、再回到通道里查看效果的试错方式来完成这种排列。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Kelley & Endler 2017（埃克塞特大学存档）：雄性大亭鸟如何重建视错觉",
+        "https://ore.exeter.ac.uk/repository/handle/10871/25319?show=full",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“试错”方式是研究者的推测。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0629",
+    "aid": "REP-020",
+    "sys": "代谢",
+    "f": "唾液里的一种激素，变成了糖尿病药，也是“司美格鲁肽”类药物的先驱。",
+    "d": "1992年，美国退伍军人事务部的研究者从希拉毒蜥的毒液中分离出一种叫 exendin-4 的激素。它与人体肠道分泌、能促进胰岛素分泌的激素GLP-1结构相似、作用相同，但在体内分解得慢得多。它的人工合成版本艾塞那肽于2005年获批用于治疗2型糖尿病，这类GLP-1药物后来发展出用于减重的明星药物。",
+    "h": "",
+    "m": "以为毒液只会害人。",
+    "w": "人体自己的GLP-1在几分钟内就会被酶分解，而 exendin-4 能在体内维持作用好几个小时。",
+    "src": [
+      [
+        "美国退伍军人事务部研究办公室：Diabetes drug from Gila monster venom",
+        "https://www.research.va.gov/research_in_action/Diabetes-drug-from-Gila-monster-venom.cfm",
+        "政府机构"
+      ],
+      [
+        "综述（PubMed）：The development of Byetta (exenatide) from the venom of the Gila monster",
+        "https://pubmed.ncbi.nlm.nih.gov/21194543/",
+        "论文"
+      ],
+      [
+        "英国自然历史博物馆：The monster whose bite saves lives",
+        "https://www.nhm.ac.uk/discover/the-monster-whose-bite-saves-lives.html",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0630",
+    "aid": "REP-020",
+    "sys": "代谢",
+    "f": "一年吃三四顿就够，脂肪存在粗尾巴里。",
+    "d": "希拉毒蜥一年中约98%的时间躲在地下，只在少数日子出来活动几个小时。它一顿能吃下相当于自身体重35%的食物（幼体超过50%），并把能量以脂肪形式储存在香肠状的尾巴和腹部，靠三四顿大餐就能撑过一整年。猎物也是它主要的水分来源。",
+    "h": "",
+    "m": "",
+    "w": "代谢率低、一次能吃很多、又能储存脂肪，所以不需要经常外出觅食。",
+    "src": [
+      [
+        "美国国家公园管理局（萨瓜罗国家公园）：Gila monster",
+        "https://home.nps.gov/sagu/learn/nature/gila-monster.htm",
+        "政府机构"
+      ],
+      [
+        "美国国家公园管理局（通托国家纪念地）：Gila monster",
+        "https://www.nps.gov/tont/learn/nature/gila-monster.htm",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0631",
+    "aid": "REP-020",
+    "sys": "防御",
+    "f": "毒液主要用来自卫：咬住不放，靠咀嚼把毒液送进伤口。",
+    "d": "希拉毒蜥是美国唯一的原生毒蜥。它被激怒时会迅速咬住对方并紧咬不放，毒液从下颌的腺体流出，沿牙齿流进伤口。对人来说，被咬会引起剧烈的疼痛和灼烧感，可持续数小时。它的毒液主要用于防御，而不是捕猎；它行动缓慢，最快每小时只能跑约1.6公里。",
+    "h": "",
+    "m": "以为希拉毒蜥会主动攻击人；绝大多数咬伤发生在人去抓或逗弄它时。",
+    "w": "",
+    "src": [
+      [
+        "史密森国家动物园：Gila monster",
+        "https://nationalzoo.si.edu/node/6846",
+        "动物园/水族馆"
+      ],
+      [
+        "英国自然历史博物馆：The monster whose bite saves lives",
+        "https://www.nhm.ac.uk/discover/the-monster-whose-bite-saves-lives.html",
+        "博物馆"
+      ],
+      [
+        "美国国家公园管理局（萨瓜罗国家公园）：Gila monster",
+        "https://home.nps.gov/sagu/learn/nature/gila-monster.htm",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“靠咀嚼送毒”和“主要用于防御”为通行说法，本条来源只部分说明。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0632",
+    "aid": "REP-020",
+    "sys": "繁殖",
+    "f": "雄性会摔跤争夺配偶。",
+    "d": "繁殖季节，雄性希拉毒蜥会互相扭打角力，体型最大、力气最大的一方获胜，赢得与雌性交配的机会。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "美国国家公园管理局（通托国家纪念地）：Gila monster",
+        "https://www.nps.gov/tont/learn/nature/gila-monster.htm",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0633",
+    "aid": "FIS-018",
+    "sys": "神经",
+    "f": "第一种通过“镜子测试”的鱼。",
+    "d": "镜子测试是在动物身上做一个只能从镜子里看到的标记，看它会不会试图去掉标记，以此判断它能否认出镜中的自己。2019年，研究者在裂唇鱼喉部注射一个类似寄生虫的褐色标记。见过镜子的鱼会对着镜子看，然后在沙底上蹭喉部；而标记透明、或没有镜子时，它们不会这样做。此前通过这一测试的主要是类人猿、海豚、大象和喜鹊等。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Kohda et al. 2019，PLOS Biology（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6366756",
+        "论文"
+      ],
+      [
+        "马克斯·普朗克学会：Are fish aware of themselves?",
+        "https://www.mpg.de/12704402/cleaner-wrasse-self-awareness",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "结论有争议：有学者认为所用标记可能引起不适，行为不足以证明自我认知（de Waal 2019）；后续研究提供了更多支持证据。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0634",
+    "aid": "FIS-018",
+    "sys": "代谢",
+    "f": "开“清洁站”，一天可为“顾客”服务多达约2000次。",
+    "d": "裂唇鱼在珊瑚礁上的固定地点开设“清洁站”，其他鱼会主动前来，让它啄掉身上的寄生虫和坏死组织，甚至张开嘴巴和鳃让它进去清理。一条裂唇鱼每天与“顾客”的互动可多达约2000次。这种服务有益于顾客鱼的健康、生长和数量。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "芝加哥大学出版社 The American Naturalist 2022：清洁鱼的生物市场实验",
+        "https://www.journals.uchicago.edu/doi/10.1086/718315",
+        "论文"
+      ],
+      [
+        "康斯坦茨大学存档：清洁鱼生物市场研究",
+        "https://kops.uni-konstanz.de/bitstreams/6aed4245-bf28-4ed1-af4f-49917fd1dd25/download",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0635",
+    "aid": "FIS-018",
+    "sys": "沟通",
+    "f": "会偷吃顾客的黏液，但被盯着时会“装老实”。",
+    "d": "裂唇鱼其实更爱吃顾客鱼体表的保护性黏液，而不是寄生虫，咬黏液就是一种“作弊”，顾客会突然一抖。被咬的顾客可能追赶惩罚清洁鱼，或者干脆去别的清洁站。研究发现，清洁鱼对能“换店”的大型过路鱼服务更好；成对工作时也比单独工作时作弊得少。",
+    "h": "",
+    "m": "",
+    "w": "这被视为研究动物合作、惩罚与“声誉管理”的经典模型。",
+    "src": [
+      [
+        "2006 年清洁鱼惩罚与伙伴选择研究（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1626376",
+        "论文"
+      ],
+      [
+        "PubMed：Pairs of cooperating cleaner fish provide better service quality than singletons",
+        "https://pubmed.ncbi.nlm.nih.gov/18923522/",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0636",
+    "aid": "FIS-018",
+    "sys": "繁殖",
+    "f": "全部先当雌鱼，最大的才变成雄鱼。",
+    "d": "裂唇鱼是“雌性先熟”的雌雄同体鱼：所有个体出生后先是雌性，只有群体中体型最大、地位最高的个体才会转变为雄性，统领一个由多条雌鱼组成的“后宫”。因此，每条雄鱼都曾经是雌鱼。研究发现，即使在这样会变性的物种中，雄鱼和雌鱼在某些认知任务上的表现也有差异。",
+    "h": "",
+    "m": "",
+    "w": "在大雄鱼能垄断交配的群体里，小时候当雌鱼、长大了当雄鱼最划算。",
+    "src": [
+      [
+        "2021 年研究（PMC）：会变性的裂唇鱼中的认知性别差异",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8278049",
+        "论文"
+      ],
+      [
+        "纳沙泰尔大学博士论文：Life-history dynamics in the protogynous cleaner wrasse",
+        "https://libra.unine.ch/bitstreams/50637c6a-d5d9-43da-a974-b70c5139d6b6/download",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0637",
+    "aid": "AMP-018",
+    "sys": "生存",
+    "f": "从养殖场逃出去，在中国多地成了入侵物种。",
+    "d": "美洲牛蛙原产北美，因肉可食用被引入世界各地养殖。中国研究者在四个省份137个水体调查发现，牛蛙从养殖场逃逸后已在野外建立种群，养殖场越简陋，周边出现野生种群的可能越大。基因组研究显示，中国的牛蛙可能经历了多次引入，分布范围仍在扩大。日本早在1918年就从美国引入牛蛙作为食物。",
+    "h": "",
+    "m": "以为牛蛙是本地的“田鸡”。",
+    "w": "",
+    "src": [
+      [
+        "PLOS ONE 2009（PMC）：中国牛蛙养殖场与野外种群建立",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2704955",
+        "论文"
+      ],
+      [
+        "Zhang et al. 2024，Animals 14:1287（中国科学院动物研究所）",
+        "https://mdpi.com/2076-2615/14/9/1287",
+        "论文"
+      ],
+      [
+        "日本国立环境研究所入侵物种数据库：Rana catesbeiana",
+        "https://www.nies.go.jp/biodiversity/invasive/DB/detail/40020e.html",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0638",
+    "aid": "AMP-018",
+    "sys": "代谢",
+    "f": "嘴里塞得下的东西几乎都吃，包括同类和蝙蝠。",
+    "d": "牛蛙采用“守株待兔”的方式捕猎，吃昆虫、螯虾、鱼、其他蛙类，也吃蛇、小鸟和小型哺乳动物，甚至有吃蝙蝠的记录。它们也吃自己的同类，在一些地方，其他蛙类和牛蛙蝌蚪、幼蛙可占其食物的大部分。这种来者不拒的食性让它们在入侵地对本地两栖动物威胁很大。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "田纳西州野生动物资源局：American bullfrog",
+        "https://www.tn.gov/twra/wildlife/amphibians/frogs-and-toads/american-bullfrog.html",
+        "政府机构"
+      ],
+      [
+        "密苏里州自然保护部：North American bullfrog",
+        "https://mdc.mo.gov/discover-nature/field-guide/north-american-bullfrog",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0639",
+    "aid": "AMP-018",
+    "sys": "生存",
+    "f": "造成经济损失最多的两种入侵爬行和两栖动物之一。",
+    "d": "2022年一项利用全球入侵物种成本数据库的研究发现，1986到2020年间入侵爬行动物和两栖动物共造成约170亿美元损失，其中绝大部分来自两个物种：棕树蛇约103亿美元，美洲牛蛙约60亿美元。牛蛙还被认为与传播导致两栖动物大量减少的壶菌有关。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Soto et al. 2022，Scientific Reports：Global economic costs of herpetofauna invasions（DOAJ）",
+        "https://doaj.org/article/ac1c0ca4ddf1406690a52a6aac9c0b78",
+        "论文"
+      ],
+      [
+        "世界自然保护联盟全球入侵物种数据库：Lithobates catesbeianus",
+        "https://iucngisd.org/gisd/pdf.php?sc=80",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0640",
+    "aid": "AMP-018",
+    "sys": "繁殖",
+    "f": "蝌蚪要过两个冬天才变成蛙，个头能超过10厘米。",
+    "d": "牛蛙一次可产下1.2万到2万枚卵，浮在水面形成一层卵膜。它们的蝌蚪发育很慢，通常要在水里度过两个冬天，有的甚至近三年才变态，体长可达10厘米以上，因此繁殖需要常年不干的水体。牛蛙蝌蚪对鱼来说味道不好或有毒，所以它们能在有鱼的水体中繁盛。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "美国国家公园管理局：American bullfrogs fast facts",
+        "https://www.nps.gov/articles/000/american-bullfrogs-fast-facts.htm",
+        "政府机构"
+      ],
+      [
+        "北卡罗来纳州野生动物资源委员会：American bullfrog species profile",
+        "https://ncwildlife.gov/education/american-bullfrog-species-profile/open",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0641",
+    "aid": "INS-020",
+    "sys": "神经",
+    "f": "两针蛰刺，把蟑螂变成“僵尸”。",
+    "d": "雌性扁头泥蜂先蛰刺美洲大蠊胸部控制前腿的神经节，让它暂时瘫痪；接着把螫针伸进蟑螂头部，精准地向脑中注入毒液。蟑螂并没有瘫痪，受到刺激时仍能走、跑、飞甚至游泳，但它在几周内都失去了主动行动的意愿，也不再逃跑。",
+    "h": "研究这种毒液如何影响运动意愿，可能有助于理解帕金森病等运动障碍。",
+    "m": "以为蟑螂是被麻痹了；实际上它的运动能力还在，只是失去了“想动”的动机。",
+    "w": "",
+    "src": [
+      [
+        "2021 年扁头泥蜂蛰刺行为研究（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7845449",
+        "论文"
+      ],
+      [
+        "Catania 2018，Brain, Behavior and Evolution 92:32：How not to be turned into a zombie",
+        "https://karger.com/bbe/article/92/1-2/32/47275/How-Not-to-Be-Turned-into-a-Zombie",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0642",
+    "aid": "INS-020",
+    "sys": "繁殖",
+    "f": "像遛狗一样牵着蟑螂的触角，把它领回巢。",
+    "d": "蟑螂失去主动性后，体型比它小的扁头泥蜂会咬住蟑螂的一根触角，像牵狗一样把它领回巢穴。到巢后，泥蜂在蟑螂腿上产下一枚卵，再把洞口封住离开。卵孵化后，幼虫先从外面取食，再钻进蟑螂体内，边吃边长，最后在蟑螂的空壳里结茧，羽化成虫后破壳而出。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Catania 2018，Brain, Behavior and Evolution 92:32",
+        "https://karger.com/bbe/article/92/1-2/32/47275/How-Not-to-Be-Turned-into-a-Zombie",
+        "论文"
+      ],
+      [
+        "Nature 新闻 2013：Wasp larvae sterilize their cockroach hosts",
+        "https://www.nature.com/articles/nature.2013.12154",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0643",
+    "aid": "INS-020",
+    "sys": "防御",
+    "f": "幼虫会给蟑螂“消毒”，防止食物变质。",
+    "d": "蟑螂体内可能带有多种致腐细菌和病原体。2013年的研究在蟑螂身上开了透明“窗口”观察，发现泥蜂幼虫会从口中分泌大量液体涂抹在蟑螂体内。这种分泌物含有至少九种抗菌物质，以蜂蜜曲霉素（mellein）和 micromolide 为主，能抑制沙雷氏菌等细菌。幼虫还会把抗菌物质涂在茧上，形成两道防线。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Herzner et al. 2013，PNAS（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3557021",
+        "论文"
+      ],
+      [
+        "Weiss, Parzefall & Herzner 2014，PLOS ONE（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4041758",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0644",
+    "aid": "INS-020",
+    "sys": "防御",
+    "f": "蟑螂并非束手就擒：会用带刺的后腿踢泥蜂的头。",
+    "d": "2018年的研究用高速摄像记录了蟑螂的反抗。成年美洲大蠊会竖起身体、保护脖子，并用带刺的后腿反复踢打泥蜂的头部，很多时候能成功逃脱；被抓住的蟑螂也常会尽力阻挠泥蜂蛰到脑部。",
+    "h": "",
+    "m": "以为蟑螂在泥蜂面前毫无还手之力。",
+    "w": "",
+    "src": [
+      [
+        "Catania 2018，Brain, Behavior and Evolution 92:32：How not to be turned into a zombie",
+        "https://karger.com/bbe/article/92/1-2/32/47275/How-Not-to-Be-Turned-into-a-Zombie",
+        "论文"
+      ],
+      [
+        "Science News：How roaches fight wasps that turn their victims into zombies",
+        "https://www.sciencenews.org/article/how-roaches-fight-wasps-turn-their-victims-zombies?tgt=nr",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“很多时候能成功逃脱”等细节以 Catania 论文为准，需进一步核对具体比例。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0645",
+    "aid": "MOL-009",
+    "sys": "神经",
+    "f": "人类关于记忆如何形成的诺贝尔奖研究，就是在它身上做的。",
+    "d": "神经科学家坎德尔选择海兔作研究对象：它的神经系统只有约2万个神经元，结构相对简单，还有一个保护鳃的缩鳃反射。他发现，学习使这个反射增强或减弱，是因为感觉神经元和运动神经元之间的突触连接强度发生了改变；短期记忆靠突触蛋白的化学修饰，长期记忆则需要合成新蛋白、形成新连接。坎德尔因此分享了2000年诺贝尔生理学或医学奖。",
+    "h": "人的学习和记忆在突触层面遵循相似的原理。",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "诺贝尔奖官网：2000年生理学或医学奖新闻稿",
+        "https://www.nobelprize.org/nobel_prizes/medicine/laureates/2000/press.html",
+        "科研机构"
+      ],
+      [
+        "哥伦比亚大学医学中心：Eric Kandel awarded Nobel Prize in medicine",
+        "https://www.cuimc.columbia.edu/news/eric-kandel-awarded-nobel-prize-medicine",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0646",
+    "aid": "MOL-009",
+    "sys": "神经",
+    "f": "神经元大得肉眼可见，最大的直径约1毫米。",
+    "d": "海兔腹神经节中最大的神经细胞体直径可达约1毫米，属于动物界最大的体细胞之一（只有卵细胞更大），颜色还有橙、黄、乳白等。这些大神经元在每只海兔脑中的位置都一样，研究者可以每次找到同一个细胞来做实验。",
+    "h": "人的神经元胞体一般只有几十微米。",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "迈阿密大学国家海兔资源中心：Scientific importance",
+        "https://aplysia.earth.miami.edu/mission-and-scientific-importance/scientific-importance/index.html",
+        "大学"
+      ],
+      [
+        "海兔属研究综述（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4024469",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0647",
+    "aid": "MOL-009",
+    "sys": "防御",
+    "f": "喷出的紫色墨汁会让龙虾“以为”那是食物。",
+    "d": "海兔受到威胁时会同时释放两种分泌物：紫色的墨汁和白色的乳状物。研究发现，墨汁中的大量氨基酸能模拟食物气味，让捕食它的龙虾转而去“吃”墨汁，海兔趁机逃走，这种机制被称为“拟食”。分泌物中还有令捕食者厌恶的成分，黏稠的乳状物会糊住龙虾的感觉器官。紫色色素来自它所吃的红藻。",
+    "h": "",
+    "m": "以为墨汁只是像章鱼那样起遮挡视线的作用。",
+    "w": "",
+    "src": [
+      [
+        "EurekAlert（Cell Press 新闻稿）：In the sea slug's defense against lobsters, confusion is key",
+        "https://www.eurekalert.org/news-releases/581116",
+        "科研机构"
+      ],
+      [
+        "整合与比较生物学会摘要：Chemical defenses of sea hares",
+        "https://sicb.org/?p=31387",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0648",
+    "aid": "MOL-009",
+    "sys": "繁殖",
+    "f": "雌雄同体，交配时可能连成长长的“交配链”。",
+    "d": "海兔是雌雄同体，每只成体同时具有成熟的雄性和雌性生殖器官。繁殖季节海兔聚集时，常常好几只排成一串交配：最前面的一只当雌性，最后面的一只当雄性，中间的个体同时扮演两种角色。这样的交配链最多可由约20只海兔组成。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "美国PBS NOVA：Sea slugs' gigantic neurons",
+        "https://www.pbs.org/wgbh/nova/nature/sea-slug-neurons.html",
+        "媒体"
+      ],
+      [
+        "海兔属研究综述（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4024469",
+        "论文"
+      ]
+    ],
+    "st": "待核实",
+    "note": "“最多约20只”仅有媒体来源；第二个来源只涉及海兔属的一般生物学，未直接描述交配链。",
+    "upd": "2026-12-07"
   }
 ]
