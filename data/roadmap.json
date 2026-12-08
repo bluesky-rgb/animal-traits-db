@@ -147,6 +147,10 @@
         [
           "第22批：新增 8 种（环尾狐猴、非洲野犬、黑顶山雀、中部鬃狮蜥、三刺鱼、灰树蛙、黄猄蚁、欧洲普通蚯蚓），32 条特点",
           true
+        ],
+        [
+          "第23批：新增 8 种（苏门答腊猩猩、西印度海牛、安第斯神鹫、绿鬣蜥、大西洋鲑、墨西哥锄足蟾、豪勋爵岛竹节虫、紫海胆），32 条特点",
+          true
         ]
       ]
     },
@@ -220,7 +224,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 36,
+      "target": 38,
       "batch": 1,
       "candidates": [
         [
@@ -366,6 +370,14 @@
         [
           "非洲野犬",
           "Lycaon pictus"
+        ],
+        [
+          "苏门答腊猩猩",
+          "Pongo abelii"
+        ],
+        [
+          "西印度海牛",
+          "Trichechus manatus"
         ]
       ]
     },
@@ -374,7 +386,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 23,
+      "target": 24,
       "batch": 2,
       "candidates": [
         [
@@ -464,6 +476,10 @@
         [
           "黑顶山雀",
           "Poecile atricapillus"
+        ],
+        [
+          "安第斯神鹫",
+          "Vultur gryphus"
         ]
       ]
     },
@@ -472,7 +488,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 23,
+      "target": 24,
       "batch": 2,
       "candidates": [
         [
@@ -562,6 +578,10 @@
         [
           "中部鬃狮蜥",
           "Pogona vitticeps"
+        ],
+        [
+          "绿鬣蜥",
+          "Iguana iguana"
         ]
       ]
     },
@@ -574,7 +594,7 @@
         "肺鱼纲",
         "腔棘鱼纲"
       ],
-      "target": 21,
+      "target": 22,
       "batch": 3,
       "candidates": [
         [
@@ -660,6 +680,10 @@
         [
           "三刺鱼",
           "Gasterosteus aculeatus"
+        ],
+        [
+          "大西洋鲑",
+          "Salmo salar"
         ]
       ]
     },
@@ -668,7 +692,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 21,
+      "target": 22,
       "batch": 3,
       "candidates": [
         [
@@ -754,6 +778,10 @@
         [
           "灰树蛙",
           "Dryophytes versicolor"
+        ],
+        [
+          "墨西哥锄足蟾",
+          "Spea multiplicata"
         ]
       ]
     },
@@ -762,7 +790,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 23,
+      "target": 24,
       "batch": 4,
       "candidates": [
         [
@@ -856,6 +884,10 @@
         [
           "黄猄蚁",
           "Oecophylla smaragdina"
+        ],
+        [
+          "豪勋爵岛竹节虫",
+          "Dryococelus australis"
         ]
       ]
     },
@@ -931,9 +963,10 @@
         "海星纲",
         "双壳纲",
         "色矛纲",
-        "珊瑚纲"
+        "珊瑚纲",
+        "海胆纲"
       ],
-      "target": 22,
+      "target": 23,
       "batch": 5,
       "candidates": [
         [
@@ -1019,6 +1052,10 @@
         [
           "欧洲普通蚯蚓",
           "Lumbricus terrestris"
+        ],
+        [
+          "紫海胆",
+          "Strongylocentrotus purpuratus"
         ]
       ]
     }

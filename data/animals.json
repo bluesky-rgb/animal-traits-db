@@ -5602,5 +5602,229 @@
       ]
     ],
     "upd": "2026-12-08"
+  },
+  {
+    "aid": "MAM-037",
+    "cn": "苏门答腊猩猩",
+    "alias": "苏门答腊红毛猩猩",
+    "en": "Sumatran orangutan",
+    "sci": "Pongo abelii",
+    "cls": "哺乳纲",
+    "ord": "灵长目",
+    "fam": "人科",
+    "range": "印度尼西亚苏门答腊岛北部",
+    "env": "陆地（热带雨林，几乎完全树栖）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以果实为主，也吃树叶、树皮、昆虫等",
+    "iucn": "极危（CR）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "史密森尼国家动物园：Orangutan",
+        "https://nationalzoo.si.edu/node/7689"
+      ],
+      [
+        "Scientific Reports 2024：Active self-treatment of a facial wound with a biologically active plant by a male Sumatran orangutan",
+        "https://www.nature.com/articles/s41598-024-58988-7.pdf"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "MAM-038",
+    "cn": "西印度海牛",
+    "alias": "美洲海牛、佛罗里达海牛（亚种）",
+    "en": "West Indian manatee",
+    "sci": "Trichechus manatus",
+    "cls": "哺乳纲",
+    "ord": "海牛目",
+    "fam": "海牛科",
+    "range": "加勒比海沿岸，从美国东南部到巴西北部",
+    "env": "淡水、半咸水和海水（浅水河口、海湾、温泉河道）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "海草和水生植物",
+    "iucn": "易危（VU）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "美国鱼类及野生动物管理局：West Indian Manatee 资料页（1998，存档）",
+        "https://webarchive.library.unt.edu/web/20090115021043/http://www.fws.gov/endangered/factsheets/manatee.pdf"
+      ],
+      [
+        "中佛罗里达大学：When is even Florida not warm enough?",
+        "https://sciences.ucf.edu/biology/PEBL/current-research/manatee-studies/when-is-even-florida-not-warm-enough/"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "AVE-024",
+    "cn": "安第斯神鹫",
+    "alias": "安第斯兀鹫、康多兀鹫",
+    "en": "Andean condor",
+    "sci": "Vultur gryphus",
+    "cls": "鸟纲",
+    "ord": "鹰形目（部分分类单列为美洲鹫目）",
+    "fam": "美洲鹫科",
+    "range": "南美洲安第斯山脉及邻近太平洋、巴塔哥尼亚沿岸",
+    "env": "陆地（高山、草原、海岸峭壁）",
+    "size": "体重可达约15千克，翼展可超过3米",
+    "life": "资料不详",
+    "diet": "食腐，以大型动物尸体为主",
+    "iucn": "易危（VU，2020年）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "PNAS 2020：Physical limits of flight performance in the heaviest soaring bird（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7395523"
+      ],
+      [
+        "国际鸟盟：Andean Condor Vultur gryphus",
+        "https://datazone.birdlife.org/species/factsheet/andean-condor-vultur-gryphus/text"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "REP-024",
+    "cn": "绿鬣蜥",
+    "alias": "美洲鬣蜥、绿美洲鬣蜥",
+    "en": "Green iguana",
+    "sci": "Iguana iguana",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "美洲鬣蜥科",
+    "range": "原产墨西哥至南美洲；已入侵美国佛罗里达等地",
+    "env": "陆地（树栖，常在水边）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "植食：树叶、花和果实",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "佛罗里达大学 IFAS：Florida's Introduced Reptiles: Green Iguana",
+        "https://ask.ifas.ufl.edu/en/publication/UW485"
+      ],
+      [
+        "美国自然历史博物馆：Five Things to Know About Iguanas",
+        "https://www.amnh.org/explore/news-blogs/iguanas-five-facts"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "FIS-022",
+    "cn": "大西洋鲑",
+    "alias": "三文鱼（大西洋种）",
+    "en": "Atlantic salmon",
+    "sci": "Salmo salar",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲑形目",
+    "fam": "鲑科",
+    "range": "北大西洋两岸，从北美东北部到欧洲西部和北部的河流与海域",
+    "env": "洄游：河流中出生和产卵，海洋中生长",
+    "size": "NOAA：通常8到12磅，最大约30磅",
+    "life": "NOAA：约3到7年",
+    "diet": "幼鱼吃水生昆虫；在海中吃鱼类和甲壳类",
+    "iucn": "近危（NT，2023年由无危上调）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "NOAA 渔业局：Atlantic Salmon",
+        "https://www.fisheries.noaa.gov/species/atlantic-salmon/spotlight"
+      ],
+      [
+        "NOAA 渔业局：Atlantic Salmon（科学）",
+        "https://www.fisheries.noaa.gov/species/atlantic-salmon/science"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "AMP-022",
+    "cn": "墨西哥锄足蟾",
+    "alias": "新墨西哥锄足蟾",
+    "en": "Mexican spadefoot toad",
+    "sci": "Spea multiplicata",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "北美锄足蟾科",
+    "range": "美国西南部和墨西哥北部的荒漠地区",
+    "env": "水陆两栖（平时埋在地下，雨后在临时水塘繁殖）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "成体吃昆虫；蝌蚪分杂食型和肉食型",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "英国皇家学会期刊 2023：墨西哥锄足蟾蝌蚪的预期性可塑性（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10050921/"
+      ],
+      [
+        "Pfennig：锄足蟾蝌蚪肉食型形成的近因研究（Springer）",
+        "https://link.springer.com/doi/10.1007/BF00317349"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "INS-024",
+    "cn": "豪勋爵岛竹节虫",
+    "alias": "“树龙虾”",
+    "en": "Lord Howe Island stick insect",
+    "sci": "Dryococelus australis",
+    "cls": "昆虫纲",
+    "ord": "竹节虫目",
+    "fam": "竹节虫科",
+    "range": "澳大利亚豪勋爵岛群；野外仅知存于鲍尔斯金字塔岩",
+    "env": "陆地（海岛灌丛）",
+    "size": "成虫约一只成人手掌长",
+    "life": "资料不详",
+    "diet": "植食（取食当地灌木叶片）",
+    "iucn": "极危（CR）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "新南威尔士州政府环境部：Rediscovering the Lord Howe Island phasmid",
+        "https://www.environment.nsw.gov.au/news/rediscovering-the-lord-howe-island-phasmid"
+      ],
+      [
+        "Priddel 等 2003：Rediscovery of the 'extinct' Lord Howe Island stick-insect",
+        "https://link.springer.com/article/10.1023/A%3A1023625710011"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "ECH-002",
+    "cn": "紫海胆",
+    "alias": "紫色球海胆",
+    "en": "Purple sea urchin",
+    "sci": "Strongylocentrotus purpuratus",
+    "cls": "海胆纲",
+    "ord": "拱齿目",
+    "fam": "球海胆科",
+    "range": "北美洲太平洋沿岸，从阿拉斯加到墨西哥下加利福尼亚",
+    "env": "海洋（潮间带至浅海岩礁、海藻林）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以海藻（特别是巨藻、公牛藻）为主",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "PNAS 2011：Unique system of photoreceptors in sea urchin tube feet（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3100952"
+      ],
+      [
+        "Scientific Reports 2019：Marine heat wave and multiple stressors tip bull kelp forest to sea urchin barrens（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6803666"
+      ]
+    ],
+    "upd": "2026-12-08"
   }
 ]
