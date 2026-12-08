@@ -4,11 +4,16 @@
     "aid": "REP-001",
     "sys": "神经",
     "f": "头被砍下后，蛇头仍能反射性地咬人并注入毒液。",
-    "d": "2018年5月，美国得州一名男子用铲子砍下一条约1.2米长的西部菱斑响尾蛇的头，捡起蛇头时被咬，前后用了26剂抗蛇毒血清。专家指出，蛇头在断开后至少一小时内仍可能咬人注毒；而且断头的蛇可能一次排空毒腺，比活蛇的警告性咬伤更危险。",
+    "d": "2018年5月，美国得州一名男子砍下一条西部菱斑响尾蛇的头，捡起蛇头时被咬，前后用了26剂抗蛇毒血清。这并非个例：亚利桑那州一家毒物中心1997到1998年收治的34名响尾蛇咬伤患者中，有5人是被“以为已经死了”的蛇咬伤。早年的实验显示，响尾蛇头在断开后20到60分钟内仍有危险。",
     "h": "接受采访的抗蛇毒专家指出，爬行动物和哺乳动物的神经系统在这方面“接线方式”不同，人和其他哺乳动物断头后神经活动很快停止。",
     "m": "“打死或砍了头的毒蛇就安全了”。",
     "w": "咬合是由触碰触发的反射，不需要大脑判断；爬行动物代谢较慢，一般认为这让神经组织在断开后能维持更久（机制仍缺少系统研究）。",
     "src": [
+      [
+        "Suchard & LoVecchio 1999，New England Journal of Medicine 340:1930：Envenomations by rattlesnakes thought to be dead",
+        "https://doi.org/10.1056/NEJM199906173402420",
+        "论文"
+      ],
       [
         "国家地理（2018）：被砍下的蛇头差点咬死人",
         "https://www.nationalgeographic.com/animals/article/texas-man-bit-decapitated-rattlesnake-venom-animals",
@@ -25,8 +30,8 @@
         "媒体"
       ]
     ],
-    "st": "待核实",
-    "note": "目前只有媒体报道，需补充关于断头后反射持续时间的学术文献",
+    "st": "已核实",
+    "note": "亚利桑那病例未逐一注明响尾蛇种类",
     "upd": "2026-12-07"
   },
   {
@@ -120,13 +125,18 @@
     "w": "腕本身就有大量神经元，能就地处理感觉和动作。",
     "src": [
       [
+        "Hague, Florini, Brown, Fiorito & Andrews：Preliminary evidence for a nociceptive reflex in the isolated arm of Octopus vulgaris，Journal of Shellfish Research 30:1007（会议摘要）",
+        "https://openresearch.surrey.ac.uk/esploro/outputs/conferencePresentation/Preliminary-evidence-for-a-nociceptive-reflex/99511421802346",
+        "论文"
+      ],
+      [
         "科学美国人博客（2013）：Even severed octopus arms have smart moves",
         "https://www.scientificamerican.com/blog/octopus-chronicles/even-severed-octopus-arms-have-smart-moves/",
         "媒体"
       ]
     ],
-    "st": "待核实",
-    "note": "需找到原始论文（Journal of Experimental Marine Biology and Ecology，2013年9月特刊）",
+    "st": "已核实",
+    "note": "原始资料为会议摘要（Hague et al.，EuroCeph 2011）",
     "upd": "2026-12-07"
   },
   {
@@ -318,20 +328,30 @@
     "tid": "T-0013",
     "aid": "MAM-001",
     "sys": "皮肤与体色",
-    "f": "表皮比人类厚15到20倍，而且大约每2小时就脱落更新一次。",
-    "d": "频繁更新的皮肤保持体表光滑。",
-    "h": "人的表皮细胞大约要几周才完成一次更替。",
+    "f": "表皮比人类厚15到20倍，最外层大约每2小时就脱落一次，相当于一天12次。",
+    "d": "1985年用放射性标记追踪表皮细胞的研究发现，宽吻海豚皮肤表层的脱落速度约是人的8.5倍。",
+    "h": "海豚表皮的脱落速度约是人的8.5倍。",
     "m": "",
     "w": "光滑的皮肤有助于减少游泳阻力，也让藤壶等附着生物难以立足（后一点为推测）。",
     "src": [
+      [
+        "Hicks et al. 1985，Journal of Investigative Dermatology 85:60：Epidermal growth in the bottlenose dolphin",
+        "https://doi.org/10.1111/1523-1747.ep12275348",
+        "论文"
+      ],
+      [
+        "Bechshoft et al. 2020，Conservation Physiology（引Hicks 1985：每天脱落12次）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7221262",
+        "论文"
+      ],
       [
         "佐治亚水族馆：Bottlenose dolphin",
         "https://www.georgiaaquarium.org/animal/bottlenose-dolphin/",
         "动物园/水族馆"
       ]
     ],
-    "st": "待核实",
-    "note": "仅有水族馆资料，“每2小时脱落一次”需补充原始研究；“人的表皮几周更替”需补来源",
+    "st": "已核实",
+    "note": "“厚15到20倍”目前只有水族馆来源",
     "upd": "2026-12-07"
   },
   {
@@ -473,20 +493,25 @@
     "tid": "T-0019",
     "aid": "MAM-003",
     "sys": "运动",
-    "f": "三趾树懒有9到10节颈椎，是哺乳动物“7节颈椎”规则的少数例外。",
-    "d": "几乎所有哺乳动物都是7节颈椎，已知例外只有海牛（6节）、三趾树懒（9或10节）和二趾树懒（6节）。",
+    "f": "三趾树懒的颈椎多于7节，是哺乳动物“7节颈椎”规则的少数例外。",
+    "d": "几乎所有哺乳动物都是7节颈椎，规律性的例外只有树懒和海牛。在人类中，颈椎数异常约占全部受孕的7.5%，但几乎都伴随严重畸形、活不到生育年龄。",
     "h": "人和长颈鹿都是7节颈椎，而小小的树懒反而更多。",
     "m": "“所有哺乳动物都是7节颈椎”。",
-    "w": "多出来的颈椎让树懒头部转动范围更大，挂在树上不动身体也能四处取食（此解释仍在讨论）。",
+    "w": "研究者认为，树懒代谢率和活动量都很低，降低了颈椎数改变带来的癌症等副作用风险，才得以打破这条规则。",
     "src": [
       [
-        "长颈鹿科颈椎研究论文（Zenodo存档）",
-        "https://zenodo.org/records/5445023",
+        "Varela-Lasheras et al. 2011，EvoDevo 2:11：Breaking evolutionary and pleiotropic constraints in mammals – on sloths, manatees and homeotic mutations",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3120709",
+        "论文"
+      ],
+      [
+        "Hautier et al. 2018，BMC Evolutionary Biology：Homeotic transformations reflect departure from the mammalian rule of seven cervical vertebrae in sloths",
+        "https://link.springer.com/doi/10.1186/s12862-018-1202-5",
         "论文"
       ]
     ],
-    "st": "待核实",
-    "note": "需确认这篇论文的题目、作者和期刊；“转动范围更大”的解释需补来源",
+    "st": "已核实",
+    "note": "三趾树懒的具体颈椎数（8到10节）因个体而异，待补精确来源",
     "upd": "2026-12-07"
   },
   {
@@ -856,9 +881,24 @@
     "f": "毛其实是透明中空的，皮肤是黑色的，看起来白只是光线散射的效果。",
     "d": "北极熊有两层毛：柔软浓密的底绒和中空的长针毛。毛里的空隙把所有可见光散射出去，所以显得白；在动物园里，藻类还可能长进中空的毛里，让北极熊看起来发绿。",
     "h": "人的头发含有色素，北极熊的毛没有白色色素。",
-    "m": "“北极熊是白色的”。",
-    "w": "白色外观在冰雪中是很好的伪装，黑皮肤可能有助于吸收热量。",
+    "m": "“北极熊的毛像光纤一样把阳光导向黑皮肤取暖”。1998年的直接测量发现光在毛里衰减很快，这个流传多年的说法不成立。",
+    "w": "白色外观在冰雪中是很好的伪装。",
     "src": [
+      [
+        "Koon 1998，Applied Optics 37:3198：Is polar bear hair fiber optic?",
+        "https://doi.org/10.1364/AO.37.003198",
+        "论文"
+      ],
+      [
+        "阿拉斯加大学费尔班克斯分校：Facts about polar bears",
+        "https://uaf.edu/news/archives/news-archives-2002-2010/featured/05/polarbear/facts.php",
+        "大学"
+      ],
+      [
+        "阿拉斯加大学地球物理研究所：Debunking the myth of polar bear hair",
+        "https://www.gi.alaska.edu/alaska-science-forum/debunking-myth-polar-bear-hair",
+        "大学"
+      ],
       [
         "国家地理教育：Animals 101: Polar bears",
         "https://education.nationalgeographic.org/resource/animals-101-polar-bears/",
@@ -875,8 +915,8 @@
         "媒体"
       ]
     ],
-    "st": "待核实",
-    "note": "需补充北极熊毛发光学特性的原始研究；“黑皮肤吸热”与“毛像光纤导热”的说法有争议，需查证后再写",
+    "st": "已核实",
+    "note": "",
     "upd": "2026-12-07"
   },
   {
@@ -1435,6 +1475,11 @@
     "w": "在开阔的草原上，越早发现狮子、猎豹等捕食者，越有机会逃跑。",
     "src": [
       [
+        "吉尼斯世界纪录：Largest eyes for a land animal",
+        "https://www.guinnessworldrecords.com/world-records/516760-largest-eyes-for-a-land-animal",
+        "媒体"
+      ],
+      [
         "圣迭戈动物园：Ostrich",
         "https://animals.sandiegozoo.org/node/118",
         "动物园/水族馆"
@@ -1451,7 +1496,7 @@
       ]
     ],
     "st": "待核实",
-    "note": "“最大眼睛”有动物园来源；“眼睛比脑大”和“人眼直径约2.4厘米”需补研究文献",
+    "note": "“陆地动物最大眼睛（5厘米）”有动物园和吉尼斯纪录来源；“眼睛比脑大”仍缺研究文献",
     "upd": "2026-12-07"
   },
   {
@@ -1600,13 +1645,18 @@
     "w": "",
     "src": [
       [
+        "印第安纳波利斯儿童博物馆：Why do geckos always lick their eyeballs?",
+        "https://www.childrensmuseum.org/blog/why-do-geckos-always-lick-their-eyeballs",
+        "博物馆"
+      ],
+      [
         "SeaWorld：Leopard gecko",
         "https://seaworld.org/animals/facts/reptiles/leopard-gecko",
         "动物园/水族馆"
       ]
     ],
-    "st": "待核实",
-    "note": "“大多数壁虎没有眼睑、舔眼睛”需补一级来源",
+    "st": "已核实",
+    "note": "",
     "upd": "2026-12-07"
   },
   {
@@ -1800,13 +1850,18 @@
     "w": "鳄鱼咬住大型猎物时牙齿容易断裂，能不断更换就不怕损耗。",
     "src": [
       [
+        "Wu et al. 2013，PNAS 110:E2009：Specialized stem cell niche enables repetitive renewal of alligator teeth（美洲短吻鳄）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3670376",
+        "论文"
+      ],
+      [
         "World Land Trust：Nile crocodile",
         "https://www.worldlandtrust.org/?p=91145",
         "媒体"
       ]
     ],
     "st": "待核实",
-    "note": "只有保护组织网站来源，需补牙齿更替的研究文献",
+    "note": "鳄类终生换牙已有研究（美洲短吻鳄每颗牙最多约50次），尼罗鳄“约45次”仍缺本种研究",
     "upd": "2026-12-07"
   },
   {
@@ -1929,24 +1984,29 @@
     "aid": "FIS-001",
     "sys": "感官",
     "f": "鲨鱼嗅觉灵敏，但并不比其他鱼类强多少，“一公里外闻到一滴血”是夸张说法。",
-    "d": "佛罗里达大西洋大学2010年测试了多种鲨鱼和鳐鱼的嗅觉灵敏度，发现与普通硬骨鱼相当。研究者说，它们无法在一个奥运标准泳池里闻出一滴东西。",
+    "d": "佛罗里达大西洋大学2010年用电极测量了5种鲨鱼和鳐鱼的嗅觉阈值，发现与普通硬骨鱼相当，嗅觉器官越大也不代表越灵敏。",
     "h": "",
     "m": "“鲨鱼能闻到一公里外的一滴血”。",
     "w": "鲨鱼的鼻腔表面积确实很大，人们因此推断它们嗅觉超群，但实测结果并不支持这一推断。",
     "src": [
       [
-        "Inside Science（美国物理联合会，2010）：Shark smell myth found fishy",
-        "https://www.aip.org/inside-science/shark-smell-myth-found-fishy",
-        "媒体"
+        "Meredith & Kajiura 2010，Journal of Experimental Biology 213:3449：Olfactory morphology and physiology of elasmobranchs",
+        "https://pubmed.ncbi.nlm.nih.gov/20889825/",
+        "论文"
       ],
       [
-        "Live Science：Shark smell myth found fishy",
-        "https://www.livescience.com/8797-shark-smell-myth-fishy.html",
+        "佛罗里达大西洋大学鲨鱼实验室：Olfactory morphology and sensitivity",
+        "https://www.fau.edu/science/shark-lab/olfaction/",
+        "大学"
+      ],
+      [
+        "Inside Science（2010）：Shark smell myth found fishy",
+        "https://www.aip.org/inside-science/shark-smell-myth-found-fishy",
         "媒体"
       ]
     ],
     "st": "待核实",
-    "note": "需补原始论文（Meredith & Kajiura 2010，Journal of Experimental Biology）",
+    "note": "原始论文已找到，但测试的5个物种不包括大白鲨，物种层面待核实",
     "upd": "2026-12-07"
   },
   {
@@ -1973,25 +2033,25 @@
     "tid": "T-0076",
     "aid": "FIS-001",
     "sys": "繁殖",
-    "f": "繁殖极慢：雌鲨可能要到30岁左右才开始繁殖，每2到3年才生一胎。",
-    "d": "每胎2到17条幼鲨，出生时约1米长，一出生就能独立生活。",
-    "h": "",
+    "f": "比过去以为的长寿得多：用核试验留下的放射性碳测年，雄性大白鲨能活到约73岁。",
+    "d": "2014年伍兹霍尔海洋研究所的研究分析了8条西北大西洋大白鲨的脊椎，最大的雌鲨约40岁，最大的雄鲨约73岁。此前的研究认为最老的个体只有二十几岁。",
+    "h": "和人类寿命相当。",
     "m": "",
     "w": "长寿、晚熟、少生，使大白鲨种群一旦被过度捕捞就很难恢复，这也是它被列为易危的重要原因。",
     "src": [
       [
-        "国家地理：Great white shark",
-        "https://www.nationalgeographic.com/animals/fish/facts/great-white-shark",
-        "媒体"
+        "Hamady et al. 2014，PLOS ONE 9:e84006：Vertebral bomb radiocarbon suggests extreme longevity in white sharks",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3885533",
+        "论文"
       ],
       [
-        "佛罗里达自然历史博物馆：White shark",
-        "https://www.flmnh.ufl.edu/fish/sharks/white/embryo.htm",
-        "博物馆"
+        "伍兹霍尔海洋研究所新闻（2014）",
+        "https://www.whoi.edu/press-room/news-release/LongevityWhiteSharks/",
+        "科研机构"
       ]
     ],
-    "st": "待核实",
-    "note": "“30岁开始繁殖”仅为部分估计，需补寿命和性成熟年龄的研究（如放射性碳测龄研究）",
+    "st": "已核实",
+    "note": "性成熟年龄和产仔间隔仍待补研究来源",
     "upd": "2026-12-07"
   },
   {
@@ -2483,25 +2543,30 @@
     "tid": "T-0095",
     "aid": "AMP-003",
     "sys": "防御",
-    "f": "一只野生金色箭毒蛙体内的毒素足以毒死10个成年人。",
-    "d": "它的皮肤含有箭毒蛙毒素，这是一种作用于神经和肌肉钠通道的剧毒。当地原住民曾用它的毒液涂抹吹箭。医学界正研究利用其毒素开发强效止痛药。",
+    "f": "毒性至少是其他箭毒蛙的20倍，当地人用它的皮肤分泌物涂抹吹箭。",
+    "d": "1978年美国自然历史博物馆的科学家描述这个新种时发现，它能产生大量箭毒蛙毒素（一类甾体生物碱），毒性强过箭毒混合物。哥伦比亚西部的恩贝拉人用它制作毒吹箭。",
     "h": "",
-    "m": "",
+    "m": "“一只能毒死10个成年人”是流行估算，原始描述论文中的说法是“至少比其他箭毒蛙毒20倍”。",
     "w": "鲜艳的金黄色是警告色，提醒捕食者别吃它。",
     "src": [
+      [
+        "Myers, Daly & Malkin 1978，Bulletin of the American Museum of Natural History 161:307：A dangerously toxic new frog (Phyllobates) used by Emberá Indians of western Colombia",
+        "https://hero.epa.gov/hero/index.cfm/reference/details/reference_id/8709519",
+        "论文"
+      ],
+      [
+        "美国自然历史博物馆：Discovering the golden poison frog",
+        "https://www.amnh.org/explore/news-blogs/golden-poison-frog-discovery",
+        "博物馆"
+      ],
       [
         "国家地理：Golden poison frog",
         "https://www.nationalgeographic.com/animals/amphibians/facts/golden-poison-frog",
         "媒体"
-      ],
-      [
-        "Nowacki & Doan 2012，Catalogue of American Amphibians and Reptiles",
-        "https://repositories.lib.utexas.edu/bitstream/handle/2152/45165/0888_Phyllobates_terribilis.pdf?sequence=1",
-        "大学"
       ]
     ],
-    "st": "待核实",
-    "note": "“毒死10人”的致死量估算需补原始文献（Myers, Daly & Malkin 1978）",
+    "st": "已核实",
+    "note": "",
     "upd": "2026-12-07"
   },
   {
@@ -2509,19 +2574,29 @@
     "aid": "AMP-003",
     "sys": "代谢",
     "f": "毒素来自野外的食物，人工饲养的金色箭毒蛙会失去毒性。",
-    "d": "科学家认为，箭毒蛙通过吃下带有植物毒素的昆虫来积累毒素。同类毒素还在新几内亚的几种鸟和一类甲虫身上发现过。",
+    "d": "科学家发现，人工饲养的箭毒蛙皮肤里检测不到野生个体所含的生物碱；用野外落叶层的节肢动物喂养后，毒素又会出现。目前认为毒素主要来自它们吃的螨虫、蚂蚁等小动物。",
     "h": "",
     "m": "“箭毒蛙天生有毒”。",
     "w": "",
     "src": [
       [
-        "国家地理（2018）：How one man is working to save one of the world's most poisonous animals",
+        "美国国家科学院：Chemical Ecology（1995），第3章，Daly综述",
+        "https://www.nationalacademies.org/read/4979/chapter/3",
+        "科研机构"
+      ],
+      [
+        "Daly, Jaramillo & Rand 2000，Journal of Chemical Ecology（史密森尼存档）",
+        "https://repository.si.edu/bitstream/handle/10088/1267/Daly_Jaramillo_and_Rand_2000.pdf",
+        "论文"
+      ],
+      [
+        "国家地理（2018）",
         "https://www.nationalgeographic.com/animals/article/poison-dart-frogs-breeding-colombia-wildlife",
         "媒体"
       ]
     ],
-    "st": "待核实",
-    "note": "需补毒素来源和圈养个体无毒的研究文献",
+    "st": "已核实",
+    "note": "喂食实验对象为另一种箭毒蛙（Dendrobates auratus）；金色箭毒蛙圈养后无毒见Daly综述",
     "upd": "2026-12-07"
   },
   {
@@ -3029,19 +3104,24 @@
     "aid": "ARA-002",
     "sys": "防御",
     "f": "毒液中的α-黑寡妇毒素会让神经细胞一次性释放全部信号物质，造成剧烈疼痛和肌肉痉挛。",
-    "d": "被咬后可能出现剧痛、肿胀、严重痉挛、出汗和发冷，这种症状被称为“寡妇蛛中毒症”。",
+    "d": "α-黑寡妇毒素作用于神经末梢，引发神经递质（尤其是乙酰胆碱和去甲肾上腺素）的大量释放。中毒症状称为“寡妇蛛中毒症”，包括出汗、血压升高、肌肉痉挛和剧烈腹痛或背痛，但死亡病例很少。科学家也长期用这种毒素研究神经细胞如何释放信号。",
     "h": "",
     "m": "",
     "w": "",
     "src": [
       [
-        "Smithsonian Magazine：Eight fun facts about black widows",
-        "https://www.smithsonianmag.com/science-nature/how-artificial-intelligence-is-changing-historical-research-180978098/",
-        "媒体"
+        "Ushkaryov et al. 2008，Toxicon：The multiple actions of black widow spider toxins（PMC综述）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3145131",
+        "论文"
+      ],
+      [
+        "Yan & Wang 2015，Toxins：Recent advances in the study of widow spider venoms and toxins",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4690112",
+        "论文"
       ]
     ],
-    "st": "待核实",
-    "note": "需补毒理学研究或医学机构来源；“比响尾蛇毒强15倍”的流行说法暂不收录",
+    "st": "已核实",
+    "note": "毒素研究多基于寡妇蛛属整体；“比响尾蛇毒强15倍”的流行说法暂不收录",
     "upd": "2026-12-07"
   },
   {
@@ -3092,6 +3172,226 @@
     ],
     "st": "待核实",
     "note": "荧光是蝎类共性，研究对象并非本种；荧光功能仍有争议",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0119",
+    "aid": "MOL-002",
+    "sys": "皮肤与体色",
+    "f": "自己是色盲，却能把身体颜色和图案调得和环境几乎一样。",
+    "d": "普通乌贼的眼睛只有一种感光色素，行为实验显示它们分不出亮度相同的不同颜色。可是用高光谱相机测量发现，它们伪装后的体色在鱼类捕食者眼中与背景相当接近。它们究竟如何“看不见颜色却配得上颜色”，至今仍是悬而未决的问题。",
+    "h": "人能分辨颜色却很难把自己伪装好；乌贼正好相反。",
+    "m": "",
+    "w": "伪装是乌贼、章鱼和鱿鱼最主要的防御手段。",
+    "src": [
+      [
+        "Chiao et al. 2011，PNAS 108:9148：Hyperspectral imaging of cuttlefish camouflage indicates good color match in the eyes of fish predators",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3107294",
+        "论文"
+      ],
+      [
+        "Mäthger et al. 2006，Vision Research（海洋生物学实验室新闻稿）",
+        "https://sciencedaily.com/releases/2006/04/060419072340.htm",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0120",
+    "aid": "MOL-002",
+    "sys": "神经",
+    "f": "皮肤里有数百万个色素囊，每一个都由神经和肌肉直接控制，变色快到能在瞬间完成。",
+    "d": "色素囊叫“色素细胞器”，周围的肌肉一拉，色素就摊开；一放松，色素就缩回成小点。2018年的研究用高速相机同时追踪了数万个色素囊，发现它们的变化有规律可循。",
+    "h": "人的肤色变化靠色素慢慢积累，晒黑要几天；乌贼的“换装”以秒计。",
+    "m": "",
+    "w": "由神经直接控制，所以能随环境和情绪即时变化。",
+    "src": [
+      [
+        "Reiter et al. 2018，Nature 562:361：Elucidating the control and development of skin patterning in cuttlefish",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6217936",
+        "论文"
+      ],
+      [
+        "冲绳科学技术大学院大学新闻（2023）：Cuttlefish camouflage – more than meets the eye",
+        "https://www.oist.jp/node/39735",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0121",
+    "aid": "CRU-001",
+    "sys": "防御",
+    "f": "出拳速度可达每秒23米，是动物界最快的肢体动作之一，打击还会在水中产生会“爆炸”的气泡。",
+    "d": "螳螂虾前肢末端像锤子，里面有马鞍形的弹簧结构，先锁住蓄力，再瞬间释放。这一击快到让周围的水汽化形成气泡，气泡随即崩塌，产生第二次冲击，这叫“空化”。研究发现空化力平均约为直接打击力的一半，有时还更大。",
+    "h": "世界级拳击手的出拳在空气中进行，螳螂虾是在阻力大得多的水里出拳。",
+    "m": "",
+    "w": "用“一拳两击”敲碎螺壳和蟹壳。",
+    "src": [
+      [
+        "Patek, Korff & Caldwell 2004，Nature 428:819：Deadly strike mechanism of a mantis shrimp",
+        "https://doi.org/10.1038/428819a",
+        "论文"
+      ],
+      [
+        "Patek & Caldwell 2005，Journal of Experimental Biology 208:3655：Extreme impact and cavitation forces of a biological hammer",
+        "https://scholars.duke.edu/individual/pub953836/pub953836.rdf",
+        "论文"
+      ],
+      [
+        "加州大学伯克利分校新闻（2004）",
+        "https://newsarchive.berkeley.edu/news/media/releases/2004/04/21_shrimp.shtml",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0122",
+    "aid": "HYD-001",
+    "sys": "再生",
+    "f": "受伤、衰老或环境恶劣时，成年水母能“倒着长”，变回幼年的水螅体，然后重新开始一生。",
+    "d": "衰老或受损的水母会缩成一团分化程度很低的细胞，再变回附着在海底的水螅体，水螅体又能长出新的水母。2022年的研究测序了它和一种不能“返老还童”的近亲的基因组，发现前者在DNA修复、端粒维护等方面有差异。",
+    "h": "相当于一个老人变回婴儿再长大一遍。",
+    "m": "“灯塔水母永远不会死”。它只是能反复重启生命周期，仍可能被吃掉或病死（待补来源）。",
+    "w": "环境不好时退回更耐受的水螅体阶段，等条件好转再繁殖。",
+    "src": [
+      [
+        "Pascual-Torner et al. 2022，PNAS：Comparative genomics of mortal and immortal cnidarians unveils novel keys behind rejuvenation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9459311",
+        "论文"
+      ],
+      [
+        "Matsumoto et al. 2019，Genome Biology and Evolution：Transcriptome characterization of reverse development in Turritopsis dohrnii",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6893190/",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "2022年论文中“近亲不能返老还童”的前提受到同行质疑（PNAS 2023通信）",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0123",
+    "aid": "PLA-001",
+    "sys": "再生",
+    "f": "切下身体的1/279，也能重新长成一条完整的涡虫。",
+    "d": "涡虫全身散布着一种叫“新胚细胞”的成体干细胞，能分化成身体里几乎所有类型的细胞。2011年的研究把单个这种干细胞移植进失去再生能力的涡虫，就让整只动物恢复了再生能力。",
+    "h": "人的成体干细胞大多只能补充特定组织，比如造血干细胞只造血。",
+    "m": "",
+    "w": "身体随时在更新细胞，再生只是把日常维护“放大”。",
+    "src": [
+      [
+        "怀特黑德研究所（麻省理工学院）：New tools for an old can of worms",
+        "https://wi.mit.edu/news/new-tools-old-can-worms",
+        "科研机构"
+      ],
+      [
+        "Wagner, Wang & Reddien 2011，Science 332:811：Clonogenic neoblasts are pluripotent adult stem cells that underlie planarian regeneration",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3338249",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“1/279”来自摩尔根1898年的经典实验，所用物种并非本种",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0124",
+    "aid": "TAR-001",
+    "sys": "生存",
+    "f": "能承受约4000戈瑞的电离辐射，大约是人类致死剂量的1000倍。",
+    "d": "研究发现，它们的DNA同样会被辐射打断，但随后会大幅提高DNA修复基因的表达，把损伤修好；其中一个水熊虫特有的基因被证明对耐辐射很重要。不过能保留生育能力的剂量要低得多，约100戈瑞。",
+    "h": "",
+    "m": "“水熊虫不怕辐射是因为DNA不会受损”。实际上损伤照样发生，靠的是超强修复。",
+    "w": "耐辐射可能是耐干燥能力的“副产品”，两者都会造成类似的DNA损伤（假说）。",
+    "src": [
+      [
+        "Clark-Hachtel et al. 2024，Current Biology：The tardigrade Hypsibius exemplaris dramatically upregulates DNA repair pathway genes in response to ionizing radiation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11078613/",
+        "论文"
+      ],
+      [
+        "Anoud et al. 2024，eLife：Comparative transcriptomics reveal a novel tardigrade-specific DNA-binding protein",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11233135",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0125",
+    "aid": "TAR-001",
+    "sys": "生存",
+    "f": "并不是所有水熊虫都“刀枪不入”：这个种只能在缓慢脱水时存活，突然被晒干就会死。",
+    "d": "不同水熊虫物种的耐受力差别很大：有的能承受极快速的脱水，这个种却只能熬过缓慢脱水，还有一种淡水水熊虫完全不耐干燥。",
+    "h": "",
+    "m": "“所有水熊虫都能在任何极端环境下存活”。",
+    "w": "",
+    "src": [
+      [
+        "Anoud et al. 2024，eLife（引Wright 1989）",
+        "https://elifesciences.org/reviewed-preprints/92621v2",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "原始研究（Wright 1989）使用的旧名为H. dujardini，需核对是否即本种",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0126",
+    "aid": "XIP-001",
+    "sys": "循环",
+    "f": "血液是蓝色的，其中一种成分被全球药厂用来检测药品和医疗器械是否被细菌毒素污染。",
+    "d": "鲎血含有以铜为基础的血蓝蛋白，接触空气后呈蓝色。鲎血细胞遇到细菌内毒素会迅速凝结，由此做成的“鲎试剂”（LAL）成了检测注射药物中内毒素的国际标准方法。每年有大量野生鲎被捕来抽血后放回，人工合成替代品正在推广。",
+    "h": "人的血红蛋白含铁，所以血是红色的。",
+    "m": "",
+    "w": "海水中细菌极多，鲎靠这种快速凝血把入侵的细菌包围隔离。",
+    "src": [
+      [
+        "马里兰州自然资源部：Horseshoe crab blood",
+        "https://dnr.maryland.gov/ccs/Pages/horseshoecrab-medical.aspx",
+        "政府机构"
+      ],
+      [
+        "Maloney et al. 2018，PLOS Biology：Saving the horseshoe crab – a synthetic alternative to horseshoe crab blood for endotoxin detection",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6200278",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0127",
+    "aid": "XIP-001",
+    "sys": "生存",
+    "f": "名叫“马蹄蟹”，却不是蟹，而是和蜘蛛、蝎子更近的古老节肢动物，外形约3.5亿年几乎没变。",
+    "d": "全世界只有4种鲎，北美只有美洲鲎一种，另外3种在亚洲。",
+    "h": "",
+    "m": "“鲎是一种螃蟹”。",
+    "w": "",
+    "src": [
+      [
+        "美国鱼类及野生动物管理局：American horseshoe crab",
+        "https://www.fws.gov/species/american-horseshoe-crab-limulus-polyphemus",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
     "upd": "2026-12-07"
   }
 ]

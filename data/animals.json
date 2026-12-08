@@ -1282,5 +1282,149 @@
       ]
     ],
     "upd": "2026-12-07"
+  },
+  {
+    "aid": "MOL-002",
+    "cn": "普通乌贼",
+    "alias": "欧洲乌贼、墨鱼",
+    "en": "Common cuttlefish",
+    "sci": "Sepia officinalis",
+    "cls": "头足纲",
+    "ord": "乌贼目",
+    "fam": "乌贼科",
+    "range": "东北大西洋、地中海（待补来源）",
+    "env": "海洋",
+    "size": "待补",
+    "life": "待补",
+    "diet": "待补",
+    "iucn": "待补",
+    "cn_protect": "非中国原生物种，不涉及",
+    "src": [
+      [
+        "Chiao et al. 2011，PNAS 108:9148",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3107294"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "CRU-001",
+    "cn": "雀尾螳螂虾",
+    "alias": "孔雀螳螂虾、雀尾虾蛄",
+    "en": "Peacock mantis shrimp",
+    "sci": "Odontodactylus scyllarus",
+    "cls": "软甲纲",
+    "ord": "口足目",
+    "fam": "齿指虾蛄科",
+    "range": "印度-太平洋珊瑚礁（待补来源）",
+    "env": "海洋",
+    "size": "待补",
+    "life": "待补",
+    "diet": "螺、蟹等带硬壳的猎物",
+    "iucn": "待补",
+    "cn_protect": "未列入",
+    "src": [
+      [
+        "Patek et al. 2004，Nature 428:819",
+        "https://doi.org/10.1038/428819a"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "HYD-001",
+    "cn": "道恩灯塔水母",
+    "alias": "“永生水母”",
+    "en": "Immortal jellyfish",
+    "sci": "Turritopsis dohrnii",
+    "cls": "水螅纲",
+    "ord": "花裸螅目",
+    "fam": "灯塔水母科",
+    "range": "待补（模式产地地中海）",
+    "env": "海洋",
+    "size": "待补",
+    "life": "理论上可反复返老还童",
+    "diet": "待补",
+    "iucn": "未评估",
+    "cn_protect": "非中国原生物种，不涉及",
+    "src": [
+      [
+        "Pascual-Torner et al. 2022，PNAS 119:e2118763119",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9459311"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "PLA-001",
+    "cn": "地中海涡虫",
+    "alias": "扁虫",
+    "en": "Planarian",
+    "sci": "Schmidtea mediterranea",
+    "cls": "涡虫纲",
+    "ord": "三肠目",
+    "fam": "三角涡虫科",
+    "range": "地中海沿岸淡水溪流和池塘（待补来源）",
+    "env": "淡水湿地",
+    "size": "待补",
+    "life": "待补",
+    "diet": "小型无脊椎动物",
+    "iucn": "未评估",
+    "cn_protect": "非中国原生物种，不涉及",
+    "src": [
+      [
+        "怀特黑德研究所：New tools for an old can of worms",
+        "https://wi.mit.edu/news/new-tools-old-can-worms"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "TAR-001",
+    "cn": "水熊虫（Hypsibius exemplaris）",
+    "alias": "缓步动物",
+    "en": "Tardigrade",
+    "sci": "Hypsibius exemplaris",
+    "cls": "真缓步纲",
+    "ord": "近爪目",
+    "fam": "高生熊虫科",
+    "range": "待补",
+    "env": "淡水湿地",
+    "size": "不到1毫米（待补具体数值）",
+    "life": "待补",
+    "diet": "待补",
+    "iucn": "未评估",
+    "cn_protect": "非中国原生物种，不涉及",
+    "src": [
+      [
+        "Clark-Hachtel et al. 2024，Current Biology",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11078613/"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "XIP-001",
+    "cn": "美洲鲎",
+    "alias": "大西洋鲎、马蹄蟹",
+    "en": "American horseshoe crab",
+    "sci": "Limulus polyphemus",
+    "cls": "肢口纲",
+    "ord": "剑尾目",
+    "fam": "鲎科",
+    "range": "北美大西洋沿岸，从缅因州到尤卡坦半岛",
+    "env": "海洋",
+    "size": "最大的雌鲎约4.8千克，雄鲎小25%到30%",
+    "life": "待补",
+    "diet": "待补",
+    "iucn": "待补",
+    "cn_protect": "非中国原生物种（中国的中国鲎为国家二级）",
+    "src": [
+      [
+        "美国鱼类及野生动物管理局：Atlantic horseshoe crab",
+        "https://www.fws.gov/species/atlantic-horseshoe-crab-limulus-polyphemus"
+      ]
+    ],
+    "upd": "2026-12-07"
   }
 ]
