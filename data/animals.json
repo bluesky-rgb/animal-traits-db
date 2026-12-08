@@ -394,5 +394,337 @@
       ]
     ],
     "upd": "2026-12-07"
+  },
+  {
+    "aid": "AVE-002",
+    "cn": "仓鸮",
+    "alias": "西仓鸮（按新分类）",
+    "en": "Barn owl (Western barn owl)",
+    "sci": "Tyto alba",
+    "cls": "鸟纲",
+    "ord": "鸮形目",
+    "fam": "草鸮科",
+    "range": "按新分类指欧洲、西南亚和非洲的种群；过去所说的仓鸮遍布除南极洲外的各大洲，现已拆分为多个物种",
+    "env": "多种环境",
+    "size": "体长32到40厘米，翼展107到110厘米，体重430到620克（按旧的广义仓鸮统计）",
+    "life": "多数个体寿命很短，572只环志个体的平均死亡年龄约21个月；野外最长纪录34年",
+    "diet": "肉食：以小型啮齿动物为主",
+    "iucn": "无危（LC）",
+    "cn_protect": "不分布于中国（中国南方的仓鸮按新分类属东方仓鸮）",
+    "src": [
+      [
+        "Animal Diversity Web：Tyto alba",
+        "https://animaldiversity.org/accounts/Tyto_alba/"
+      ],
+      [
+        "BirdLife International：Common Barn-owl",
+        "https://datazone.birdlife.org/species/factsheet/common-barn-owl-tyto-alba/text"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "AVE-003",
+    "cn": "红喉北蜂鸟",
+    "alias": "红喉蜂鸟",
+    "en": "Ruby-throated hummingbird",
+    "sci": "Archilochus colubris",
+    "cls": "鸟纲",
+    "ord": "雨燕目",
+    "fam": "蜂鸟科",
+    "range": "在北美东部至加拿大东南部繁殖，在墨西哥南部到巴拿马北部越冬",
+    "env": "多种环境",
+    "size": "雄性约3克，雌性约3.5克",
+    "life": "待补",
+    "diet": "以花蜜为主，也吃小昆虫",
+    "iucn": "无危（LC，待补来源）",
+    "cn_protect": "非中国原生物种，不涉及",
+    "src": [
+      [
+        "Audubon：10 fun facts about the Ruby-throated Hummingbird",
+        "https://www.audubon.org/es/node/159153"
+      ],
+      [
+        "Journey North：All about Ruby-throated Hummingbird migration",
+        "https://journeynorth.org/resources/all-about-ruby-throated-hummingbird-migration"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "AVE-004",
+    "cn": "美洲红鹳",
+    "alias": "加勒比红鹳、美洲火烈鸟",
+    "en": "American flamingo",
+    "sci": "Phoenicopterus ruber",
+    "cls": "鸟纲",
+    "ord": "红鹳目",
+    "fam": "红鹳科",
+    "range": "加勒比海诸岛和南美洲北部沿岸",
+    "env": "淡水湿地",
+    "size": "体长约80到145厘米，体重约1.9到3公斤",
+    "life": "约40到60年（动物园资料）",
+    "diet": "藻类、硅藻以及甲壳类、软体动物等小型水生无脊椎动物",
+    "iucn": "无危（LC，待补来源）",
+    "cn_protect": "非中国原生物种，不涉及",
+    "src": [
+      [
+        "史密森尼国家动物园：American flamingo",
+        "https://www.nationalzoo.si.edu/animals/american-flamingo"
+      ],
+      [
+        "SeaWorld：Caribbean flamingo",
+        "https://seaworld.org/animals/facts/birds/caribbean-flamingo"
+      ],
+      [
+        "Animal Diversity Web：Phoenicopterus ruber",
+        "https://animaldiversity.org/accounts/Phoenicopterus_ruber/"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "AVE-005",
+    "cn": "北极燕鸥",
+    "alias": "",
+    "en": "Arctic tern",
+    "sci": "Sterna paradisaea",
+    "cls": "鸟纲",
+    "ord": "鸻形目",
+    "fam": "鸥科",
+    "range": "在北极和亚北极地区繁殖，在南大洋、南极洲沿岸越冬",
+    "env": "极地高寒",
+    "size": "体重不到125克",
+    "life": "常超过30年，最长约34年",
+    "diet": "肉食（以海洋小型动物为食，细节待补）",
+    "iucn": "无危（LC，待补来源）",
+    "cn_protect": "待查",
+    "src": [
+      [
+        "Egevang et al. 2010，PNAS 107:2078",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2836663/"
+      ],
+      [
+        "国家地理（2010）：World's longest migration found",
+        "https://www.nationalgeographic.com/animals/article/100111-worlds-longest-migration-arctic-tern-bird"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "AVE-006",
+    "cn": "新喀鸦",
+    "alias": "新喀里多尼亚鸦",
+    "en": "New Caledonian crow",
+    "sci": "Corvus moneduloides",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "鸦科",
+    "range": "南太平洋的新喀里多尼亚",
+    "env": "森林雨林",
+    "size": "待补",
+    "life": "待补",
+    "diet": "待补",
+    "iucn": "无危（LC，待补来源）",
+    "cn_protect": "非中国原生物种，不涉及",
+    "src": [
+      [
+        "马克斯·普朗克学会新闻（2018）：New Caledonian crows can create compound tools",
+        "https://www.mpg.de/12401947"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "AVE-007",
+    "cn": "鸵鸟",
+    "alias": "普通鸵鸟",
+    "en": "Common ostrich",
+    "sci": "Struthio camelus",
+    "cls": "鸟纲",
+    "ord": "鸵形目",
+    "fam": "鸵鸟科",
+    "range": "撒哈拉以南非洲的开阔半干旱平原和疏林；索马里鸵鸟现为独立物种",
+    "env": "沙漠草原",
+    "size": "雄性身高约2.1到2.75米、体重100到130公斤；雌性体重90到110公斤",
+    "life": "野外30到40年",
+    "diet": "杂食：以植物的根、种子和叶为主，也吃蝗虫、蜥蜴等",
+    "iucn": "无危（LC）；索马里鸵鸟为易危（VU）",
+    "cn_protect": "非中国原生物种，不涉及",
+    "src": [
+      [
+        "圣迭戈动物园：Ostrich",
+        "https://animals.sandiegozoo.org/node/118"
+      ],
+      [
+        "国家地理：Ostrich",
+        "https://www.nationalgeographic.com/animals/birds/facts/ostrich"
+      ],
+      [
+        "PBS Nature：Ostrich fact sheet",
+        "https://www.pbs.org/wnet/nature/blog/ostrich-fact-sheet"
+      ],
+      [
+        "IFAW：Ostriches",
+        "https://ifaw.org/international/animals/ostriches"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "REP-002",
+    "cn": "豹纹守宫",
+    "alias": "豹纹睑虎",
+    "en": "Leopard gecko",
+    "sci": "Eublepharis macularius",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "睑虎科",
+    "range": "阿富汗、伊朗、巴基斯坦、印度和尼泊尔的岩石干草原和荒漠",
+    "env": "沙漠草原",
+    "size": "刚孵出约8.5厘米；成体全长约18到25厘米（待核对一级来源）",
+    "life": "圈养10到20年",
+    "diet": "肉食：以昆虫为主",
+    "iucn": "无危（LC，待补来源）",
+    "cn_protect": "非中国原生物种，不涉及",
+    "src": [
+      [
+        "Animal Diversity Web：Eublepharis macularius",
+        "https://animaldiversity.org/accounts/Eublepharis_macularius/"
+      ],
+      [
+        "森林公园动物园：Leopard gecko",
+        "https://forestparkzoo.org/animals/leopard-gecko"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "REP-003",
+    "cn": "绿海龟",
+    "alias": "绿蠵龟",
+    "en": "Green sea turtle",
+    "sci": "Chelonia mydas",
+    "cls": "爬行纲",
+    "ord": "龟鳖目",
+    "fam": "海龟科",
+    "range": "全球热带和亚热带海域，也见于温带海域；在80多个国家筑巢，140多个国家的沿海有分布",
+    "env": "海洋",
+    "size": "成体背甲长约0.9到1.2米，体重约136到159公斤，是最大的硬壳海龟",
+    "life": "待补",
+    "diet": "成体以海草和藻类为主，幼体也吃无脊椎动物",
+    "iucn": "濒危（EN）",
+    "cn_protect": "国家重点保护（2018年前为二级；2021年新名录中的级别待核对）",
+    "src": [
+      [
+        "NOAA Fisheries：Green turtle",
+        "https://www.fisheries.noaa.gov/species/green-turtle"
+      ],
+      [
+        "国家地理：Green sea turtle",
+        "https://www.nationalgeographic.com/animals/reptiles/facts/green-sea-turtle"
+      ],
+      [
+        "野生救援（WildAid）2018：海龟之泪",
+        "https://wildaidchina.org.cn/wp-content/uploads/2018/05/《海龟之类》海龟报告中文版网页观看.pdf"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "REP-004",
+    "cn": "豹纹变色龙",
+    "alias": "七彩变色龙",
+    "en": "Panther chameleon",
+    "sci": "Furcifer pardalis",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "避役科",
+    "range": "马达加斯加北部和东部的低地；已被引入留尼汪、毛里求斯等地",
+    "env": "森林雨林",
+    "size": "雄性全长36到53厘米，雌性23到33厘米",
+    "life": "野外1到3年，圈养平均约5年",
+    "diet": "肉食：以昆虫等无脊椎动物为主，也吃小鸟和其他爬行动物",
+    "iucn": "无危（LC），2011年评估",
+    "cn_protect": "非中国原生物种，不涉及",
+    "src": [
+      [
+        "Animal Diversity Web：Furcifer pardalis",
+        "https://animaldiversity.org/accounts/Furcifer_pardalis/"
+      ],
+      [
+        "旧金山动物园：Panther chameleon",
+        "https://www.sfzoo.org/?p=997"
+      ],
+      [
+        "WWF负责任宠物指南：Panther chameleon",
+        "https://www.worldwildlife.org/our-work/wildlife/wildlife-crime/responsible-pet-guide/assessed-exotic-species/panther-chameleon/"
+      ],
+      [
+        "DWA动物园：Panther chameleon",
+        "https://dwazoo.com/?p=604"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "REP-005",
+    "cn": "尼罗鳄",
+    "alias": "",
+    "en": "Nile crocodile",
+    "sci": "Crocodylus niloticus",
+    "cls": "爬行纲",
+    "ord": "鳄目",
+    "fam": "鳄科",
+    "range": "东非、尼罗河流域和非洲南部；西非和中非的种群现被划为另一个物种（西非鳄）",
+    "env": "淡水湿地",
+    "size": "成年雄性常见约3.5到5米，最大约6米；平均体重约227公斤",
+    "life": "野外约45年",
+    "diet": "肉食：鱼类和其他动物",
+    "iucn": "无危（LC），2017年评估",
+    "cn_protect": "非中国原生物种，不涉及",
+    "src": [
+      [
+        "圣迭戈动物园野生动物联盟图书馆：Nile crocodile fact sheet",
+        "https://ielc.libguides.com/sdzg/factsheets/nile_crocodile"
+      ],
+      [
+        "国家地理：Nile crocodile",
+        "https://www.nationalgeographic.com/animals/reptiles/facts/nile-crocodile"
+      ],
+      [
+        "World Land Trust：Nile crocodile",
+        "https://www.worldlandtrust.org/species/nile-crocodile/"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "REP-006",
+    "cn": "科莫多巨蜥",
+    "alias": "科莫多龙",
+    "en": "Komodo dragon",
+    "sci": "Varanus komodoensis",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "巨蜥科",
+    "range": "印度尼西亚小巽他群岛的科莫多岛、林卡岛、弗洛勒斯岛等",
+    "env": "沙漠草原",
+    "size": "全长可达3米，体重可达90公斤，是现存最大的蜥蜴",
+    "life": "待补",
+    "diet": "肉食",
+    "iucn": "濒危（EN）；野外约3458只",
+    "cn_protect": "非中国原生物种，不涉及",
+    "src": [
+      [
+        "Phys.org（法新社，2024）：Komodo dragons have teeth coated in iron",
+        "https://phys.org/news/2024-07-komodo-dragons-teeth-coated-iron.html"
+      ],
+      [
+        "EarthSky：Komodo dragons have iron-coated teeth",
+        "https://earthsky.org/earth/komodo-dragons-iron-coated-teeth/"
+      ]
+    ],
+    "upd": "2026-12-07"
   }
 ]

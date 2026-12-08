@@ -38,7 +38,7 @@
         ],
         [
           "第2批：鸟纲和爬行纲，补齐 11 种",
-          false
+          true
         ],
         [
           "第3批：鱼类和两栖类 11 种",
@@ -228,16 +228,16 @@
           "Chelonia mydas"
         ],
         [
-          "高冠变色龙",
-          "Chamaeleo calyptratus"
-        ],
-        [
           "尼罗鳄",
           "Crocodylus niloticus"
         ],
         [
           "科莫多巨蜥",
           "Varanus komodoensis"
+        ],
+        [
+          "豹纹变色龙",
+          "Furcifer pardalis"
         ]
       ]
     },

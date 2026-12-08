@@ -1068,5 +1068,835 @@
     "st": "已核实",
     "note": "",
     "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0042",
+    "aid": "AVE-002",
+    "sys": "感官",
+    "f": "在完全黑暗中只凭听觉就能捕到老鼠，水平和垂直方向的定位误差都不到1度。",
+    "d": "仓鸮的两个耳孔一高一低，声音到达两耳的时间差帮助判断左右方向，音量差帮助判断上下方向。脸上一圈硬羽组成的“面盘”像抛物面天线一样把声音聚向耳朵。1958年起的实验已证明它们在全黑的隔音房里仅靠听觉就能抓到猎物。",
+    "h": "人的双耳左右对称，判断声音的上下方向很不准，常常要转头才能找到声源。",
+    "m": "",
+    "w": "夜间捕猎，猎物常藏在草下甚至雪下，光线不够用，只能靠听。",
+    "src": [
+      [
+        "Payne 1971，Journal of Experimental Biology 54:535：Acoustic location of prey by barn owls (Tyto alba)",
+        "https://cob.silverchair.com/jeb/article/54/3/535/21635/Acoustic-Location-of-Prey-by-Barn-Owls-Tyto-Alba",
+        "论文"
+      ],
+      [
+        "斯坦福大学鸟类论文集：How owls hunt in the dark",
+        "https://web.stanford.edu/group/stanfordbirds/text/essays/How_Owls_Hunt.html",
+        "大学"
+      ],
+      [
+        "仓鸮声音定位综述（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2948474",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0043",
+    "aid": "AVE-002",
+    "sys": "运动",
+    "f": "飞行几乎无声：翅膀前缘有梳齿状锯齿，羽毛后缘有流苏，表面有天鹅绒般的细绒。",
+    "d": "早在1934年就有人描述了这三种结构。后来的测量发现，切掉前缘锯齿后，仓鸮飞行的噪声会增加。这些结构让气流变得平顺，并吸收空气噪声。",
+    "h": "工程师借鉴猫头鹰羽毛设计更安静的风扇和飞机部件。",
+    "m": "",
+    "w": "既不让猎物听到自己靠近，也避免自己的飞行声干扰对猎物声音的监听。",
+    "src": [
+      [
+        "Bachmann et al. 2007，Frontiers in Zoology 4:23：仓鸮与鸽子飞羽的形态测量",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2211483/",
+        "论文"
+      ],
+      [
+        "鸮类静音飞行综述（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5206597",
+        "论文"
+      ],
+      [
+        "Audubon：The silent flight of owls, explained",
+        "https://www.audubon.org/magazine/silent-flight-of-owls-explained",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0044",
+    "aid": "AVE-002",
+    "sys": "运动",
+    "f": "鸮类的头可以向左右各转约270度，而不会扯伤血管或切断大脑供血。",
+    "d": "约翰斯·霍普金斯大学2013年解剖了12只死亡的鸮（雪鸮、横斑林鸮和大雕鸮），发现它们颈部血管在下颌下方会膨大成储血池，颈椎里供血管穿过的孔也比血管粗得多，转头时血流不易中断。",
+    "h": "人转头超过约90度就可能损伤颈部动脉。",
+    "m": "“猫头鹰能把头转一整圈（360度）”。实际约270度。",
+    "w": "鸮类的眼球几乎不能在眼眶里转动，只能靠转头来看四周。",
+    "src": [
+      [
+        "约翰斯·霍普金斯大学新闻（2013）：How owls rotate their heads without injury",
+        "https://hub.jhu.edu/2013/01/31/owls-rotate-heads-without-injury",
+        "大学"
+      ],
+      [
+        "国家地理（2013）：How owls twist their heads almost 360 degrees",
+        "https://www.nationalgeographic.com/animals/article/how-owls-twist-heads-almost-360-degrees",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "研究对象不是仓鸮，而是雪鸮、横斑林鸮和大雕鸮；“人转头超过约90度可能损伤动脉”需补来源",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0045",
+    "aid": "AVE-003",
+    "sys": "运动",
+    "f": "只有约3克重，却能一口气飞越墨西哥湾约800公里，用时18到22小时。",
+    "d": "迁徙前它们拼命进食，体重从约3.25克几乎翻倍到6克以上，增加的主要是脂肪；飞到对岸时可能只剩约2.5克。1962年的计算显示2克脂肪足够飞1000多公里；近年的研究估计，普通个体储备的脂肪可支撑约2200公里不停歇飞行。",
+    "h": "相当于一个人背着和自己体重差不多的“燃料”连续跑一天一夜。",
+    "m": "1950年代以前，很多专家都不相信这么小的鸟能直飞墨西哥湾。",
+    "w": "直飞穿越海湾比绕海岸线走更省时间。",
+    "src": [
+      [
+        "Lasiewski 1962，The Condor：红喉北蜂鸟飞越墨西哥湾的能量计算",
+        "https://sora.unm.edu/sites/default/files/journals/condor/v064n04/p0324-p0324.pdf",
+        "论文"
+      ],
+      [
+        "美国国家公园管理局：Species spotlight – Ruby-throated Hummingbird",
+        "https://home.nps.gov/articles/netn-species-spotlight-ruby-throated-hummingbird.htm",
+        "政府机构"
+      ],
+      [
+        "NOAA机构文库：红喉北蜂鸟墨西哥湾迁徙研究",
+        "https://repository.library.noaa.gov/view/noaa/57817/noaa_57817_DS1.pdf",
+        "政府机构"
+      ],
+      [
+        "美国国家野生动物联合会（2011）：Tracking migratory birds",
+        "https://www.nwf.org/Magazines/National-Wildlife/2011/Tracking-Migratory-Birds",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0046",
+    "aid": "AVE-003",
+    "sys": "代谢",
+    "f": "一只成年红喉北蜂鸟每天能吃下相当于自身体重两倍的食物。",
+    "d": "为了维持飞行和悬停的巨大耗能，它们白天几乎不停地进食。",
+    "h": "一个60公斤的人要每天吃下120公斤食物才能相比。",
+    "m": "",
+    "w": "体型越小，单位体重散热越快、耗能越高，蜂鸟是鸟类中的极端例子。",
+    "src": [
+      [
+        "美国国家公园管理局：Species spotlight – Ruby-throated Hummingbird",
+        "https://home.nps.gov/articles/netn-species-spotlight-ruby-throated-hummingbird.htm",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0047",
+    "aid": "AVE-003",
+    "sys": "皮肤与体色",
+    "f": "雄鸟喉部那片鲜红色其实不含红色色素，是羽毛结构反射光线产生的颜色。",
+    "d": "从不同角度看，喉部颜色会从鲜红变成暗黑。",
+    "h": "人的皮肤和头发颜色都来自色素。",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "美国国家公园管理局：Species spotlight – Ruby-throated Hummingbird",
+        "https://home.nps.gov/articles/netn-species-spotlight-ruby-throated-hummingbird.htm",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“不同角度颜色变化”需补来源",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0048",
+    "aid": "AVE-004",
+    "sys": "皮肤与体色",
+    "f": "火烈鸟的粉红色来自食物中的类胡萝卜素，刚孵出的雏鸟是白色或灰色的。",
+    "d": "它们吃的藻类和小型甲壳类含有β-胡萝卜素等色素，被沉积到羽毛里。食物中色素不足，羽毛会逐渐褪色。雏鸟要经过几年、多次换羽才变成粉色。",
+    "h": "人吃太多胡萝卜，皮肤也可能发黄，原理相似。",
+    "m": "“火烈鸟天生就是粉色的”。",
+    "w": "羽色越鲜艳，往往说明个体吃得越好，在求偶中更有吸引力（推测）。",
+    "src": [
+      [
+        "史密森尼国家动物园：American flamingo",
+        "https://www.nationalzoo.si.edu/animals/american-flamingo",
+        "动物园/水族馆"
+      ],
+      [
+        "丹佛动物园：American flamingo",
+        "https://denverzoo.org/?p=2552",
+        "动物园/水族馆"
+      ],
+      [
+        "PBS Nature：Flamingo fact sheet",
+        "https://www.pbs.org/wnet/nature/blog/flamingo-fact-sheet",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“人吃胡萝卜皮肤发黄”和“羽色吸引配偶”需补来源",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0049",
+    "aid": "AVE-004",
+    "sys": "运动",
+    "f": "单腿站立几乎不用肌肉发力，甚至比双腿站立更稳。",
+    "d": "2017年佐治亚理工学院和埃默里大学的研究发现，火烈鸟的尸体被竖直摆放时，能自己“锁”成稳定的单腿姿势，却无法稳定地双腿站立。活体测试也显示，它们闭眼休息时身体晃动最小。研究者称之为“被动的重力支撑机制”。",
+    "h": "临床上用来测试人平衡能力的“单腿站立测试”，英文就叫“火烈鸟测试”。",
+    "m": "“火烈鸟的腿是反着弯的”。腿中间那个向后弯的关节其实是脚踝，不是膝盖。",
+    "w": "单腿站立可能是为了减少肌肉疲劳或散热，研究表明这个姿势本身几乎不耗力。",
+    "src": [
+      [
+        "Chang & Ting 2017，Biology Letters 13:20160948：Mechanical evidence that flamingos can support their body on one leg with little active muscular force",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5454233",
+        "论文"
+      ],
+      [
+        "埃默里大学新闻（2017）：Flamingo research shows birds use one-legged stance to relax",
+        "https://news.emory.edu/stories/2017/05/ting_flamingoes/index.html",
+        "大学"
+      ],
+      [
+        "佐治亚理工学院新闻（2017）",
+        "https://www.news.gatech.edu/2017/05/24/tech-study-stands-flamingos-unique-pose",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0050",
+    "aid": "AVE-004",
+    "sys": "运动",
+    "f": "把头倒过来埋进水里进食，吃东西时动的是上颌，和几乎所有鸟类、哺乳动物相反。",
+    "d": "火烈鸟的喙由多层角质板组成，像筛子一样从水里滤出食物。头倒置时，上颌处在下方，所以由上颌负责开合。它们用舌头快速把水吸进、压出喙部。",
+    "h": "人吃东西时动的是下颌。",
+    "m": "",
+    "w": "倒立滤食让它们能利用盐湖、咸水潟湖里丰富而少有竞争者的微小食物。",
+    "src": [
+      [
+        "Animal Diversity Web：Phoenicopterus ruber",
+        "https://animaldiversity.org/accounts/phoenicopterus_ruber",
+        "大学"
+      ],
+      [
+        "史密森尼国家动物园：American flamingo",
+        "https://www.nationalzoo.si.edu/animals/american-flamingo",
+        "动物园/水族馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0051",
+    "aid": "AVE-005",
+    "sys": "运动",
+    "f": "每年在南北极之间往返，平均飞行约7.1万公里，一生的里程相当于往返月球3次。",
+    "d": "2010年研究者给格陵兰和冰岛的11只北极燕鸥装上仅1.4克的定位器，发现它们平均每年飞约70900公里，个别超过8万公里。按寿命30年计，一生约飞240万公里。",
+    "h": "地球到月球约38万公里，往返3次约230万公里。",
+    "m": "过去的估计是每年约4万公里，实际几乎是它的两倍。",
+    "w": "南北极的夏季都有长时间日照和丰富食物，它们一年能过两个夏天。",
+    "src": [
+      [
+        "Egevang et al. 2010，PNAS 107:2078：Tracking of Arctic terns reveals longest animal migration",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2836663/",
+        "论文"
+      ],
+      [
+        "英国自然环境研究理事会开放存档",
+        "https://nora.nerc.ac.uk/id/eprint/14091/",
+        "科研机构"
+      ],
+      [
+        "国家地理（2010）：World's longest migration found",
+        "https://www.nationalgeographic.com/animals/article/100111-worlds-longest-migration-arctic-tern-bird",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0052",
+    "aid": "AVE-005",
+    "sys": "运动",
+    "f": "迁徙路线不走直线：南下时在大西洋中部停留近一个月，北返时走一条巨大的S形路线。",
+    "d": "北返速度是南下的两倍多。研究者认为它们顺着全球盛行风系飞行以节省体力，并在海洋生产力高的海域停歇补充能量。",
+    "h": "",
+    "m": "",
+    "w": "绕远路但顺风，比逆风走直线更省力。",
+    "src": [
+      [
+        "Egevang et al. 2010，PNAS 107:2078",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2836663/",
+        "论文"
+      ],
+      [
+        "Phys.org（英国南极调查局，2010）：Arctic terns confirmed to have the longest animal migration",
+        "https://phys.org/news/2010-01-arctic-terns-longest-animal-migration.html",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0053",
+    "aid": "AVE-006",
+    "sys": "神经",
+    "f": "能自己把铁丝弯成钩子，用来钩取食物。",
+    "d": "2002年，一只名叫Betty的新喀鸦成为第一个被证实能把可弯折的材料弯成钩状工具的动物。野外的新喀鸦也会自己制作和使用工具。",
+    "h": "人类孩子要到较大年龄才会自己发明新工具。",
+    "m": "",
+    "w": "它们的主要食物藏在树洞和缝隙里，工具能帮它们取到嘴够不着的虫子。",
+    "src": [
+      [
+        "马克斯·普朗克学会新闻（2018）",
+        "https://www.mpg.de/12401947",
+        "科研机构"
+      ],
+      [
+        "牛津大学生物系新闻（2018）",
+        "https://www.biology.ox.ac.uk/node/2148911",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "Betty的原始论文（Weir et al. 2002，Science）待补",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0054",
+    "aid": "AVE-006",
+    "sys": "神经",
+    "f": "能把几段无用的短棍拼接成一根长工具，最多拼过4节。",
+    "d": "2018年的实验中，8只从未见过这种装置的新喀鸦面对一个食物放在深处的盒子，手边只有太短的部件。没有任何训练和示范，其中4只自己把部件插接成长杆取到了食物，有一只还做出了3节和4节的组合工具。",
+    "h": "人类儿童通常要到5到9岁才会自己发明新工具；此前只在人类和类人猿身上观察到这种组合工具的能力。",
+    "m": "",
+    "w": "研究者认为这显示它们能预想尚未存在的工具的样子，但具体靠什么心智过程还不清楚。",
+    "src": [
+      [
+        "von Bayern et al. 2018，Scientific Reports 8:15676：Compound tool construction by New Caledonian crows",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6200727",
+        "论文"
+      ],
+      [
+        "牛津大学新闻（2018）",
+        "https://www.ox.ac.uk/node/1431793",
+        "大学"
+      ],
+      [
+        "马克斯·普朗克学会新闻（2018）",
+        "https://www.mpg.de/12401947",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0055",
+    "aid": "AVE-007",
+    "sys": "感官",
+    "f": "眼睛直径约5厘米，是陆地动物中最大的眼睛，比它自己的脑还大。",
+    "d": "鸵鸟的眼睛大约是人眼的5倍大，脑只有核桃大小。大眼睛和长脖子让它能看得很远，及早发现捕食者。",
+    "h": "人的眼球直径约2.4厘米，远比大脑小。",
+    "m": "",
+    "w": "在开阔的草原上，越早发现狮子、猎豹等捕食者，越有机会逃跑。",
+    "src": [
+      [
+        "圣迭戈动物园：Ostrich",
+        "https://animals.sandiegozoo.org/node/118",
+        "动物园/水族馆"
+      ],
+      [
+        "IFAW：Ostriches",
+        "https://www.ifaw.org/ca-en/animals/ostriches",
+        "媒体"
+      ],
+      [
+        "世界动物保护协会：Ostrich facts",
+        "https://www.worldanimalprotection.org/latest/blogs/ostrich-facts/",
+        "媒体"
+      ]
+    ],
+    "st": "待核实",
+    "note": "“最大眼睛”有动物园来源；“眼睛比脑大”和“人眼直径约2.4厘米”需补研究文献",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0056",
+    "aid": "AVE-007",
+    "sys": "防御",
+    "f": "鸵鸟不会把头埋进沙子里。遇到危险又跑不掉时，它会趴下，把头和脖子平贴在地上。",
+    "d": "远远看去，趴下的鸵鸟头部颜色和沙土相近，像是把头埋了起来。另一种说法是，鸵鸟常低头用喙翻动地上巢里的蛋，被误认为埋头。",
+    "h": "",
+    "m": "“鸵鸟遇险会把头埋进沙里”。",
+    "w": "趴低身体能减少被远处捕食者发现的机会；真把头埋进沙里，它会窒息而死。",
+    "src": [
+      [
+        "圣迭戈动物园：Ostrich",
+        "https://animals.sandiegozoo.org/node/118",
+        "动物园/水族馆"
+      ],
+      [
+        "休斯敦动物园：Ostrich",
+        "https://houstonzoo.org/explore/animals/ostrich",
+        "动物园/水族馆"
+      ],
+      [
+        "都柏林动物园：Ostrich",
+        "https://www.dublinzoo.ie/animal/ostrich/",
+        "动物园/水族馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0057",
+    "aid": "AVE-007",
+    "sys": "运动",
+    "f": "奔跑时速可达约70公里，一步能跨3到5米，是唯一只有两个脚趾的鸟。",
+    "d": "鸵鸟能以约50公里的时速长距离奔跑，翅膀在急转弯时起舵的作用。强壮的腿还是武器，一脚能踢死人或狮子。",
+    "h": "人类短跑世界纪录的平均时速约37公里。",
+    "m": "",
+    "w": "不会飞，就把力量全押在腿上：脚趾越少，触地面积越小，越适合高速奔跑。",
+    "src": [
+      [
+        "国家地理：Ostrich",
+        "https://www.nationalgeographic.com/animals/birds/facts/ostrich",
+        "媒体"
+      ],
+      [
+        "PBS Nature：Ostrich fact sheet",
+        "https://www.pbs.org/wnet/nature/blog/ostrich-fact-sheet",
+        "媒体"
+      ],
+      [
+        "都柏林动物园：Ostrich",
+        "https://www.dublinzoo.ie/animal/ostrich/",
+        "动物园/水族馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“脚趾越少越适合奔跑”的解释和“人类短跑平均时速”需补来源",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0058",
+    "aid": "AVE-007",
+    "sys": "繁殖",
+    "f": "鸵鸟蛋重约1.4公斤，是现存动物中最大的蛋，相当于两打鸡蛋。",
+    "d": "蛋长约15厘米、直径约12.5厘米，孵化期约42到46天。群里的雌鸟把蛋产在同一个巢里，由领头的雄鸟和优势雌鸟轮流孵。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "大英百科：Ostrich",
+        "https://www.britannica.com/animal/ostrich",
+        "媒体"
+      ],
+      [
+        "圣迭戈动物园：Ostrich",
+        "https://animals.sandiegozoo.org/node/118",
+        "动物园/水族馆"
+      ],
+      [
+        "休斯敦动物园：Ostrich",
+        "https://houstonzoo.org/explore/animals/ostrich",
+        "动物园/水族馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0059",
+    "aid": "REP-002",
+    "sys": "运动",
+    "f": "和大多数壁虎不同，豹纹守宫脚上没有粘附趾垫，爬不上光滑的玻璃。",
+    "d": "它靠带爪的脚趾攀爬岩石和树枝，但没有“飞檐走壁”的能力。",
+    "h": "",
+    "m": "“所有壁虎都能在墙上和天花板上爬”。",
+    "w": "它们是地栖动物，生活在岩石和干草地上，用不着在光滑表面上攀爬。",
+    "src": [
+      [
+        "霍华德·休斯医学研究所：Leopards of the lizard world",
+        "https://www.hhmi.org/beautifulbiology/media-detail/leopards-lizard-world",
+        "科研机构"
+      ],
+      [
+        "Animal Diversity Web：Eublepharis macularius",
+        "https://animaldiversity.org/accounts/Eublepharis_macularius/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0060",
+    "aid": "REP-002",
+    "sys": "防御",
+    "f": "粗尾巴是储存脂肪和水分的“驼峰”，遇险时还能自断尾巴脱身。",
+    "d": "断下的尾巴会继续扭动，吸引捕食者注意，豹纹守宫趁机逃走。尾巴之后能再生，但新尾巴往往短粗，花纹也和原来不同。",
+    "h": "人的四肢断了不能再生。",
+    "m": "",
+    "w": "食物和水不足时，尾巴里的储备能帮它度过难关；牺牲一截尾巴换一条命也很划算。",
+    "src": [
+      [
+        "霍华德·休斯医学研究所：Leopards of the lizard world",
+        "https://www.hhmi.org/beautifulbiology/media-detail/leopards-lizard-world",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“新尾巴短粗、花纹不同”需补一级来源",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0061",
+    "aid": "REP-002",
+    "sys": "感官",
+    "f": "有能活动的眼睑，会眨眼；大多数壁虎没有眼睑，只能用舌头舔眼睛清洁。",
+    "d": "属名Eublepharis的意思就是“好的眼睑”。",
+    "h": "人也靠眨眼清洁和湿润眼睛。",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "SeaWorld：Leopard gecko",
+        "https://seaworld.org/animals/facts/reptiles/leopard-gecko",
+        "动物园/水族馆"
+      ]
+    ],
+    "st": "待核实",
+    "note": "“大多数壁虎没有眼睑、舔眼睛”需补一级来源",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0062",
+    "aid": "REP-003",
+    "sys": "繁殖",
+    "f": "性别由孵化温度决定；在大堡礁北部，幼龟中雌性已超过99%。",
+    "d": "孵化温度只差几摄氏度，就会从全部孵出雄性变成全部孵出雌性。2018年的研究发现，来自大堡礁北部较热沙滩的幼龟99.1%是雌性，来自南部较凉沙滩的约65%到69%是雌性。",
+    "h": "人的性别由染色体决定，与环境温度无关。",
+    "m": "",
+    "w": "温度决定性别本来让性别比例随环境波动，但持续升温可能让部分种群几乎不再有雄性。",
+    "src": [
+      [
+        "Jensen et al. 2018，Current Biology 28:154：Environmental warming and feminization of one of the largest sea turtle populations in the world",
+        "https://repository.library.noaa.gov/view/noaa/62575",
+        "论文"
+      ],
+      [
+        "NOAA Fisheries新闻（2018）：Rising temperatures turning major sea turtle population female",
+        "https://www.fisheries.noaa.gov/news/rising-temperatures-turning-major-sea-turtle-population-female",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0063",
+    "aid": "REP-003",
+    "sys": "代谢",
+    "f": "“绿海龟”的“绿”说的不是壳，而是壳下面脂肪的颜色。",
+    "d": "绿海龟的背甲是橄榄色到黑色的。它们是唯一以植物为主食的海龟，成年后主要吃海草和藻类，过去人们认为脂肪发绿是因为吃素，但其他海龟的脂肪也可能带绿色。",
+    "h": "",
+    "m": "“绿海龟的壳是绿色的”。",
+    "w": "",
+    "src": [
+      [
+        "NOAA Fisheries：Green turtle",
+        "https://www.fisheries.noaa.gov/species/green-turtle",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0064",
+    "aid": "REP-003",
+    "sys": "运动",
+    "f": "每隔2到5年，雌龟会游回自己出生的那片海滩产卵。",
+    "d": "觅食地和产卵地之间可相距数百到数千英里。成年绿海龟独自在夜间上岸筑巢。澳大利亚的雷恩岛在高峰期可有多达6万只雌龟上岸。",
+    "h": "",
+    "m": "",
+    "w": "出生的海滩证明适合孵化，回到那里繁殖成功率更高（推测）。",
+    "src": [
+      [
+        "NOAA Fisheries：Green turtle",
+        "https://www.fisheries.noaa.gov/species/green-turtle",
+        "政府机构"
+      ],
+      [
+        "美国国家野生动物联合会：Green sea turtle",
+        "https://nwf.org/Educational-Resources/Wildlife-Guide/Reptiles/Sea-Turtles/Green-Sea-Turtle",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "回出生地产卵的原因需补研究来源",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0065",
+    "aid": "REP-004",
+    "sys": "皮肤与体色",
+    "f": "变色主要不是靠色素，而是靠调节皮肤细胞里鸟嘌呤纳米晶体的间距，改变反射光的颜色。",
+    "d": "2015年日内瓦大学的研究发现，豹纹变色龙皮肤里有上下两层虹彩细胞。上层的晶体排列变疏时，反射光从蓝色移向黄色、红色，再与黄色色素叠加，使皮肤从绿色变成黄橙色。只有成年雄性的上层发育完整。下层则大量反射近红外线，可能有隔热作用。",
+    "h": "人脸红是血管扩张，只是颜色深浅变化。",
+    "m": "“变色龙变色全靠色素”，也常被认为“变色主要为了伪装”。实际上它们变色同时用于伪装、交流和调节体温。",
+    "w": "两层结构让它们既能伪装，又能在争斗和求偶时做出夸张的展示。",
+    "src": [
+      [
+        "Teyssier et al. 2015，Nature Communications 6:6368：Photonic crystals cause active colour change in chameleons",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4366488/",
+        "论文"
+      ],
+      [
+        "Nature Nanotechnology研究亮点（2015）",
+        "https://www.nature.com/articles/nnano.2015.81",
+        "论文"
+      ],
+      [
+        "国家地理（2015）：Chameleons use built-in crystals to change color",
+        "https://www.nationalgeographic.com/animals/article/141112-chameleon-photonic-crystal-color-change-science",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0066",
+    "aid": "REP-004",
+    "sys": "感官",
+    "f": "两只眼睛可以各看各的方向，盯住猎物时再一起对焦，形成立体视觉。",
+    "d": "眼球突出、外面包着鳞片皮肤，只留一个小孔。",
+    "h": "人的两只眼睛总是同时转向同一个方向。",
+    "m": "",
+    "w": "平时两眼分开扫视四周、警戒天敌；发现猎物后双眼对焦，才能准确判断距离、伸舌捕捉。",
+    "src": [
+      [
+        "旧金山动物园：Panther chameleon",
+        "https://www.sfzoo.org/?p=997",
+        "动物园/水族馆"
+      ],
+      [
+        "DWA动物园：Panther chameleon",
+        "https://dwazoo.com/?p=604",
+        "动物园/水族馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0067",
+    "aid": "REP-004",
+    "sys": "运动",
+    "f": "舌头能伸到身体长度的1.5到2倍，像弹弓一样弹射出去捕捉昆虫。",
+    "d": "舌尖有黏性，用来粘住猎物。",
+    "h": "",
+    "m": "",
+    "w": "变色龙行动缓慢，靠一动不动地等待、再用超长的舌头远距离出击来捕猎。",
+    "src": [
+      [
+        "旧金山动物园：Panther chameleon",
+        "https://www.sfzoo.org/?p=997",
+        "动物园/水族馆"
+      ],
+      [
+        "DWA动物园：Panther chameleon",
+        "https://dwazoo.com/?p=604",
+        "动物园/水族馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "舌头弹射的速度和机制需补研究文献",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0068",
+    "aid": "REP-005",
+    "sys": "感官",
+    "f": "满身铠甲的鳄鱼，脸部却比人的指尖还敏感。",
+    "d": "鳄鱼颌部分布着大量深色小凸点，叫“皮肤感觉器官”。2012年范德堡大学研究了18条美国短吻鳄和4条尼罗鳄，发现这些凸点下有密集的触觉神经末梢，只要压下约4微米就会引起神经放电，灵敏度超过灵长类的指尖。尼罗鳄全身的鳞片上都有这种结构，短吻鳄只在头部有。",
+    "h": "人身上触觉最灵敏的部位是指尖，鳄鱼的脸更胜一筹。",
+    "m": "“鳄鱼皮厚，感觉迟钝”。",
+    "w": "帮助它们在浑水和黑暗中感知猎物，并在嘴里分辨食物和杂物，母鳄也能用嘴轻柔地衔起幼崽（推测）。",
+    "src": [
+      [
+        "Leitch & Catania 2012，Journal of Experimental Biology 215:4217：Structure, innervation and response properties of integumentary sensory organs in crocodilians",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4074209",
+        "论文"
+      ],
+      [
+        "范德堡大学新闻（2012）",
+        "https://news.vanderbilt.edu/2012/11/08/alligators-and-crocodiles/",
+        "大学"
+      ],
+      [
+        "Nature研究亮点（2012）",
+        "https://www.nature.com/articles/491304a",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“母鳄用嘴衔幼崽”属推测，需补来源",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0069",
+    "aid": "REP-005",
+    "sys": "生存",
+    "f": "一生中每颗牙可更换约45次。",
+    "d": "尼罗鳄嘴里有64到68颗锥形尖牙，旧牙脱落后新牙会从下方长出来替换。",
+    "h": "人一生只换一次牙。",
+    "m": "",
+    "w": "鳄鱼咬住大型猎物时牙齿容易断裂，能不断更换就不怕损耗。",
+    "src": [
+      [
+        "World Land Trust：Nile crocodile",
+        "https://www.worldlandtrust.org/?p=91145",
+        "媒体"
+      ]
+    ],
+    "st": "待核实",
+    "note": "只有保护组织网站来源，需补牙齿更替的研究文献",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0070",
+    "aid": "REP-006",
+    "sys": "防御",
+    "f": "科莫多巨蜥靠毒液杀死猎物，而不是靠“满嘴细菌”。",
+    "d": "2009年的研究用核磁共振扫描科莫多巨蜥的头部，发现下颌有两条长毒腺，结构比任何已知爬行动物的毒腺都复杂。毒液能迅速降低血压、加剧出血、阻止凝血，让猎物休克。它们咬合力并不强，靠锯齿状利齿和强壮的颈部肌肉撕开大伤口，再让毒液渗入。",
+    "h": "",
+    "m": "“科莫多巨蜥靠嘴里的致命细菌让猎物败血而死”。这一说法源自1969年后的推测，缺乏实证，研究发现圈养个体的口腔细菌和其他食肉动物并无明显差别。",
+    "w": "“咬住、撕开、渗毒”的组合，让它们能放倒体型比自己大得多的猎物，并尽量减少搏斗。",
+    "src": [
+      [
+        "Fry et al. 2009，PNAS：A central role for venom in predation by Varanus komodoensis",
+        "https://www.pnas.org/doi/10.1073/pnas.0810883106",
+        "论文"
+      ],
+      [
+        "国家地理（2009）：Komodo dragons kill with venom, researchers find",
+        "https://www.nationalgeographic.com/animals/article/komodo-dragon-venom",
+        "媒体"
+      ],
+      [
+        "国家地理（2013）：The myth of the Komodo dragon's dirty mouth",
+        "https://nationalgeographic.com/science/article/the-myth-of-the-komodo-dragons-dirty-mouth",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "PNAS原文链接为按标题推断的地址，需核对",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0071",
+    "aid": "REP-006",
+    "sys": "防御",
+    "f": "牙齿的尖端和锯齿边缘镀着一层铁，呈橙色。",
+    "d": "2024年伦敦国王学院等机构的研究发现，许多爬行动物牙齿里都有少量铁，但科莫多巨蜥把铁集中在牙齿的切割边缘和尖端，这在食肉爬行动物中是首次报道。铁层能加固牙齿、减缓磨损。",
+    "h": "河狸的门牙也有类似的富铁层。",
+    "m": "",
+    "w": "锋利的锯齿牙是它们撕开猎物的主要武器，铁层让牙齿更耐用。研究者推测霸王龙等食肉恐龙可能也有类似结构。",
+    "src": [
+      [
+        "LeBlanc et al. 2024，Nature Ecology & Evolution 8:1711：Iron-coated Komodo dragon teeth and the complex dental enamel of carnivorous reptiles",
+        "https://ui.adsabs.harvard.edu/abs/2024NatEE...8.1711L",
+        "论文"
+      ],
+      [
+        "伦敦国王学院新闻（2024）",
+        "https://www.kcl.ac.uk/news/komodo-dragons-have-iron-coated-teeth-to-rip-apart-their-prey",
+        "大学"
+      ],
+      [
+        "伦敦自然历史博物馆（2024）",
+        "https://www.nhm.ac.uk/discover/news/2024/july/komodo-dragons-bite-prey-with-iron-tipped-teeth.html",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0072",
+    "aid": "REP-006",
+    "sys": "繁殖",
+    "f": "雌性在没有雄性的情况下也能产下后代（孤雌生殖），而且生下的全是雄性。",
+    "d": "2006年，英国切斯特动物园和伦敦动物园的两只雌性科莫多巨蜥在从未或长期未接触雄性的情况下产下了能孵化的蛋，基因检测证实后代没有父亲。其中一只后来又通过正常交配产下了后代，说明雌性能在两种繁殖方式之间切换。",
+    "h": "人类和绝大多数脊椎动物只能有性繁殖；孤雌生殖只在约0.1%的脊椎动物中有记录。",
+    "m": "",
+    "w": "研究者推测，在找不到配偶时，雌性独自登上新岛屿也能建立种群。但孤雌生殖会降低遗传多样性，这对动物园的圈养繁殖管理有重要影响。",
+    "src": [
+      [
+        "Watts et al. 2006，Nature 444:1021：Parthenogenesis in Komodo dragons",
+        "https://pubmed.ncbi.nlm.nih.gov/17183308/",
+        "论文"
+      ],
+      [
+        "Nature新闻（2006）：Dragon virgin births startle zoo keepers",
+        "https://www.nature.com/news/2006/061218/full/news061218-7.html",
+        "媒体"
+      ],
+      [
+        "国家地理（2006）",
+        "https://www.nationalgeographic.com/animals/article/virgin-birth-komodo-dragon-news-animals",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“独自登岛建立种群”的推测需补来源",
+    "upd": "2026-12-07"
   }
 ]
