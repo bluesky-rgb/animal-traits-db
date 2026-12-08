@@ -125,7 +125,7 @@
     "size": "身高4到6米；雌性最重约680公斤，雄性最重约1360公斤",
     "life": "最长约25年",
     "diet": "植食：以树叶为主",
-    "iucn": "2016年按单一物种评估为易危（VU）；2025年IUCN确认长颈鹿分为4个物种，各物种的新评估待查",
+    "iucn": "2016年按单一物种评估为易危（VU）。2025年IUCN确认长颈鹿分为4个物种，学名G. camelopardalis现在专指北方长颈鹿，被认为是4种中最受威胁的；按新分类的红色名录评估尚未发布",
     "cn_protect": "非中国原生物种，不涉及",
     "src": [
       [
@@ -143,6 +143,10 @@
       [
         "EarthDate（得克萨斯大学）：Giraffes have high blood pressure",
         "https://www.earthdate.org/episodes/giraffes-have-high-blood-pressure"
+      ],
+      [
+        "IUCN新闻（2025）：Four giraffe species officially recognised",
+        "https://iucn.org/node/44442"
       ]
     ],
     "upd": "2026-12-07"
@@ -210,8 +214,8 @@
     "fam": "骆驼科",
     "range": "北非、阿拉伯半岛、伊朗、印度等干旱地区（驯养）；澳大利亚有野化种群",
     "env": "沙漠草原",
-    "size": "驼峰可储存约36公斤脂肪（体长、体重数据待补）",
-    "life": "待补",
+    "size": "体重400到600千克，头体长2.2到3.4米，肩高1.8到2.0米；驼峰可储存约36公斤脂肪",
+    "life": "动物园中位寿命约17.8年；也有资料称可活40到50年",
     "diet": "植食：每天可连续采食6到8小时",
     "iucn": "未评估（现存单峰驼均为驯养或野化，已没有真正的野生种群）",
     "cn_protect": "非中国原生物种，不涉及",
@@ -231,6 +235,14 @@
       [
         "SeaWorld：Dromedary camel",
         "https://seaworld.org/animals/facts/mammals/dromedary-camel"
+      ],
+      [
+        "圣迭戈动物园野生动物联盟：Camels fact sheet",
+        "https://ielc.libguides.com/sdzg/factsheets/extantcamels/characteristics"
+      ],
+      [
+        "密歇根大学动物多样性网：Camelus dromedarius",
+        "https://animaldiversity.org/accounts/Camelus_dromedarius"
       ]
     ],
     "upd": "2026-12-07"
@@ -463,7 +475,7 @@
     "range": "加勒比海诸岛和南美洲北部沿岸",
     "env": "淡水湿地",
     "size": "体长约80到145厘米，体重约1.9到3公斤",
-    "life": "约40到60年（动物园资料）",
+    "life": "野外寿命不详；人工饲养中位寿命约26.3年",
     "diet": "藻类、硅藻以及甲壳类、软体动物等小型水生无脊椎动物",
     "iucn": "无危（LC，待补来源）",
     "cn_protect": "非中国原生物种，不涉及",
@@ -479,6 +491,10 @@
       [
         "Animal Diversity Web：Phoenicopterus ruber",
         "https://animaldiversity.org/accounts/Phoenicopterus_ruber/"
+      ],
+      [
+        "圣迭戈动物园野生动物联盟：American flamingo fact sheet",
+        "https://ielc.libguides.com/sdzg/factsheets/americanflamingo/reproduction"
       ]
     ],
     "upd": "2026-12-07"
@@ -495,9 +511,9 @@
     "range": "在北极和亚北极地区繁殖，在南大洋、南极洲沿岸越冬",
     "env": "极地高寒",
     "size": "体重不到125克",
-    "life": "常超过30年，最长约34年",
-    "diet": "肉食（以海洋小型动物为食，细节待补）",
-    "iucn": "无危（LC，待补来源）",
+    "life": "常见20到30年，野外最长纪录约34岁",
+    "diet": "以小型鱼类为主（如玉筋鱼、鲱鱼、鳕鱼），也吃甲壳类、海洋蠕虫，繁殖季还吃昆虫",
+    "iucn": "无危（LC）",
     "cn_protect": "待查",
     "src": [
       [
@@ -507,6 +523,14 @@
       [
         "国家地理（2010）：World's longest migration found",
         "https://www.nationalgeographic.com/animals/article/100111-worlds-longest-migration-arctic-tern-bird"
+      ],
+      [
+        "奥杜邦学会：Arctic tern",
+        "https://www.audubon.org/birds/arctic-tern"
+      ],
+      [
+        "康奈尔鸟类学实验室 All About Birds：Arctic tern food",
+        "https://www.allaboutbirds.org/guide/Arctic_Tern/food"
       ]
     ],
     "upd": "2026-12-07"
@@ -522,15 +546,23 @@
     "fam": "鸦科",
     "range": "南太平洋的新喀里多尼亚",
     "env": "森林雨林",
-    "size": "待补",
+    "size": "中等体型的乌鸦，体长约40厘米（待核对一级来源）",
     "life": "待补",
-    "diet": "待补",
-    "iucn": "无危（LC，待补来源）",
+    "diet": "杂食：以昆虫及幼虫等无脊椎动物为主，也吃蜗牛、鸟蛋和雏鸟、小型脊椎动物、果实和种子",
+    "iucn": "无危（LC）",
     "cn_protect": "非中国原生物种，不涉及",
     "src": [
       [
         "马克斯·普朗克学会新闻（2018）：New Caledonian crows can create compound tools",
         "https://www.mpg.de/12401947"
+      ],
+      [
+        "国际鸟盟：New Caledonian crow factsheet",
+        "https://datazone.birdlife.org/species/factsheet/new-caledonian-crow-corvus-moneduloides/text"
+      ],
+      [
+        "Kenward et al. 2004，Ibis 146:652：Morphology and sexual dimorphism of the New Caledonian crow",
+        "https://users.ox.ac.uk/~kgroup/publications/pdf/morphology.pdf"
       ]
     ],
     "upd": "2026-12-07"
@@ -611,7 +643,7 @@
     "range": "全球热带和亚热带海域，也见于温带海域；在80多个国家筑巢，140多个国家的沿海有分布",
     "env": "海洋",
     "size": "成体背甲长约0.9到1.2米，体重约136到159公斤，是最大的硬壳海龟",
-    "life": "待补",
+    "life": "可活70年以上；雌龟25到35岁才成熟",
     "diet": "成体以海草和藻类为主，幼体也吃无脊椎动物",
     "iucn": "濒危（EN）",
     "cn_protect": "国家重点保护（2018年前为二级；2021年新名录中的级别待核对）",
@@ -627,6 +659,10 @@
       [
         "野生救援（WildAid）2018：海龟之泪",
         "https://wildaidchina.org.cn/wp-content/uploads/2018/05/《海龟之类》海龟报告中文版网页观看.pdf"
+      ],
+      [
+        "美国国家海洋和大气管理局渔业局：Green turtle",
+        "https://www.fisheries.noaa.gov/species/green-turtle/resources"
       ]
     ],
     "upd": "2026-12-07"
@@ -711,7 +747,7 @@
     "range": "印度尼西亚小巽他群岛的科莫多岛、林卡岛、弗洛勒斯岛等",
     "env": "沙漠草原",
     "size": "全长可达3米，体重可达90公斤，是现存最大的蜥蜴",
-    "life": "待补",
+    "life": "野外约30年（史密森尼国家动物园与圣迭戈动物园资料）",
     "diet": "肉食",
     "iucn": "濒危（EN）；野外约3458只",
     "cn_protect": "非中国原生物种，不涉及",
@@ -723,6 +759,10 @@
       [
         "EarthSky：Komodo dragons have iron-coated teeth",
         "https://earthsky.org/earth/komodo-dragons-iron-coated-teeth/"
+      ],
+      [
+        "PBS Nature：Komodo dragon fact sheet",
+        "https://www.pbs.org/wnet/nature/blog/komodo-dragon-fact-sheet"
       ]
     ],
     "upd": "2026-12-07"
@@ -816,7 +856,7 @@
     "cls": "辐鳍鱼纲",
     "ord": "鲈形目",
     "fam": "虾虎鱼科（背眼虾虎鱼亚科）",
-    "range": "包括中国沿海在内的西太平洋滩涂（分布细节待补）",
+    "range": "西太平洋潮间带滩涂，包括中国沿海（分布细节待补）",
     "env": "淡水湿地",
     "size": "待补",
     "life": "待补",
@@ -827,6 +867,10 @@
       [
         "You et al. 2014，Nature Communications 5:5594",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC4268706"
+      ],
+      [
+        "FishBase：Boleophthalmus pectinirostris",
+        "https://fishbase.se/summary/15864"
       ]
     ],
     "upd": "2026-12-07"
@@ -840,17 +884,25 @@
     "cls": "辐鳍鱼纲",
     "ord": "鲈形目",
     "fam": "雀鲷科",
-    "range": "印度-西太平洋珊瑚礁（待补）",
+    "range": "印度-西太平洋：东印度洋、泰国、马来西亚、澳大利亚西北部至印尼和菲律宾，北达台湾和琉球群岛",
     "env": "海洋",
-    "size": "待补",
+    "size": "最大全长约11厘米",
     "life": "待补",
     "diet": "会吃宿主海葵的死触手以及海葵捕获后吃剩的猎物",
-    "iucn": "待补",
+    "iucn": "未评估（NE）",
     "cn_protect": "未列入",
     "src": [
       [
         "佛罗里达自然历史博物馆：Clown anemonefish",
         "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/amphiprion-ocellaris"
+      ],
+      [
+        "FishBase：Amphiprion ocellaris",
+        "https://fishbase.se/summary/6509"
+      ],
+      [
+        "Reef Life Survey：Amphiprion ocellaris",
+        "https://reeflifesurvey.com/species/amphiprion-ocellaris/"
       ]
     ],
     "upd": "2026-12-07"
@@ -864,11 +916,11 @@
     "cls": "辐鳍鱼纲",
     "ord": "海龙目",
     "fam": "海龙科",
-    "range": "澳大利亚和新西兰沿海（待补来源）",
+    "range": "澳大利亚南部和新西兰的温带沿海",
     "env": "海洋",
-    "size": "待补",
+    "size": "最长约35厘米，常见18到28厘米",
     "life": "待补",
-    "diet": "待补",
+    "diet": "小型甲壳类、浮游动物等无脊椎动物",
     "iucn": "待补",
     "cn_protect": "海马属所有种列入2021年《国家重点保护野生动物名录》（级别待核对）",
     "src": [
@@ -879,6 +931,14 @@
       [
         "陈金锋等 2023，《生物多样性》：国家重点保护野生动物名录与其他保护名录对比分析",
         "https://www.biodiversity-science.net/article/2023/1005-0094/1005-0094-31-6-22639/T1.html"
+      ],
+      [
+        "Fishes of Australia（维多利亚博物馆）：Bigbelly seahorse",
+        "https://fishesofaustralia.net.au/home/species/3332"
+      ],
+      [
+        "维多利亚博物馆藏品：Bigbelly seahorse",
+        "https://collections.museumsvictoria.com.au/species/8329"
       ]
     ],
     "upd": "2026-12-07"
@@ -892,7 +952,7 @@
     "cls": "辐鳍鱼纲",
     "ord": "鲀形目",
     "fam": "鲀科",
-    "range": "西北太平洋，包括中国、日本、朝鲜半岛沿海（待补来源）",
+    "range": "西北太平洋：日本海西部、东海和黄海，北至日本北海道",
     "env": "海洋",
     "size": "待补",
     "life": "待补",
@@ -907,6 +967,10 @@
       [
         "澎湃新闻（2017）：河豚鱼养殖“有限解禁”半年后",
         "https://www.thepaper.cn/newsDetail_forward_1619954"
+      ],
+      [
+        "FishBase：Takifugu rubripes",
+        "https://www.fishbase.se/summary/8198"
       ]
     ],
     "upd": "2026-12-07"
@@ -1015,7 +1079,7 @@
     "range": "中国；按2019年新分类，该学名指长江北部及四川一带的种群",
     "env": "淡水湿地",
     "size": "可超过1.8米（最大纪录现归为华南大鲵）",
-    "life": "待补",
+    "life": "圈养个体至少可活60年",
     "diet": "以鱼为主",
     "iucn": "极危（CR）",
     "cn_protect": "国家二级（2021年名录）",
@@ -1031,6 +1095,10 @@
       [
         "ZSL新闻（2024）",
         "https://zsl.org/news-and-events/news/critically-endangered-chinese-giant-salamander-revealed-be-multiple-species"
+      ],
+      [
+        "生命大百科（EOL）：Andrias davidianus",
+        "https://eol.org/pages/1018725/articles"
       ]
     ],
     "upd": "2026-12-07"
@@ -1097,7 +1165,7 @@
     "size": "翼展8.9到10.2厘米",
     "life": "夏季成虫约3到6周；迁徙一代可活6到9个月",
     "diet": "幼虫只吃马利筋，成虫吸食花蜜",
-    "iucn": "待补",
+    "iucn": "迁徙亚种（D. p. plexippus）2022年被列为濒危（EN），2023年下调为易危（VU）",
     "cn_protect": "非中国原生物种，不涉及",
     "src": [
       [
@@ -1107,6 +1175,14 @@
       [
         "美国国家公园管理局：Monarch butterfly – Featured creature",
         "https://www.nps.gov/articles/000/monarch-butterfly-featured-creature.htm"
+      ],
+      [
+        "IUCN新闻（2022）：Migratory monarch butterfly now Endangered",
+        "https://www.iucn.org/press-release/202207/migratory-monarch-butterfly-now-endangered-iucn-red-list"
+      ],
+      [
+        "国家地理（2023）：Monarch butterflies aren't endangered",
+        "https://www.nationalgeographic.com/animals/article/migratory-monarch-butterflies-not-endangered-vulnerable"
       ]
     ],
     "upd": "2026-12-07"
@@ -1199,14 +1275,22 @@
     "range": "北美洲东部",
     "env": "多种环境",
     "size": "待补",
-    "life": "待补",
-    "diet": "待补",
+    "life": "成虫约5到30天；幼虫期1到2年",
+    "diet": "幼虫捕食蜗牛、蛞蝓、蚯蚓等软体小动物；成虫食性不详，可能很少进食",
     "iucn": "待补",
     "cn_protect": "非中国原生物种，不涉及",
     "src": [
       [
         "Fallon et al. 2018，eLife：Firefly genomes illuminate parallel origins of bioluminescence in beetles",
         "https://elifesciences.org/articles/36495"
+      ],
+      [
+        "密歇根大学动物多样性网：Photinus pyralis",
+        "https://animaldiversity.org/accounts/Photinus_pyralis/"
+      ],
+      [
+        "密苏里州自然保护部：Fireflies",
+        "https://mdc.mo.gov/discover-nature/field-guide/fireflies-lightning-bugs"
       ]
     ],
     "upd": "2026-12-07"
@@ -1268,7 +1352,7 @@
     "cls": "蛛形纲",
     "ord": "蝎目",
     "fam": "钳蝎科",
-    "range": "北非和中东（待补来源）",
+    "range": "北非和中东的干旱及极干旱地区，常躲在石头下或其他动物废弃的洞穴中",
     "env": "沙漠草原",
     "size": "待补",
     "life": "待补",
@@ -1279,6 +1363,10 @@
       [
         "Dardevet et al. 2015，Toxins 7:1079",
         "https://pubmed.ncbi.nlm.nih.gov/25826056/"
+      ],
+      [
+        "密歇根大学动物多样性网：Leiurus quinquestriatus",
+        "https://animaldiversity.org/accounts/Leiurus_quinquestriatus"
       ]
     ],
     "upd": "2026-12-07"
@@ -1295,7 +1383,7 @@
     "range": "东北大西洋、地中海（待补来源）",
     "env": "海洋",
     "size": "待补",
-    "life": "待补",
+    "life": "平均不到2年",
     "diet": "待补",
     "iucn": "待补",
     "cn_protect": "非中国原生物种，不涉及",
@@ -1303,6 +1391,10 @@
       [
         "Chiao et al. 2011，PNAS 108:9148",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC3107294"
+      ],
+      [
+        "剑桥大学新闻（2021）",
+        "https://cam.ac.uk/node/222441"
       ]
     ],
     "upd": "2026-12-07"
@@ -1318,7 +1410,7 @@
     "fam": "齿指虾蛄科",
     "range": "印度-太平洋珊瑚礁（待补来源）",
     "env": "海洋",
-    "size": "待补",
+    "size": "体长约3到18厘米",
     "life": "待补",
     "diet": "螺、蟹等带硬壳的猎物",
     "iucn": "待补",
@@ -1327,6 +1419,10 @@
       [
         "Patek et al. 2004，Nature 428:819",
         "https://doi.org/10.1038/428819a"
+      ],
+      [
+        "Physics World（2012）：Secret of super-power shrimp revealed",
+        "https://physicsworld.com/a/secret-of-super-power-shrimp-revealed"
       ]
     ],
     "upd": "2026-12-07"
@@ -1340,9 +1436,9 @@
     "cls": "水螅纲",
     "ord": "花裸螅目",
     "fam": "灯塔水母科",
-    "range": "待补（模式产地地中海）",
+    "range": "原产地中海，已随船舶压舱水扩散到世界各地海域",
     "env": "海洋",
-    "size": "待补",
+    "size": "成体伞径约4.5毫米",
     "life": "理论上可反复返老还童",
     "diet": "待补",
     "iucn": "未评估",
@@ -1351,6 +1447,14 @@
       [
         "Pascual-Torner et al. 2022，PNAS 119:e2118763119",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC9459311"
+      ],
+      [
+        "Miglietta & Lessios 2009，Biological Invasions：A silent invasion",
+        "https://repository.si.edu/handle/10088/12067"
+      ],
+      [
+        "大英百科全书：Immortal jellyfish",
+        "https://www.britannica.com/animal/immortal-jellyfish"
       ]
     ],
     "upd": "2026-12-07"
@@ -1364,7 +1468,7 @@
     "cls": "涡虫纲",
     "ord": "三肠目",
     "fam": "三角涡虫科",
-    "range": "地中海沿岸淡水溪流和池塘（待补来源）",
+    "range": "有性品系主要分布在突尼斯及撒丁岛、科西嘉岛、西西里岛的淡水中",
     "env": "淡水湿地",
     "size": "待补",
     "life": "待补",
@@ -1375,6 +1479,10 @@
       [
         "怀特黑德研究所：New tools for an old can of worms",
         "https://wi.mit.edu/news/new-tools-old-can-worms"
+      ],
+      [
+        "Guo et al. 2022（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9177419"
       ]
     ],
     "upd": "2026-12-07"
@@ -1414,15 +1522,23 @@
     "fam": "鲎科",
     "range": "北美大西洋沿岸，从缅因州到尤卡坦半岛",
     "env": "海洋",
-    "size": "最大的雌鲎约4.8千克，雄鲎小25%到30%",
-    "life": "待补",
+    "size": "最大全长约60厘米；最大的雌鲎约4.8千克，雄鲎小25%到30%",
+    "life": "有记录的最长寿命约20年",
     "diet": "待补",
-    "iucn": "待补",
+    "iucn": "易危（VU，2016年评估）",
     "cn_protect": "非中国原生物种（中国的中国鲎为国家二级）",
     "src": [
       [
         "美国鱼类及野生动物管理局：Atlantic horseshoe crab",
         "https://www.fws.gov/species/atlantic-horseshoe-crab-limulus-polyphemus"
+      ],
+      [
+        "SeaLifeBase：Limulus polyphemus",
+        "https://sealifebase.ca/summary/26"
+      ],
+      [
+        "Smith et al. 2017，Reviews in Fish Biology and Fisheries 27:135：Conservation status of the American horseshoe crab",
+        "https://link.springer.com/doi/10.1007/s11160-016-9461-y"
       ]
     ],
     "upd": "2026-12-07"

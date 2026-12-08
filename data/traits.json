@@ -3393,5 +3393,1950 @@
     "st": "已核实",
     "note": "",
     "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0128",
+    "aid": "MAM-006",
+    "sys": "繁殖",
+    "f": "象牙偷猎让非洲象在几十年内“演化”出更多天生无牙的母象。",
+    "d": "莫桑比克内战期间（1977到1992年），交战双方靠走私象牙筹钱，戈龙戈萨国家公园的大象数量锐减约九成。研究发现，无牙母象的比例从约18.5%升到约50.9%。无牙性状与X染色体上的牙齿发育基因有关，而且对雄性是致死的，所以只出现在母象中。",
+    "h": "",
+    "m": "",
+    "w": "有牙的大象更容易被猎杀，偷猎相当于一种强烈的人为选择。",
+    "src": [
+      [
+        "Campbell-Staton et al. 2021，Science 374:483：Ivory poaching and the rapid evolution of tusklessness in African elephants",
+        "https://pringle.princeton.edu/wp-content/uploads/sites/798/2021/11/2021_Campbell-Staton-et-al.-Science.pdf",
+        "论文"
+      ],
+      [
+        "普林斯顿大学新闻（2021）",
+        "https://www.princeton.edu/news/2021/11/01/princeton-scientists-identify-genes-behind-tusklessness-african-elephants-facing",
+        "大学"
+      ],
+      [
+        "美国国家科学基金会新闻",
+        "https://www.nsf.gov/news/scientists-pinpoint-genes-tuskless-african-elephants",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0129",
+    "aid": "MAM-007",
+    "sys": "感官",
+    "f": "对酸完全不觉得疼，往皮肤上涂辣椒素也没有疼痛反应。",
+    "d": "裸鼹鼠皮肤的感觉神经缺少P物质等与疼痛有关的神经肽，感受伤害的神经对酸刺激没有反应。研究者说，这在脊椎动物中独一无二；连鱼和两栖动物都会觉得酸疼。",
+    "h": "人碰到酸或吃辣都会有灼痛感。",
+    "m": "",
+    "w": "裸鼹鼠挤在空气不流通的地下洞穴里，二氧化碳浓度高，组织容易变酸；对酸不敏感能避免持续的疼痛（推测）。",
+    "src": [
+      [
+        "Park et al. 2008，PLoS Biology 6:e13：Selective inflammatory pain insensitivity in the African naked mole-rat",
+        "https://pmc.ncbi.nlm.nih.gov/articles/2214810/",
+        "论文"
+      ],
+      [
+        "德国马克斯·德尔布吕克分子医学中心：Living without pain – the African naked mole-rat",
+        "https://www.mdc-berlin.de/node/21197",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“适应高二氧化碳环境”的解释需补来源",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0130",
+    "aid": "MAM-003",
+    "sys": "代谢",
+    "f": "树懒的毛里住着专属的蛾子和藻类，三者互相成全：树懒下树排便，蛾子在粪里产卵，蛾子带来的养分让毛里的藻类生长，树懒再吃这些藻类。",
+    "d": "2014年的研究比较了两种树懒，发现毛里蛾子越多，氮含量越高，藻类也越多；常下树排便的三趾树懒，毛里的蛾子、氮和藻类都更多。",
+    "h": "",
+    "m": "",
+    "w": "这可能解释了树懒为什么要冒着被捕食的风险下树排便：为了维持毛里的“藻类菜园”，补充贫乏的树叶饮食。",
+    "src": [
+      [
+        "Pauli et al. 2014，Proceedings of the Royal Society B 281:20133006：A syndrome of mutualism reinforces the lifestyle of a sloth",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3906947",
+        "论文"
+      ],
+      [
+        "英国皇家学会新闻（2014）",
+        "https://royalsociety.org/news/2014/sloths-moths-mutualisms",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "研究的三趾树懒为本种所在的Bradypus属，具体物种待核对；“树懒吃藻类”为研究者推测",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0131",
+    "aid": "MAM-009",
+    "sys": "生存",
+    "f": "野生猎豹的遗传多样性极低：互不相关的猎豹之间移植皮肤都不会产生排斥。",
+    "d": "猎豹的遗传多样性比其他猫科和大多数哺乳动物低90%到99%。基因组研究推测它们经历过两次种群“瓶颈”：一次在10万多年前，一次在约1.2万年前、末次冰期结束时。低遗传多样性被认为与圈养繁殖困难、幼崽死亡率高、易受传染病冲击有关。",
+    "h": "人与无关的人之间移植皮肤会被免疫系统排斥。",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "O'Brien et al. 2017，Journal of Heredity：Conservation genetics of the cheetah – lessons learned and new opportunities",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5892392",
+        "论文"
+      ],
+      [
+        "O'Brien et al. 1985，Science：Genetic basis for species vulnerability in the cheetah（新星东南大学存档）",
+        "https://nsuworks.nova.edu/cnso_bio_facarticles/167",
+        "论文"
+      ],
+      [
+        "Dobrynin et al. 2015，Genome Biology：Genomic legacy of the African cheetah",
+        "https://nsuworks.nova.edu/cnso_bio_facarticles/733",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0132",
+    "aid": "MAM-005",
+    "sys": "循环",
+    "f": "一头脱水的骆驼约10分钟就能喝回失去的水，而它的红细胞是椭圆形的，大量吸水也不会胀破。",
+    "d": "大多数哺乳动物的红细胞是圆盘形。骆驼的椭圆形红细胞在血液变浓时仍能顺畅流动，在血液被大量饮水迅速稀释时也不会破裂。",
+    "h": "人短时间内喝下大量水，可能因血液被过度稀释而“水中毒”。",
+    "m": "",
+    "w": "沙漠里水源难得，一次喝够并且不伤身体，才能撑到下一个水源。",
+    "src": [
+      [
+        "Nature 200:272（1963）：骆驼红细胞与饮水研究",
+        "https://www.nature.com/articles/200272a0.pdf",
+        "论文"
+      ],
+      [
+        "McGraw-Hill教材资料：The one-humped dromedary",
+        "https://highered.mheducation.com/sites/dl/free/0072988894/19177/onehumpeddromedary.pdf",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“一次喝100升以上”等具体数值各来源不一，待补研究来源",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0133",
+    "aid": "MAM-002",
+    "sys": "代谢",
+    "f": "舌头长45到50厘米，颜色是深紫黑色，能像手一样卷住树枝撸下叶子。",
+    "d": "长颈鹿用灵活的舌头和嘴唇绕开金合欢树的长刺取食，唾液很黏稠，能保护口腔。舌头前段颜色很深、根部是粉色。",
+    "h": "人的舌头一般不到10厘米长。",
+    "m": "",
+    "w": "普遍认为深色能防止舌头在长时间取食时被晒伤，但还没有定论：生活在林下的近亲獾㹢狓舌头也是深色的。",
+    "src": [
+      [
+        "长颈鹿保护基金会：How long is a giraffe's tongue?",
+        "https://giraffeconservation.org/facts-about-giraffe/how-long-is-a-giraffes-tongue-what-color-is-it/",
+        "科研机构"
+      ],
+      [
+        "圣迭戈动物园野生动物联盟：Giraffe fact sheet",
+        "https://ielc.libguides.com/sdzg/factsheets/giraffes/characteristics",
+        "动物园/水族馆"
+      ],
+      [
+        "霍尼曼博物馆：Fact file – Giraffe",
+        "https://horniman.ac.uk/story/specimen-of-the-month-the-giraffe",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“人的舌头约10厘米”需补来源",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0134",
+    "aid": "MAM-010",
+    "sys": "生存",
+    "f": "体重只有十几克，野外却能活到19岁；冬眠似乎能延缓它们的衰老。",
+    "d": "马里兰大学的研究用“表观遗传时钟”测量衰老速度，发现大棕蝠每冬眠一个冬天，生物学年龄只增加约四分之一年，相当于少老了四分之三年。",
+    "h": "同样大小的老鼠通常只能活两三年（待补来源）。",
+    "m": "",
+    "w": "冬眠时代谢率极低，可能减少了细胞损伤的积累。",
+    "src": [
+      [
+        "马里兰大学新闻（2022）：Hibernation slows biological aging in bats",
+        "https://biology.umd.edu/news/hibernation-slows-biological-aging-bats",
+        "大学"
+      ],
+      [
+        "Sullivan et al. 2022，Proceedings of the Royal Society B 289:20220635",
+        "https://www.sciencedaily.com/releases/2022/08/220809194910.htm",
+        "论文"
+      ],
+      [
+        "马里兰州自然资源部：Big brown bat",
+        "https://dnr.maryland.gov/wildlife/Pages/plants_wildlife/bats/Battypes/Big-Brown-Bat.aspx",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“同样大小的老鼠只能活两三年”需补来源",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0135",
+    "aid": "MAM-004",
+    "sys": "遗传",
+    "f": "有10条性染色体，性别决定方式更像鸟类，而不是像人类这样的哺乳动物。",
+    "d": "2008年发表的鸭嘴兽基因组显示，它的基因组本身就是爬行类特征和哺乳类特征的混合体。人类只有X和Y两条性染色体，鸭嘴兽则有10条，而且它的X染色体与鸟类的Z染色体相似。",
+    "h": "人有2条性染色体（XX或XY）。",
+    "m": "",
+    "w": "鸭嘴兽约1.66亿年前就从哺乳动物主干上分出，保留了很多更古老的特征。",
+    "src": [
+      [
+        "Warren et al. 2008，Nature 453:175：Genome analysis of the platypus reveals unique signatures of evolution",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2803040",
+        "论文"
+      ],
+      [
+        "华盛顿大学圣路易斯分校新闻（2008）",
+        "https://source.washu.edu/2008/05/platypus-genome-explains-animal-peculiar-features-holds-clues-to-evolution-of-mammals/",
+        "大学"
+      ],
+      [
+        "哥本哈根大学新闻（2021）",
+        "https://science.ku.dk/english/press/news/2021/how-earths-oddest-mammal-got-to-be-so-bizarre",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0136",
+    "aid": "MAM-008",
+    "sys": "代谢",
+    "f": "夏天海冰融化、吃不到海豹时，北极熊并不会进入传说中的“行走冬眠”，只是像普通动物一样在挨饿。",
+    "d": "1970年代的研究推测北极熊夏季会进入代谢降低的“行走冬眠”状态。2015年研究者给北极熊装上记录仪，发现无论留在冰上还是困在岸上，它们夏季的活动量和体温只是小幅下降，与普通禁食的哺乳动物相似，节省的能量很有限。",
+    "h": "",
+    "m": "“北极熊夏天会‘行走冬眠’来节省能量”。",
+    "w": "这意味着无冰期越长，北极熊越难靠“省电”熬过去，海冰减少对它们威胁很大。",
+    "src": [
+      [
+        "Whiteman et al. 2015，Science 349:295：Summer declines in activity and body temperature offer polar bears limited energy savings",
+        "https://pubs.usgs.gov/publication/70155283",
+        "论文"
+      ],
+      [
+        "美国地质调查局",
+        "https://www.usgs.gov/publications/summer-declines-activity-and-body-temperature-offer-polar-bears-limited-energy-savings",
+        "政府机构"
+      ],
+      [
+        "Nature新闻（2015）",
+        "https://www.nature.com/articles/nature.2015.17992",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0137",
+    "aid": "AVE-001",
+    "sys": "代谢",
+    "f": "能憋气潜水超过半小时：已记录的最长一次潜水为32.2分钟。",
+    "d": "2013年新西兰国家水与大气研究所等团队给罗斯海的20只帝企鹅装上卫星标签，记录了9.6万多次潜水，平均每次约4.6分钟，其中最长一次达32.2分钟，打破了此前27.6分钟的纪录。2011年的研究发现，那次27.6分钟的潜水之后，企鹅休息了8个多小时才再次下潜。",
+    "h": "一般人憋气只能坚持一两分钟。",
+    "m": "",
+    "w": "潜得久才能捕到更深处的鱼、磷虾和鱿鱼。",
+    "src": [
+      [
+        "Goetz et al. 2018，Marine Ecology Progress Series（新西兰国家水与大气研究所新闻）",
+        "https://www.niwa.co.nz/news/emperor-penguin-foraging-behaviour-revealed",
+        "科研机构"
+      ],
+      [
+        "Ponganis et al. 2011，Journal of Experimental Biology 214:2854（Nature研究要闻）",
+        "https://www.nature.com/articles/476374d",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“一般人憋气一两分钟”需补来源",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0138",
+    "aid": "AVE-005",
+    "sys": "运动",
+    "f": "一生飞行约240万公里，相当于在地球和月球之间往返三次。",
+    "d": "2010年研究者给11只北极燕鸥装上仅1.4克重的定位器，发现它们每年平均飞行约7.09万公里，有的个体超过8万公里。北极燕鸥常能活30年以上，按此推算一生的飞行距离约240万公里。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Egevang et al. 2010，PNAS 107:2078：Tracking of Arctic terns Sterna paradisaea reveals longest animal migration",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2836663/",
+        "论文"
+      ],
+      [
+        "英国自然环境研究委员会存档",
+        "https://nora.nerc.ac.uk/id/eprint/14091/",
+        "科研机构"
+      ],
+      [
+        "国家地理（2010）",
+        "https://www.nationalgeographic.com/animals/article/100111-worlds-longest-migration-arctic-tern-bird",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“一生240万公里”为研究者按30年寿命推算",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0139",
+    "aid": "AVE-006",
+    "sys": "神经",
+    "f": "会把露兜树叶的锯齿边裁成阶梯状的倒钩工具，而且不同地区的乌鸦做法不同，像人类的“地方传统”。",
+    "d": "1996年的研究首次报道新喀鸦制作两类钩状工具：带钩的小树枝，以及从露兜树叶边缘裁下的阶梯形倒钩叶片。研究者在21个地点收集了5550件工具，发现宽型、窄型和阶梯型三种设计按地区分布，推测这些设计经历了逐步累积的改进。",
+    "h": "人类的石器也有地区风格和逐代改进。",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Hunt 1996，Nature 379:249：Manufacture and use of hook-tools by New Caledonian crows",
+        "https://www.nature.com/nature/journal/v379/n6562/pdf/379249a0.pdf",
+        "论文"
+      ],
+      [
+        "Hunt & Gray 2003，Proceedings of the Royal Society B：Diversification and cumulative evolution in New Caledonian crow tool manufacture",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1691310",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0140",
+    "aid": "AVE-006",
+    "sys": "神经",
+    "f": "从没见过成年乌鸦用工具的幼鸟，也会自己学会用小棍掏食物。",
+    "d": "2005年牛津大学的研究人工饲养了4只新喀鸦幼鸟，不让它们接触任何成年乌鸦，其中两只也从没看过人类示范。结果4只都自发学会了用小棍当工具。不过它们裁出的叶片形状五花八门，没有一只做出野外成鸟那种阶梯形工具。",
+    "h": "",
+    "m": "",
+    "w": "使用工具的倾向可能是天生的，而具体的工具设计可能需要向父母学习（研究者推测）。",
+    "src": [
+      [
+        "Kenward et al. 2005，Nature 433:121：Tool manufacture by naive juvenile crows",
+        "https://www.nature.com/articles/433121a",
+        "论文"
+      ],
+      [
+        "Holzhaider, Hunt & Gray 2010，Behaviour：The development of pandanus tool manufacture in wild New Caledonian crows",
+        "https://core.ac.uk/download/210888018.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0141",
+    "aid": "AVE-003",
+    "sys": "代谢",
+    "f": "夜里会进入“蛰伏”：体温下降20摄氏度以上，代谢率最多降低95%，第二天早上再“复活”。",
+    "d": "多伦多大学对圈养红喉北蜂鸟的研究发现，它们在体内脂肪降到体重约5%以下时更常进入蛰伏，迁徙前也会借此省下能量来增肥。",
+    "h": "人体温下降几摄氏度就会出现危险的失温。",
+    "m": "",
+    "w": "蜂鸟代谢极快，夜里不能进食，如果维持正常体温可能撑不到天亮。",
+    "src": [
+      [
+        "Eberts, Guglielmo & Welch，eLife：Reversal of the adipostat control of torpor during migration in hummingbirds",
+        "https://elifesciences.org/digests/70062/what-triggers-torpor",
+        "论文"
+      ],
+      [
+        "多伦多大学新闻",
+        "https://utoronto.ca/news/hummingbirds-enter-overnight-hibernation-state-save-energy-long-trip-south-u-t-research",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0142",
+    "aid": "AVE-004",
+    "sys": "繁殖",
+    "f": "雌雄双亲都会从消化道分泌一种鲜红色的“嗉囊奶”喂雏鸟，喂到最后自己的羽毛都会褪成浅粉甚至白色。",
+    "d": "刚孵出的火烈鸟雏鸟嘴是直的，没法滤食，只能靠父母嘴对嘴喂“奶”。这种分泌物和哺乳动物乳汁一样受催乳素调控，因含有类胡萝卜素而呈红色。连非亲生的成鸟也可能代为喂养。雏鸟独立后，父母的颜色会慢慢恢复。",
+    "h": "人类只有母亲哺乳；火烈鸟爸爸也能“产奶”。",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "圣迭戈动物园：Flamingo",
+        "https://animals.sandiegozoo.org/node/68",
+        "动物园/水族馆"
+      ],
+      [
+        "圣迭戈动物园野生动物联盟：American flamingo fact sheet – Reproduction",
+        "https://ielc.libguides.com/sdzg/factsheets/americanflamingo/reproduction",
+        "动物园/水族馆"
+      ],
+      [
+        "密歇根大学动物多样性网：Phoenicopterus ruber",
+        "https://animaldiversity.org/accounts/phoenicopterus_ruber",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0143",
+    "aid": "REP-002",
+    "sys": "繁殖",
+    "f": "蛋的孵化温度决定性别：约26°C多孵出雌性，约32°C多孵出雄性，再高到34°C又以雌性为主。",
+    "d": "这叫“温度依赖型性别决定”。研究还发现，孵化温度会影响成年后的行为：在偏雄性的温度下孵出的个体，长大后攻击性更强。",
+    "h": "人的性别由染色体决定。",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Viets et al. 1993，Journal of Experimental Zoology（PubMed）：Temperature-dependent sex determination in the leopard gecko",
+        "https://pubmed.ncbi.nlm.nih.gov/8487018/",
+        "论文"
+      ],
+      [
+        "Flores et al. 1994，Physiology & Behavior 55:1067",
+        "https://doi.org/10.1016/0031-9384(94)90389-1",
+        "论文"
+      ],
+      [
+        "东京理科大学新闻（2026）",
+        "https://www.tus.ac.jp/en/mediarelations/archive/20260313_7129.html",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0144",
+    "aid": "REP-003",
+    "sys": "代谢",
+    "f": "绿海龟是唯一以吃素为主的海龟：成年后主要吃海草和藻类。",
+    "d": "幼龟比较杂食，会吃小型无脊椎动物；长大后转为以海草和藻类为主。它们像“割草机”一样啃食海草床，帮助海草床保持健康。绿海龟可以活70年以上，雌龟要到25到35岁才成熟。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "美国国家海洋和大气管理局渔业局：Green turtle",
+        "https://www.fisheries.noaa.gov/species/green-turtle",
+        "政府机构"
+      ],
+      [
+        "美国国家海洋局：What makes the green turtle green?",
+        "https://oceanservice.noaa.gov/facts/green-turtle.html",
+        "政府机构"
+      ],
+      [
+        "美国国家公园管理局：The green sea turtle",
+        "https://www.nps.gov/caha/learn/nature/greenseaturtle.htm",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0145",
+    "aid": "REP-005",
+    "sys": "繁殖",
+    "f": "尼罗鳄妈妈会守在巢边约三个月，小鳄鱼在蛋里发出叫声后，妈妈挖开巢，用那张能咬碎骨头的嘴把它们一只只叼到水里。",
+    "d": "和许多爬行动物一样，尼罗鳄的性别也由巢穴温度决定。雌鳄在孵化期间会一直守巢，孵化后还会继续保护幼鳄一段时间。",
+    "h": "",
+    "m": "“爬行动物都不照顾孩子”。",
+    "w": "刚孵出的小鳄鱼很容易被捕食，水里比岸上安全。",
+    "src": [
+      [
+        "圣迭戈动物园野生动物联盟：Nile crocodile fact sheet – Reproduction",
+        "https://ielc.libguides.com/sdzg/factsheets/nile_crocodile/reproduction",
+        "动物园/水族馆"
+      ],
+      [
+        "圣迭戈动物园野生动物联盟：Nile crocodile fact sheet – Behavior",
+        "https://ielc.libguides.com/sdzg/factsheets/nile_crocodile/behavior",
+        "动物园/水族馆"
+      ],
+      [
+        "国家地理少儿版：Nile crocodile",
+        "https://kids.nationalgeographic.com/animals/reptiles/nile-crocodile/",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“用嘴叼幼鳄”目前来源为国家地理少儿版，需补研究来源",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0146",
+    "aid": "FIS-003",
+    "sys": "神经",
+    "f": "射水鱼能学会认人脸：在44张陌生面孔中挑出训练过的那张，准确率约八成以上。",
+    "d": "牛津大学和昆士兰大学的研究者让射水鱼对着屏幕上的人脸照片喷水，选对就给食物。即使统一了照片的亮度和颜色，它们仍能分辨。鱼类没有人类用来识别面孔的那部分大脑皮层。",
+    "h": "人类大脑中有专门识别面孔的区域。",
+    "m": "“只有大脑复杂的灵长类才能认人脸”。",
+    "w": "这说明识别面孔不一定需要复杂的大脑结构。",
+    "src": [
+      [
+        "Newport et al. 2016，Scientific Reports 6:27523：Discrimination of human faces by archerfish (Toxotes chatareus)",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4895153",
+        "论文"
+      ],
+      [
+        "牛津大学新闻（2016）：Fish can recognise human faces",
+        "https://www.ox.ac.uk/node/509329",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "研究对象为另一种射水鱼T. chatareus，本种是否同样具备待核实",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0147",
+    "aid": "FIS-004",
+    "sys": "繁殖",
+    "f": "繁殖季雄鱼会在泥滩上反复跳起来求偶，再把雌鱼领进自己挖好的泥洞里产卵。",
+    "d": "日本有明海的大弹涂鱼（当地叫“ムツゴロウ”）每年6月进入繁殖季，雄鱼拱起背一次次弹向空中。洞穴深处的水几乎没有氧气，研究发现另一种弹涂鱼会一口一口把空气含进洞里，在洞中造出“气室”，让卵在空气中发育。",
+    "h": "",
+    "m": "",
+    "w": "泥洞能保护卵不被冲走和吃掉，但也带来缺氧问题，弹涂鱼因此演化出“运空气”的行为。",
+    "src": [
+      [
+        "Ishimatsu et al. 2007，Journal of Experimental Biology 210:3946：Mudskippers brood their eggs in air but submerge them for hatching（大鳍弹涂鱼）",
+        "https://pubmed.ncbi.nlm.nih.gov/17981862/",
+        "论文"
+      ],
+      [
+        "国家地理杂志（2020）：Mudskipper builds ideal nest for his offspring",
+        "https://www.nationalgeographic.com/magazine/article/mudskipper-builds-ideal-nest-for-his-offspring",
+        "媒体"
+      ],
+      [
+        "BBC Wildlife（2019）",
+        "https://www.pressreader.com/uk/bbc-wildlife-magazine/20190829/281629601911583",
+        "媒体"
+      ]
+    ],
+    "st": "待核实",
+    "note": "“运空气造气室”的研究对象是大鳍弹涂鱼（Periophthalmus modestus），本种是否相同需核对；本种跳跃求偶目前仅有媒体来源",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0148",
+    "aid": "FIS-005",
+    "sys": "神经",
+    "f": "小丑鱼好像会“数条纹”：对和自己一样有3条白带的入侵者最凶，条纹越少越不在意。",
+    "d": "冲绳科学技术大学院大学的研究者用实验室养大、从没见过其他海葵鱼的幼鱼做实验。它们对3条白带的同类攻击最频繁，对1到2条白带的其他种类较少，对没有竖条纹的种类最少。用塑料模型测试也得到同样的结果。",
+    "h": "",
+    "m": "",
+    "w": "同种的鱼争夺的是同一只海葵和同样的资源，所以对同类最不客气。",
+    "src": [
+      [
+        "Hayashi, Locke & Laudet 2024，Journal of Experimental Biology 227:jeb246357：Counting Nemo – anemonefish Amphiprion ocellaris identify species by number of white bars",
+        "https://www.sciencedaily.com/releases/2024/02/240201212818.htm",
+        "论文"
+      ],
+      [
+        "冲绳科学技术大学院大学新闻（2024）",
+        "https://www.oist.jp/news-center/news/2024/2/2/clown-anemonefish-seem-be-counting-bars-and-laying-down-law",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "研究者措辞为“似乎在数”，是否真正计数仍需更多研究",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0149",
+    "aid": "AMP-001",
+    "sys": "遗传",
+    "f": "基因组约320亿个碱基，是人类的10倍以上，2018年测序时是当时测过的最大基因组。",
+    "d": "基因组里有大量重复序列，拼接起来非常困难，研究团队为此专门开发了新的组装软件。研究者希望借此找到它能再生四肢的基因线索。",
+    "h": "人类基因组约30亿个碱基。",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Nowoshilow et al. 2018，Nature 554:50：The axolotl genome and the evolution of key tissue formation regulators",
+        "https://www.doi.org/10.1038/NATURE25458",
+        "论文"
+      ],
+      [
+        "马克斯·普朗克分子细胞生物学与遗传学研究所新闻",
+        "https://www.mpi-cbg.de/news-outreach/news-media/article/the-largest-genome-ever-decoding-the-axolotl",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0150",
+    "aid": "AMP-002",
+    "sys": "沟通",
+    "f": "雄蛙的求偶叫声很像鸭子“嘎嘎”叫，整片林子的林蛙可能在三天内就完成全年的繁殖。",
+    "d": "林蛙一年大部分时间生活在森林里，早春一场温暖的雨后会几乎同时迁到积雪融化形成的季节性水塘，这叫“爆发式繁殖”。它们偏爱没有鱼的临时水塘，繁殖完又回到林中。",
+    "h": "",
+    "m": "",
+    "w": "临时水塘没有吃蝌蚪的鱼，但很快会干涸，所以要抢时间。",
+    "src": [
+      [
+        "缅因州内陆渔业与野生动物部：Wood frog",
+        "https://www.maine.gov/ifw/fish-wildlife/wildlife/species-information/reptiles-amphibians/wood-frog.html",
+        "政府机构"
+      ],
+      [
+        "密苏里州自然保护部：Wood frog",
+        "https://mdc.mo.gov/discover-nature/field-guide/wood-frog",
+        "政府机构"
+      ],
+      [
+        "美国鱼类及野生动物管理局：Frog song",
+        "https://www.fws.gov/story/frog-song-offers-natural-soundtrack?page=309",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0151",
+    "aid": "AMP-003",
+    "sys": "防御",
+    "f": "自己不怕自己的毒：即使是从小人工养大、体内没毒的金色箭毒蛙，神经和肌肉也对箭毒蛙毒素不敏感。",
+    "d": "1980年的研究发现，圈养6年的个体毒性下降但仍很强，而在人工环境下出生长大的后代体内检测不到毒素；可无论野生还是圈养后代，神经肌肉都不受这种毒素影响。它们究竟靠钠通道突变还是靠能“吸住”毒素的蛋白来自保，学界仍在争论。",
+    "h": "",
+    "m": "",
+    "w": "要把剧毒存进皮肤，首先得保证自己不被毒死。",
+    "src": [
+      [
+        "Daly et al. 1980，Science 208:1383：Levels of batrachotoxin and lack of sensitivity to its action in poison-dart frogs (Phyllobates)",
+        "https://bioweb.supagro.inrae.fr/ESTHER/paper/Daly_1980_Science_208_1383",
+        "论文"
+      ],
+      [
+        "Wang & Wang 2017，PNAS 114:10491",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5625918",
+        "论文"
+      ],
+      [
+        "Abderemane-Ali et al. 2021，Journal of General Physiology",
+        "https://pmc.ncbi.nlm.nih.gov/articles/8348241/",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0152",
+    "aid": "AMP-004",
+    "sys": "循环",
+    "f": "没有鳃，主要靠皮肤呼吸；身体两侧有明显的皮肤褶皱，用来增加吸氧面积。",
+    "d": "大鲵生活在水流湍急、溶氧丰富的山溪里，体型大又没有鳃，这可能把它们限制在这类环境中。它们会发出像婴儿哭的声音，这也是“娃娃鱼”名字的来历之一。",
+    "h": "人靠肺呼吸，皮肤几乎不参与。",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "圣迭戈动物园：Chinese giant salamander",
+        "https://animals.sandiegozoo.org/node/538",
+        "动物园/水族馆"
+      ],
+      [
+        "BBC Science Focus：The Chinese giant salamander cries like a baby",
+        "https://www.sciencefocus.com/nature/chinese-giant-salamander/",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“叫声像婴儿”目前只有媒体来源",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0153",
+    "aid": "REP-001",
+    "sys": "防御",
+    "f": "“小响尾蛇比成年蛇更危险”是误区：幼蛇同样能控制注毒量，成年蛇的毒量更多、咬伤更严重。",
+    "d": "2026年洛马林达大学的研究梳理了这个说法的来源，发现它从1960年代开始流行，很多不实说法来自新闻报道里引述的消防员、警察甚至医护人员。在加州，约73%的急救人员和医护人员仍相信这个说法。研究者强调，被任何响尾蛇咬伤都是急症，抗蛇毒血清是唯一有效的治疗。",
+    "h": "",
+    "m": "“小响尾蛇控制不住毒液，一口全注进去，所以更危险”。",
+    "w": "",
+    "src": [
+      [
+        "洛马林达大学新闻（2026）：Myth defanged",
+        "https://news.llu.edu/research/myth-defanged-baby-rattlesnake-bites-arent-more-dangerous-bites-adult-rattlesnakes",
+        "大学"
+      ],
+      [
+        "Hayes & Morris 2026，Toxins（ScienceDaily）",
+        "https://www.sciencedaily.com/releases/2026/07/260707054123.htm",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "研究针对响尾蛇整体，未单独针对西部菱斑响尾蛇",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0154",
+    "aid": "REP-006",
+    "sys": "代谢",
+    "f": "一顿能吃下相当于自己体重80%的食物，遇到危险时还能把胃里的东西吐出来，减轻体重逃跑。",
+    "d": "科莫多巨蜥是现存最大的蜥蜴，有记录的最大个体长3.13米、重166千克。它们的胃很有弹性；无法消化的部分会以“胃丸”的形式吐出来。",
+    "h": "",
+    "m": "",
+    "w": "猎物不常有，抓到一次就尽量多吃。",
+    "src": [
+      [
+        "史密森尼国家动物园：Komodo dragon",
+        "https://www.nationalzoo.si.edu/node/6852",
+        "动物园/水族馆"
+      ],
+      [
+        "哥伦布动物园：Komodo dragon",
+        "https://columbuszoo.org/animals/komodo-dragon",
+        "动物园/水族馆"
+      ],
+      [
+        "多伦多动物园：Komodo dragon",
+        "https://www.torontozoo.com/animals/Komodo%20dragon",
+        "动物园/水族馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0155",
+    "aid": "REP-005",
+    "sys": "防御",
+    "f": "鳄类拥有实测最强的动物咬合力，而且咬合力主要由体型决定，跟嘴巴形状关系不大。",
+    "d": "2012年佛罗里达州立大学的研究测量了全部23种现生鳄类，其中也包括尼罗鳄。最强的是一条5.2米长的湾鳄，咬合力约1.65万牛。",
+    "h": "",
+    "m": "",
+    "w": "强大的咬合肌肉结构被认为是鳄类在漫长演化中一直成功的关键。",
+    "src": [
+      [
+        "Erickson et al. 2012，PLoS ONE 7:e31781：Insights into the ecology and evolutionary success of crocodilians revealed through bite-force and tooth-pressure experimentation",
+        "https://www.bio.fsu.edu/steppanlab/assets/files/Erickson%20et%20al%20croc%20bite%20force%20PLoSOne%202012.pdf",
+        "论文"
+      ],
+      [
+        "国家地理（2012）",
+        "https://www.nationalgeographic.com/animals/article/120315-crocodiles-bite-force-erickson-science-plos-one-strongest",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "尼罗鳄本种的具体咬合力数值待补",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0156",
+    "aid": "INS-002",
+    "sys": "神经",
+    "f": "蜜蜂似乎懂得“零”：学会“选数量少的”之后，它们会把一张空白卡片排在“1”的前面。",
+    "d": "2018年澳大利亚和法国的研究者训练蜜蜂选择图形更少（或更多）的卡片来获得糖水。之后给它们一张空白卡和一张有图形的卡，蜜蜂会把空白卡当作数量最少的。这是首次在昆虫身上发现对“零”的这种理解。",
+    "h": "学龄前儿童往往也要花几年才能理解“零”是一个比1小的数。",
+    "m": "",
+    "w": "研究者推测，需要大量采集、计算花朵数量的动物，可能演化出了感知“没有”的能力。",
+    "src": [
+      [
+        "Howard et al. 2018，Science 360:1124：Numerical ordering of zero in honey bees",
+        "https://research.monash.edu/en/publications/numerical-ordering-of-zero-in-honey-bees/",
+        "论文"
+      ],
+      [
+        "法国国家科学研究中心新闻（2018）",
+        "https://www.cnrs.fr/en/press/bees-and-thought-naught",
+        "科研机构"
+      ],
+      [
+        "皇家墨尔本理工大学新闻（2018）",
+        "https://www.rmit.edu.au/news/all-news/2018/jun/honeybees-zero-in-on-nothing",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0157",
+    "aid": "INS-002",
+    "sys": "繁殖",
+    "f": "新蜂王一生只在年轻时飞出去交配几次，平均和约12只雄蜂交配，之后几年都靠储存的精子产卵；雄蜂交配后随即死去。",
+    "d": "交配在空中进行，雄蜂的生殖器会在交配时断在蜂王体内，雄蜂随后死亡。秋天采蜜季结束后，剩下的雄蜂会被工蜂赶出蜂巢。",
+    "h": "",
+    "m": "",
+    "w": "和多只雄蜂交配让一窝工蜂的基因更多样，蜂群可能因此更能应对疾病和环境变化（推测）。",
+    "src": [
+      [
+        "Koeniger 2025，Apidologie：honey bee mating biology review",
+        "https://link.springer.com/article/10.1007/s13592-025-01237-1",
+        "论文"
+      ],
+      [
+        "加州大学农业与自然资源部 Bug Squad（采访加州大学戴维斯分校 Susan Cobey）",
+        "https://ucanr.edu/node/154503",
+        "大学"
+      ],
+      [
+        "特拉华大学 MAAREC：Honey bee biology",
+        "https://canr.udel.edu/maarec/?p=363",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“基因多样性有助于抗病”的解释需补来源",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0158",
+    "aid": "INS-003",
+    "sys": "防御",
+    "f": "长得很像君主斑蝶的副王蛱蝶，过去被当作“冒牌货”，后来实验证明它自己也一样难吃。",
+    "d": "教科书曾把副王蛱蝶当作“贝氏拟态”的经典例子：本身好吃，靠模仿有毒的君主斑蝶骗过捕食者。1991年发表在《自然》上的实验让鸟分别吃去掉翅膀的两种蝴蝶，发现副王蛱蝶和君主斑蝶一样难吃。这说明它们是“互相模仿”、共同警告捕食者的“缪氏拟态”。",
+    "h": "",
+    "m": "“副王蛱蝶是靠冒充君主斑蝶自保的无毒蝴蝶”。",
+    "w": "两种难吃的蝴蝶长得一样，捕食者只需学一次就能同时避开两者。",
+    "src": [
+      [
+        "Ritland & Brower 1991，Nature 350:497：The viceroy butterfly is not a batesian mimic",
+        "https://link.springer.com/article/10.1038/350497a0",
+        "论文"
+      ],
+      [
+        "佛罗里达大学昆虫纪录集第28章",
+        "https://entnemdept.ufl.edu/walker/ufbir/chapters/chapter_28.shtml",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0159",
+    "aid": "INS-004",
+    "sys": "生存",
+    "f": "一个巢里可以有数百万只蚂蚁，工蚁按体型分成好几种“职业”，最小的工蚁还会搭在叶片上“护航”。",
+    "d": "最小的工蚁照顾菌圃和幼虫，中等体型的负责切叶和搬运，大型兵蚁负责防御。研究发现，小工蚁会骑在搬运中的叶片上，赶走想在搬运工身上产卵的寄生蚤蝇。",
+    "h": "",
+    "m": "",
+    "w": "分工让巢群效率更高；“护航”能保护忙着搬叶子、无暇自卫的工蚁。",
+    "src": [
+      [
+        "圣迭戈动物园野生动物联盟：Leafcutter ant (Atta cephalotes) fact sheet",
+        "https://ielc.libguides.com/sdzg/factsheets/leafcutter-ant/summary",
+        "动物园/水族馆"
+      ],
+      [
+        "Feener & Moss 1990，Behavioral Ecology and Sociobiology：Defense against parasites by hitchhikers in leaf-cutting ants（研究对象为Atta colombica）",
+        "https://doi.org/10.1007%2Fbf00174021",
+        "论文"
+      ],
+      [
+        "Atta cephalotes工蚁亚品级研究（美国国家科学基金会存档）",
+        "https://par.nsf.gov/servlets/purl/10508373",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“搭便车护航”研究对象为近缘的Atta colombica",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0160",
+    "aid": "INS-005",
+    "sys": "生存",
+    "f": "让伊蚊感染一种叫沃尔巴克氏体的细菌后，它们就很难传播登革病毒；在印尼日惹的试验中，登革热病例因此减少了77%。",
+    "d": "沃尔巴克氏体对人无害，能抑制病毒在蚊子体内复制，并能在蚊群中代代相传。2016到2020年在日惹进行的随机对照试验覆盖约31万人口，投放区的登革热发病率比未投放区低77%。世界卫生组织称这一结果令人鼓舞。",
+    "h": "",
+    "m": "“灭蚊只能靠杀虫剂”。",
+    "w": "",
+    "src": [
+      [
+        "Utarini et al. 2021，New England Journal of Medicine（莫纳什大学新闻）",
+        "https://www.monash.edu/news/articles/wolbachia-dramatically-reduces-dengue-cases",
+        "大学"
+      ],
+      [
+        "世界卫生组织（2020）：Dengue control – three-year Indonesia trial shows promising results",
+        "https://www.who.int/news-room/detail/07-09-2020-dengue-control-three-year-indonesia-trial-shows-promising-results",
+        "政府机构"
+      ],
+      [
+        "Indriani et al. 2020，Gates Open Research（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7403856",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0161",
+    "aid": "INS-006",
+    "sys": "运动",
+    "f": "推粪球前会爬到球顶上原地转一圈，像在“看地图”确定方向。",
+    "d": "隆德大学等团队发现，蜣螂在离开粪堆前，以及路线被打乱后，都会爬上粪球顶部转身，研究者认为这是在读取天空中的方向线索，从而确定一条直线路线。",
+    "h": "",
+    "m": "",
+    "w": "推球时头朝下倒着走，看不见前方，需要时不时“抬头”校准方向。",
+    "src": [
+      [
+        "Baird et al. 2012，PLoS ONE 7:e30211：The dung beetle dance – an orientation behaviour?",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3261170",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "研究对象为昼行性的另一种蜣螂（Scarabaeus nigroaeneus），本种是否同样需核对",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0162",
+    "aid": "INS-006",
+    "sys": "生存",
+    "f": "粪球还是移动的“空调”：地面太烫时，蜣螂会爬到湿润凉爽的粪球上给脚降温。",
+    "d": "南非草原正午的地表温度可超过60°C。红外热成像显示粪球比地面和蜣螂本身都凉，因为湿粪球的水分蒸发能带走热量。研究者给蜣螂前足穿上硅胶“小靴子”后，它们爬上粪球的次数明显减少。这是首次发现昆虫利用可移动的降温避难所。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Smolka et al. 2012，Current Biology 22:R863：Dung beetles use their dung ball as a mobile thermal refuge",
+        "https://lup.lub.lu.se/record/3132015",
+        "论文"
+      ],
+      [
+        "威特沃特斯兰德大学新闻（ScienceDaily，2012）",
+        "https://www.sciencedaily.com/releases/2012/10/121022122056.htm",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "研究对象为昼行性的另一种蜣螂（Scarabaeus lamarcki），本种为夜行性，是否同样需核对",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0163",
+    "aid": "ARA-001",
+    "sys": "感官",
+    "f": "有8只眼睛：正前方的一对大眼像长筒望远镜，视网膜还能在眼睛里转动，看清颜色和细节。",
+    "d": "跳蛛的主眼角膜不能动，但后面细长眼管里的视网膜能被肌肉牵动来“扫视”。主眼视野窄，旁边的一对侧眼对运动非常敏感，会先发现目标，再指挥主眼转过去细看。",
+    "h": "人只有2只眼睛，靠转动眼球来改变视线。",
+    "m": "",
+    "w": "视力好，才能像猎豹一样先看清、再跳扑猎物，而不必依赖蛛网。",
+    "src": [
+      [
+        "Zurek et al. 2010，Proceedings of the Royal Society B（PMC）：Jumping spiders' looming response",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3497142",
+        "论文"
+      ],
+      [
+        "马萨诸塞大学阿默斯特分校新闻：Spider eyes",
+        "https://www.umass.edu/news/article/umass-amherst-research-shows-spider-eyes",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "研究涉及多种跳蛛，以Phidippus audax为主的研究待核对",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0164",
+    "aid": "MOL-002",
+    "sys": "神经",
+    "f": "普通乌贼能通过“棉花糖测试”：为了等到更爱吃的虾，能忍住不吃眼前的食物长达130秒。",
+    "d": "剑桥大学等团队给乌贼两个选项：马上能吃的大虾肉，或者等一段时间才能吃到的更爱吃的活草虾。6只乌贼都选择了等待，最能忍的等了约130秒，自控力与黑猩猩等大脑较大的动物相当。学得越快的乌贼，自控力也越强。",
+    "h": "这个测试原本是用来测儿童自控力的：现在吃1颗棉花糖，还是等一会儿吃2颗。",
+    "m": "",
+    "w": "研究者推测，乌贼平时要长时间伪装不动来躲避天敌，只在短暂外出觅食时冒险，自控力可能是这种生活方式的副产品。",
+    "src": [
+      [
+        "Schnell et al. 2021，Proceedings of the Royal Society B：Cuttlefish exert self-control in a delay of gratification task",
+        "https://www.cam.ac.uk/research/news/cuttlefish-show-their-intelligence-by-snubbing-sub-standard-snacks",
+        "大学"
+      ],
+      [
+        "海洋生物学实验室新闻（2021）",
+        "https://www.eurekalert.org/news-releases/487252",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0165",
+    "aid": "CRU-001",
+    "sys": "感官",
+    "f": "螳螂虾眼睛里有12种感光细胞（人只有3种），可分辨颜色的能力反而比人还差。",
+    "d": "昆士兰大学的研究训练螳螂虾选择特定颜色的光来换取食物，发现它们只能分辨波长相差约15到25纳米的颜色，不如人类、蜜蜂和蝴蝶。研究者认为，它们可能不像其他动物那样比较不同感光细胞的信号，而是直接用12个“频道”快速识别颜色，牺牲精细度换取速度。",
+    "h": "人有3种视锥细胞，却能分辨数百万种颜色。",
+    "m": "“螳螂虾能看到人类无法想象的颜色”。",
+    "w": "",
+    "src": [
+      [
+        "Thoen et al. 2014，Science 343:411：A different form of color vision in mantis shrimp",
+        "https://research-information.bris.ac.uk/en/publications/a-different-form-of-color-vision-in-mantis-shrimp/",
+        "论文"
+      ],
+      [
+        "昆士兰大学新闻（2014）",
+        "https://www.uq.edu.au/news/node/112949",
+        "大学"
+      ]
+    ],
+    "st": "待核实",
+    "note": "行为实验对象是另一种螳螂虾（Haptosquilla trispinosa），雀尾螳螂虾是否相同待核实",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0166",
+    "aid": "CRU-001",
+    "sys": "防御",
+    "f": "能反复猛击上万次而不碎的“拳头”，靠的是像胶合板一样层层旋转排列的纤维结构，启发了防弹材料的设计。",
+    "d": "2012年哈佛大学等团队分析雀尾螳螂虾的锤状附肢，发现最外层是约60微米厚的坚硬羟基磷灰石，内部是螺旋状排列的几丁质纤维层。裂纹在里面会被迫拐弯，难以贯穿整个结构。",
+    "h": "",
+    "m": "",
+    "w": "猎物的硬壳很坚固，“拳头”必须比壳更耐打。",
+    "src": [
+      [
+        "Weaver et al. 2012，Science 336:1275：The stomatopod dactyl club – a formidable damage-tolerant biological hammer",
+        "https://www.osti.gov/biblio/1049288-stomatopod-dactyl-club-formidable-damage-tolerant-biological-hammer",
+        "论文"
+      ],
+      [
+        "普渡大学新闻（2018）",
+        "https://www.purdue.edu/newsroom/releases/2018/Q2/creature-feature-twisting-cracks-impart-superhero-toughness-to-animals.html",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0167",
+    "aid": "HYD-001",
+    "sys": "生存",
+    "f": "成年后只有小指甲盖大小，却借着货轮的压舱水悄悄扩散到了全世界。",
+    "d": "灯塔水母原产地中海，伞盖直径约4.5毫米。2008年史密森尼热带研究所等团队比较了西班牙、意大利、日本、佛罗里达、巴拿马等地的样本，发现它们的基因几乎完全一样，说明是人类航运带来的全球扩散。研究者认为，它们遇到饥饿或受伤时能“返老还童”，所以能熬过漫长的远洋航行。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Miglietta & Lessios 2009，Biological Invasions：A silent invasion（史密森尼学会存档）",
+        "https://repository.si.edu/handle/10088/12067",
+        "论文"
+      ],
+      [
+        "大英百科全书：Immortal jellyfish",
+        "https://www.britannica.com/animal/immortal-jellyfish",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“4.5毫米”目前来自大英百科全书，需补研究来源",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0168",
+    "aid": "PLA-001",
+    "sys": "繁殖",
+    "f": "同一个物种有两种“活法”：一种品系从身体中间自己断成两截来繁殖，另一种是雌雄同体、必须和别的个体交配。",
+    "d": "无性品系在咽部后方横向断裂，两截各自长成完整的涡虫，终身不发育生殖器官；有性品系是同时拥有雌雄生殖系统的雌雄同体，但必须与其他个体交换精子。两者的差别与一次染色体易位有关。有性品系主要分布在突尼斯和撒丁岛、科西嘉岛、西西里岛。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Chong et al. 2011，BMC Developmental Biology 11:69",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3224759",
+        "论文"
+      ],
+      [
+        "Guo et al. 2022，Nature Ecology & Evolution（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9177419",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0169",
+    "aid": "PLA-001",
+    "sys": "再生",
+    "f": "靠断裂繁殖的无性涡虫，能在再生时维持染色体末端的端粒长度，这可能是它们“不会变老”的线索之一。",
+    "d": "端粒会随细胞分裂逐渐缩短，通常被看作衰老的标志。研究发现，无性品系的涡虫在断裂繁殖或被切断再生时，能在体细胞中补回端粒长度；有性品系则只在有性生殖过程中才能延长端粒。",
+    "h": "人的大多数体细胞端粒会随年龄缩短。",
+    "m": "",
+    "w": "无性涡虫没有“重新开始”的有性生殖，只能靠体细胞自己维持端粒。",
+    "src": [
+      [
+        "Tan et al. 2012，PNAS 109:4209：Telomere maintenance and telomerase activity are differentially regulated in asexual and sexual worms",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3306686",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0170",
+    "aid": "TAR-001",
+    "sys": "遗传",
+    "f": "2015年有研究称水熊虫约六分之一的基因“偷”自细菌等其他生物，后来证实这主要是样本被细菌污染造成的假象。",
+    "d": "多个团队独立测序后发现，水熊虫基因组中来自其他生物的基因最多只占1%到2%。原研究使用的水熊虫培养物并非无菌，测到的大量细菌DNA其实来自混入的微生物。研究所用物种当时被称为H. dujardini，即本种。",
+    "h": "",
+    "m": "“水熊虫的超能力来自大量外来基因”。",
+    "w": "这是科学自我纠错的典型案例。",
+    "src": [
+      [
+        "Koutsovoulos et al. 2016，PNAS 113:5053：No robust evidence for extensive horizontal gene transfer in the genome of the tardigrade Hypsibius dujardini",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4983863",
+        "论文"
+      ],
+      [
+        "Arakawa 2016，PNAS 113:E3057",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4896722",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0171",
+    "aid": "XIP-001",
+    "sys": "繁殖",
+    "f": "一只雌鲎一个季节能产约10万枚卵，这些卵是红腹滨鹬等迁徙鸟类长途飞行途中的关键“加油站”。",
+    "d": "美国特拉华湾有全世界最大的美洲鲎产卵群体。每年春天，红腹滨鹬在从南美飞往北极繁殖地的途中在这里停留，几乎只吃鲎卵来补充能量，体重可增加近一倍。鲎的数量下降时，红腹滨鹬的数量也随之下降。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "美国鱼类及野生动物管理局：Shorebirds and horseshoe crabs",
+        "https://www.fws.gov/sites/default/files/documents/Shorebirds.pdf",
+        "政府机构"
+      ],
+      [
+        "美国鱼类及野生动物管理局：Delaware Bay rufa red knot and horseshoe crab FAQ（2022）",
+        "https://legacy.fws.gov/sites/default/files/documents/Delaware%20Bay%20Rufa%20Red%20Knot%20and%20Horseshoe%20Crab%20FAQ_20221107.pdf",
+        "政府机构"
+      ],
+      [
+        "美国地质调查局：Sustaining horseshoe crabs and supporting migratory shorebirds",
+        "https://usgs.gov/centers/eesc/science/sustaining-horseshoe-crabs-and-supporting-migratory-shorebirds-delaware-bay",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0172",
+    "aid": "INS-001",
+    "sys": "生存",
+    "f": "“核战争后只剩蟑螂”是夸张：蟑螂确实比人耐辐射，但在昆虫里并不出众，面粉甲虫比它更扛得住。",
+    "d": "电视节目《流言终结者》曾用三种昆虫做辐射实验：在约人类致死剂量10倍的辐射下，仍有一部分蟑螂存活，但更高剂量下全部死亡，而面粉甲虫存活得更好。昆虫耐辐射的一个原因是细胞分裂较慢，而细胞在分裂时最容易被辐射损伤。核爆的高温和冲击波，蟑螂同样扛不住。",
+    "h": "人类在约1000拉德的辐射下就有生命危险。",
+    "m": "“核战争后地球上只会剩下蟑螂”。",
+    "w": "",
+    "src": [
+      [
+        "佛罗里达大学食品与农业科学研究所：Can cockroaches survive a nuclear bomb?",
+        "https://onlineentomology.ifas.ufl.edu/can-cockroaches-survive-a-nuclear-bomb",
+        "大学"
+      ],
+      [
+        "墨尔本大学Pursuit：Would cockroaches really survive a nuclear apocalypse?",
+        "https://pursuit.unimelb.edu.au/articles/would-cockroaches-really-survive-a-nuclear-apocalypse",
+        "大学"
+      ]
+    ],
+    "st": "待核实",
+    "note": "实验对象为德国小蠊，不是美洲大蠊；实验来自电视节目，需补正式研究来源",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0173",
+    "aid": "ARA-001",
+    "sys": "运动",
+    "f": "跳跃前会先在起跳点黏一根丝当“安全绳”，空中还能靠这根丝调整姿态。",
+    "d": "跳蛛腿部大关节没有伸肌，传统上认为它们靠迅速提高后腿的液压来起跳。高速摄影研究发现，牵着丝跳的跳蛛能在空中纠正后仰的身体姿态，落地更稳；丝也能在没跳中时把它们拉回来。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Chen et al. 2013，Journal of the Royal Society Interface：More than a safety line – jump-stabilizing silk of salticids",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3758018",
+        "论文"
+      ],
+      [
+        "密苏里州自然保护部：Life on a thread（2024）",
+        "https://mdc.mo.gov/magazines/missouri-conservationist/2024-10/life-thread",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "研究对象为另一种跳蛛（Hasarius adansoni），本种是否同样需核对",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0174",
+    "aid": "ARA-003",
+    "sys": "防御",
+    "f": "被认为是世界上最危险的蝎子之一，但健康成年人被蜇后通常不会致命，儿童和老人风险高得多。",
+    "d": "它的毒液是多种神经毒素的混合物。北非和中东的研究显示，被它蜇伤的症状比其他常见蝎子更严重；全球每年有超过120万起蝎子蜇伤事件，其中只有少数物种能造成严重中毒。",
+    "h": "",
+    "m": "“被死亡追猎者蝎蜇一下必死无疑”。",
+    "w": "",
+    "src": [
+      [
+        "密歇根大学动物多样性网：Leiurus quinquestriatus",
+        "https://animaldiversity.org/accounts/Leiurus_quinquestriatus",
+        "大学"
+      ],
+      [
+        "埃及南部蝎子蜇伤研究（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6479097",
+        "论文"
+      ],
+      [
+        "Amr et al.，中东阿拉伯国家蝎子蜇伤综述（牛津大学）",
+        "https://www.expmedndm.ox.ac.uk/publications/1157503",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "2014年原来的亚种L. q. hebraeus被独立为新种，旧研究中的物种归属需注意",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0175",
+    "aid": "FIS-006",
+    "sys": "运动",
+    "f": "膨腹海马是已知最大的海马，最长可达约35厘米。",
+    "d": "它分布在澳大利亚南部和新西兰的温带海域，常用尾巴缠住海藻、海草或海绵，并让体色与它们相配。它也是雌雄差异最明显的海马之一：雄性更重、尾巴更长、吻更短。求偶时，一只雌海马可能吸引多只雄海马竞争为它孵卵。",
+    "h": "最小的海马只有约1.4厘米。",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Fishes of Australia（维多利亚博物馆）：Bigbelly seahorse",
+        "https://fishesofaustralia.net.au/home/species/3332",
+        "博物馆"
+      ],
+      [
+        "维多利亚博物馆藏品：Bigbelly seahorse",
+        "https://collections.museumsvictoria.com.au/species/8329",
+        "博物馆"
+      ],
+      [
+        "吉尼斯世界纪录：Largest species of seahorse",
+        "https://guinnessworldrecords.com/world-records/598243-largest-species-of-seahorse",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0176",
+    "aid": "FIS-007",
+    "sys": "防御",
+    "f": "受到威胁时会迅速吞水，把胃撑成一个球，身体能胀大到原来的约3倍。",
+    "d": "河鲀的胃有很多褶皱，像气球一样能大幅扩张，口腔和食道的肌肉负责把水泵进胃里并封住。研究认为，为了能“充气”，鲀类的胃已经失去了消化功能：大量吞进的海水是碱性的，会中和胃酸。充气很耗能，恢复要几个小时。",
+    "h": "",
+    "m": "",
+    "w": "身体突然变大，捕食者难以吞下。",
+    "src": [
+      [
+        "布朗大学新闻（2020）：How puffer fish inflate by sucking in water",
+        "https://www.brown.edu/news/2020-02-03-0",
+        "大学"
+      ],
+      [
+        "伦敦自然历史博物馆：Pufferfish – underwater balloon of death",
+        "https://nhm.ac.uk/discover/pufferfish-underwater-balloon-of-death.html",
+        "博物馆"
+      ],
+      [
+        "暗纹东方鲀充气机制研究，Zoological Research（2010）",
+        "https://zoores.ac.cn/article/doi/10.3724/SP.J.1141.2010.05539",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "充气机制研究对象为近缘的暗纹东方鲀，鲀科普遍具有此能力",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0177",
+    "aid": "FIS-001",
+    "sys": "运动",
+    "f": "一条叫“妮可”的大白鲨在9个月内从南非游到澳大利亚再游回来，全程超过2万公里。",
+    "d": "2003年研究者在南非给她装上卫星标签，她用99天游到西澳大利亚，2004年8月又被拍到回到南非。这是首次记录到鲨鱼横跨整个大洋往返，也是已知海洋动物最快的跨洋往返迁徙。她大部分时间在水面附近游动，研究者推测可能借助天体线索导航。",
+    "h": "",
+    "m": "“大白鲨只在近岸活动”。",
+    "w": "跨洋迁徙把相隔半个地球的种群联系起来，也意味着只在本国海域保护大白鲨是不够的。",
+    "src": [
+      [
+        "Bonfil et al. 2005，Science 310:100（国家地理报道）",
+        "https://www.nationalgeographic.com/animals/article/great-white-breaks-distance-speed-records-for-sharks",
+        "媒体"
+      ],
+      [
+        "美国国家海洋和大气管理局：Great white shark track",
+        "https://sos.noaa.gov/datasets/great-white-shark-track/",
+        "政府机构"
+      ],
+      [
+        "Scientific American（2005）",
+        "https://www.scientificamerican.com/article/going-the-distance-2005-12/",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0178",
+    "aid": "MAM-001",
+    "sys": "神经",
+    "f": "能认出镜子里的自己：在身上画了记号后，会游到镜子前转动身体查看。",
+    "d": "2001年纽约水族馆的研究给两只宽吻海豚身上画上墨水记号（或只用清水假装画），发现它们画了记号后会更快游到镜前，并摆出能看清记号的姿势，甚至挑选反光效果最好的位置。此前只有人类和大猩猩、黑猩猩等类人猿通过这类测试。",
+    "h": "人类婴儿大约要到1岁半到2岁才能通过镜子测试（待补来源）。",
+    "m": "",
+    "w": "研究者认为这是与类人猿“趋同演化”的认知能力：大脑大、社会关系复杂的动物可能独立演化出自我认知。",
+    "src": [
+      [
+        "Reiss & Marino 2001，PNAS 98:5937：Mirror self-recognition in the bottlenose dolphin – a case of cognitive convergence",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC33317",
+        "论文"
+      ],
+      [
+        "Loth et al. 2022，Animal Cognition（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9617816",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“婴儿约1.5到2岁通过测试”需补来源；镜像测试能否证明“自我意识”学界仍有争论",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0179",
+    "aid": "AVE-002",
+    "sys": "感官",
+    "f": "老了也不会耳背：13到17岁的仓鸮，听力和2岁的年轻仓鸮没有明显差别。",
+    "d": "德国奥尔登堡大学训练了7只仓鸮听到声音就飞向特定位置，再按年龄分组测试听力，两组没有统计学差异。人类和许多哺乳动物会随年龄出现听力下降，而鸟类可以再生内耳的毛细胞。",
+    "h": "大约一半的人到65岁时听力已明显下降。",
+    "m": "",
+    "w": "仓鸮主要靠听觉在黑暗中捕猎，听力下降就意味着饿死。",
+    "src": [
+      [
+        "Krumm et al. 2017，Proceedings of the Royal Society B 284:20171584：Barn owls have ageless ears",
+        "https://idw-online.de/en/news681718",
+        "大学"
+      ],
+      [
+        "Science News（2017）",
+        "https://www.sciencenews.org/blog/science-ticker/old-barn-owls-arent-hard-hearing",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "研究使用的是2017年拆分前的“仓鸮”，所用个体的种群归属待核对",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0180",
+    "aid": "AMP-001",
+    "sys": "生存",
+    "f": "在唯一的野外栖息地，墨西哥钝口螈的密度从1998年每平方公里约6000只，跌到2014年的约36只。",
+    "d": "墨西哥国立自治大学的调查显示，2013到2014年一次三个月的撒网调查一只也没有捕到。主要原因是城市扩张带来的栖息地丧失和水污染，以及引入的鲤鱼、罗非鱼会吃它们的卵、和它们抢食物。近年科学家改用环境DNA追踪，并在霍奇米尔科建设“传统浮田避难所”来保护它们。",
+    "h": "实验室和宠物市场里有大量人工繁殖的个体。",
+    "m": "“六角恐龙很常见，不可能濒危”。",
+    "w": "",
+    "src": [
+      [
+        "国际保护协会（2025）：Axolotls are on the brink",
+        "https://www.conservation.org/blog/axolotls-are-on-the-brink-can-we-bring-them-back",
+        "科研机构"
+      ],
+      [
+        "Scientific American（2014）",
+        "https://www.scientificamerican.com/blog/extinction-countdown/sunday-species-snapshot-did-the-axolotl-just-go-extinct/",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“2014年约36只”的数字来自媒体转述，需补墨西哥国立自治大学调查原文",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0181",
+    "aid": "INS-007",
+    "sys": "代谢",
+    "f": "一生大部分时间是在地下当会发光的幼虫，成虫只活5到30天。",
+    "d": "萤火虫的卵也会发出微光，孵出的幼虫要生活1到2年，常被称为“萤火虫幼虫”或“光虫”。幼虫是凶猛的捕食者，会给蜗牛、蛞蝓、蚯蚓注射麻醉性的毒液再吃掉。冬天它们躲在土里，春天化蛹，初夏变成成虫。",
+    "h": "",
+    "m": "“萤火虫只有飞在空中的成虫会发光”。",
+    "w": "",
+    "src": [
+      [
+        "密歇根大学动物多样性网：Photinus pyralis",
+        "https://animaldiversity.org/accounts/Photinus_pyralis/",
+        "大学"
+      ],
+      [
+        "密苏里州自然保护部：Fireflies",
+        "https://mdc.mo.gov/discover-nature/field-guide/fireflies-lightning-bugs",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0182",
+    "aid": "ARA-002",
+    "sys": "皮肤与体色",
+    "f": "腹部的红色沙漏斑是给鸟看的警告：对鸟来说非常醒目，在昆虫眼里却不太显眼。",
+    "d": "杜克大学的研究用3D打印的南方黑寡妇模型做实验，野鸟攻击带红色沙漏斑模型的概率约是纯黑模型的三分之一。用视觉模型计算，红黑配色在鸟眼中的色差约是昆虫眼中的2.2倍。",
+    "h": "",
+    "m": "",
+    "w": "既能吓退鸟类天敌，又不会提醒落网的猎物，一举两得。",
+    "src": [
+      [
+        "Brandley, Johnson & Johnsen 2016，Behavioral Ecology 27:1104：Aposematic signals in North American black widows are more conspicuous to predators than to prey",
+        "https://scholars.duke.edu/individual/pub1139212",
+        "论文"
+      ],
+      [
+        "杜克大学新闻（2016）",
+        "https://today.duke.edu/2016/02/blackwidows",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0183",
+    "aid": "MOL-001",
+    "sys": "神经",
+    "f": "英国在2022年把章鱼等头足类写进动物福利法，承认它们是“有感受能力的动物”。",
+    "d": "这源于伦敦政治经济学院团队受政府委托所做的评估：他们审阅了300多项研究，认为头足类（章鱼、乌贼、鱿鱼）和十足目甲壳动物（蟹、龙虾等）有能力体验疼痛、痛苦等感受。英国政府据此把它们纳入《动物福利（感知）法》的范围。",
+    "h": "",
+    "m": "“无脊椎动物没有感觉”。",
+    "w": "",
+    "src": [
+      [
+        "英国政府新闻（2021）：Lobsters, octopus and crabs recognised as sentient beings",
+        "https://www.gov.uk/government/news/lobsters-octopus-and-crabs-recognised-as-sentient-beings",
+        "政府机构"
+      ],
+      [
+        "Birch et al. 2021，伦敦政治经济学院：Review of the evidence of sentience in cephalopod molluscs and decapod crustaceans",
+        "https://www.lse.ac.uk/business/consulting/reports/review-of-the-evidence-of-sentiences-in-cephalopod-molluscs-and-decapod-crustaceans",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "该法律针对头足类整体，并非专门针对普通章鱼",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0184",
+    "aid": "MAM-004",
+    "sys": "代谢",
+    "f": "鸭嘴兽没有真正的胃：负责分泌胃酸和消化蛋白质的基因在演化中丢失或失效了。",
+    "d": "2008年的基因组研究发现，鸭嘴兽缺少胃蛋白酶原等胃部消化酶的基因，产生胃酸的质子泵基因也已失活。它的“胃”只是食道和肠之间一个没有腺体的小囊。它的近亲针鼹也是如此，许多鱼类也独立地失去了胃。",
+    "h": "人的胃会分泌强酸和胃蛋白酶来消化蛋白质。",
+    "m": "",
+    "w": "原因还不确定。一种假说认为与食物有关：如果食物中含有大量碳酸钙（如带壳的小动物），胃酸会被中和而失去作用。",
+    "src": [
+      [
+        "Ordoñez et al. 2008，Genome Biology 9:R81：Loss of genes implicated in gastric function during platypus evolution",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2441467",
+        "论文"
+      ],
+      [
+        "国家地理（2013）：How the platypus and a quarter of fishes lost their stomachs",
+        "https://www.nationalgeographic.com/science/phenomena/2013/12/03/how-the-platypus-and-a-quarter-of-fishes-lost-their-stomachs/",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“食物中碳酸钙中和胃酸”的假说需补来源",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0185",
+    "aid": "AVE-001",
+    "sys": "繁殖",
+    "f": "繁殖完全依赖海冰：2022年南极海冰创新低，别林斯高晋海5个帝企鹅群落中有4个可能没有一只幼鸟活下来。",
+    "d": "帝企鹅需要从4月到次年1月都有稳定地连着陆地的海冰来繁殖和换羽。英国南极调查局用卫星图像发现，这些群落所在的海冰在幼鸟长出防水羽毛前就已碎裂，估计数千只幼鸟因此死亡。这是首次观察到与大范围海冰减少直接相关的区域性繁殖失败。研究预测，如果按目前速度变暖，到本世纪末90%以上的帝企鹅群落将“准灭绝”。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Fretwell, Boutet & Ratcliffe 2023，Communications Earth & Environment 4:273：Record low 2022 Antarctic sea ice led to catastrophic breeding failure of emperor penguins",
+        "https://www.nature.com/articles/s43247-023-00927-x.pdf",
+        "论文"
+      ],
+      [
+        "英国南极调查局新闻（2023）",
+        "https://www.eurekalert.org/news-releases/999239",
+        "科研机构"
+      ],
+      [
+        "伦敦自然历史博物馆新闻（2023）",
+        "https://www.nhm.ac.uk/discover/news/2023/august/emperor-penguin-colonies-abandoned-after-unprecedented-loss-of-sea-ice.html",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0186",
+    "aid": "REP-001",
+    "sys": "防御",
+    "f": "数响环的节数不能推算响尾蛇的年龄：每蜕一次皮就多一节，一年可能蜕好几次，老的响环还会断掉。",
+    "d": "响尾蛇出生时尾尖只有一个“前纽扣”，第一次蜕皮后才长出能发声的结构。响环由角蛋白构成，和人的指甲成分相同，里面是空的，没有任何“小石子”。年轻的蛇长得快、蜕皮勤，一年可蜕3到4次；响环变长后末端容易断裂，所以节数和年龄对不上。",
+    "h": "",
+    "m": "“响环一年长一节，数节数就知道蛇几岁”。",
+    "w": "",
+    "src": [
+      [
+        "大英百科全书：Rattlesnake",
+        "https://www.britannica.com/animal/rattlesnake",
+        "媒体"
+      ],
+      [
+        "密苏里州自然保护部：Rattlesnake rattles",
+        "https://mdc.mo.gov/blogs/discover-nature-notes/rattlesnake-rattles-0",
+        "政府机构"
+      ],
+      [
+        "亚利桑那-索诺拉沙漠博物馆：Rattlesnakes",
+        "https://desertmuseum.org/books/nhsd_rattlesnakes.php",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "资料针对响尾蛇整体，未单独针对西部菱斑响尾蛇",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0187",
+    "aid": "MAM-002",
+    "sys": "神经",
+    "f": "野外的长颈鹿每晚真正躺下睡觉的时间可能只有几分钟到十几分钟。",
+    "d": "2023年法兰克福大学和长颈鹿保护基金会给纳米比亚的野生长颈鹿戴上加速度传感器，发现它们夜里平均有约8小时处于不活动状态，但摆出低头靠臀部的睡眠姿势平均每晚只有约2次、共约8.6分钟，集中在入夜后和黎明前。动物园里的长颈鹿睡得更多。",
+    "h": "成年人通常每晚睡7到9小时。",
+    "m": "",
+    "w": "在开阔的草原上，躺下睡觉时最容易被狮子袭击，起身也很费时。",
+    "src": [
+      [
+        "Burger-Schulz et al. 2023，Frontiers in Mammal Science 2:1243883：Accelerometry reveals nocturnal biphasic sleep behavior in wild giraffe",
+        "https://www.frontiersin.org/articles/10.3389/fmamm.2023.1243883/full",
+        "论文"
+      ],
+      [
+        "Tobler & Schwierin 1996，Journal of Sleep Research：Behavioural sleep in the giraffe in a zoological garden",
+        "https://pubmed.ncbi.nlm.nih.gov/8795798/",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "野外研究对象为安哥拉长颈鹿（按新分类属南方长颈鹿），本条目物种按旧的单一物种处理",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0188",
+    "aid": "MAM-007",
+    "sys": "代谢",
+    "f": "几乎不能维持恒定体温，是体温调节能力最差的哺乳动物之一，冷了就挤成一团或去找暖和的洞道。",
+    "d": "裸鼹鼠的体温约33°C，代谢率只有同体型动物预期的一半左右，身体散热却很快。2026年发表在《美国国家科学院院刊》上的研究发现，它们受冷时能启动非颤抖性产热，却因散热太快而维持不住，研究者认为它们属于一种独特的体温调节类型。",
+    "h": "人的体温稳定在37°C左右。",
+    "m": "“哺乳动物都是恒温动物”。",
+    "w": "赤道附近的地下洞穴温度很稳定，不需要花大量能量维持体温。",
+    "src": [
+      [
+        "Mikhalchenko et al. 2026，PNAS 123:e2600755123：Comparative analysis of naked mole-rat thermogenesis",
+        "https://www.vetmeduni.ac.at/fileadmin/v/biophysik/Mikhalchenko_2026.pdf",
+        "论文"
+      ],
+      [
+        "Kim et al. 2011，Nature（PMC表格）：Genome sequencing reveals insights into physiology and longevity of the naked mole rat",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4935753/table/Tab2",
+        "论文"
+      ],
+      [
+        "大英百科全书：Naked mole rat",
+        "https://www.britannica.com/animal/naked-blesmol",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0189",
+    "aid": "MAM-009",
+    "sys": "运动",
+    "f": "高速转弯和急刹车时，猎豹会大幅甩动长尾巴来保持平衡；毛茸茸的尾巴还能像“舵”一样借助空气阻力。",
+    "d": "开普敦大学的研究用风洞测试发现，猎豹尾巴的毛让迎风面积几乎增加一倍，却几乎不增加重量；尾巴只占体重约2%。研究团队还造了带尾巴的机器人来验证：甩尾能帮助稳定高速转弯和急加速。",
+    "h": "人奔跑时摆动手臂也有类似的平衡作用。",
+    "m": "",
+    "w": "猎物会急转弯逃跑，猎豹必须在高速下也能跟着转向。",
+    "src": [
+      [
+        "Patel et al. 2016，Biology Open 5:1072：Quasi-steady state aerodynamics of the cheetah tail",
+        "https://doaj.org/article/2d80732d1fe648c19b30d714802c5189",
+        "论文"
+      ],
+      [
+        "Patel 2015，开普敦大学博士论文：Understanding the motions of the cheetah tail using robotics",
+        "https://open.uct.ac.za/items/4ce8ef2b-2c5a-48b9-99bd-048ad4ae9489",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0190",
+    "aid": "AVE-007",
+    "sys": "运动",
+    "f": "鸵鸟是唯一每只脚只有两个脚趾的鸟，大脚趾上有长爪，一脚踢出的力量足以杀死狮子。",
+    "d": "其他鸟类一般有三到四个脚趾。鸵鸟的大脚趾几乎像蹄子，承担大部分体重，小脚趾用来保持平衡。它们遇到危险时首选逃跑，被逼急了才会用脚踢。",
+    "h": "",
+    "m": "“鸵鸟只会逃跑，没有攻击力”。",
+    "w": "脚趾少、腿长，适合在开阔地上长距离高速奔跑。",
+    "src": [
+      [
+        "圣迭戈动物园：Ostrich",
+        "https://animals.sandiegozoo.org/node/118",
+        "动物园/水族馆"
+      ],
+      [
+        "多伦多动物园：Ostrich",
+        "https://www.torontozoo.com/animals/Ostrich",
+        "动物园/水族馆"
+      ],
+      [
+        "史密森尼国家动物园：How fast is an ostrich?",
+        "https://nationalzoo.si.edu/animals/news/how-fast-ostrich-and-more-fun-facts",
+        "动物园/水族馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“一脚踢死狮子”为动物园资料的说法，缺乏实测研究",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0191",
+    "aid": "AVE-003",
+    "sys": "循环",
+    "f": "飞行时心跳每分钟可达约1200次，翅膀每秒扇动约50次，而且是“画8字”而不是上下拍。",
+    "d": "蜂鸟拥有按体重计算最高的代谢率之一，为飞行肌肉供血需要一颗相对很大、跳得极快的心脏。它们的脚很小，几乎只能在树枝上挪动，以减轻飞行重量。",
+    "h": "成年人静息心率每分钟约60到100次。",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "美国国家公园管理局：NETN species spotlight – Ruby-throated hummingbird",
+        "https://home.nps.gov/articles/netn-species-spotlight-ruby-throated-hummingbird.htm",
+        "政府机构"
+      ],
+      [
+        "明尼苏达州自然资源部：Ruby-throated hummingbird（2022）",
+        "https://dnr.state.mn.us/mcvmagazine/issues/2022/may-jun/hummingbird.html",
+        "政府机构"
+      ],
+      [
+        "奥杜邦学会：10 fun facts about the ruby-throated hummingbird",
+        "https://audubon.org/magazine/10-fun-facts-about-ruby-throated-hummingbird",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0192",
+    "aid": "FIS-001",
+    "sys": "生存",
+    "f": "几乎无法人工饲养：世界上唯一养活大白鲨超过16天的水族馆，最长也只养了198天，之后彻底放弃了展示。",
+    "d": "1970年代起多家水族馆尝试展示大白鲨，它们往往拒绝进食、需要协助才能游动，几天或几周内就死去。蒙特雷湾水族馆2004到2011年先后短期展示了6条幼鲨，其中一条养了198天后因攻击其他鲨鱼被放归；最后一条放归后不久死亡，项目随即终止。",
+    "h": "",
+    "m": "",
+    "w": "大白鲨习惯长距离游动，需要持续游泳和大量氧气，水族箱难以满足。",
+    "src": [
+      [
+        "NBC News（2011）：Monterey's great white shark dies after release",
+        "https://www.nbcnews.com/news/amp/wbna45152031",
+        "媒体"
+      ],
+      [
+        "PBS Nature：Tracking the great white",
+        "https://www.pbs.org/wnet/nature/oceans-in-glass-behind-the-scenes-of-the-monterey-bay-aquarium-tracking-the-great-white/640",
+        "媒体"
+      ]
+    ],
+    "st": "待核实",
+    "note": "需补蒙特雷湾水族馆官方资料或研究来源",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0193",
+    "aid": "INS-005",
+    "sys": "繁殖",
+    "f": "卵产在容器内壁水线以上，像胶水一样粘住，干燥状态下能存活长达8个月，一遇水就孵化。",
+    "d": "从卵到成蚊只需7到10天。卵能熬过美国南部的冬天，所以清空积水后也要刷洗容器内壁，否则卵仍会留下来。",
+    "h": "",
+    "m": "“倒掉积水就能防蚊”。",
+    "w": "能熬过干旱和冬天，雨季一来就迅速繁殖。",
+    "src": [
+      [
+        "美国疾病控制与预防中心：Life cycle of Aedes mosquitoes",
+        "https://www.cdc.gov/mosquitoes/about/life-cycle-of-aedes-mosquitoes.html",
+        "政府机构"
+      ],
+      [
+        "Brown et al. 2017，Journal of Medical Entomology（PMC）：Aedes aegypti egg viability over time",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5850346",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0194",
+    "aid": "MOL-002",
+    "sys": "运动",
+    "f": "体内的“墨鱼骨”是一个可调节的浮力舱：通过改变骨内小室中液体和气体的比例来上浮或下沉。",
+    "d": "1959到1961年英国普利茅斯实验室的研究发现，墨鱼骨约占身体体积的9.3%，密度约0.6；去掉它，乌贼会比海水重约4%。乌贼靠渗透作用把液体移进或移出骨内的小室，从而调节浮力，还会随光线变化改变密度。",
+    "h": "鱼靠鱼鳔调节浮力；人潜水时靠浮力背心。",
+    "m": "“墨鱼骨只是骨头”。",
+    "w": "不用一直游动也能悬停在水中，省力又利于伏击。",
+    "src": [
+      [
+        "Denton & Gilpin-Brown 1961，Journal of the Marine Biological Association of the UK 41:319：The buoyancy of the cuttlefish, Sepia officinalis",
+        "https://plymsea.ac.uk/id/eprint/2137/1/The_buoyancy_of_the_cuttlefish,_Sepia_officinalis_(L.).pdf",
+        "论文"
+      ],
+      [
+        "Denton & Gilpin-Brown 1959，Nature 184:1330",
+        "https://doi.org/10.1038/1841330a0",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0195",
+    "aid": "XIP-001",
+    "sys": "感官",
+    "f": "鲎的大复眼帮助科学家拿到了诺贝尔奖：研究它的眼睛揭示了视网膜如何“先处理”图像再送进大脑。",
+    "d": "美国生理学家哈特兰用美洲鲎做实验，因为它的复眼大、单个感光细胞大、视神经长且容易分离。他发现感光细胞之间会相互抑制（侧抑制），让物体边缘看起来更清晰，并因此分享了1967年诺贝尔生理学或医学奖。后来的研究发现，雄鲎在繁殖季会用视觉寻找雌鲎。",
+    "h": "人眼视网膜也有同样的侧抑制机制。",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "洛克菲勒大学：H. Keffer Hartline – 1967 Nobel Prize",
+        "https://www.rockefeller.edu/our-scientists/h-keffer-hartline/2487-nobel-prize",
+        "大学"
+      ],
+      [
+        "Barlow et al. 1982，Nature 296:65：Vision has a role in Limulus mating behaviour",
+        "https://www.nature.com/articles/296065a0.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0196",
+    "aid": "AVE-005",
+    "sys": "生存",
+    "f": "野外最长寿的北极燕鸥纪录至少34岁。",
+    "d": "这只北极燕鸥在美国缅因州沿海被环志，1974年的记录报告了它的年龄。英国最老的纪录是一只32岁的个体。北极燕鸥成鸟死亡率低，三四岁才开始繁殖。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Hatch 1974，Bird-Banding 45:269：Longevity record for the Arctic tern",
+        "https://sora.unm.edu/node/50434",
+        "论文"
+      ],
+      [
+        "苏格兰自然署（2019）：Oldest-ever tern found on Scottish nature reserve",
+        "https://nature.scot/oldest-ever-tern-found-scottish-nature-reserve",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0197",
+    "aid": "AMP-004",
+    "sys": "繁殖",
+    "f": "由大鲵爸爸守护卵：雄性会看守并照料卵，直到幼体孵出。",
+    "d": "大鲵每次产卵300到560枚，40到60天后孵化。孵化后的幼体独立生活，约5到7岁、体长40到50厘米时性成熟。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "密歇根大学动物多样性网：Andrias davidianus",
+        "https://animaldiversity.org/accounts/Andrias_davidianus",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "资料基于2019年拆分前的“中国大鲵”整体",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0198",
+    "aid": "REP-004",
+    "sys": "皮肤与体色",
+    "f": "不同产地的豹纹变色龙颜色差别很大，成年雄性的颜色组合因地而异。",
+    "d": "马达加斯加不同地区的雄性豹纹变色龙有白、红、绿、蓝等多种体色组合。2015年的研究发现，它们兴奋时能通过调节皮肤中纳米晶体的间距，在几分钟内改变背景色。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Teyssier et al. 2015，Nature Communications 6:6368：Photonic crystals cause active colour change in chameleons",
+        "https://www.doi.org/10.1038/NCOMMS7368",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "不同产地型是否代表不同遗传支系，需补群体遗传学研究",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0199",
+    "aid": "FIS-004",
+    "sys": "生存",
+    "f": "退潮时在泥滩上爬行、刮食，涨潮时躲进自己的泥洞里；它在水池和空气之间频繁往返。",
+    "d": "大弹涂鱼是潮间带的两栖性空气呼吸鱼类。与常在岸上的弹涂鱼属相比，大弹涂鱼所在的属更偏水生，一般不会离水坑太远，涨潮时待在洞穴里。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "FishBase：Boleophthalmus pectinirostris",
+        "https://fishbase.se/summary/15864",
+        "科研机构"
+      ],
+      [
+        "Clayton等，Taylor & Francis出版的弹涂鱼生态学章节",
+        "https://www.taylorfrancis.com/books/9780429062872/chapters/10.1201/b11397-104",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0200",
+    "upd": "2026-12-07",
+    "aid": "INS-005",
+    "sys": "运动",
+    "f": "一辈子只飞几个街区远，偏爱住在人家附近、叮人。",
+    "d": "美国疾控中心指出，埃及伊蚊一生的活动范围通常只有几个街区，喜欢生活在人类住所内外，并且比其他蚊种更偏好叮人。所以防蚊的关键在于清理自家和邻里的积水容器。",
+    "h": "",
+    "m": "",
+    "w": "人类住所周围有现成的积水容器和稳定的血源，不必远飞。",
+    "src": [
+      [
+        "美国疾病控制与预防中心：Dengue and the Aedes aegypti mosquito / Life stages of Aedes mosquitoes",
+        "https://stacks.cdc.gov/view/cdc/37599/cdc_37599_DS1.pdf",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": ""
   }
 ]
