@@ -2206,5 +2206,173 @@
       ]
     ],
     "upd": "2026-12-07"
+  },
+  {
+    "aid": "AMP-005",
+    "cn": "弗氏玻璃蛙",
+    "alias": "北方玻璃蛙",
+    "en": "Fleischmann's glassfrog",
+    "sci": "Hyalinobatrachium fleischmanni",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "玻璃蛙科",
+    "range": "墨西哥南部到南美洲西北部的森林溪流边",
+    "env": "陆地（溪边植被）",
+    "size": "只有几厘米长",
+    "life": "资料不详",
+    "diet": "夜间在叶片上捕食小型节肢动物",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Taboada et al. 2022，Science：Glassfrogs conceal blood in their liver to maintain transparency（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9984244"
+      ],
+      [
+        "美国国家科学基金会：Glassfrogs hide red blood cells in their livers",
+        "https://www.nsf.gov/news/glassfrogs-hide-red-blood-cells-their-livers-become"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "AMP-006",
+    "cn": "苏里南负子蟾",
+    "alias": "负子蟾、星指蟾",
+    "en": "Common Surinam toad",
+    "sci": "Pipa pipa",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "负子蟾科",
+    "range": "南美洲东部和特立尼达",
+    "env": "淡水（浑浊的池塘、沼泽）",
+    "size": "体长约10到17厘米，身体极扁",
+    "life": "资料不详",
+    "diet": "蠕虫、昆虫、甲壳类和小鱼",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Animal Diversity Web：Pipa pipa（密歇根大学）",
+        "https://animaldiversity.org/accounts/Pipa_pipa"
+      ],
+      [
+        "大英百科：Surinam toad",
+        "https://www.britannica.com/animal/Surinam-toad"
+      ],
+      [
+        "圣迭戈动物园：Surinam toad",
+        "https://animals.sandiegozoo.org/node/124"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "AMP-007",
+    "cn": "达尔文蛙",
+    "alias": "南达尔文蛙",
+    "en": "Darwin's frog",
+    "sci": "Rhinoderma darwinii",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "尖吻蟾科",
+    "range": "智利和阿根廷西南部的温带雨林",
+    "env": "陆地（森林溪流边）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "小型无脊椎动物",
+    "iucn": "濒危（EN）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "伦敦动物学会：Saving the southern Darwin's frog",
+        "https://www.zsl.org/saving-southern-darwins-frog"
+      ],
+      [
+        "IUCN：New action plan for the conservation of Darwin's frogs（2020）",
+        "https://www.iucn.org/news/species-survival-commission/202007/new-action-plan-developed-conservation-darwins-frogs"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "AMP-008",
+    "cn": "洞螈",
+    "alias": "人鱼、盲螈",
+    "en": "Olm",
+    "sci": "Proteus anguinus",
+    "cls": "两栖纲",
+    "ord": "有尾目",
+    "fam": "洞螈科",
+    "range": "斯洛文尼亚、克罗地亚、波黑等迪纳拉山脉的地下溶洞水系",
+    "env": "淡水（地下洞穴河流）",
+    "size": "体长约30厘米，体重仅15到20克",
+    "life": "成体平均约68.5年，预测最长超过100年",
+    "diet": "洞穴里的小型甲壳类和螺类",
+    "iucn": "易危（VU）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Voituron et al. 2011，Biology Letters 7:105（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3030882"
+      ],
+      [
+        "Science News：One blind, aquatic salamander may have sat mostly still for seven years",
+        "https://www.sciencenews.org/article/blind-aquatic-salamander-may-have-sat-mostly-still-seven-years"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "AMP-009",
+    "cn": "草莓箭毒蛙",
+    "alias": "草莓毒蛙、红蓝箭毒蛙",
+    "en": "Strawberry poison frog",
+    "sci": "Oophaga pumilio",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "箭毒蛙科",
+    "range": "中美洲：尼加拉瓜到巴拿马的低地雨林",
+    "env": "陆地（雨林落叶层）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "螨、蚂蚁、甲虫、马陆等小型节肢动物；蝌蚪只吃母亲产的未受精卵",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Stynoski et al. 2014，Ecology 95:587",
+        "https://repositorioslatinoamericanos.uchile.cl/handle/2250/4529098"
+      ],
+      [
+        "Stynoski et al. 2014，Biology Letters 10:20140187（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4046375"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "AMP-010",
+    "cn": "泰塔山蚓螈",
+    "alias": "泰塔蚓螈",
+    "en": "Taita African caecilian",
+    "sci": "Boulengerula taitana",
+    "cls": "两栖纲",
+    "ord": "蚓螈目",
+    "fam": "非洲蚓螈科",
+    "range": "肯尼亚东南部泰塔山区",
+    "env": "陆地（土壤中）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "土壤中的小型无脊椎动物",
+    "iucn": "资料不详（待核实）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Kupfer et al. 2006，Nature 440:926：Parental investment by skin feeding in a caecilian amphibian",
+        "https://www.nature.com/articles/nature04403"
+      ]
+    ],
+    "upd": "2026-12-07"
   }
 ]

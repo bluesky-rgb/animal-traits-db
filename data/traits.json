@@ -7418,5 +7418,320 @@
     "st": "已核实",
     "note": "",
     "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0276",
+    "aid": "AMP-005",
+    "sys": "循环",
+    "f": "睡觉时把约89%的红细胞“藏”进肝脏，身体透明度提高两三倍。",
+    "d": "白天睡觉的玻璃蛙会把循环血液中约89%的红细胞撤出，集中塞进肝脏，透明度因此提高2到3倍；醒来活动时红细胞又流回血管。肝脏外面包着含鸟嘌呤晶体的反光膜，能把藏起来的红细胞遮住。研究者用光声成像在活体中追踪红细胞，才发现了这一点。",
+    "h": "",
+    "m": "",
+    "w": "红细胞会吸收绿光、反射红光，在绿叶上特别显眼；藏起来才能真正“隐身”。",
+    "src": [
+      [
+        "Taboada et al. 2022，Science：Glassfrogs conceal blood in their liver to maintain transparency（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9984244",
+        "论文"
+      ],
+      [
+        "杜克大学普拉特工程学院：Glassfrogs Hide Red Blood Cells in Their Liver",
+        "https://pratt.duke.edu/news/glassfrogs-hide-red-blood-cells-their-liver-become-transparent/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0277",
+    "aid": "AMP-005",
+    "sys": "皮肤与体色",
+    "f": "肚皮几乎透明，从下面能直接看到跳动的心脏。",
+    "d": "玻璃蛙背部是叶绿色，腹面皮肤和肌肉近乎透明，从下方能看到内脏和循环系统。它的心脏、肝脏和消化器官都包在含反光晶体的囊里。陆地脊椎动物做到透明极其少见，水里的冰鱼和鳗鱼幼体是靠根本不产生血红蛋白和红细胞来实现的，玻璃蛙走的是另一条路。",
+    "h": "",
+    "m": "",
+    "w": "趴在叶片上时，透明的身体让轮廓融进背景，捕食者更难发现。",
+    "src": [
+      [
+        "Taboada et al. 2022，Science：Glassfrogs conceal blood in their liver to maintain transparency（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9984244",
+        "论文"
+      ],
+      [
+        "美国自然历史博物馆：Glassfrogs Achieve Transparency By Packing Red Blood Cells Into Mirror-Coated Liver",
+        "https://www.amnh.org/about/press-center/glassfrogs-transparency",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0278",
+    "aid": "AMP-006",
+    "sys": "繁殖",
+    "f": "卵嵌在妈妈背上的皮肤里，几个月后小蛙从背上的“蜂窝”里钻出来。",
+    "d": "交配时雌雄在水中反复翻转，每次雌蛙产下几枚卵，雄蛙使其受精并按到雌蛙背上，一共约100枚。几小时内卵就陷进皮肤，四周长出皮肤把每枚卵包成带角质盖的小囊，背部呈蜂窝状。幼体在小囊里完成变态，约12到20周后以小蛙的样子钻出来，跳过了在水中自由游动的蝌蚪阶段。之后雌蛙会蜕掉增厚的那层皮。",
+    "h": "",
+    "m": "",
+    "w": "把卵背在身上，比把卵留在水里更不容易被吃掉。",
+    "src": [
+      [
+        "Animal Diversity Web：Pipa pipa（密歇根大学）",
+        "https://animaldiversity.org/accounts/Pipa_pipa",
+        "大学"
+      ],
+      [
+        "西印度大学：Pipa pipa (Suriname Toad) 物种简介",
+        "https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Pipa_pipa%20-%20Suriname%20Toad.pdf",
+        "大学"
+      ],
+      [
+        "大英百科：Surinam toad",
+        "https://www.britannica.com/animal/Surinam-toad",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0279",
+    "aid": "AMP-006",
+    "sys": "运动",
+    "f": "身体扁得像片枯叶，一动不动地伏击路过的猎物。",
+    "d": "苏里南负子蟾身体宽而扁、头呈三角形，静止在水中时像一块石头或一片漂浮的枯叶。它是伏击型捕食者，耐心等猎物经过再出击，主要吃甲壳类、小鱼、蠕虫等。前肢每根指尖都有星状的小突起，所以又叫星指蟾。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "圣迭戈动物园：Surinam toad",
+        "https://animals.sandiegozoo.org/node/124",
+        "动物园/水族馆"
+      ],
+      [
+        "Animal Diversity Web：Pipa pipa（密歇根大学）",
+        "https://animaldiversity.org/accounts/Pipa_pipa",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0280",
+    "aid": "AMP-007",
+    "sys": "繁殖",
+    "f": "爸爸把蝌蚪吞进鸣囊里养，最后从嘴里“吐”出小青蛙。",
+    "d": "达尔文蛙的雄蛙会把刚孵出的蝌蚪纳入自己的鸣囊（发声用的喉囊），蝌蚪在里面发育成完整的小蛙后才出来。这种育幼方式只见于达尔文蛙和已可能灭绝的近亲北达尔文蛙。2021年还首次记录到雄蛙“偷”别人的蝌蚪来养：一只没交配的雄蛙吞下了8只刚孵化的蝌蚪，9周后吐出2只小蛙。",
+    "h": "",
+    "m": "",
+    "w": "在父亲的喉囊里，蝌蚪可以免受捕食和环境变化的威胁。",
+    "src": [
+      [
+        "伦敦动物学会：Saving the southern Darwin's frog",
+        "https://www.zsl.org/saving-southern-darwins-frog",
+        "科研机构"
+      ],
+      [
+        "Cabeza-Alfaro et al. 2021，Endangered Species Research：tadpole stealing in Darwin's frogs",
+        "https://doaj.org/article/2ea035705b9b47bab588176d3ccbe75d",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0281",
+    "aid": "AMP-007",
+    "sys": "生存",
+    "f": "壶菌病正在让它急剧减少：一旦感染几乎必死。",
+    "d": "壶菌是一种破坏两栖动物皮肤呼吸的真菌。2017年的研究发现，达尔文蛙一旦感染几乎必然死亡。2023年调查确认壶菌传入智利南部的坦陶科公园后，被监测种群一年内下降了约90%。伦敦动物园已把部分个体接到馆内繁育，2025年迎来了33只小蛙。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "苏黎世大学：Emerging infectious disease threatens Darwin's frog with extinction",
+        "https://news.uzh.ch/en/articles/2017/Darwinfrog.html",
+        "大学"
+      ],
+      [
+        "伦敦动物学会：Conservationists move one step closer to saving tiny frog（2026）",
+        "https://www.zsl.org/news-and-events/news/conservationists-move-closer-saving-tiny-frog-amphibian-apocalypse",
+        "科研机构"
+      ],
+      [
+        "ITV News：London Zoo welcomes endangered froglets（2025）",
+        "https://www.itv.com/news/london/2025-02-03/london-zoo-welcomes-endangered-froglets-after-dramatic-rescue",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0282",
+    "aid": "AMP-008",
+    "sys": "生存",
+    "f": "只有十几克重，却预计能活过100岁。",
+    "d": "法国一个洞穴实验室从1958年起每周记录洞螈的出生和死亡。分析50多年的数据后，研究者算出：成体平均寿命约68.5年，预测最长寿命超过100年，约15.6岁才性成熟，平均每12.5年才产一次卵（约35枚）。令人意外的是，它的基础代谢和抗氧化能力都不足以解释为什么这么长寿。",
+    "h": "在两栖动物中，只有体重比它大上千倍的大鲵寿命能与它相比。",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Voituron et al. 2011，Biology Letters 7:105（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3030882",
+        "论文"
+      ],
+      [
+        "国家地理：The olm, the blind cave salamander that lives to 100",
+        "https://www.nationalgeographic.com/science/article/the-olm-the-blind-cave-salamander-that-lives-to-100",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0283",
+    "aid": "AMP-008",
+    "sys": "代谢",
+    "f": "极度“宅”：有一只在同一个地方几乎待了7年，还能10年不吃东西。",
+    "d": "布达佩斯罗兰大学的潜水员在波黑一处洞穴里给洞螈做标记重捕，跟踪了8年。大多数个体几年里移动不超过10米，其中一只在约7年里几乎没离开原地。洞穴里食物稀少，研究者指出洞螈可以长达10年不进食。",
+    "h": "",
+    "m": "",
+    "w": "在食物极少的洞穴里，不动就是最好的省能方式。",
+    "src": [
+      [
+        "Science News：One blind, aquatic salamander may have sat mostly still for seven years",
+        "https://www.sciencenews.org/article/blind-aquatic-salamander-may-have-sat-mostly-still-seven-years",
+        "媒体"
+      ],
+      [
+        "佛蒙特大学野外两栖爬行动物课程博客：Here be dragons",
+        "https://blog.uvm.edu/bmosher1-fieldherp/2020/08/05/here-be-dragons/",
+        "大学"
+      ]
+    ],
+    "st": "待核实",
+    "note": "原始论文为 Balázs et al. 2020，Journal of Zoology，尚未直接核对；“10年不吃”需补原始研究。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0284",
+    "aid": "AMP-008",
+    "sys": "遗传",
+    "f": "一辈子保持幼体模样：成年后仍留着红色的羽状外鳃。",
+    "d": "洞螈是“幼态持续”的代表：性成熟后依然保留幼体的特征，比如头两侧红色的羽毛状外鳃，终生生活在水中。它双眼退化、皮肤缺少色素，呈淡粉色，所以被叫作“人鱼”。",
+    "h": "",
+    "m": "",
+    "w": "地下河水环境稳定，保留幼体形态、终生在水中生活即可。",
+    "src": [
+      [
+        "国家地理：The olm, the blind cave salamander that lives to 100",
+        "https://www.nationalgeographic.com/science/phenomena/2010/07/20/the-olm-the-blind-cave-salamander-that-lives-to-100/",
+        "媒体"
+      ],
+      [
+        "Voituron et al. 2011，Biology Letters 7:105（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3030882",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0285",
+    "aid": "AMP-009",
+    "sys": "繁殖",
+    "f": "妈妈把每只蝌蚪背到单独的小水坑，再定期回来喂自己产的“营养卵”。",
+    "d": "雌蛙在落叶层产卵后，由雄蛙看护约7到10天，期间雄蛙会往卵上排尿保湿。卵孵化后，雌蛙把蝌蚪一只只背到叶腋积水等小水坑里，每只一个坑，然后定期回来给每只蝌蚪产下未受精的卵作食物，持续约6周，直到蝌蚪变态。属名Oophaga的意思就是“吃卵的”。",
+    "h": "",
+    "m": "",
+    "w": "叶腋小水坑里几乎没有食物，蝌蚪完全依赖母亲喂养。",
+    "src": [
+      [
+        "Stynoski et al. 2014，Ecology 95:587",
+        "https://repositorioslatinoamericanos.uchile.cl/handle/2250/4529098",
+        "论文"
+      ],
+      [
+        "美国生态学会博客：Strawberry poison frogs feed their babies poison eggs",
+        "https://www.esa.org/esablog/?p=9989",
+        "科研机构"
+      ],
+      [
+        "Science News：Mama frog's care includes a gift of poison",
+        "https://www.sciencenews.org/blog/wild-things/mama-frogs-care-includes-gift-poison",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0286",
+    "aid": "AMP-009",
+    "sys": "防御",
+    "f": "毒素不是自己造的：成蛙从吃的螨和蚂蚁里攒毒，再通过营养卵“传”给蝌蚪。",
+    "d": "草莓箭毒蛙皮肤里的生物碱毒素来自它吃的螨、蚂蚁、甲虫和马陆。研究发现，营养卵中含有微量生物碱，母亲喂养的蝌蚪随着长大毒素越来越多；而人工喂无毒卵的蝌蚪则不含这些毒素。实验中，蜘蛛更不愿意吃母亲喂大的蝌蚪。",
+    "h": "",
+    "m": "箭毒蛙不是天生有毒，人工饲养、吃不到这些节肢动物的个体通常毒性很低。",
+    "w": "母亲把自己的化学武器分给后代，让蝌蚪也受到保护。",
+    "src": [
+      [
+        "Stynoski et al. 2014，Ecology 95:587",
+        "https://repositorioslatinoamericanos.uchile.cl/handle/2250/4529098",
+        "论文"
+      ],
+      [
+        "Stynoski et al. 2014，Biology Letters 10:20140187（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4046375",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0287",
+    "aid": "AMP-010",
+    "sys": "繁殖",
+    "f": "幼体靠啃妈妈的皮长大：妈妈的表皮会变厚变成“营养餐”。",
+    "d": "泰塔山蚓螈是卵生、直接发育的蚓螈。母亲育幼期间，皮肤外层变成原来的约两倍厚，里面充满脂肪。幼体孵出后用特化的牙齿把母亲的外层皮肤一点点剥下来吃掉。这是第一次观察到这种“母体皮食”行为，研究者认为它可能是蚓螈从产卵向胎生演化的中间一步。",
+    "h": "像哺乳动物靠乳汁，这里靠的是妈妈的皮。",
+    "m": "",
+    "w": "母亲不必在卵里预先储备大量卵黄，可以孵出后再持续供给营养。",
+    "src": [
+      [
+        "Kupfer et al. 2006，Nature 440:926：Parental investment by skin feeding in a caecilian amphibian",
+        "https://www.nature.com/articles/nature04403",
+        "论文"
+      ],
+      [
+        "Nature News（2006）：Amphibian 'worms' feed young their own flesh",
+        "https://www.nature.com/news/2006/060410/full/news060410-7.html",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
   }
 ]

@@ -75,6 +75,10 @@
         [
           "第7批：爬行纲新增 6 种（扬子鳄、棱皮龟、得州角蜥、普通双冠蜥、天堂金花蛇、楔齿蜥），16 条特点",
           true
+        ],
+        [
+          "第8批：两栖纲新增 6 种（弗氏玻璃蛙、苏里南负子蟾、达尔文蛙、洞螈、草莓箭毒蛙、泰塔山蚓螈），12 条特点",
+          true
         ]
       ]
     },
@@ -358,7 +362,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 4,
+      "target": 10,
       "batch": 3,
       "candidates": [
         [
@@ -376,6 +380,30 @@
         [
           "中国大鲵",
           "Andrias davidianus"
+        ],
+        [
+          "弗氏玻璃蛙",
+          "Hyalinobatrachium fleischmanni"
+        ],
+        [
+          "苏里南负子蟾",
+          "Pipa pipa"
+        ],
+        [
+          "达尔文蛙",
+          "Rhinoderma darwinii"
+        ],
+        [
+          "洞螈",
+          "Proteus anguinus"
+        ],
+        [
+          "草莓箭毒蛙",
+          "Oophaga pumilio"
+        ],
+        [
+          "泰塔山蚓螈",
+          "Boulengerula taitana"
         ]
       ]
     },
