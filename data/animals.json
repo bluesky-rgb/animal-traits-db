@@ -726,5 +726,313 @@
       ]
     ],
     "upd": "2026-12-07"
+  },
+  {
+    "aid": "FIS-001",
+    "cn": "大白鲨",
+    "alias": "噬人鲨",
+    "en": "Great white shark",
+    "sci": "Carcharodon carcharias",
+    "cls": "软骨鱼纲",
+    "ord": "鼠鲨目",
+    "fam": "鼠鲨科",
+    "range": "世界各大洋，以温带海域为主",
+    "env": "海洋",
+    "size": "最大约6米，有未经证实的7米记录；体重可达约2吨",
+    "life": "70年以上",
+    "diet": "肉食：甲壳类、软体动物、海鸟、海龟，以及海狮、海豹、海豚等海洋哺乳动物",
+    "iucn": "易危（VU）",
+    "cn_protect": "待查",
+    "src": [
+      [
+        "佛罗里达自然历史博物馆：White shark",
+        "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/white-shark/"
+      ],
+      [
+        "国家地理：Great white shark",
+        "https://www.nationalgeographic.com/animals/fish/facts/great-white-shark"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "FIS-002",
+    "cn": "伏打电鳗",
+    "alias": "电鳗（2019年拆分后的新种之一）",
+    "en": "Volta's electric eel",
+    "sci": "Electrophorus voltai",
+    "cls": "辐鳍鱼纲",
+    "ord": "电鳗目（裸背电鳗目）",
+    "fam": "电鳗科（裸背电鳗科）",
+    "range": "南美洲巴西高原上大致向北流的河流，以及圭亚那高原向南流的河流",
+    "env": "淡水湿地",
+    "size": "电鳗属体长可达约2.5米",
+    "life": "待补",
+    "diet": "肉食：主要吃鱼",
+    "iucn": "待补",
+    "cn_protect": "非中国原生物种，不涉及",
+    "src": [
+      [
+        "de Santana et al. 2019，Nature Communications 10:4000",
+        "https://pmc.ncbi.nlm.nih.gov/articles/pmid/31506444"
+      ],
+      [
+        "康奈尔大学新闻（2019）",
+        "https://news.cornell.edu/node/313316"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "FIS-003",
+    "cn": "射水鱼",
+    "alias": "横带射水鱼",
+    "en": "Banded archerfish",
+    "sci": "Toxotes jaculatrix",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲈形目",
+    "fam": "射水鱼科",
+    "range": "印度-西太平洋的红树林和河口（待补来源）",
+    "env": "淡水湿地",
+    "size": "待补",
+    "life": "待补",
+    "diet": "水生和陆生小动物，会射落水面上方的昆虫",
+    "iucn": "待补",
+    "cn_protect": "待查",
+    "src": [
+      [
+        "Newport & Schuster：Archerfish vision（牛津大学）",
+        "https://www.biology.ox.ac.uk/node/1973866"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "FIS-004",
+    "cn": "大弹涂鱼",
+    "alias": "跳跳鱼",
+    "en": "Blue-spotted mudskipper",
+    "sci": "Boleophthalmus pectinirostris",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲈形目",
+    "fam": "虾虎鱼科（背眼虾虎鱼亚科）",
+    "range": "包括中国沿海在内的西太平洋滩涂（分布细节待补）",
+    "env": "淡水湿地",
+    "size": "待补",
+    "life": "待补",
+    "diet": "待补",
+    "iucn": "待补",
+    "cn_protect": "未列入",
+    "src": [
+      [
+        "You et al. 2014，Nature Communications 5:5594",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4268706"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "FIS-005",
+    "cn": "眼斑双锯鱼",
+    "alias": "公子小丑鱼",
+    "en": "Clown anemonefish",
+    "sci": "Amphiprion ocellaris",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲈形目",
+    "fam": "雀鲷科",
+    "range": "印度-西太平洋珊瑚礁（待补）",
+    "env": "海洋",
+    "size": "待补",
+    "life": "待补",
+    "diet": "会吃宿主海葵的死触手以及海葵捕获后吃剩的猎物",
+    "iucn": "待补",
+    "cn_protect": "未列入",
+    "src": [
+      [
+        "佛罗里达自然历史博物馆：Clown anemonefish",
+        "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/amphiprion-ocellaris"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "FIS-006",
+    "cn": "膨腹海马",
+    "alias": "大腹海马",
+    "en": "Pot-bellied seahorse",
+    "sci": "Hippocampus abdominalis",
+    "cls": "辐鳍鱼纲",
+    "ord": "海龙目",
+    "fam": "海龙科",
+    "range": "澳大利亚和新西兰沿海（待补来源）",
+    "env": "海洋",
+    "size": "待补",
+    "life": "待补",
+    "diet": "待补",
+    "iucn": "待补",
+    "cn_protect": "海马属所有种列入2021年《国家重点保护野生动物名录》（级别待核对）",
+    "src": [
+      [
+        "悉尼大学新闻（2015）：Male seahorse and human pregnancies remarkably alike",
+        "https://www.sydney.edu.au/news-opinion/news/2015/09/02/male-seahorse-and-human-pregnancies-remarkably-alike.html"
+      ],
+      [
+        "陈金锋等 2023，《生物多样性》：国家重点保护野生动物名录与其他保护名录对比分析",
+        "https://www.biodiversity-science.net/article/2023/1005-0094/1005-0094-31-6-22639/T1.html"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "FIS-007",
+    "cn": "红鳍东方鲀",
+    "alias": "河鲀、虎河豚",
+    "en": "Japanese pufferfish (Tiger puffer)",
+    "sci": "Takifugu rubripes",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲀形目",
+    "fam": "鲀科",
+    "range": "西北太平洋，包括中国、日本、朝鲜半岛沿海（待补来源）",
+    "env": "海洋",
+    "size": "待补",
+    "life": "待补",
+    "diet": "待补",
+    "iucn": "待补",
+    "cn_protect": "未列入保护名录；食用受管控：2016年起有条件放开养殖红鳍东方鲀的加工经营",
+    "src": [
+      [
+        "Aparicio et al. 2002，Science 297:1301",
+        "https://ui.adsabs.harvard.edu/abs/2002Sci...297.1301A/abstract"
+      ],
+      [
+        "澎湃新闻（2017）：河豚鱼养殖“有限解禁”半年后",
+        "https://www.thepaper.cn/newsDetail_forward_1619954"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "AMP-001",
+    "cn": "墨西哥钝口螈",
+    "alias": "美西螈、六角恐龙",
+    "en": "Axolotl",
+    "sci": "Ambystoma mexicanum",
+    "cls": "两栖纲",
+    "ord": "有尾目",
+    "fam": "钝口螈科",
+    "range": "仅见于墨西哥城南部的霍奇米尔科湖水系（另一原产地查尔科湖已被排干）",
+    "env": "淡水湿地",
+    "size": "体长15到45厘米，体重约60到230克",
+    "life": "野外10到15年",
+    "diet": "肉食",
+    "iucn": "极危（CR），野外仅约50到1000只成体",
+    "cn_protect": "非中国原生物种，不涉及",
+    "src": [
+      [
+        "国家地理：Axolotl",
+        "https://www.nationalgeographic.com/animals/amphibians/facts/axolotl"
+      ],
+      [
+        "伦敦自然历史博物馆：Axolotls, amphibians that never grow up",
+        "https://nhm.ac.uk/discover/axolotls-amphibians-that-never-grow-up.html"
+      ],
+      [
+        "国际保护协会：Facts about axolotls",
+        "https://www.conservation.org/axolotl-facts"
+      ],
+      [
+        "PBS Nature：Axolotl fact sheet",
+        "https://www.pbs.org/wnet/nature/blog/axolotl-fact-sheet"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "AMP-002",
+    "cn": "林蛙",
+    "alias": "北美林蛙",
+    "en": "Wood frog",
+    "sci": "Lithobates sylvaticus",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "蛙科",
+    "range": "北美洲，向北越过北极圈到达阿拉斯加",
+    "env": "极地高寒",
+    "size": "体长不到约7.5厘米",
+    "life": "待补",
+    "diet": "待补",
+    "iucn": "待补",
+    "cn_protect": "非中国原生物种，不涉及",
+    "src": [
+      [
+        "Larson et al. 2014，Journal of Experimental Biology 217:2193",
+        "https://pubmed.ncbi.nlm.nih.gov/24737762/"
+      ],
+      [
+        "Audubon：Frogs freeze to survive Alaskan winter",
+        "https://audubon.org/news/frogs-freeze-survive-alaskan-winter"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "AMP-003",
+    "cn": "金色箭毒蛙",
+    "alias": "恐怖毒蛙",
+    "en": "Golden poison frog",
+    "sci": "Phyllobates terribilis",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "箭毒蛙科",
+    "range": "哥伦比亚太平洋沿岸一小片雨林",
+    "env": "森林雨林",
+    "size": "约5厘米，是最大的箭毒蛙之一",
+    "life": "野外约10年",
+    "diet": "苍蝇、蟋蟀、蚂蚁、白蚁和甲虫等",
+    "iucn": "濒危（EN）",
+    "cn_protect": "非中国原生物种，不涉及",
+    "src": [
+      [
+        "国家地理：Golden poison frog",
+        "https://www.nationalgeographic.com/animals/amphibians/facts/golden-poison-frog"
+      ],
+      [
+        "Nowacki & Doan 2012，Catalogue of American Amphibians and Reptiles（得克萨斯大学存档）",
+        "https://repositories.lib.utexas.edu/bitstream/handle/2152/45165/0888_Phyllobates_terribilis.pdf?sequence=1"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "AMP-004",
+    "cn": "中国大鲵",
+    "alias": "娃娃鱼",
+    "en": "Chinese giant salamander",
+    "sci": "Andrias davidianus",
+    "cls": "两栖纲",
+    "ord": "有尾目",
+    "fam": "隐鳃鲵科",
+    "range": "中国；按2019年新分类，该学名指长江北部及四川一带的种群",
+    "env": "淡水湿地",
+    "size": "可超过1.8米（最大纪录现归为华南大鲵）",
+    "life": "待补",
+    "diet": "以鱼为主",
+    "iucn": "极危（CR）",
+    "cn_protect": "国家二级（2021年名录）",
+    "src": [
+      [
+        "Turvey et al. 2019，Ecology and Evolution",
+        "https://ui.adsabs.harvard.edu/abs/2019EcoEv...910070T"
+      ],
+      [
+        "封面新闻：大鲵野外种群首份数据报告",
+        "https://cbgc.scol.com.cn/news/5551710"
+      ],
+      [
+        "ZSL新闻（2024）",
+        "https://zsl.org/news-and-events/news/critically-endangered-chinese-giant-salamander-revealed-be-multiple-species"
+      ]
+    ],
+    "upd": "2026-12-07"
   }
 ]

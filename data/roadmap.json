@@ -42,7 +42,7 @@
         ],
         [
           "第3批：鱼类和两栖类 11 种",
-          false
+          true
         ],
         [
           "第4批：昆虫纲和蛛形纲 10 种",
@@ -255,10 +255,6 @@
           "Carcharodon carcharias"
         ],
         [
-          "电鳗",
-          "Electrophorus electricus"
-        ],
-        [
           "射水鱼",
           "Toxotes jaculatrix"
         ],
@@ -277,6 +273,10 @@
         [
           "红鳍东方鲀",
           "Takifugu rubripes"
+        ],
+        [
+          "伏打电鳗",
+          "Electrophorus voltai"
         ]
       ]
     },

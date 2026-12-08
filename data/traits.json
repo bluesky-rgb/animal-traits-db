@@ -1898,5 +1898,685 @@
     "st": "已核实",
     "note": "“独自登岛建立种群”的推测需补来源",
     "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0073",
+    "aid": "FIS-001",
+    "sys": "代谢",
+    "f": "大白鲨是“温血”鱼，能让身体温度高于周围的海水。",
+    "d": "大白鲨和其他几种鼠鲨目鲨鱼一样具有体内产热能力，能把部分身体维持在比海水更高的温度。",
+    "h": "人是恒温动物；绝大多数鱼的体温和水温差不多。",
+    "m": "“鲨鱼都是冷血动物”。",
+    "w": "研究者普遍认为，较高的肌肉温度能带来更强的爆发力，并让它们在冷水海域也能活跃捕猎。",
+    "src": [
+      [
+        "佛罗里达自然历史博物馆：White shark",
+        "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/white-shark/",
+        "博物馆"
+      ],
+      [
+        "IFAW：Great white sharks",
+        "https://www.ifaw.org/uk/animals/great-white-sharks",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“温血带来更强爆发力”的解释需补研究来源",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0074",
+    "aid": "FIS-001",
+    "sys": "感官",
+    "f": "鲨鱼嗅觉灵敏，但并不比其他鱼类强多少，“一公里外闻到一滴血”是夸张说法。",
+    "d": "佛罗里达大西洋大学2010年测试了多种鲨鱼和鳐鱼的嗅觉灵敏度，发现与普通硬骨鱼相当。研究者说，它们无法在一个奥运标准泳池里闻出一滴东西。",
+    "h": "",
+    "m": "“鲨鱼能闻到一公里外的一滴血”。",
+    "w": "鲨鱼的鼻腔表面积确实很大，人们因此推断它们嗅觉超群，但实测结果并不支持这一推断。",
+    "src": [
+      [
+        "Inside Science（美国物理联合会，2010）：Shark smell myth found fishy",
+        "https://www.aip.org/inside-science/shark-smell-myth-found-fishy",
+        "媒体"
+      ],
+      [
+        "Live Science：Shark smell myth found fishy",
+        "https://www.livescience.com/8797-shark-smell-myth-fishy.html",
+        "媒体"
+      ]
+    ],
+    "st": "待核实",
+    "note": "需补原始论文（Meredith & Kajiura 2010，Journal of Experimental Biology）",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0075",
+    "aid": "FIS-001",
+    "sys": "感官",
+    "f": "吻部的“洛伦兹壶腹”能感知猎物肌肉和心跳产生的微弱电场。",
+    "d": "这是一种电感受器官。大白鲨的体色上深下浅（反荫蔽色），皮肤由“皮齿”组成，都是帮助捕猎的适应。",
+    "h": "人没有电感受能力。",
+    "m": "",
+    "w": "即使猎物躲在看不见的地方，也会因肌肉活动泄露电信号。",
+    "src": [
+      [
+        "太平洋水族馆：Great white shark",
+        "https://www.aquariumofpacific.org/onlinelearningcenter/species/great_white_shark",
+        "动物园/水族馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "电场灵敏度的具体数值待补",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0076",
+    "aid": "FIS-001",
+    "sys": "繁殖",
+    "f": "繁殖极慢：雌鲨可能要到30岁左右才开始繁殖，每2到3年才生一胎。",
+    "d": "每胎2到17条幼鲨，出生时约1米长，一出生就能独立生活。",
+    "h": "",
+    "m": "",
+    "w": "长寿、晚熟、少生，使大白鲨种群一旦被过度捕捞就很难恢复，这也是它被列为易危的重要原因。",
+    "src": [
+      [
+        "国家地理：Great white shark",
+        "https://www.nationalgeographic.com/animals/fish/facts/great-white-shark",
+        "媒体"
+      ],
+      [
+        "佛罗里达自然历史博物馆：White shark",
+        "https://www.flmnh.ufl.edu/fish/sharks/white/embryo.htm",
+        "博物馆"
+      ]
+    ],
+    "st": "待核实",
+    "note": "“30岁开始繁殖”仅为部分估计，需补寿命和性成熟年龄的研究（如放射性碳测龄研究）",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0077",
+    "aid": "FIS-002",
+    "sys": "防御",
+    "f": "放电可达860伏，是已知最强的生物发电者。",
+    "d": "2019年的研究发现，过去被当成一个物种的电鳗其实至少有3种，其中新命名的伏打电鳗实测放电达860伏，远高于此前电鳗650伏的纪录。电鳗放电电压高但电流不大（约1安培），研究者被电过多次。",
+    "h": "美国家用插座是110伏，中国是220伏。",
+    "m": "",
+    "w": "高压电既能击晕猎物，也能吓退天敌。",
+    "src": [
+      [
+        "de Santana et al. 2019，Nature Communications 10:4000：Unexpected species diversity in electric eels",
+        "https://pmc.ncbi.nlm.nih.gov/articles/pmid/31506444",
+        "论文"
+      ],
+      [
+        "康奈尔大学新闻（2019）",
+        "https://news.cornell.edu/node/313316",
+        "大学"
+      ],
+      [
+        "FAPESP（圣保罗研究基金会，2019）",
+        "https://agencia.fapesp.br/31386/",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0078",
+    "aid": "FIS-002",
+    "sys": "代谢",
+    "f": "电鳗不是鳗鱼，它和鲶鱼、鲤鱼的亲缘关系反而更近。",
+    "d": "电鳗属于南美的裸背电鳗类（一类“刀鱼”），只是身体细长像鳗。同一类群里有220多种南美刀鱼也会放电，但多是用来交流和探测的弱电。",
+    "h": "",
+    "m": "“电鳗是一种鳗鱼”。",
+    "w": "",
+    "src": [
+      [
+        "史密森尼国家动物园：Electric eel",
+        "https://nationalzoo.si.edu/node/10093",
+        "动物园/水族馆"
+      ],
+      [
+        "FAPESP（2019）",
+        "https://agencia.fapesp.br/index.php/31386",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0079",
+    "aid": "FIS-002",
+    "sys": "生存",
+    "f": "电鳗必须浮上水面呼吸空气，大约每10分钟一次，约80%的氧气靠嘴吸入空气获得。",
+    "d": "它们的口腔布满血管，能直接从空气中吸收氧气，鳃只是次要的呼吸器官。不及时换气，电鳗会被淹死。",
+    "h": "",
+    "m": "“鱼都用鳃呼吸”。",
+    "w": "能呼吸空气，就能在溶氧很低的浑浊水塘和沼泽里生活。",
+    "src": [
+      [
+        "伦敦自然历史博物馆：How do electric eels work?",
+        "https://wifi.nhm.ac.uk/discover/how-do-electric-eels-work.html",
+        "博物馆"
+      ],
+      [
+        "史密森尼国家动物园：Electric eel",
+        "https://nationalzoo.si.edu/node/10093",
+        "动物园/水族馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "资料多基于2019年拆分前的“电鳗”整体，需确认伏打电鳗同样适用",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0080",
+    "aid": "FIS-002",
+    "sys": "沟通",
+    "f": "向来被认为独来独往的电鳗，被发现会成群合作捕猎。",
+    "d": "在巴西亚马孙一处小湖里，研究者观察到上百条伏打电鳗围成大圈，把成千上万条小脂鲤赶成一团，然后由2到10条电鳗组成的小队冲上前同时放电，把小鱼电得跃出水面。研究者称，已知会合作捕猎的鱼类只有约10种。",
+    "h": "像狼群和虎鲸那样分工合作。",
+    "m": "“电鳗都是独居捕猎者”。",
+    "w": "合作捕猎能一次性控制大量小鱼，是资源集中时的高效策略。电鳗如何协调行动仍是未解之谜。",
+    "src": [
+      [
+        "Bastos et al. 2021，Ecology and Evolution 11:1088：Social predation in electric eels",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7863634",
+        "论文"
+      ],
+      [
+        "史密森尼学会新闻（2021）：Scientists discover electric eels hunting in a group",
+        "https://si.edu/es/newsdesk/releases/scientists-discover-electric-eels-hunting-group",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0081",
+    "aid": "FIS-003",
+    "sys": "运动",
+    "f": "能从水中喷出水柱，把水面上方最高约2米处的昆虫打落，还会自动修正光的折射。",
+    "d": "射水鱼瞄准时眼睛在水下，看到的目标位置因折射而偏移，误差最高可达约25度，它们会提前调整射击角度来补偿。训练有素的个体在65厘米内几乎百发百中。它们具体如何修正折射，学界仍有不同假说。",
+    "h": "人在岸上叉鱼时也要“往下瞄”才能叉中，道理相同，方向相反。",
+    "m": "",
+    "w": "把空中的昆虫纳入食谱，减少与其他鱼的竞争。",
+    "src": [
+      [
+        "Newport & Schuster：Archerfish vision综述（牛津大学存档）",
+        "https://ora.ox.ac.uk/objects/uuid:1c55ccb3-a1fa-423c-96b1-fbde474b3d46/files/rqz20ss60b",
+        "论文"
+      ],
+      [
+        "Dill 1977（Toxotes chatareus）射水鱼折射研究",
+        "https://link.springer.com/doi/10.1007/BF00361900",
+        "论文"
+      ],
+      [
+        "eLife预印本：射水鱼折射修正研究",
+        "https://elifesciences.org/reviewed-preprints/92909v1",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "部分研究对象为另一种射水鱼（T. chatareus），射程和准确率数据需按物种核对",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0082",
+    "aid": "FIS-003",
+    "sys": "神经",
+    "f": "射水鱼能通过观看同伴射击来学会打移动的目标。",
+    "d": "研究发现，射水鱼看同伴练习射击运动目标后，自己也能更快掌握。它们还要在空气-水界面折射的干扰下判断目标的真实大小和距离，研究者认为这相当于“学会了折射定律”。",
+    "h": "人类通常要在学校里才学到折射定律。",
+    "m": "",
+    "w": "射水鱼常成群生活，抢先打下猎物还要防止被同伴抢走，快速学习和判断很重要。",
+    "src": [
+      [
+        "Schuster 2018，Journal of Experimental Biology：Hunting in archerfish – an ecological perspective",
+        "https://cob.silverchair.com/jeb/article-pdf/221/24/jeb159723/1905493/jeb159723.pdf",
+        "论文"
+      ],
+      [
+        "Journal of Experimental Biology评述：When spitting is a matter of life and death",
+        "https://cob.silverchair.com/jeb/article/207/25/vii/15100/WHEN-SPITTING-IS-A-MATTER-OF-LIFE-AND-DEATH",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "Schuster et al. 2006（Current Biology）原文待补",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0083",
+    "aid": "FIS-004",
+    "sys": "生存",
+    "f": "能离开水在泥滩上活动，用空气呼吸，对氨的耐受力也比一般鱼高。",
+    "d": "2014年中国科研团队主导测序了4种弹涂鱼的基因组，发现它们在免疫、氨排泄、视觉等方面都有与“上岸”相关的基因变化，例如先天免疫基因扩增，可能用来抵御陆地上的病原体。大弹涂鱼在弹涂鱼中算偏水生的，在陆上的时间比另一些种类少。",
+    "h": "人离开空气就无法呼吸；弹涂鱼离开水仍能活动。",
+    "m": "“弹涂鱼都是整天待在岸上的”。不同种类差别很大，大弹涂鱼更多时间在水中。",
+    "w": "退潮后的滩涂食物丰富、竞争者少。弹涂鱼被视为研究脊椎动物“从水到陆”演化的活模型。",
+    "src": [
+      [
+        "You et al. 2014，Nature Communications 5:5594：Mudskipper genomes provide insights into the terrestrial adaptation of amphibious fishes",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4268706",
+        "论文"
+      ],
+      [
+        "弹涂鱼基因组与转录组综述（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5836032",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0084",
+    "aid": "FIS-004",
+    "sys": "感官",
+    "f": "为了在空气中看东西，弹涂鱼的部分视觉相关基因发生了丢失或突变。",
+    "d": "鱼眼原本适应水下成像，弹涂鱼的基因组显示，与在空气中视物相关的视觉基因出现了差异性丢失或变异。",
+    "h": "",
+    "m": "",
+    "w": "在空气和水中看东西需要不同的光学条件，常在岸上活动就要“换一副眼睛”。",
+    "src": [
+      [
+        "You et al. 2014，Nature Communications 5:5594",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4268706",
+        "论文"
+      ],
+      [
+        "三种弹涂鱼染色体级基因组比较研究（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10982859",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0085",
+    "aid": "FIS-005",
+    "sys": "繁殖",
+    "f": "所有小丑鱼出生时都是雄性；群里最大的是雌鱼，雌鱼死了，最大的雄鱼会变成雌鱼。",
+    "d": "一只海葵上的小丑鱼群有严格等级：最大的是雌鱼，第二大的是繁殖雄鱼，其余是不繁殖的小雄鱼。只有这两条参与繁殖。雌鱼一旦死亡，繁殖雄鱼会变性为雌鱼，下一条最大的雄鱼升为繁殖雄鱼。",
+    "h": "人的性别出生时就确定了。",
+    "m": "电影《海底总动员》里妈妈去世后，爸爸马林照样当爸爸。按真实生物学，他会变成雌鱼。",
+    "w": "小丑鱼一辈子守在一小片海葵附近，很难找到新配偶，能改变性别就能保证群体里一直有繁殖的一对。",
+    "src": [
+      [
+        "佛罗里达自然历史博物馆：Clown anemonefish",
+        "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/clown-anemonefish/",
+        "博物馆"
+      ],
+      [
+        "埃克塞特大学新闻（2017）：Clownfish males become fierce females",
+        "https://news-archive.exeter.ac.uk/2017/july/title_594884_en.html",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0086",
+    "aid": "FIS-005",
+    "sys": "防御",
+    "f": "住在会蜇人的海葵里却不被蜇，靠的是身上一层特殊的黏液。",
+    "d": "每条小丑鱼会和一只特定的海葵建立关系，让自己的黏液逐渐适应海葵的刺细胞。海葵保护小丑鱼和它的卵，小丑鱼则吃海葵的死触手和剩食。黏液的确切作用机制至今仍未完全弄清。",
+    "h": "",
+    "m": "",
+    "w": "互利共生：小丑鱼获得安全的家，海葵获得清洁和食物残渣。",
+    "src": [
+      [
+        "佛罗里达自然历史博物馆：Clown anemonefish",
+        "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/amphiprion-ocellaris",
+        "博物馆"
+      ],
+      [
+        "国家地理（2010）：Clownfish and anemone symbiotic relationship",
+        "https://www.nationalgeographic.com/magazine/article/clownfish-anemone-symbiotic-relationship",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0087",
+    "aid": "FIS-006",
+    "sys": "繁殖",
+    "f": "由海马爸爸怀孕：雌海马把卵产进雄性的育儿袋，雄性孵育约24天后“生产”。",
+    "d": "膨腹海马的育儿袋是海马中结构最复杂的。2015年悉尼大学的研究发现，怀孕期间雄海马会向胚胎输送营养（尤其是富含能量的脂质），育儿袋里的基因表达变化与哺乳动物和胎生爬行动物怀孕时有不少相似之处。一只雄海马的育儿袋里可同时有上千个胚胎。",
+    "h": "研究者说，海马爸爸做的很多事，和人类妈妈怀孕时一样。",
+    "m": "",
+    "w": "海马和海龙是已知唯一由雄性怀孕的脊椎动物类群。雄性承担孕育，雌性可以更快准备下一批卵（推测）。",
+    "src": [
+      [
+        "Whittington et al. 2015，Molecular Biology and Evolution 32:3114：Seahorse brood pouch transcriptome reveals common genes associated with vertebrate pregnancy",
+        "https://pubmed.ncbi.nlm.nih.gov/26330546/",
+        "论文"
+      ],
+      [
+        "悉尼大学新闻（2015）",
+        "https://www.sydney.edu.au/news-opinion/news/2015/09/02/male-seahorse-and-human-pregnancies-remarkably-alike.html",
+        "大学"
+      ],
+      [
+        "悉尼大学新闻（2020）：Male seahorses transport nutrients to embryos",
+        "https://sydney.edu.au/news-opinion/news/2020/07/12/male-seahorses-transport-nutrients-to-embryos-research.html",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“雌性更快准备下一批卵”为推测，需补来源",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0088",
+    "aid": "FIS-006",
+    "sys": "循环",
+    "f": "怀孕的雄海马育儿袋里会长出新的血管，像胎盘一样给胚胎供氧、排出二氧化碳。",
+    "d": "2021年发表在《胎盘》期刊上的研究在显微镜下观察了不同孕期的育儿袋，发现随着胚胎长大，育儿袋内壁会生长出细小血管，满足胚胎越来越大的耗氧需求。",
+    "h": "人类胎盘同样负责给胎儿输送氧气和清除废物，但海马没有脐带。",
+    "m": "",
+    "w": "育儿袋是封闭的，胚胎没法直接从海水中获得氧气，必须由父亲供应。",
+    "src": [
+      [
+        "悉尼大学新闻（2021）：Pregnant male seahorses support growing babies by forming placenta",
+        "https://www.sydney.edu.au/news-opinion/news/2021/09/20/pregnant-male-seahorses-support-growing-babies-by-forming-placen.html",
+        "大学"
+      ],
+      [
+        "膨腹海马育儿袋形态研究（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5646163",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0089",
+    "aid": "FIS-007",
+    "sys": "防御",
+    "f": "河鲀毒素不是河鲀自己合成的，而是来自体内共生的细菌和食物，人工养殖的河鲀毒性因此会低很多。",
+    "d": "河鲀毒素是一种能阻断神经信号的剧毒物质，集中在肝脏和卵巢等内脏里。在中国，卫生部门1990年规定河豚鱼不得流入市场；2016年农业部和食药监总局发文，只有条件放开养殖红鳍东方鲀和养殖暗纹东方鲀的加工经营，而且必须来自备案的养殖基地和加工企业。野生河鲀仍不能上市。",
+    "h": "",
+    "m": "“养殖河鲀就一定没毒，可以自己随便处理”。养殖河鲀也必须由有资质的企业加工，私自宰杀仍有中毒风险。",
+    "w": "毒素让大多数捕食者不敢吃它。",
+    "src": [
+      [
+        "Petsko 2002，Genome Biology 3:comment1012：Fish tale",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC139403",
+        "论文"
+      ],
+      [
+        "澎湃新闻（2017）：河豚鱼养殖“有限解禁”半年后",
+        "https://www.thepaper.cn/newsDetail_forward_1619954",
+        "媒体"
+      ],
+      [
+        "地方市场监管通知（引《关于有条件放开养殖红鳍东方鲀和养殖暗纹东方鲀加工经营的通知》农办渔〔2016〕53号）",
+        "https://www.pharnexcloud.com/data/zcfg_9dd39a03e612834df9b4c72083f9dd6d.html",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“养殖河鲀毒性低”的研究来源待补；政策原文链接待补（目前为转引）",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0090",
+    "aid": "FIS-007",
+    "sys": "遗传",
+    "f": "基因组只有人类的约七分之一，却有和人类差不多数量的基因，是已知最小的脊椎动物基因组之一。",
+    "d": "1993年诺贝尔奖得主悉尼·布伦纳团队测得红鳍东方鲀基因组约4亿个碱基，比人类小约7.5倍，重复序列很少。2002年发表的草图是继人类之后第一个公开的脊椎动物基因组，研究者借助它来寻找人类基因。",
+    "h": "人类基因组约30亿个碱基，其中大量是重复序列。",
+    "m": "",
+    "w": "基因组为什么这么精简，仍是研究中的问题。",
+    "src": [
+      [
+        "Brenner et al. 1993，Nature 366:265：Characterization of the pufferfish (Fugu) genome as a compact model vertebrate genome",
+        "https://www.nature.com/articles/366265a0",
+        "论文"
+      ],
+      [
+        "Aparicio et al. 2002，Science 297:1301：Whole-genome shotgun assembly and analysis of the genome of Fugu rubripes",
+        "https://ui.adsabs.harvard.edu/abs/2002Sci...297.1301A/abstract",
+        "论文"
+      ],
+      [
+        "美国能源部联合基因组研究所新闻",
+        "https://jgi.doe.gov/?p=1008",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“人类基因组约30亿碱基”需补来源",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0091",
+    "aid": "AMP-001",
+    "sys": "再生",
+    "f": "断掉的四肢、心脏、脊髓甚至部分大脑都能再生，而且不留疤痕。",
+    "d": "被截肢的四肢能完整长回来，多次截肢后仍功能正常。疤痕会阻碍组织再生，墨西哥钝口螈不形成疤痕，这正是它成为再生研究热门对象的原因。它也是现存最古老的、能自我维持的实验室动物种群。",
+    "h": "人只能再生部分肝脏，伤口愈合后会留疤。",
+    "m": "",
+    "w": "有科学家推测，幼体在拥挤环境中常互相咬掉肢体，再生能力可能因此演化出来。",
+    "src": [
+      [
+        "国家地理：Axolotl",
+        "https://www.nationalgeographic.com/animals/amphibians/facts/axolotl",
+        "媒体"
+      ],
+      [
+        "伦敦自然历史博物馆：Axolotls",
+        "https://nhm.ac.uk/discover/axolotls-amphibians-that-never-grow-up.html",
+        "博物馆"
+      ],
+      [
+        "JSTOR Daily：The race to save the axolotl",
+        "https://daily.jstor.org/the-race-to-save-the-axolotl/",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“幼体互咬导致再生能力演化”为推测，需补来源",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0092",
+    "aid": "AMP-001",
+    "sys": "繁殖",
+    "f": "终生保持幼体模样，带着外鳃长大、繁殖，不经历变态。",
+    "d": "大多数蝾螈幼体在水中生活，长大后变态上岸。墨西哥钝口螈却一直保留外鳃和幼体特征，在水中成熟繁殖，这叫“幼态延续”。它最近的亲戚虎纹钝口螈成年后会上岸生活。",
+    "h": "",
+    "m": "“六角恐龙是一种鱼”。它是两栖动物，属于蝾螈。",
+    "w": "一直生活在稳定的湖泊里，留在水中比冒险上岸更有利（推测）。",
+    "src": [
+      [
+        "伦敦自然历史博物馆：Axolotls, amphibians that never grow up",
+        "https://nhm.ac.uk/discover/axolotls-amphibians-that-never-grow-up.html",
+        "博物馆"
+      ],
+      [
+        "国家地理：Axolotl",
+        "https://www.nationalgeographic.com/animals/amphibians/facts/axolotl",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“六角恐龙是鱼”这一误区的流行程度待核实",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0093",
+    "aid": "AMP-002",
+    "sys": "生存",
+    "f": "冬天身体最多约三分之二的水分结成冰，心跳和呼吸都停止，春天解冻后又活过来。",
+    "d": "阿拉斯加的林蛙最长可冻结约7个月。结冰前，肝脏会大量产生葡萄糖并输送到全身细胞，这种“糖浆”能防止细胞内部结冰和脱水。阿拉斯加种群的耐冻能力比加拿大南部和美国中西部的种群更强。",
+    "h": "人体组织一旦结冰，冰晶会刺破血管和细胞，造成冻伤坏死。",
+    "m": "",
+    "w": "大多数蛙在水底过冬，林蛙在陆地落叶下冻住过冬，春天解冻快，可以更早繁殖。",
+    "src": [
+      [
+        "Larson et al. 2014，Journal of Experimental Biology 217:2193：Wood frog adaptations to overwintering in Alaska",
+        "https://pubmed.ncbi.nlm.nih.gov/24737762/",
+        "论文"
+      ],
+      [
+        "美国国家公园管理局：Wood frog – Biological miracle",
+        "https://www.nps.gov/gaar/learn/nature/wood-frog-page-2.htm",
+        "政府机构"
+      ],
+      [
+        "Lab Animal（Nature）：评Costanzo 2013研究",
+        "https://www.nature.com/articles/laban.399",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0094",
+    "aid": "AMP-002",
+    "sys": "代谢",
+    "f": "入冬前会先反复冻结、解冻10到15次，每次都让体内的葡萄糖浓度升得更高。",
+    "d": "阿拉斯加费尔班克斯大学的研究首次在野外条件下追踪林蛙，发现秋天的多次冻融让组织中葡萄糖浓度比以往记录高出2到10倍，肌肉中平均高13倍，这可能是它们格外耐冻的原因。",
+    "h": "",
+    "m": "",
+    "w": "每一次冻结都会触发葡萄糖生产，反复“预演”让防冻剂越积越多。",
+    "src": [
+      [
+        "阿拉斯加大学费尔班克斯分校新闻（2014）：Alaska frogs stock up on glucose to survive extreme cold",
+        "https://uaf.edu/news/archives/news-archives-2010-2021/alaska-frogs.php",
+        "大学"
+      ],
+      [
+        "Larson et al. 2014，Journal of Experimental Biology",
+        "https://pubmed.ncbi.nlm.nih.gov/24737762/",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0095",
+    "aid": "AMP-003",
+    "sys": "防御",
+    "f": "一只野生金色箭毒蛙体内的毒素足以毒死10个成年人。",
+    "d": "它的皮肤含有箭毒蛙毒素，这是一种作用于神经和肌肉钠通道的剧毒。当地原住民曾用它的毒液涂抹吹箭。医学界正研究利用其毒素开发强效止痛药。",
+    "h": "",
+    "m": "",
+    "w": "鲜艳的金黄色是警告色，提醒捕食者别吃它。",
+    "src": [
+      [
+        "国家地理：Golden poison frog",
+        "https://www.nationalgeographic.com/animals/amphibians/facts/golden-poison-frog",
+        "媒体"
+      ],
+      [
+        "Nowacki & Doan 2012，Catalogue of American Amphibians and Reptiles",
+        "https://repositories.lib.utexas.edu/bitstream/handle/2152/45165/0888_Phyllobates_terribilis.pdf?sequence=1",
+        "大学"
+      ]
+    ],
+    "st": "待核实",
+    "note": "“毒死10人”的致死量估算需补原始文献（Myers, Daly & Malkin 1978）",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0096",
+    "aid": "AMP-003",
+    "sys": "代谢",
+    "f": "毒素来自野外的食物，人工饲养的金色箭毒蛙会失去毒性。",
+    "d": "科学家认为，箭毒蛙通过吃下带有植物毒素的昆虫来积累毒素。同类毒素还在新几内亚的几种鸟和一类甲虫身上发现过。",
+    "h": "",
+    "m": "“箭毒蛙天生有毒”。",
+    "w": "",
+    "src": [
+      [
+        "国家地理（2018）：How one man is working to save one of the world's most poisonous animals",
+        "https://www.nationalgeographic.com/animals/article/poison-dart-frogs-breeding-colombia-wildlife",
+        "媒体"
+      ]
+    ],
+    "st": "待核实",
+    "note": "需补毒素来源和圈养个体无毒的研究文献",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0097",
+    "aid": "AMP-004",
+    "sys": "生存",
+    "f": "世界上最大的两栖动物，但“中国大鲵”其实不是一个物种，而是至少3个、甚至多达9个物种。",
+    "d": "2019年英国伦敦动物学会和伦敦自然史博物馆利用博物馆标本的DNA研究发现，中国大鲵至少分为长江的中国大鲵、珠江的华南大鲵和黄山的一个未命名种；有记录以来最大的1.8米个体属于华南大鲵。2024年的研究进一步认为可能多达9个物种。",
+    "h": "最大个体比大多数成年人还高。",
+    "m": "“中国大鲵只有一种”。",
+    "w": "过去的人工养殖和放流把不同来源的大鲵混在一起，使种群遗传结构被打乱，分类工作因此格外困难。",
+    "src": [
+      [
+        "Turvey et al. 2019，Ecology and Evolution：Historical museum collections clarify the evolutionary history of cryptic species radiation in the world's largest amphibians",
+        "https://ui.adsabs.harvard.edu/abs/2019EcoEv...910070T",
+        "论文"
+      ],
+      [
+        "国家地理（2019）：World's largest amphibian identified as a unique species",
+        "https://www.nationalgeographic.com/animals/article/giant-salamander-new-species-worlds-largest-amphibian/",
+        "媒体"
+      ],
+      [
+        "伦敦动物学会新闻（2024）：Chinese giant salamander revealed to be multiple species",
+        "https://zsl.org/news-and-events/news/critically-endangered-chinese-giant-salamander-revealed-be-multiple-species",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0098",
+    "aid": "AMP-004",
+    "sys": "生存",
+    "f": "野外几乎找不到纯正的野生大鲵：一次覆盖97个县的4年调查只发现24只，而且都不是纯野生个体。",
+    "d": "研究者认为这些个体很可能是从养殖场逃逸或作为保护措施被放流的。过度捕捞以支撑大鲵养殖业，是野生种群崩溃的主要原因。",
+    "h": "",
+    "m": "“大鲵养殖规模大，所以这个物种不濒危”。养殖数量多，不代表野生种群安全。",
+    "w": "",
+    "src": [
+      [
+        "Mongabay（2018）：Chinese giant salamander is at least five species, all nearly extinct（引Turvey et al. 2018，Current Biology）",
+        "https://news.mongabay.com/2018/05/chinese-giant-salamander-is-at-least-five-species-all-nearly-extinct/",
+        "媒体"
+      ],
+      [
+        "伦敦动物学会新闻（2024）",
+        "https://zsl.org/news-and-events/news/critically-endangered-chinese-giant-salamander-revealed-be-multiple-species",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "Turvey et al. 2018（Current Biology）原文待补",
+    "upd": "2026-12-07"
   }
 ]
