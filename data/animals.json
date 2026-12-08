@@ -1929,7 +1929,7 @@
     "size": "可长到5米以上；研究中最大的一条为502厘米",
     "life": "至少272年，已知最长寿的脊椎动物；最大个体估计约392岁（误差±120年）",
     "diet": "肉食：鱼类、海豹、腐肉等",
-    "iucn": "资料不详（待核实）",
+    "iucn": "易危（VU，2020年由近危上调）",
     "cn_protect": "非中国原生物种",
     "src": [
       [
@@ -1939,6 +1939,10 @@
       [
         "牛津大学新闻：Greenland shark",
         "https://www.ox.ac.uk/node/510994"
+      ],
+      [
+        "Mongabay（2022）：Greenland shark gets long-awaited protection",
+        "https://news.mongabay.com/2022/10/greenland-shark-worlds-longest-living-vertebrate-gets-long-awaited-protection/"
       ]
     ],
     "upd": "2026-12-07"
@@ -2106,8 +2110,8 @@
     "fam": "角蜥科",
     "range": "美国中南部到墨西哥北部的干旱地区",
     "env": "陆地（沙漠、干旱草原）",
-    "size": "资料不详（待核实）",
-    "life": "资料不详",
+    "size": "成体吻肛长约7.5到13厘米，雌大雄小；最长记录全长约18厘米；体重约25到100克",
+    "life": "圈养通常约7年，有记录活到近9年；野外寿命资料较少",
     "diet": "以收获蚁等蚂蚁为主",
     "iucn": "无危（LC）",
     "cn_protect": "非中国原生物种",
@@ -2119,6 +2123,18 @@
       [
         "Comanns et al. 2015，J. R. Soc. Interface：Texas horned lizard as a model for a liquid diode",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC4535411"
+      ],
+      [
+        "俄克拉何马州野生动物保护局：Texas Horned Lizard",
+        "https://wildlifedepartment.com/wildlife/field-guide/reptiles/texas-horned-lizard"
+      ],
+      [
+        "德州农工大学金斯维尔分校 CKWRI：Management of Texas Horned Lizards",
+        "https://www.ckwri.tamuk.edu/sites/default/files/publication/pdfs/2022/bulletin2.pdf"
+      ],
+      [
+        "Animal Diversity Web：Phrynosoma cornutum（密歇根大学）",
+        "https://animaldiversity.org/accounts/Phrynosoma_cornutum/"
       ]
     ],
     "upd": "2026-12-07"
@@ -2134,8 +2150,8 @@
     "fam": "冠蜥科",
     "range": "中美洲到南美洲西北部的热带森林水边",
     "env": "陆地和淡水（河岸林）",
-    "size": "资料不详（待核实）",
-    "life": "资料不详",
+    "size": "吻肛长最长约20厘米，尾巴占全长的70%到75%，全长可达约80厘米",
+    "life": "圈养最长9年多；野外雄性多活4到6年，雌性可能更短",
     "diet": "杂食：昆虫、小型脊椎动物和植物",
     "iucn": "无危（LC）",
     "cn_protect": "非中国原生物种",
@@ -2143,6 +2159,10 @@
       [
         "Glasheen & McMahon 1996，Journal of Experimental Biology 199:2611",
         "https://cob.silverchair.com/jeb/article-pdf/199/12/2611/3392474/jexbio_199_12_2611.pdf"
+      ],
+      [
+        "Animal Diversity Web：Basiliscus basiliscus（密歇根大学）",
+        "https://animaldiversity.org/accounts/Basiliscus_basiliscus"
       ]
     ],
     "upd": "2026-12-07"
@@ -2189,7 +2209,7 @@
     "size": "新西兰最大的爬行动物：成年雄性约0.5米长，最重约1.5千克",
     "life": "平均约60年，可活到100岁",
     "diet": "肉食：昆虫（如沙螽）、蜘蛛、蜥蜴、海鸟蛋和雏鸟",
-    "iucn": "资料不详（新西兰国内评为“有风险-孑遗”）",
+    "iucn": "无危（LC，2019年评估）；新西兰国内评为“有风险-孑遗”",
     "cn_protect": "非中国原生物种",
     "src": [
       [
@@ -2203,6 +2223,10 @@
       [
         "Animal Diversity Web：Sphenodon punctatus（密歇根大学）",
         "https://animaldiversity.org/accounts/Sphenodon_punctatus/"
+      ],
+      [
+        "新西兰保护部 爬行动物图谱：Sphenodon punctatus",
+        "https://www.doc.govt.nz/our-work/reptiles-and-frogs-distribution/atlas/atlas-details/?SpeciesID=13232"
       ]
     ],
     "upd": "2026-12-07"
@@ -2278,7 +2302,7 @@
     "fam": "尖吻蟾科",
     "range": "智利和阿根廷西南部的温带雨林",
     "env": "陆地（森林溪流边）",
-    "size": "资料不详",
+    "size": "很小：雄性约22到28毫米，雌性约25到31毫米",
     "life": "资料不详",
     "diet": "小型无脊椎动物",
     "iucn": "濒危（EN）",
@@ -2291,6 +2315,10 @@
       [
         "IUCN：New action plan for the conservation of Darwin's frogs（2020）",
         "https://www.iucn.org/news/species-survival-commission/202007/new-action-plan-developed-conservation-darwins-frogs"
+      ],
+      [
+        "AmphibiaWeb：Rhinoderma darwinii",
+        "https://amphibiaweb.org/species/4322"
       ]
     ],
     "upd": "2026-12-07"
@@ -2334,7 +2362,7 @@
     "fam": "箭毒蛙科",
     "range": "中美洲：尼加拉瓜到巴拿马的低地雨林",
     "env": "陆地（雨林落叶层）",
-    "size": "资料不详",
+    "size": "体长约17到24毫米",
     "life": "资料不详",
     "diet": "螨、蚂蚁、甲虫、马陆等小型节肢动物；蝌蚪只吃母亲产的未受精卵",
     "iucn": "无危（LC）",
@@ -2347,6 +2375,10 @@
       [
         "Stynoski et al. 2014，Biology Letters 10:20140187（PMC）",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC4046375"
+      ],
+      [
+        "AmphibiaWeb：Oophaga pumilio",
+        "https://amphibiaweb.org/species/1641"
       ]
     ],
     "upd": "2026-12-07"
@@ -2494,7 +2526,7 @@
     "fam": "琴鸟科",
     "range": "澳大利亚东南部森林",
     "env": "陆地（森林）",
-    "size": "资料不详",
+    "size": "含尾全长约80到100厘米，雄鸟较大；体重约1千克",
     "life": "资料不详",
     "diet": "落叶层中的昆虫、蠕虫等无脊椎动物",
     "iucn": "无危（LC）",
@@ -2503,6 +2535,14 @@
       [
         "Dalziell et al. 2021，Current Biology 31:1970（澳大利亚国立大学存档）",
         "https://openresearch-repository.anu.edu.au/items/27bf6ada-c549-4b4a-9386-45299d25c269/full"
+      ],
+      [
+        "澳大利亚博物馆：Superb Lyrebird",
+        "https://australian.museum/learn/animals/birds/superb-lyrebird/"
+      ],
+      [
+        "PBS Nature：Superb Lyrebird Fact Sheet",
+        "https://www.pbs.org/wnet/nature/blog/superb-lyrebird-fact-sheet"
       ]
     ],
     "upd": "2026-12-07"
@@ -2547,7 +2587,7 @@
     "range": "非洲北部、中东到南亚的干旱地区，影响约全球陆地面积的20%",
     "env": "陆地（荒漠、草原）",
     "size": "资料不详",
-    "life": "资料不详",
+    "life": "一生约3到5个月，随天气和生态条件变化很大",
     "diet": "植食，群居型几乎什么植物都吃",
     "iucn": "资料不详",
     "cn_protect": "非中国原生物种",
@@ -2559,6 +2599,10 @@
       [
         "剑桥大学：A brain chemical changes locusts from harmless grasshoppers to swarming pests",
         "https://www.cam.ac.uk/research/news/a-brain-chemical-changes-locusts-from-harmless-grasshoppers-to-swarming-pests"
+      ],
+      [
+        "联合国粮农组织 Locust Watch：FAQs about locusts",
+        "https://www.fao.org/locust-watch/resources/frequently-asked-questions-%28faqs%29-about-locusts/en"
       ]
     ],
     "upd": "2026-12-07"
