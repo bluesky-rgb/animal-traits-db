@@ -78,6 +78,16 @@
         "Animal Diversity Web：Crotalus atrox",
         "https://animaldiversity.org/accounts/Crotalus_atrox/",
         "大学"
+      ],
+      [
+        "密苏里州自然保护部：Rattlesnake rattles",
+        "https://mdc.mo.gov/blogs/discover-nature-notes/rattlesnake-rattles-1",
+        "政府机构"
+      ],
+      [
+        "国家地理：Rattlesnakes trick humans into thinking they're closer（报道 Current Biology 2021，西部菱斑响尾蛇）",
+        "https://www.nationalgeographic.com/animals/article/rattlesnakes-farther-away-than-they-sound",
+        "媒体"
       ]
     ],
     "st": "已核实",
@@ -958,10 +968,15 @@
         "IFAW：Polar bears",
         "https://www.ifaw.org/animals/polar-bears",
         "媒体"
+      ],
+      [
+        "北极熊国际：Why do polar bears have black skin?（Thea Bechshoft）",
+        "https://polarbearsinternational.org/news-media/articles/why-polar-bears-have-black-skin",
+        "科研机构"
       ]
     ],
-    "st": "待核实",
-    "note": "只有公益组织网站来源，需补研究文献",
+    "st": "已核实",
+    "note": "原只有公益组织来源；2026-12-07 补充北极熊国际科学家文章后改为已核实。",
     "upd": "2026-12-07"
   },
   {
@@ -1077,6 +1092,11 @@
       [
         "Animal Diversity Web：Eptesicus fuscus",
         "https://animaldiversity.org/accounts/Eptesicus_fuscus/",
+        "大学"
+      ],
+      [
+        "威斯康星大学格林湾分校：Big brown bat（冬眠心率每分钟4到62次）",
+        "https://www.uwgb.edu/biodiversity-old/econotes/2002/pow20020106main.htm",
         "大学"
       ]
     ],
@@ -1243,6 +1263,11 @@
         "美国国家公园管理局：Species spotlight – Ruby-throated Hummingbird",
         "https://home.nps.gov/articles/netn-species-spotlight-ruby-throated-hummingbird.htm",
         "政府机构"
+      ],
+      [
+        "国家地理：Ruby-throated hummingbird",
+        "https://www.nationalgeographic.com/animals/birds/facts/ruby-throated-hummingbird",
+        "媒体"
       ]
     ],
     "st": "已核实",
@@ -1263,6 +1288,16 @@
         "美国国家公园管理局：Species spotlight – Ruby-throated Hummingbird",
         "https://home.nps.gov/articles/netn-species-spotlight-ruby-throated-hummingbird.htm",
         "政府机构"
+      ],
+      [
+        "明尼苏达州自然资源部：Ruby-throated hummingbird（2022）",
+        "https://dnr.state.mn.us/mcvmagazine/issues/2022/may-jun/hummingbird.html",
+        "政府机构"
+      ],
+      [
+        "奥杜邦学会：A hummingbird's shining armor",
+        "https://audubon.org/news/a-hummingbirds-shining-armor",
+        "媒体"
       ]
     ],
     "st": "已核实",
@@ -1628,6 +1663,11 @@
         "霍华德·休斯医学研究所：Leopards of the lizard world",
         "https://www.hhmi.org/beautifulbiology/media-detail/leopards-lizard-world",
         "科研机构"
+      ],
+      [
+        "McLean & Vickaryous 2011，BMC Developmental Biology 11:50（原尾含脂肪组织）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3180301",
+        "论文"
       ]
     ],
     "st": "已核实",
@@ -1698,6 +1738,16 @@
         "NOAA Fisheries：Green turtle",
         "https://www.fisheries.noaa.gov/species/green-turtle",
         "政府机构"
+      ],
+      [
+        "美国国家海洋局：Why is the green turtle called green?",
+        "https://oceanservice.noaa.gov/facts/green-turtle.html",
+        "政府机构"
+      ],
+      [
+        "世界自然基金会：Green turtle",
+        "https://worldwildlife.org/species/green-turtle",
+        "媒体"
       ]
     ],
     "st": "已核实",
@@ -2023,6 +2073,11 @@
         "太平洋水族馆：Great white shark",
         "https://www.aquariumofpacific.org/onlinelearningcenter/species/great_white_shark",
         "动物园/水族馆"
+      ],
+      [
+        "得克萨斯大学海洋科学研究所：Ampullae of Lorenzini",
+        "https://utmsi.utexas.edu/science-and-the-sea/radio-program/ampullae-of-lorenzini/",
+        "大学"
       ]
     ],
     "st": "已核实",
@@ -2883,6 +2938,11 @@
         "Schultz（史密森尼学会）：Fungus-farming ants，百科条目",
         "https://par.nsf.gov/servlets/purl/10625619",
         "博物馆"
+      ],
+      [
+        "圣迭戈动物园野生动物联盟：切叶蚁繁殖资料",
+        "https://ielc.libguides.com/sdzg/factsheets/leafcutter-ant/reproduction",
+        "动物园/水族馆"
       ]
     ],
     "st": "已核实",
@@ -3093,6 +3153,11 @@
         "伯克自然历史与文化博物馆：Myth – Black widows eat their mates",
         "https://www.burkemuseum.org/blog/myth-black-widows-eat-their-mates",
         "博物馆"
+      ],
+      [
+        "Animal Diversity Web：Latrodectus mactans（密歇根大学）",
+        "https://animaldiversity.org/accounts/Latrodectus_mactans",
+        "大学"
       ]
     ],
     "st": "已核实",
@@ -3343,6 +3408,11 @@
         "Anoud et al. 2024，eLife（引Wright 1989）",
         "https://elifesciences.org/reviewed-preprints/92621v2",
         "论文"
+      ],
+      [
+        "Boothby 等 2017，Molecular Cell 65:975（不同水熊虫需要的脱水速度不同）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5987194",
+        "论文"
       ]
     ],
     "st": "已核实",
@@ -3388,6 +3458,11 @@
         "美国鱼类及野生动物管理局：American horseshoe crab",
         "https://www.fws.gov/species/american-horseshoe-crab-limulus-polyphemus",
         "政府机构"
+      ],
+      [
+        "佛罗里达大学 IFAS：The American horseshoe crab（SG190）",
+        "https://ask.ifas.ufl.edu/publication/sg190",
+        "大学"
       ]
     ],
     "st": "已核实",
@@ -4328,6 +4403,11 @@
         "Baird et al. 2012，PLoS ONE 7:e30211：The dung beetle dance – an orientation behaviour?",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC3261170",
         "论文"
+      ],
+      [
+        "Space.com 专家专栏（Foster 等）：Skyglow forces dung beetles to abandon the Milky Way",
+        "https://www.space.com/skyglow-impairs-urban-dung-beetles-navigation",
+        "媒体"
       ]
     ],
     "st": "已核实",
@@ -4522,6 +4602,11 @@
       [
         "Tan et al. 2012，PNAS 109:4209：Telomere maintenance and telomerase activity are differentially regulated in asexual and sexual worms",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC3306686",
+        "论文"
+      ],
+      [
+        "Sahu, Dattani & Aboobaker 2017：Secrets from immortal worms（牛津大学存档）",
+        "https://ora.ox.ac.uk/objects/uuid:141ac384-2ac8-4507-898b-c3c59f03423e/files/mdf2c9ddca3c8cff50aae97720a02087d",
         "论文"
       ]
     ],
@@ -5268,6 +5353,16 @@
         "密歇根大学动物多样性网：Andrias davidianus",
         "https://animaldiversity.org/accounts/Andrias_davidianus",
         "大学"
+      ],
+      [
+        "Luo 等 2018，Animals 8:161：用数字监控观察中国大鲵繁殖行为",
+        "https://www.mdpi.com/2076-2615/8/10/161",
+        "论文"
+      ],
+      [
+        "圣迭戈动物园野生动物联盟：中国大鲵繁殖资料",
+        "https://ielc.libguides.com/sdzg/factsheets/chinesegiantsalamanders/reproduction",
+        "动物园/水族馆"
       ]
     ],
     "st": "已核实",
@@ -5287,6 +5382,11 @@
       [
         "Teyssier et al. 2015，Nature Communications 6:6368：Photonic crystals cause active colour change in chameleons",
         "https://www.doi.org/10.1038/NCOMMS7368",
+        "论文"
+      ],
+      [
+        "Grbic 等 2015，Molecular Ecology 24:3455：豹纹变色龙的系统地理与体色分类",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4755148",
         "论文"
       ]
     ],
@@ -5334,9 +5434,644 @@
         "美国疾病控制与预防中心：Dengue and the Aedes aegypti mosquito / Life stages of Aedes mosquitoes",
         "https://stacks.cdc.gov/view/cdc/37599/cdc_37599_DS1.pdf",
         "政府机构"
+      ],
+      [
+        "Brown 等 2017，Journal of Medical Entomology 54:1385：埃及伊蚊飞行距离（屋内释放多在本屋或邻屋被捕获）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5850869",
+        "论文"
       ]
     ],
     "st": "已核实",
     "note": ""
+  },
+  {
+    "tid": "T-0201",
+    "aid": "HYD-001",
+    "sys": "再生",
+    "f": "从刚释放的小水母到性成熟的成年水母，任何阶段都能直接变回水螅体。",
+    "d": "1996年意大利研究者培养了约4000只这种水母，发现无论处在哪个发育阶段，水母都能在不利条件下沉到底部，缩成一团，再长出匍匐茎和新的水螅体，这是第一次发现动物在性成熟后还能退回群体幼年形态。实验还发现，这种逆转需要伞部的特定组织参与。",
+    "h": "相当于一只成年蝴蝶变回毛毛虫。",
+    "m": "“只有受伤或快死的水母才会逆转”。实验中处于各个阶段的健康水母都能逆转。",
+    "w": "环境变差时不必死去，退回到能长期附着生存的水螅阶段，等条件好转再重新长出水母。",
+    "src": [
+      [
+        "Piraino, Boero, Aeschbach & Schmid 1996，Biological Bulletin 190:302：Reversing the life cycle",
+        "https://www.journals.uchicago.edu/doi/10.2307/1543022",
+        "论文"
+      ],
+      [
+        "英国皇家生物学会《The Biologist》：Boero 自述‘永生’水母的发现",
+        "https://thebiologist.rsb.org.uk/biologist-features/everlasting-life-the-immortal-jellyfish",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "原论文按当时分类写作 Turritopsis nutricula，所用的是地中海种群，即现在的道恩灯塔水母（T. dohrnii），后来的分类修订把这类“永生”水母归入 T. dohrnii。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0202",
+    "aid": "PLA-001",
+    "sys": "再生",
+    "f": "一个干细胞就能“救活”整条涡虫：把单个干细胞移植进失去再生能力的涡虫，它会重新长出全部组织。",
+    "d": "2011年麻省理工学院怀特黑德研究所的团队先用辐射杀死涡虫体内所有能分裂的细胞，再移植进单个“克隆性新生细胞”。这一个细胞不断分裂，最终恢复了宿主的再生能力，并把宿主全身逐渐替换成供体的基因型。这证明涡虫成体中存在真正的多能干细胞。",
+    "h": "人体内只有胚胎干细胞和生殖细胞是多能的，成体干细胞一般只能产生少数几种细胞。",
+    "m": "",
+    "w": "全身分布着多能干细胞，任何碎片里都带着重建整个身体的“种子”。",
+    "src": [
+      [
+        "Wagner, Wang & Reddien 2011，Science 332:811：Clonogenic neoblasts are pluripotent adult stem cells",
+        "https://ui.adsabs.harvard.edu/abs/2011Sci...332..811W/abstract",
+        "论文"
+      ],
+      [
+        "怀特黑德研究所（MIT）：Pluripotent adult stem cells power planarian regeneration",
+        "https://wi.mit.edu/news/pluripotent-adult-stem-cells-power-planarian-regeneration",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0203",
+    "aid": "INS-001",
+    "sys": "再生",
+    "f": "若虫断了腿，蜕几次皮就能长回一条新腿。",
+    "d": "美洲大蠊是昆虫肢体再生研究最经典的对象之一。若虫期腿被截断后，新腿会在旧外骨骼下面重新长出，随下一次蜕皮露出来。近年的研究用RNA干扰发现，关闭Dpp等信号通路后，腿就长不回来了。成虫不再蜕皮，断腿也就长不回来了。",
+    "h": "人截肢后无法长回肢体。",
+    "m": "“蟑螂什么时候断腿都能长回来”。只有还会蜕皮的若虫阶段可以。",
+    "w": "腿是逃命和觅食的关键，若虫期受伤后能补回来，成年后有完整的腿可用。",
+    "src": [
+      [
+        "Li 等 2018：美洲大蠊基因组与发育可塑性（Nature Communications，图5：腿再生与Dpp通路）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5861062/figure/Fig5",
+        "论文"
+      ],
+      [
+        "2023 综述：昆虫附肢再生（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9978051",
+        "论文"
+      ],
+      [
+        "2025：美洲大蠊腿再生的转录组分析（Insects 16:934）",
+        "https://www.mdpi.com/2075-4450/16/9/934",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0204",
+    "aid": "REP-002",
+    "sys": "再生",
+    "f": "断掉的尾巴能重新长出来，但新尾巴里没有骨头，只有一根软骨管。",
+    "d": "豹纹守宫断尾后，伤口先被一层上皮覆盖，下面聚集起正在分裂的细胞团（芽基），逐渐长成新尾巴，里面有新的肌肉、血管和由脊髓延伸出的室管膜管。不过新尾巴中原来的一节节椎骨被一根不分节的软骨锥代替。研究者把它作为研究羊膜动物再生的模型。",
+    "h": "人的手指截断后长不回来；人和蜥蜴同属羊膜动物。",
+    "m": "“再生的尾巴和原来一模一样”。新尾巴的骨骼被软骨代替，结构更简单。",
+    "w": "尾巴储存脂肪，断尾保命后能再长回来，重新攒下能量储备。",
+    "src": [
+      [
+        "McLean & Vickaryous 2011，BMC Developmental Biology 11:50：A novel amniote model of epimorphic regeneration: the leopard gecko",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3180301",
+        "论文"
+      ],
+      [
+        "Donato & Vickaryous 2022：豹纹守宫躯干脊髓中的神经干细胞（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9224675",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0205",
+    "aid": "AMP-001",
+    "sys": "再生",
+    "f": "能长回断肢，靠的是免疫细胞：把巨噬细胞清除掉，墨西哥钝口螈就只会结疤、不再长腿。",
+    "d": "2013年澳大利亚莫纳什大学的研究在墨西哥钝口螈截肢前用药物清除巨噬细胞，结果它们无一长出新肢，伤口形成了疤痕。等巨噬细胞恢复后再次截肢，又能正常再生。研究者认为，再生早期需要巨噬细胞参与，才能避免结疤。",
+    "h": "人受伤后巨噬细胞也会到场，但伤口往往以疤痕愈合。",
+    "m": "“再生只取决于伤口处的细胞本身”。免疫系统也起决定作用。",
+    "w": "",
+    "src": [
+      [
+        "Godwin, Pinto & Rosenthal 2013，PNAS 110:9415：Macrophages are required for adult salamander limb regeneration",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3677454",
+        "论文"
+      ],
+      [
+        "莫纳什大学（ScienceDaily转载）：Do salamanders' immune systems hold the key to regeneration?",
+        "https://www.sciencedaily.com/releases/2013/05/130520163727.htm",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0206",
+    "aid": "HYD-001",
+    "sys": "遗传",
+    "f": "2022年首次测序它的基因组，发现与DNA修复和保护相关的基因数量是不能“返老还童”的近亲的约两倍。",
+    "d": "西班牙奥维耶多大学的团队比较了道恩灯塔水母和近亲红灯塔水母（Turritopsis rubra）的基因组，在道恩灯塔水母中找到与DNA复制、DNA修复、端粒维持、氧化还原和干细胞相关的基因变异和扩增。逆转生命周期时，它会关闭发育相关基因、重新启用早期阶段的基因。",
+    "h": "",
+    "m": "“已经找到了它永生的基因”。只是找到候选机制，且有学者质疑：红灯塔水母并非完全不能逆转，用它做对照的前提可能不成立。",
+    "w": "",
+    "src": [
+      [
+        "Pascual-Torner 等 2022，PNAS 119:e2118763119：Comparative genomics of mortal and immortal cnidarians",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9459311",
+        "论文"
+      ],
+      [
+        "PNAS 读者来信：On the perils of working on nonmodel organisms（对该研究的质疑）",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10089194/",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "对照物种的选择存在争议，已在误区字段说明。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0207",
+    "aid": "INS-002",
+    "sys": "遗传",
+    "f": "蜂王和工蜂的基因完全相同，差别来自吃什么：关掉一个给DNA“加标记”的基因，幼虫不吃蜂王浆也会长成蜂王。",
+    "d": "蜂王和工蜂由基因相同的雌性幼虫发育而来，区别在于是否一直被喂食蜂王浆。2008年澳大利亚国立大学的研究在刚孵化的幼虫中沉默了DNA甲基转移酶基因Dnmt3，结果大多数幼虫长成了蜂王，效果和喂蜂王浆相似。这说明饮食是通过DNA甲基化这种“表观遗传”标记改变发育方向的。",
+    "h": "人的同卵双胞胎基因相同，但生活环境也会改变表观遗传标记。",
+    "m": "“蜂王是天生的”。同一窝卵，喂法不同就会长成蜂王或工蜂。",
+    "w": "群体可以根据需要随时培养新蜂王，不必依赖特殊的卵。",
+    "src": [
+      [
+        "Kucharski, Maleszka, Foret & Maleszka 2008，Science 319:1827：Nutritional control of reproductive status in honeybees via DNA methylation",
+        "https://pubmed.ncbi.nlm.nih.gov/18339900/",
+        "论文"
+      ],
+      [
+        "PLOS Biology 2010：Epigenetics of royalty",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2970563/",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0208",
+    "aid": "MOL-002",
+    "sys": "遗传",
+    "f": "大量“修改”自己的RNA来改变神经蛋白，代价是DNA本身演化得更慢。",
+    "d": "一般动物的RNA照着DNA抄写，很少改动。2017年的研究发现，乌贼、章鱼、鱿鱼这些“聪明”的头足类会在神经系统中进行数以万计的RNA编辑，改变蛋白质的氨基酸。研究检测了普通乌贼等四种头足类，发现许多编辑位点在物种间高度保守；为了保住这些位点周围的序列，它们的基因组突变被明显压低，演化变慢。",
+    "h": "人类RNA中改变蛋白质的编辑只占极小比例。",
+    "m": "",
+    "w": "RNA编辑让神经细胞能灵活调整蛋白质，可能与头足类复杂的行为有关。",
+    "src": [
+      [
+        "Liscovitch-Brauer 等 2017，Cell 169:191：Trade-off between transcriptome plasticity and genome evolution in cephalopods",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5499236",
+        "论文"
+      ],
+      [
+        "芝加哥大学新闻：Smart cephalopods adapt by editing genetic code",
+        "https://news.uchicago.edu/story/smart-cephalopods-adapt-editing-genetic-code-sacrifice-ability-evolve",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0209",
+    "aid": "MAM-006",
+    "sys": "遗传",
+    "f": "有约20份抑癌基因TP53，人只有1份，这可能是大象很少得癌症的原因之一。",
+    "d": "2015年犹他大学等团队分析发现，非洲草原象的基因组除了1份原始的TP53，还有19份由它复制而来的“逆转录基因”，其中一些有转录活性。实验中，大象的白细胞在DNA受损后比人的细胞更容易启动“自我毁灭”，把可能癌变的细胞清除掉。对动物园尸检资料的分析显示，大象的癌症死亡率低于按体型推测的水平。",
+    "h": "人有1份TP53（2个等位基因），先天缺1个等位基因的人患癌风险极高。",
+    "m": "“大象完全不会得癌症”。只是比预期低得多。",
+    "w": "身体越大、细胞越多，出现癌变的机会越多，额外的抑癌基因能抵消这一风险。",
+    "src": [
+      [
+        "Abegglen 等 2015，JAMA 314:1850：Potential mechanisms for cancer resistance in elephants",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4858328",
+        "论文"
+      ],
+      [
+        "Sulak 等 2016，eLife：TP53 copy number expansion in elephants",
+        "https://elifesciences.org/articles/11994v2",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0210",
+    "aid": "TAR-001",
+    "sys": "遗传",
+    "f": "耐干燥靠一类只有水熊虫才有的“无序蛋白”：敲掉相关基因，它就挺不过脱水。",
+    "d": "2017年北卡罗来纳大学等团队发现，Hypsibius exemplaris在变干时会大量表达几类水熊虫特有的“内在无序蛋白”（如CAHS蛋白）。用RNA干扰降低这些基因的表达后，水熊虫的耐干燥能力明显下降；把这类蛋白放进酵母和细菌里，也能提高它们的耐干燥能力。干燥时这些蛋白会形成类似玻璃的状态，把细胞内的分子“固定”住。",
+    "h": "",
+    "m": "“水熊虫和其他耐旱生物一样主要靠海藻糖”。这个种体内海藻糖含量较低，主要靠特有蛋白，二者有协同作用。",
+    "w": "这个种需要先缓慢脱水，给细胞时间把这些保护蛋白大量合成出来。",
+    "src": [
+      [
+        "Boothby 等 2017，Molecular Cell 65:975：Tardigrades use intrinsically disordered proteins to survive desiccation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5987194",
+        "论文"
+      ],
+      [
+        "Nguyen 等 2022：Trehalose and tardigrade CAHS proteins work synergistically（Nature Communications）",
+        "https://par.nsf.gov/servlets/purl/10416518",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "Boothby 2017 使用的实验室品系当时称 H. dujardini，即后来定名的 H. exemplaris（Z151 品系）。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0211",
+    "aid": "INS-004",
+    "sys": "沟通",
+    "f": "切叶子时会“唱歌”：工蚁一边切一边摩擦身体发出振动，把同伴叫过来帮忙。",
+    "d": "头切叶蚁腹部有一个像锉刀一样的发声器，切叶时会摩擦发出振动，通过叶片传出去，吸引附近的同伴过来一起切。实验发现，叶子越可口、蚁群越饥饿，切叶时“唱歌”的工蚁越多；吃饱后几乎没有工蚁发声。研究者因此认为发声主要是为了招募同伴。被埋在土里的蚂蚁也会发声求救，引来同伴挖掘。",
+    "h": "",
+    "m": "“蚂蚁只靠气味交流”。它们也用振动传递信息。",
+    "w": "好叶子要尽快多叫些帮手，近距离振动比回巢铺气味路线更快。",
+    "src": [
+      [
+        "Roces & Hölldobler 1996，Behavioral Ecology and Sociobiology 39:293：Use of stridulation in foraging leaf-cutting ants",
+        "https://oadoi.org/10.1007/s002650050292",
+        "论文"
+      ],
+      [
+        "Science News：When ants squeak",
+        "https://www.sciencenews.org/article/when-ants-squeak",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "1996年研究用了两种切叶蚁；“埋在土里求救”的观察来自对切叶蚁的研究，具体种未核实。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0212",
+    "aid": "INS-001",
+    "sys": "沟通",
+    "f": "雌蟑螂释放的性信息素极其强效，研究者从约7.5万只雌虫身上只提取到约0.2毫克。",
+    "d": "美洲大蠊雌虫会释放性信息素吸引雄虫，主要成分叫“周期酮B”（periplanone-B）。1970年代荷兰研究者饲养并提取了约7.5万只未交配雌虫，才分离出这种物质，1979年哥伦比亚大学首次人工合成并确定了它的结构。极微量就能让雄虫兴奋，人工合成品在台北的米仓试验中也能引诱雄虫。",
+    "h": "",
+    "m": "",
+    "w": "在黑暗的缝隙环境中，靠气味找到配偶比靠视觉可靠。",
+    "src": [
+      [
+        "Chow & Wang 1981，Journal of Chemical Ecology 7:265：Attraction responses of the American cockroach to synthetic periplanone-B",
+        "https://link.springer.com/article/10.1007/BF00995749",
+        "论文"
+      ],
+      [
+        "Persoons 等 1979，Journal of Chemical Ecology：美洲大蠊性信息素由周期酮A和B组成",
+        "https://link.springer.com/article/10.1007/BF00988237",
+        "论文"
+      ],
+      [
+        "美国专利 4639532：合成周期酮B的方法（介绍7.5万只雌虫的提取工作）",
+        "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4639532",
+        "政府机构"
+      ],
+      [
+        "美国专利 5126128：周期酮B类似物（提到7.5万只雌虫仅得约0.2毫克）",
+        "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5126128",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0213",
+    "aid": "AMP-003",
+    "sys": "沟通",
+    "f": "雄蛙的叫声是一串长长的、悦耳的颤音，每秒约13个音符，一次可持续约5秒多。",
+    "d": "金色箭毒蛙的原始描述（1978年）把它的叫声描述为“一串悠长悦耳的颤音”。实验室录音显示，叫声由均匀的音符组成，每秒约13个，主频约1800赫兹；另一组录音中每次叫声持续约5.7秒，每分钟约3.5次。",
+    "h": "",
+    "m": "",
+    "w": "雄蛙用叫声宣示领地、吸引雌蛙。",
+    "src": [
+      [
+        "Nowacki & Doan 2012，美洲两栖爬行动物目录 888：Phyllobates terribilis（得克萨斯大学存档）",
+        "https://repositories.lib.utexas.edu/bitstream/handle/2152/45165/0888_Phyllobates_terribilis.pdf?sequence=1",
+        "论文"
+      ],
+      [
+        "AmphibiaWeb：Phyllobates terribilis（加州大学伯克利分校）",
+        "https://amphibiaweb.org/species/1707",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0214",
+    "aid": "FIS-005",
+    "sys": "沟通",
+    "f": "小丑鱼会“吵架”：占上风的鱼追赶对手时发出短促的“啪”“啾”声，弱势的鱼则摇头示弱。",
+    "d": "比利时列日大学等的研究记录到，小丑鱼在争夺地位时，优势个体一边冲撞追赶一边发出脉冲声；从属个体不发这种声音，而是快速摇头，摇头动作本身带出水流声。对眼斑双锯鱼等三种小丑鱼的比较发现，它们的叫声波形和频谱没有明显差别。叫声的主频和脉冲长短与体型有关，可能帮助群内维持等级。",
+    "h": "",
+    "m": "“鱼都是哑巴”。许多鱼会主动发声交流。",
+    "w": "一个海葵里的等级关系决定谁能繁殖，用声音和姿态分出高下，可以减少真打。",
+    "src": [
+      [
+        "Colleye 等 2011，BMC Evolutionary Biology 11:365：Clownfish sound production（含眼斑双锯鱼）",
+        "https://link.springer.com/doi/10.1186/1471-2148-11-365",
+        "论文"
+      ],
+      [
+        "Colleye & Parmentier 2012，PLOS ONE：Overview on the diversity of sounds produced by clownfishes",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3492317",
+        "论文"
+      ],
+      [
+        "罗得岛大学 DOSITS：Clownfish 声音档案",
+        "https://dosits.org/galleries/audio-gallery/fishes/clownfish/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“摇头示弱”和体型与叫声的关系主要在其他小丑鱼种中描述，眼斑双锯鱼的叫声已被证实与它们相同。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0215",
+    "aid": "FIS-006",
+    "sys": "沟通",
+    "f": "求偶时雄海马会往育儿袋里灌水“鼓肚子”给雌海马看，而且雄海马挑对象比雌海马更挑剔。",
+    "d": "膨腹海马的求偶有固定步骤：雄性先把育儿袋灌满水撑大，然后两只海马面对面，雄性低头、快速摆动背鳍靠近，最后双双向上游，雌海马把卵产进雄性的育儿袋。2009年的实验发现，雄性明显偏爱体型大的雌性，而雌性对雄性体型并不挑剔。在雌多雄少的野外种群中，还出现过雌性之间争夺雄性的“性别角色反转”。",
+    "h": "",
+    "m": "“雄性总是去追求、雌性负责挑选”。负责怀孕的雄海马反而更挑剔。",
+    "w": "大个子雌性产的卵更多更大，雄性怀孕成本高，值得挑选。",
+    "src": [
+      [
+        "Mattle & Wilson 2009，Behavioral Ecology and Sociobiology 63:1403：Body size preferences in the pot-bellied seahorse",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2714888",
+        "论文"
+      ],
+      [
+        "新西兰国家水与大气研究所（NIWA）：膨腹海马",
+        "https://niwa.co.nz/news/summer-series-1-you-might-fall-love-summer-sea-monster",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0216",
+    "aid": "ARA-001",
+    "sys": "沟通",
+    "f": "雄蛛的螯肢闪着金属般的绿色，求偶时会举起前腿、亮出花纹和螯肢跳一段“舞”。",
+    "d": "大胆跳蛛的螯肢呈虹彩绿色，雄蛛比雌蛛更明显。求偶时，雄蛛用前腿、触肢和螯肢做出本种特有的动作，抬起特定的腿展示身上的斑纹；如果雌蛛靠近得太快，雄蛛会跳开。与同属的卡罗来纳跳蛛相比，大胆跳蛛的求偶以复杂的视觉展示为主。",
+    "h": "",
+    "m": "",
+    "w": "跳蛛视力极好，视觉信号是它们求偶的主要方式；雄蛛保持距离，降低被雌蛛当成猎物的风险。",
+    "src": [
+      [
+        "Animal Diversity Web：Phidippus audax（密歇根大学）",
+        "https://animaldiversity.org/accounts/Phidippus_audax",
+        "大学"
+      ],
+      [
+        "得克萨斯大学阿灵顿分校学位论文：两种同域跳蛛的繁殖行为",
+        "https://uta-ir.tdl.org/uta-ir/handle/10106/368",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0217",
+    "aid": "AMP-002",
+    "sys": "循环",
+    "f": "冻住时心脏完全停跳，解冻后会自己重新开始跳动，不需要任何“电击”。",
+    "d": "林蛙开始结冰后，心脏还会继续跳动好几个小时，把肝脏产生的葡萄糖送到全身；等体液大量结冰，心跳和血流才停止。迈阿密大学的Jon Costanzo说，这种停跳状态可以持续许多天甚至几个月，解冻时心脏会自发恢复收缩。实验中林蛙解冻后约两天就能恢复正常活动。",
+    "h": "人的心脏停跳几分钟就需要抢救，否则大脑会缺氧受损。",
+    "m": "",
+    "w": "结冰前心脏继续工作，是为了把防冻用的葡萄糖送遍全身。",
+    "src": [
+      [
+        "PBS NOVA：Frozen frogs – Expert Q&A（Jon Costanzo，迈阿密大学）",
+        "https://www.pbs.org/wgbh/nova/article/costanzo-cryobiology/",
+        "媒体"
+      ],
+      [
+        "迈阿密大学新闻：Researchers at Miami unlock mysteries of freeze-tolerant frogs",
+        "https://miamioh.edu/news/top-stories/2013/08/frog.html",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0218",
+    "aid": "AVE-001",
+    "sys": "循环",
+    "f": "潜水时心跳能从每分钟约70次降到个位数：一次18分钟潜水的最后5分钟，平均每分钟只跳6次。",
+    "d": "斯克里普斯海洋研究所的团队给南极麦克默多湾的帝企鹅戴上心电记录仪，首次记录到企鹅逐拍的潜水心率。超过有氧潜水极限的长潜水中，心率显著降低；一次18分钟的潜水，最后5分钟平均每分钟只有6次。野外觅食潜水中，最深处的心率也能低到每分钟约10次。心跳放慢减少了血液中氧气的消耗，肌肉改靠自身储存的氧气工作。",
+    "h": "人静息心率约每分钟60到100次，潜水时也会稍微变慢，但远没有这么极端。",
+    "m": "",
+    "w": "把有限的氧气留给大脑和心脏，才能憋气潜到几百米深处觅食。",
+    "src": [
+      [
+        "Meir 等 2008，Journal of Experimental Biology 211:1169：Heart rate regulation and extreme bradycardia in diving emperor penguins",
+        "https://cob.silverchair.com/jeb/article-pdf/211/8/1169/1410834/1169.pdf",
+        "论文"
+      ],
+      [
+        "Wright 等 2014，Marine Ecology Progress Series 496:85：帝企鹅觅食潜水的心率",
+        "https://int-res.com/abstracts/meps/v496/p85-98",
+        "论文"
+      ],
+      [
+        "斯克里普斯海洋研究所：The beat goes on... barely",
+        "https://scripps.ucsd.edu/news/research-highlight-beat-goes-on%C3%A2%E2%82%AC%C2%A6-barely",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0219",
+    "aid": "FIS-003",
+    "sys": "神经",
+    "f": "猎物刚被打落约0.1秒，射水鱼就已经算出它会落在哪里，直接游向落点。",
+    "d": "德国埃尔朗根-纽伦堡大学的实验发现，射水鱼看到被打落的昆虫开始下落后，只需约100毫秒（条件好时只要40毫秒）就会快速转身，对准的不是昆虫当时的位置，而是它将来落水的位置，并以恰好的速度赶到。转身后不再需要视觉修正。后来的研究发现，这种高速判断还能通过学习调整。",
+    "h": "人接高飞球时通常要一边跑一边看、不断修正。",
+    "m": "",
+    "w": "同伴和其他鱼都在抢落水的猎物，谁先到谁吃到。",
+    "src": [
+      [
+        "Rossel, Corlija & Schuster 2002，Journal of Experimental Biology 205:3321：Predicting three-dimensional target motion",
+        "https://cob.silverchair.com/jeb/article-split/205/21/3321/9128/Predicting-three-dimensional-target-motion-how",
+        "论文"
+      ],
+      [
+        "Science News：Catching flies",
+        "https://www.sciencenews.org/article/catching-flies",
+        "媒体"
+      ],
+      [
+        "eLife 2024：Learning and cognition in highspeed decision making（射水鱼）",
+        "https://elifesciences.org/articles/99634",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0220",
+    "aid": "FIS-007",
+    "sys": "繁殖",
+    "f": "在海里产卵，把卵黏在约20米深的砾石上；幼鱼却常出现在河口半咸水里。",
+    "d": "红鳍东方鲀每年3到5月在海中繁殖，卵附着在约20米深的砾石底质上。孵出的幼鱼常见于半咸水的河口，随着长大再游向外海。它的卵巢和肝脏毒性极强，肉、皮和精巢则无毒。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "FishBase：Takifugu rubripes",
+        "https://fishbase.mnhn.fr/summary/8198",
+        "科研机构"
+      ],
+      [
+        "广岛大学：河口发现的红鳍东方鲀幼鱼食性研究",
+        "https://ir.lib.hiroshima-u.ac.jp/journals/BiosphereSci/v/54/item/39745?locale=ja",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0221",
+    "aid": "INS-006",
+    "sys": "感官",
+    "f": "城市灯光会让它们“迷路”：在约翰内斯堡市中心，它们放弃了银河，改朝路灯滚粪球。",
+    "d": "2021年德国维尔茨堡大学、瑞典隆德大学和南非金山大学的团队分别在约翰内斯堡市中心楼顶和林波波省的乡村测试萨提尔圣甲虫。乡村星空下，它们能借助银河保持直线；城市夜空的光污染遮住了星光，它们无法再用星空定向，只能朝明亮的人造光源滚动，或在原地打转。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Foster 等 2021，Current Biology 31(17)：Light pollution forces a change in dung beetle orientation behavior",
+        "https://lup.lub.lu.se/record/04375722-08ec-454b-807b-f6191a35cc72",
+        "论文"
+      ],
+      [
+        "维尔茨堡大学：Bright lights, bad orientation",
+        "https://www.uni-wuerzburg.de/en/news-and-events/news/detail/news/viel-licht-wenig-orientierung-1/",
+        "大学"
+      ],
+      [
+        "南非金山大学：How light pollution affects dung beetles",
+        "https://www.wits.ac.za/news/latest-news/research-news/2021/2021-08/how-light-pollution-affects-dung-beetles.html",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0222",
+    "aid": "ARA-002",
+    "sys": "生存",
+    "f": "后腿上长着一排“梳子”，捕猎时用它把丝一把把甩到猎物身上。",
+    "d": "南方黑寡妇蛛后腿上有一排坚硬弯曲的刚毛，形成梳状结构，这是球腹蛛科的特征。猎物撞上网后，它迅速从藏身处出来，用梳足把丝甩到猎物身上将其缠住，再咬伤猎物、注入消化液，在体外把猎物消化后吸食。",
+    "h": "",
+    "m": "",
+    "w": "先远远地把猎物缠住，可以减少被挣扎的猎物伤到的风险。",
+    "src": [
+      [
+        "Animal Diversity Web：Latrodectus mactans（密歇根大学）",
+        "https://animaldiversity.org/accounts/latrodectus_mactans",
+        "大学"
+      ],
+      [
+        "密歇根州立大学推广站：Comb-footed spiders",
+        "https://www.canr.msu.edu/resources/comb-footed-spiders",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0223",
+    "aid": "ARA-003",
+    "sys": "繁殖",
+    "f": "蝎子是胎生的：以色列金蝎怀孕约半年，一次能生下几十只小蝎子。",
+    "d": "以色列金蝎的胚胎在雌蝎体内发育，怀孕期约122到277天（平均约185天），每胎生下35到87只（平均约63只）。交配前雌雄蝎会钳着对方的螯跳一段“双人舞”，雄蝎在地面放下精荚，再把雌蝎拉到精荚上方。其近亲的小蝎子出生后会爬到妈妈背上，直到第一次蜕皮。",
+    "h": "",
+    "m": "“蝎子都是下蛋的”。蝎子都是直接生出小蝎。",
+    "w": "",
+    "src": [
+      [
+        "Animal Diversity Web：Leiurus quinquestriatus（密歇根大学）",
+        "https://animaldiversity.org/accounts/Leiurus_quinquestriatus",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "小蝎子骑在母亲背上的行为，ADW 指出在本种尚未研究，资料来自近亲。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0224",
+    "aid": "CRU-001",
+    "sys": "繁殖",
+    "f": "大多是“一夫一妻”，雌虾把卵团抱在胸前，在洞里守着，几乎不出门、也不吃东西。",
+    "d": "雀尾螳螂虾通常成对生活，偶尔也会和别的个体交配。雌虾用黏液把受精卵黏成一团，用前面的胸肢抱着，在洞穴里清洁卵团、给它通气，直到孵化前很少离开，期间一般不进食。雄虾不参与照料，但可能守在配偶的洞口附近。",
+    "h": "",
+    "m": "",
+    "w": "洞穴里抱卵护卵，能防止卵被吃掉或缺氧。",
+    "src": [
+      [
+        "Animal Diversity Web：Odontodactylus scyllarus（密歇根大学）",
+        "https://animaldiversity.org/accounts/Odontodactylus_scyllarus",
+        "大学"
+      ],
+      [
+        "加州科学院：Peacock mantis shrimp",
+        "https://calacademy.org/explore-science/peacock-mantis-shrimp",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
   }
 ]
