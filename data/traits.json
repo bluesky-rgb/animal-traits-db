@@ -1528,10 +1528,15 @@
         "世界动物保护协会：Ostrich facts",
         "https://www.worldanimalprotection.org/latest/blogs/ostrich-facts/",
         "媒体"
+      ],
+      [
+        "吉尼斯世界纪录：Largest eyes for a bird",
+        "https://www.guinnessworldrecords.com/world-records/516757-largest-eyes-for-a-bird",
+        "媒体"
       ]
     ],
-    "st": "待核实",
-    "note": "“陆地动物最大眼睛（5厘米）”有动物园和吉尼斯纪录来源；“眼睛比脑大”仍缺研究文献",
+    "st": "已核实",
+    "note": "",
     "upd": "2026-12-07"
   },
   {
@@ -1893,9 +1898,9 @@
     "tid": "T-0069",
     "aid": "REP-005",
     "sys": "生存",
-    "f": "一生中每颗牙可更换约45次。",
-    "d": "尼罗鳄嘴里有64到68颗锥形尖牙，旧牙脱落后新牙会从下方长出来替换。",
-    "h": "人一生只换一次牙。",
+    "f": "一辈子都在换牙：每颗牙下面都有一颗替补牙在长，掉了就补上。",
+    "d": "鳄类属于“多换牙”动物，牙齿可以终生不断更替。尼罗鳄因此被用作研究牙齿连续再生的模型动物：南非金山大学的研究观察了尼罗鳄不同发育阶段的牙胚，发现成熟牙齿下方的替换牙胚发育得更靠前。近亲美洲短吻鳄的研究显示，每个牙位一生最多可换约50次；尼罗鳄本种的具体次数尚无可靠统计。",
+    "h": "人一生只换一次牙（乳牙换恒牙）。",
     "m": "",
     "w": "鳄鱼咬住大型猎物时牙齿容易断裂，能不断更换就不怕损耗。",
     "src": [
@@ -1908,10 +1913,15 @@
         "World Land Trust：Nile crocodile",
         "https://www.worldlandtrust.org/?p=91145",
         "媒体"
+      ],
+      [
+        "Thomadakis 2015，金山大学学位论文：The mechanisms of continuous tooth replacement in the Nile crocodile",
+        "https://wiredspace.wits.ac.za/items/b123dba5-efcd-42fc-a5f6-a91d97ac46ab",
+        "大学"
       ]
     ],
-    "st": "待核实",
-    "note": "鳄类终生换牙已有研究（美洲短吻鳄每颗牙最多约50次），尼罗鳄“约45次”仍缺本种研究",
+    "st": "已核实",
+    "note": "“约50次”来自美洲短吻鳄研究，尼罗鳄本种的次数未见统计，正文已写明。",
     "upd": "2026-12-07"
   },
   {
@@ -2055,8 +2065,8 @@
         "媒体"
       ]
     ],
-    "st": "待核实",
-    "note": "原始论文已找到，但测试的5个物种不包括大白鲨，物种层面待核实",
+    "st": "已核实",
+    "note": "实验测的是5种其他板鳃鱼（不含大白鲨），结论是鲨鱼类整体的嗅觉灵敏度和硬骨鱼相近；正文按类群层面表述。",
     "upd": "2026-12-07"
   },
   {
@@ -3223,8 +3233,8 @@
     "tid": "T-0118",
     "aid": "ARA-003",
     "sys": "皮肤与体色",
-    "f": "在紫外光下会发出蓝绿色荧光，可能是用来感知紫外线、判断该不该出来活动。",
-    "d": "荧光来自外骨骼表面一层很薄的透明层，连化石蝎子都会发光。2010年的实验把蝎子的荧光“晒褪”后，它们在紫外光下对明暗环境的反应变差，支持“全身是一个紫外线感受器”的假说。",
+    "f": "和所有蝎子一样，在紫外光下会发出蓝绿色荧光；荧光的用途还没有定论。",
+    "d": "蝎子外骨骼表皮最外面有一层很薄很硬的透明层，含β-咔啉等物质，吸收紫外光后发出蓝绿色可见光。所有蝎子都会这样，以色列金蝎也不例外。至于荧光有什么用，有一种假说认为它帮蝎子感知月光中的紫外线、判断是否该躲起来：实验中荧光被削弱的蝎子在紫外光下的反应与正常蝎子不同。但这一功能仍有争议。",
     "h": "",
     "m": "",
     "w": "蝎子怕晒，通过感知紫外线来决定躲在洞里还是出来觅食（假说）。",
@@ -3233,10 +3243,20 @@
         "Kloock et al. 2010，Journal of Arachnology 38:441：Ultraviolet light detection – a function of scorpion fluorescence",
         "https://archive.org/download/biostor-217378/biostor-217378.pdf",
         "论文"
+      ],
+      [
+        "波士顿科学博物馆：Asian forest scorpions",
+        "https://www.mos.org/video/asian-forest-scorpions",
+        "博物馆"
+      ],
+      [
+        "Volschenk 2005，Journal of Arachnology（美国自然历史博物馆存档）",
+        "https://research.amnh.org/users/lorenzo/PDF/Volschenk.2005.JOA.UV.pdf",
+        "论文"
       ]
     ],
-    "st": "待核实",
-    "note": "荧光是蝎类共性，研究对象并非本种；荧光功能仍有争议",
+    "st": "已核实",
+    "note": "荧光是蝎类共性；功能实验的对象不是本种。",
     "upd": "2026-12-07"
   },
   {
@@ -4023,10 +4043,15 @@
         "BBC Wildlife（2019）",
         "https://www.pressreader.com/uk/bbc-wildlife-magazine/20190829/281629601911583",
         "媒体"
+      ],
+      [
+        "熊本日日新闻：ムツゴロウ、全身で求愛ジャンプ",
+        "https://www.kumanichi.com/articles/1992410",
+        "媒体"
       ]
     ],
     "st": "待核实",
-    "note": "“运空气造气室”的研究对象是大鳍弹涂鱼（Periophthalmus modestus），本种是否相同需核对；本种跳跃求偶目前仅有媒体来源",
+    "note": "本种（ムツゴロウ）雄鱼跳跃求偶已有日本地方媒体多次报道；“领雌鱼进泥洞产卵”和运空气造气室的研究对象仍是其他弹涂鱼，缺本种研究。",
     "upd": "2026-12-07"
   },
   {
@@ -4493,7 +4518,7 @@
     "tid": "T-0165",
     "aid": "CRU-001",
     "sys": "感官",
-    "f": "螳螂虾眼睛里有12种感光细胞（人只有3种），可分辨颜色的能力反而比人还差。",
+    "f": "眼睛里有12种感色细胞（人只有3种），但螳螂虾分辨相近颜色的能力反而不如人。",
     "d": "昆士兰大学的研究训练螳螂虾选择特定颜色的光来换取食物，发现它们只能分辨波长相差约15到25纳米的颜色，不如人类、蜜蜂和蝴蝶。研究者认为，它们可能不像其他动物那样比较不同感光细胞的信号，而是直接用12个“频道”快速识别颜色，牺牲精细度换取速度。",
     "h": "人有3种视锥细胞，却能分辨数百万种颜色。",
     "m": "“螳螂虾能看到人类无法想象的颜色”。",
@@ -4508,10 +4533,20 @@
         "昆士兰大学新闻（2014）",
         "https://www.uq.edu.au/news/node/112949",
         "大学"
+      ],
+      [
+        "Streets et al. 2022，Journal of Experimental Biology：Mantis shrimp spectral discrimination",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9001920",
+        "论文"
+      ],
+      [
+        "昆士兰大学脑研究所：Colour vision in animals",
+        "https://qbi.uq.edu.au/node/5241",
+        "大学"
       ]
     ],
-    "st": "待核实",
-    "note": "行为实验对象是另一种螳螂虾（Haptosquilla trispinosa），雀尾螳螂虾是否相同待核实",
+    "st": "已核实",
+    "note": "12种感光细胞已在雀尾螳螂虾上确认；分辨能力差的行为实验对象是另一种螳螂虾（Haptosquilla trispinosa），后续研究认为这是螳螂虾类的普遍特点。",
     "upd": "2026-12-07"
   },
   {
@@ -4674,7 +4709,7 @@
     "aid": "INS-001",
     "sys": "生存",
     "f": "“核战争后只剩蟑螂”是夸张：蟑螂确实比人耐辐射，但在昆虫里并不出众，面粉甲虫比它更扛得住。",
-    "d": "电视节目《流言终结者》曾用三种昆虫做辐射实验：在约人类致死剂量10倍的辐射下，仍有一部分蟑螂存活，但更高剂量下全部死亡，而面粉甲虫存活得更好。昆虫耐辐射的一个原因是细胞分裂较慢，而细胞在分裂时最容易被辐射损伤。核爆的高温和冲击波，蟑螂同样扛不住。",
+    "d": "美洲大蠊本种的实验显示，它能扛住远超人类的辐射剂量，但受到1万拉德照射后寿命仍会明显缩短，而且成虫越老越敏感。电视节目《流言终结者》用德国小蠊、面粉甲虫和果蝇做过对比：在约人类致死剂量10倍的辐射下仍有部分蟑螂存活，但更高剂量下全部死亡，面粉甲虫存活得更好。昆虫耐辐射的一个原因是细胞分裂较慢。核爆的高温和冲击波，蟑螂同样扛不住。",
     "h": "人类在约1000拉德的辐射下就有生命危险。",
     "m": "“核战争后地球上只会剩下蟑螂”。",
     "w": "",
@@ -4688,10 +4723,15 @@
         "墨尔本大学Pursuit：Would cockroaches really survive a nuclear apocalypse?",
         "https://pursuit.unimelb.edu.au/articles/would-cockroaches-really-survive-a-nuclear-apocalypse",
         "大学"
+      ],
+      [
+        "Wharton & Wharton 1959，Radiation Research 11:600：The Effect of Radiation on the Longevity of the Cockroach, Periplaneta americana",
+        "https://scilit.com/publications/0ff76e1c32f4d927579f9272ad77773e",
+        "论文"
       ]
     ],
-    "st": "待核实",
-    "note": "实验对象为德国小蠊，不是美洲大蠊；实验来自电视节目，需补正式研究来源",
+    "st": "已核实",
+    "note": "美洲大蠊的辐射实验见 Wharton 1959；与面粉甲虫的对比实验用的是德国小蠊，正文已说明。",
     "upd": "2026-12-07"
   },
   {
@@ -5233,10 +5273,20 @@
         "PBS Nature：Tracking the great white",
         "https://www.pbs.org/wnet/nature/oceans-in-glass-behind-the-scenes-of-the-monterey-bay-aquarium-tracking-the-great-white/640",
         "媒体"
+      ],
+      [
+        "蒙特雷湾水族馆新闻稿（2005，Wetpixel 转载）：Monterey Bay Aquarium’s White Shark",
+        "https://www.wetpixel.com/articles/monterey-bay-aquariums-white-shark",
+        "动物园/水族馆"
+      ],
+      [
+        "吉尼斯世界纪录：Longest period in captivity for a great white shark",
+        "https://guinnessworldrecords.com/world-records/112214-longest-period-in-captivity-for-a-great-white-shark",
+        "媒体"
       ]
     ],
-    "st": "待核实",
-    "note": "需补蒙特雷湾水族馆官方资料或研究来源",
+    "st": "已核实",
+    "note": "",
     "upd": "2026-12-07"
   },
   {
@@ -6228,8 +6278,8 @@
     "tid": "T-0231",
     "aid": "MAM-012",
     "sys": "代谢",
-    "f": "舌头极长，舌根不连在舌骨上，而是藏在胸腔里。",
-    "d": "穿山甲夜间用利爪刨开蚁巢或白蚁丘，再把又长又黏的舌头伸进隧道里粘食昆虫，一天能吃掉成千上万只。和大食蚁兽类似，它的舌根不附着在舌骨上，而是位于胸骨和气管之间的胸腔内。",
+    "f": "舌头连同舌肌比头和身体加起来还长，控制舌头的肌肉一直延伸到胸腹部。",
+    "d": "穿山甲夜间用利爪刨开蚁巢或白蚁丘，把又长又黏的舌头伸进隧道粘食昆虫，一天能吃掉成千上万只。穿山甲类的舌肌起自胸腔深处的最后一对肋骨和骨盆附近，所以舌头能伸得极长。对南非地穿山甲的解剖研究进一步指出：舌头本身其实留在口咽部，是舌外肌特化延长、附着在一直伸进腹腔的剑突上。",
     "h": "",
     "m": "",
     "w": "超长的舌头才能伸进蚁巢深处的隧道。",
@@ -6243,10 +6293,20 @@
         "IFAW：China moves to protect the pangolin in 2020",
         "https://www.ifaw.org/international/news/china-pangolin-protections-2020",
         "科研机构"
+      ],
+      [
+        "Animal Diversity Web：Pholidota（密歇根大学）",
+        "https://animaldiversity.org/accounts/Pholidota",
+        "大学"
+      ],
+      [
+        "Steyn 2024，比勒陀利亚大学硕士论文：Temminck’s pangolin 舌与唾液腺解剖",
+        "https://repository.up.ac.za/signposting/describedby/ed6615fa-6407-4ca3-9336-b80b3227a32e",
+        "大学"
       ]
     ],
-    "st": "待核实",
-    "note": "舌根位于胸腔的说法目前只找到维基百科（泛指穿山甲类），需要补一条针对中华穿山甲的一级来源。",
+    "st": "已核实",
+    "note": "舌部解剖为穿山甲目共性（研究对象为其他穿山甲），中华穿山甲本种未见专门解剖研究。",
     "upd": "2026-12-07"
   },
   {
@@ -6745,8 +6805,8 @@
         "大学"
       ]
     ],
-    "st": "待核实",
-    "note": "缺氧数据来自太平洋盲鳗（Eptatretus stoutii），与本条大西洋盲鳗不是同一物种；辅助心脏数量各家说法不一。",
+    "st": "已核实",
+    "note": "缺氧数据来自太平洋盲鳗（Eptatretus stoutii），正文已写明是近亲。",
     "upd": "2026-12-07"
   },
   {
@@ -6943,6 +7003,416 @@
         "伦敦自然历史博物馆：Coconut crabs",
         "https://nhm.ac.uk/discover/coconut-crabs-bird-eating-giants-on-tropical-islands.html",
         "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0260",
+    "aid": "REP-007",
+    "sys": "生存",
+    "f": "冬天钻进自己挖的地下洞穴“冬眠”，从深秋一直睡到第二年四月。",
+    "d": "天气转凉后，扬子鳄会进入休眠，直到春天回暖。它们在湿地岸边挖洞，洞深约1米、长约1.5米，有的洞穴结构复杂，带多个洞室、出入口和水池，可同时住下不止一条鳄鱼。洞穴全年都会用，但冬季最重要。",
+    "h": "",
+    "m": "",
+    "w": "长江下游冬季寒冷，冷血的鳄鱼需要躲进地下避寒。研究者认为，善于利用洞穴也帮助它们在人口稠密的地区残存下来。",
+    "src": [
+      [
+        "Animal Diversity Web：Alligator sinensis（密歇根大学）",
+        "https://animaldiversity.org/accounts/Alligator_sinensis",
+        "大学"
+      ],
+      [
+        "史密森尼国家动物园：Chinese alligator",
+        "https://nationalzoo.si.edu/node/6839",
+        "动物园/水族馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0261",
+    "aid": "REP-007",
+    "sys": "防御",
+    "f": "连眼皮里都有骨板，肚皮上也长着骨质鳞甲。",
+    "d": "扬子鳄和近亲美洲短吻鳄外形相似，但有几处细微差别：体型更小、头更粗壮、吻端略微上翘；眼睑里有一块骨板，腹部还有骨质的皮内成骨（骨鳞），而这两样美洲短吻鳄都没有。",
+    "h": "",
+    "m": "",
+    "w": "全身包括肚子都有骨甲，防护更全面。",
+    "src": [
+      [
+        "史密森尼国家动物园：Chinese alligator",
+        "https://nationalzoo.si.edu/node/6839",
+        "动物园/水族馆"
+      ],
+      [
+        "大英百科：Chinese alligator",
+        "https://www.britannica.com/animal/Chinese-alligator",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0262",
+    "aid": "REP-007",
+    "sys": "生存",
+    "f": "世界上最濒危的鳄类之一：野外一度只剩一百多条，现在圈养的反而上万。",
+    "d": "扬子鳄的野外种群在20世纪70年代约有1000条，2001年降到不足130条，此后通过保护和放归逐步回升。目前人工繁育的个体已超过1万3千条，远多于野外。基因组研究显示，这个物种的种群规模在过去约100万年里一直在缩小。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "扬子鳄基因组研究（2022）：Genomic investigation of the Chinese alligator（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10087395/",
+        "论文"
+      ],
+      [
+        "杜克大学硕士项目报告：上海东滩湿地扬子鳄种群调查",
+        "https://dukespace.lib.duke.edu/server/api/core/bitstreams/465fabc1-ff0d-43a8-8baa-48dd5c45d27d/content",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "野外数量各来源差异较大（不足86条成年个体到约300条），取决于统计口径和年份。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0263",
+    "aid": "REP-008",
+    "sys": "运动",
+    "f": "潜水最深的龟：能下潜约1200米，一口气待85分钟。",
+    "d": "棱皮龟没有硬壳，背甲由小骨片嵌在厚厚的革质皮肤里，更能适应深水压力变化。NOAA记载它可潜到约4000英尺（约1200米），在水下最长停留约85分钟。不过对大西洋个体的记录显示，99.6%的潜水都浅于300米，深潜很少见，可能是为了搜寻白天沉到深处的水母。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "NOAA Fisheries：Leatherback Turtle",
+        "https://www.fisheries.noaa.gov/species/leatherback-turtle",
+        "政府机构"
+      ],
+      [
+        "Houghton et al. 2008，Journal of Experimental Biology：The role of infrequent and extraordinary deep dives in leatherback turtles",
+        "https://pure.qub.ac.uk/en/publications/the-role-of-infrequent-and-extraordinary-deep-dives-in-leatherbac/",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0264",
+    "aid": "REP-008",
+    "sys": "代谢",
+    "f": "嘴和喉咙里长满倒刺，专门对付滑溜溜的水母。",
+    "d": "棱皮龟没有其他海龟那种能压碎硬物的喙，而是靠尖齿状的突起和锋利的颌缘咬住猎物；口腔和喉咙里布满向后的棘刺，水母吞进去就吐不出来。它主要吃水母、樽海鞘等胶质动物，每天能吃下接近自身体重的食物。",
+    "h": "",
+    "m": "",
+    "w": "水母营养稀薄、又软又滑，必须吃得多、还得防止滑出来。",
+    "src": [
+      [
+        "NOAA Fisheries：Leatherback Turtle",
+        "https://www.fisheries.noaa.gov/species/leatherback-turtle",
+        "政府机构"
+      ],
+      [
+        "美国海洋能源管理局：Leatherback Sea Turtle",
+        "https://www.boem.gov/newsroom/ocean-science-news/leatherback-sea-turtle",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0265",
+    "aid": "REP-008",
+    "sys": "代谢",
+    "f": "冷血动物却能在接近冰点的海水里保持体温。",
+    "d": "和其他爬行动物不同，棱皮龟能在冷水中维持较高的体温，靠的是一组组合适应：巨大的体型（体积大、散热慢）、调节游泳活动和血流、以及厚厚的脂肪层。这让它能深入高纬度冷水海域觅食。",
+    "h": "",
+    "m": "",
+    "w": "冷水海域水母多，能耐冷就能吃到更多食物。",
+    "src": [
+      [
+        "国家地理：Leatherback Sea Turtle",
+        "https://www.nationalgeographic.com/animals/reptiles/l/leatherback-sea-turtle/",
+        "媒体"
+      ],
+      [
+        "NOAA 存储库：Changes in dive patterns of leatherback turtles with sea surface temperature（Ecosphere）",
+        "https://repository.library.noaa.gov/view/noaa/62422",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0266",
+    "aid": "REP-008",
+    "sys": "运动",
+    "f": "迁徙距离是海龟之最：有的一年游1万6千公里以上。",
+    "d": "有些棱皮龟一年游超过1万英里（约1.6万公里）；在繁殖地和觅食地之间单程平均约3700英里（约6000公里），是所有海龟中最远的。西太平洋的个体会用10到12个月横渡太平洋，单程近7000英里。",
+    "h": "",
+    "m": "",
+    "w": "繁殖的热带沙滩和富含水母的冷水海域相隔遥远。",
+    "src": [
+      [
+        "NOAA Fisheries：Leatherback Turtle",
+        "https://www.fisheries.noaa.gov/species/leatherback-turtle",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0267",
+    "aid": "REP-009",
+    "sys": "防御",
+    "f": "遇到狼、狐狸等犬科动物时，会从眼角射出血来。",
+    "d": "得州角蜥能让眼眶周围血窦的压力升高，从眼部射出一股血。在用狗做的测试中，85%的个体至少射过一次血。实验表明，这种血对犬科动物有特别的作用：郊狼和沙狐被射中或尝到角蜥血后会甩头、退避，且主要是口腔和鼻腔受到刺激；吃过苦头的狐狸后来基本不再捕食角蜥。",
+    "h": "",
+    "m": "射血不是受伤，而是可控的防御行为。",
+    "w": "主要针对犬科捕食者，对鸟类等其他天敌较少使用。",
+    "src": [
+      [
+        "Sherbrooke & Middendorf 2001，Copeia：Blood-Squirting Variability in Horned Lizards",
+        "https://works.bepress.com/george-middendorf/4/",
+        "论文"
+      ],
+      [
+        "Sherbrooke & Middendorf 2004，Copeia：Responses of Kit Foxes to blood-squirting（霍华德大学）",
+        "https://dh.howard.edu/bio_fac/120",
+        "论文"
+      ],
+      [
+        "Middendorf et al. 2005，Southwestern Naturalist（美国农业部存档）：Sensory modality used by coyotes",
+        "https://digitalcommons.unl.edu/icwdm_usdanwrc/511",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0268",
+    "aid": "REP-009",
+    "sys": "皮肤与体色",
+    "f": "皮肤上有一套“单向水管”：鳞片缝里的微通道能把雨水自动送到嘴边。",
+    "d": "得州角蜥鳞片相互重叠，之间形成毛细管网络。下雨时它会站在雨中，雨水渗进鳞片缝，靠毛细作用沿通道流向吻端，角蜥一边开合下颌一边“喝”。研究发现这些通道是单向的，水只往嘴的方向流，研究者把它当作仿生“液体二极管”的模型。",
+    "h": "",
+    "m": "",
+    "w": "干旱地区难得找到水坑，用全身皮肤收集雨水和露水更划算。",
+    "src": [
+      [
+        "Comanns et al. 2015，J. R. Soc. Interface：Directional, passive liquid transport",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4535411",
+        "论文"
+      ],
+      [
+        "Comanns et al. 2011，Beilstein J. Nanotechnol.：Moisture harvesting in lizards",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3148043",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0269",
+    "aid": "REP-010",
+    "sys": "运动",
+    "f": "能用后腿在水面上奔跑，因此被称为“耶稣蜥蜴”。",
+    "d": "双冠蜥遇险时会用两条后腿冲过水面。哈佛大学的研究把每一步分成三个阶段：脚掌拍击水面（拍）、向后划水并在脚下形成一个空气腔（划）、在空气腔闭合前把脚收回（回）。拍击和划水产生的向上力足以支撑身体。",
+    "h": "",
+    "m": "",
+    "w": "冲过水面是逃离捕食者的快捷方式。",
+    "src": [
+      [
+        "Glasheen & McMahon 1996，Nature 380:340",
+        "https://www.nature.com/articles/380340a0",
+        "论文"
+      ],
+      [
+        "Hsieh & Lauder 2004，PNAS：Running on water（哈佛大学存档）",
+        "https://dash.harvard.edu/server/api/core/bitstreams/7312037d-5d56-6bd4-e053-0100007fdf3b/content",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "Hsieh & Lauder 2004 的研究对象是近亲绿双冠蜥（Basiliscus plumifrons）。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0270",
+    "aid": "REP-010",
+    "sys": "运动",
+    "f": "越小越会跑：幼蜥能撑起自身体重的两倍多，成年大个子只能勉强撑住。",
+    "d": "研究者计算了不同体型的普通双冠蜥在水面上能产生的支撑力：一只小个体在最佳状态下可产生约体重225%的支撑力，而一只200克的大个体只能勉强达到体重的110%左右。所以幼蜥更常跑水面逃生，成年后就跑得吃力了。",
+    "h": "",
+    "m": "",
+    "w": "支撑力和脚掌面积相关，而体重随体型增长得更快。",
+    "src": [
+      [
+        "Glasheen & McMahon 1996，Journal of Experimental Biology 199:2611",
+        "https://cob.silverchair.com/jeb/article-pdf/199/12/2611/3392474/jexbio_199_12_2611.pdf",
+        "论文"
+      ],
+      [
+        "特拉维夫大学物理系摘录：The allometry of water-running ability in basilisk lizards",
+        "https://tau.ac.il/~kantor/QUIZ/96/F01.96b.html",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0271",
+    "aid": "REP-011",
+    "sys": "运动",
+    "f": "没有翅膀也能“飞”：从树上跃出，把身体压扁成翼状滑翔。",
+    "d": "天堂金花蛇起跳前先把身体垂成“J”形，然后加速弹离树枝。在空中它会用肋骨把身体压平，宽度接近平时的两倍，腹面微微内凹，像一条窄翼。在新加坡动物园10米高塔上的实验中，滑翔距离超过20米，而且能在空中转弯。",
+    "h": "",
+    "m": "它不是真正的飞行，而是滑翔：水平距离大于下降高度。",
+    "w": "在树冠之间快速移动、追捕猎物或躲避天敌。",
+    "src": [
+      [
+        "Socha 2002，Nature 418:603",
+        "https://www.nature.com/articles/418603a",
+        "论文"
+      ],
+      [
+        "芝加哥大学医学中心：U of C researcher tracks path of flying snake（2002）",
+        "https://www.uchicagomedicine.org/forefront/news/2002/august/u-of-c-researcher-tracks-path-of-flying-snake",
+        "大学"
+      ],
+      [
+        "美国国家野生动物联合会：Look, Up in the Air（2002）",
+        "https://www.nwf.org/Magazines/National-Wildlife/2003/Look-Up-in-the-Air",
+        "媒体"
+      ],
+      [
+        "Scientific American：Flying Snake Aerodynamics Explained",
+        "https://www.scientificamerican.com/article/flying-snake-aerodynamics/",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0272",
+    "aid": "REP-011",
+    "sys": "运动",
+    "f": "在空中不停扭动身体，不是多余动作——不扭就会翻滚失控。",
+    "d": "弗吉尼亚理工大学团队用动作捕捉和三维模型研究滑翔中的“空中波动”。当模型里把波动关掉，虚拟飞蛇的身体开始翻滚；保留波动则能保持稳定。结论是：扭动身体能增强旋转稳定性，并帮助滑得更远。",
+    "h": "",
+    "m": "以前有人猜测空中扭动只是蛇在地上爬行习惯的“残留”，研究表明它有实际作用。",
+    "w": "",
+    "src": [
+      [
+        "Yeaton et al. 2020，Nature Physics",
+        "https://www.nature.com/articles/s41567-020-0935-4",
+        "论文"
+      ],
+      [
+        "弗吉尼亚理工大学：Flying snakes 2020 study",
+        "https://news.vt.edu/articles/2020/06/eng-flying-snakes-2020-study.html",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0273",
+    "aid": "REP-012",
+    "sys": "遗传",
+    "f": "长得像蜥蜴却不是蜥蜴：它是喙头目唯一的幸存者，这一支在恐龙时代曾很繁盛。",
+    "d": "楔齿蜥所属的喙头目约2.5亿年前与蜥蜴和蛇的祖先分开，在恐龙时代有许多种类，但其余物种约6000万年前全部灭绝，只有楔齿蜥在新西兰存活下来。新西兰的相似化石可追溯到约1900万年前。",
+    "h": "",
+    "m": "常被叫作“活化石”，但它并非完全没有变化，只是外形与古代近亲很像。",
+    "w": "",
+    "src": [
+      [
+        "新西兰保护部：Tuatara",
+        "https://www.doc.govt.nz/nature/native-animals/reptiles-and-frogs/tuatara/",
+        "政府机构"
+      ],
+      [
+        "新西兰国家博物馆 Te Papa：Tuatara – Longtime resident",
+        "https://tepapa.govt.nz/discover-collections/read-watch-play/science-and-nature/tuatara-longtime-resident",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0274",
+    "aid": "REP-012",
+    "sys": "感官",
+    "f": "头顶有一只“第三只眼”，幼体时最明显，成年后被鳞片盖住。",
+    "d": "楔齿蜥头顶有顶眼，里面有类似视网膜的结构。孵化时这只眼较明显，随年龄增长会被鳞片覆盖。它的确切功能尚不清楚，一般认为与感光、调节作息有关。",
+    "h": "",
+    "m": "顶眼并不能像正常眼睛那样成像看东西。",
+    "w": "",
+    "src": [
+      [
+        "Animal Diversity Web：Sphenodon punctatus（密歇根大学）",
+        "https://animaldiversity.org/accounts/Sphenodon_punctatus/",
+        "大学"
+      ]
+    ],
+    "st": "待核实",
+    "note": "顶眼的详细描述目前只来自ADW及其转载（EOL），需补一条解剖学研究来源。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0275",
+    "aid": "REP-012",
+    "sys": "繁殖",
+    "f": "一辈子活得慢：10到20岁才成熟，雌性约每4年才产一窝卵。",
+    "d": "楔齿蜥是生长最慢的爬行动物之一，要长到约35岁才停止生长，平均寿命约60年，可达100岁。它们10到20岁才性成熟，雌性平均每4年才产一次卵，每窝5到18枚，是爬行动物中繁殖周期最长的。卵的性别由温度决定：较暖的温度孵出更多雄性。",
+    "h": "",
+    "m": "",
+    "w": "低体温、低代谢让它一切都慢下来。",
+    "src": [
+      [
+        "新西兰保护部：Tuatara",
+        "https://www.doc.govt.nz/nature/native-animals/reptiles-and-frogs/tuatara/",
+        "政府机构"
+      ],
+      [
+        "Animal Diversity Web：Sphenodon punctatus（密歇根大学）",
+        "https://animaldiversity.org/site/accounts/information/Sphenodon_punctatus.html",
+        "大学"
+      ],
+      [
+        "Mitchell et al. 2006，Frontiers in Zoology 3:9：楔齿蜥温度依赖型性别决定",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1559618",
+        "论文"
       ]
     ],
     "st": "已核实",

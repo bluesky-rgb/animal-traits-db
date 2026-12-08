@@ -67,6 +67,14 @@
         [
           "第6批：新增 10 种（抹香鲸、中华穿山甲、大熊猫、原鸽、斑头雁、路氏双髻鲨、小头睡鲨、大西洋盲鳗、黄蜻、椰子蟹），35 条特点",
           true
+        ],
+        [
+          "清理待核实：11 条中 9 条补到一级来源或改写为准确表述，剩 2 条（无头蟑螂、大弹涂鱼产卵）",
+          true
+        ],
+        [
+          "第7批：爬行纲新增 6 种（扬子鳄、棱皮龟、得州角蜥、普通双冠蜥、天堂金花蛇、楔齿蜥），16 条特点",
+          true
         ]
       ]
     },
@@ -244,7 +252,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 6,
+      "target": 12,
       "batch": 2,
       "candidates": [
         [
@@ -266,6 +274,30 @@
         [
           "豹纹变色龙",
           "Furcifer pardalis"
+        ],
+        [
+          "扬子鳄",
+          "Alligator sinensis"
+        ],
+        [
+          "棱皮龟",
+          "Dermochelys coriacea"
+        ],
+        [
+          "得州角蜥",
+          "Phrynosoma cornutum"
+        ],
+        [
+          "普通双冠蜥",
+          "Basiliscus basiliscus"
+        ],
+        [
+          "天堂金花蛇",
+          "Chrysopelea paradisi"
+        ],
+        [
+          "楔齿蜥",
+          "Sphenodon punctatus"
         ]
       ]
     },

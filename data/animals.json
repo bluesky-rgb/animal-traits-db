@@ -2034,5 +2034,177 @@
       ]
     ],
     "upd": "2026-12-07"
+  },
+  {
+    "aid": "REP-007",
+    "cn": "扬子鳄",
+    "alias": "中华短吻鳄、鼍（tuó）",
+    "en": "Chinese alligator",
+    "sci": "Alligator sinensis",
+    "cls": "爬行纲",
+    "ord": "鳄目",
+    "fam": "短吻鳄科",
+    "range": "中国特有，仅分布于长江下游的安徽、浙江等地湿地",
+    "env": "淡水（溪流、池塘、湿地）",
+    "size": "通常约1.5米，近年测到的最大个体约2.16米；只有美洲短吻鳄最大个体的一半左右",
+    "life": "圈养可达约70年，野外约50年",
+    "diet": "肉食：鱼、螺、虾、小型哺乳动物等",
+    "iucn": "极危（CR）",
+    "cn_protect": "国家一级",
+    "src": [
+      [
+        "史密森尼国家动物园：Chinese alligator",
+        "https://nationalzoo.si.edu/node/6839"
+      ],
+      [
+        "Animal Diversity Web：Alligator sinensis（密歇根大学）",
+        "https://animaldiversity.org/accounts/Alligator_sinensis"
+      ],
+      [
+        "大英百科：Chinese alligator",
+        "https://www.britannica.com/animal/Chinese-alligator"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "REP-008",
+    "cn": "棱皮龟",
+    "alias": "革龟",
+    "en": "Leatherback sea turtle",
+    "sci": "Dermochelys coriacea",
+    "cls": "爬行纲",
+    "ord": "龟鳖目",
+    "fam": "棱皮龟科",
+    "range": "大西洋、太平洋和印度洋，是分布最广的爬行动物",
+    "env": "海洋",
+    "size": "成年体长约1.5到1.8米，体重约340到450千克，是现存最大的龟",
+    "life": "尚无定论，估计50年以上；9到20岁性成熟",
+    "diet": "以水母、樽海鞘等软体胶质浮游动物为主",
+    "iucn": "易危（VU）",
+    "cn_protect": "国家一级",
+    "src": [
+      [
+        "NOAA Fisheries：Leatherback Turtle",
+        "https://www.fisheries.noaa.gov/species/leatherback-turtle"
+      ],
+      [
+        "美国海洋能源管理局：Leatherback Sea Turtle",
+        "https://www.boem.gov/newsroom/ocean-science-news/leatherback-sea-turtle"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "REP-009",
+    "cn": "得州角蜥",
+    "alias": "德州角蜥、角蟾蜥",
+    "en": "Texas horned lizard",
+    "sci": "Phrynosoma cornutum",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "角蜥科",
+    "range": "美国中南部到墨西哥北部的干旱地区",
+    "env": "陆地（沙漠、干旱草原）",
+    "size": "资料不详（待核实）",
+    "life": "资料不详",
+    "diet": "以收获蚁等蚂蚁为主",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Sherbrooke & Middendorf 2001，Copeia：Blood-Squirting Variability in Horned Lizards",
+        "https://works.bepress.com/george-middendorf/4/"
+      ],
+      [
+        "Comanns et al. 2015，J. R. Soc. Interface：Texas horned lizard as a model for a liquid diode",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4535411"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "REP-010",
+    "cn": "普通双冠蜥",
+    "alias": "耶稣蜥蜴、蛇怪蜥",
+    "en": "Common basilisk",
+    "sci": "Basiliscus basiliscus",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "冠蜥科",
+    "range": "中美洲到南美洲西北部的热带森林水边",
+    "env": "陆地和淡水（河岸林）",
+    "size": "资料不详（待核实）",
+    "life": "资料不详",
+    "diet": "杂食：昆虫、小型脊椎动物和植物",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Glasheen & McMahon 1996，Journal of Experimental Biology 199:2611",
+        "https://cob.silverchair.com/jeb/article-pdf/199/12/2611/3392474/jexbio_199_12_2611.pdf"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "REP-011",
+    "cn": "天堂金花蛇",
+    "alias": "天堂飞蛇、天堂树蛇",
+    "en": "Paradise tree snake",
+    "sci": "Chrysopelea paradisi",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "游蛇科",
+    "range": "南亚和东南亚的热带森林",
+    "env": "陆地（树栖）",
+    "size": "研究个体中一条吻肛长71厘米、体重41克",
+    "life": "资料不详",
+    "diet": "肉食：蜥蜴、蛙、小鸟等",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "弗吉尼亚理工大学：Flying snakes 2020 study",
+        "https://news.vt.edu/articles/2020/06/eng-flying-snakes-2020-study.html"
+      ],
+      [
+        "芝加哥大学医学中心：U of C researcher tracks path of flying snake（2002）",
+        "https://www.uchicagomedicine.org/forefront/news/u-of-c-researcher-tracks-path-of-flying-snake"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "REP-012",
+    "cn": "楔齿蜥",
+    "alias": "喙头蜥、图阿塔拉",
+    "en": "Tuatara",
+    "sci": "Sphenodon punctatus",
+    "cls": "爬行纲",
+    "ord": "喙头目",
+    "fam": "楔齿蜥科",
+    "range": "新西兰特有，野外只剩约32个无鼠类的岛屿",
+    "env": "陆地（海岛森林、海鸟洞穴）",
+    "size": "新西兰最大的爬行动物：成年雄性约0.5米长，最重约1.5千克",
+    "life": "平均约60年，可活到100岁",
+    "diet": "肉食：昆虫（如沙螽）、蜘蛛、蜥蜴、海鸟蛋和雏鸟",
+    "iucn": "资料不详（新西兰国内评为“有风险-孑遗”）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "新西兰保护部：Tuatara",
+        "https://www.doc.govt.nz/nature/native-animals/reptiles-and-frogs/tuatara/"
+      ],
+      [
+        "新西兰国家博物馆 Te Papa：Tuatara – Longtime resident",
+        "https://tepapa.govt.nz/discover-collections/read-watch-play/science-and-nature/tuatara-longtime-resident"
+      ],
+      [
+        "Animal Diversity Web：Sphenodon punctatus（密歇根大学）",
+        "https://animaldiversity.org/accounts/Sphenodon_punctatus/"
+      ]
+    ],
+    "upd": "2026-12-07"
   }
 ]
