@@ -123,6 +123,10 @@
         [
           "第16批：新增 8 种（斑鬣狗、指猴、大军舰鸟、真鳄龟、鮣鱼、欧洲火蝾螈、草地沫蝉、大西洋海神海蛞蝓），32 条特点",
           true
+        ],
+        [
+          "第17批：新增 8 种（驯鹿、开罗刺毛鼠、鸮鹦鹉、澳洲魔蜥、鲸鲨、南部胃育蛙、家蚕、紫贻贝），32 条特点",
+          true
         ]
       ]
     },
@@ -196,7 +200,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 24,
+      "target": 26,
       "batch": 1,
       "candidates": [
         [
@@ -294,6 +298,14 @@
         [
           "指猴",
           "Daubentonia madagascariensis"
+        ],
+        [
+          "驯鹿",
+          "Rangifer tarandus"
+        ],
+        [
+          "开罗刺毛鼠",
+          "Acomys cahirinus"
         ]
       ]
     },
@@ -302,7 +314,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 17,
+      "target": 18,
       "batch": 2,
       "candidates": [
         [
@@ -368,6 +380,10 @@
         [
           "大军舰鸟",
           "Fregata minor"
+        ],
+        [
+          "鸮鹦鹉",
+          "Strigops habroptila"
         ]
       ]
     },
@@ -376,7 +392,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 17,
+      "target": 18,
       "batch": 2,
       "candidates": [
         [
@@ -442,6 +458,10 @@
         [
           "真鳄龟",
           "Macrochelys temminckii"
+        ],
+        [
+          "澳洲魔蜥",
+          "Moloch horridus"
         ]
       ]
     },
@@ -453,7 +473,7 @@
         "盲鳗纲",
         "肺鱼纲"
       ],
-      "target": 15,
+      "target": 16,
       "batch": 3,
       "candidates": [
         [
@@ -515,6 +535,10 @@
         [
           "鮣鱼",
           "Echeneis naucrates"
+        ],
+        [
+          "鲸鲨",
+          "Rhincodon typus"
         ]
       ]
     },
@@ -523,7 +547,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 15,
+      "target": 16,
       "batch": 3,
       "candidates": [
         [
@@ -585,6 +609,10 @@
         [
           "欧洲火蝾螈",
           "Salamandra salamandra"
+        ],
+        [
+          "南部胃育蛙",
+          "Rheobatrachus silus"
         ]
       ]
     },
@@ -593,7 +621,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 17,
+      "target": 18,
       "batch": 4,
       "candidates": [
         [
@@ -663,6 +691,10 @@
         [
           "草地沫蝉",
           "Philaenus spumarius"
+        ],
+        [
+          "家蚕",
+          "Bombyx mori"
         ]
       ]
     },
@@ -731,9 +763,10 @@
         "腹足纲",
         "立方水母纲",
         "环带纲（蛭亚纲）",
-        "海星纲"
+        "海星纲",
+        "双壳纲"
       ],
-      "target": 17,
+      "target": 18,
       "batch": 5,
       "candidates": [
         [
@@ -799,6 +832,10 @@
         [
           "大西洋海神海蛞蝓",
           "Glaucus atlanticus"
+        ],
+        [
+          "紫贻贝",
+          "Mytilus edulis"
         ]
       ]
     }

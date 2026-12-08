@@ -4258,5 +4258,229 @@
       ]
     ],
     "upd": "2026-12-08"
+  },
+  {
+    "aid": "MAM-025",
+    "cn": "驯鹿",
+    "alias": "北美称野生种群为北美驯鹿（caribou）",
+    "en": "Reindeer / Caribou",
+    "sci": "Rangifer tarandus",
+    "cls": "哺乳纲",
+    "ord": "偶蹄目",
+    "fam": "鹿科",
+    "range": "环北极地区：北美、俄罗斯、斯堪的纳维亚等地的苔原和北方森林；全世界的驯鹿和北美驯鹿属于同一物种",
+    "env": "陆地（苔原、山地苔原、北方森林）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "夏季吃柳叶、莎草、开花植物和蘑菇；冬季主要吃地衣（“驯鹿苔”）",
+    "iucn": "易危（VU）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "阿拉斯加州渔猎部：Caribou species profile",
+        "https://www.adfg.alaska.gov/index.cfm?adfg=caribou.main"
+      ],
+      [
+        "美国地质调查局：The other 364 days of the year — the real lives of wild reindeer",
+        "https://www.usgs.gov/news/national-news-release/other-364-days-year-real-lives-wild-reindeer"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "MAM-026",
+    "cn": "开罗刺毛鼠",
+    "alias": "普通刺毛鼠、非洲刺毛鼠",
+    "en": "Cairo spiny mouse",
+    "sci": "Acomys cahirinus",
+    "cls": "哺乳纲",
+    "ord": "啮齿目",
+    "fam": "鼠科",
+    "range": "北非和中东",
+    "env": "陆地（多岩石的干旱地带）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Bellofiore et al. 2017，American Journal of Obstetrics and Gynecology（bioRxiv 预印本）",
+        "https://www.biorxiv.org/content/10.1101/056895.full.pdf"
+      ],
+      [
+        "Gawriluk et al. 2016，Nature Communications 7:11164（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4848467"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "AVE-018",
+    "cn": "鸮鹦鹉",
+    "alias": "卡卡波、夜鹦鹉",
+    "en": "Kākāpō",
+    "sci": "Strigops habroptila",
+    "cls": "鸟纲",
+    "ord": "鹦形目",
+    "fam": "鸮鹦鹉科",
+    "range": "新西兰特有；现仅生活在无天敌的离岸岛屿和有围栏的本岛保护区",
+    "env": "陆地（森林地面，夜行）",
+    "size": "体长约58到64厘米；雄性最重约4千克，平均约2千克，雌性平均约1.5千克",
+    "life": "至少60年，可能达90年以上",
+    "diet": "植食：芮木果实、藤本植物、块茎等",
+    "iucn": "极危（CR）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "新西兰保护部：Kākāpō",
+        "https://www.doc.govt.nz/nature/native-animals/birds/birds-a-z/kakapo/"
+      ],
+      [
+        "新西兰百科 Te Ara：Large forest birds — Kākāpō",
+        "https://teara.govt.nz/mi/large-forest-birds/page-5"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "REP-018",
+    "cn": "澳洲魔蜥",
+    "alias": "棘蜥、刺魔蜥",
+    "en": "Thorny devil",
+    "sci": "Moloch horridus",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "鬣蜥科",
+    "range": "澳大利亚特有，分布于中部和西部的干旱、半干旱地区",
+    "env": "陆地（沙地和三齿稃草原，白天活动）",
+    "size": "体长最长约20厘米",
+    "life": "野外最长约20年",
+    "diet": "只吃蚂蚁",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "澳大利亚国家公园局（乌鲁鲁）：Thorny devil",
+        "https://parksaustralia.gov.au/uluru/discover/nature/animals/thorny-devil"
+      ],
+      [
+        "Animal Diversity Web：Moloch horridus（密歇根大学）",
+        "https://animaldiversity.org/accounts/Moloch_horridus/"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "FIS-016",
+    "cn": "鲸鲨",
+    "alias": "豆腐鲨",
+    "en": "Whale shark",
+    "sci": "Rhincodon typus",
+    "cls": "软骨鱼纲",
+    "ord": "须鲨目",
+    "fam": "鲸鲨科",
+    "range": "全球热带和暖温带海域",
+    "env": "海洋（表层到深海）",
+    "size": "平均约10到15.5米、约15吨；最大记录约18.8米",
+    "life": "资料不详",
+    "diet": "浮游动物、鱼卵、蟹类幼体、小鱼、鱿鱼，也消化藻类",
+    "iucn": "濒危（EN）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "伍兹霍尔海洋研究所：About the whale shark",
+        "https://www.whoi.edu/ocean-learning-hub/ocean-facts/whale-shark"
+      ],
+      [
+        "Tomita et al. 2020，PLOS ONE 15:e0235342（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7323965"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "AMP-016",
+    "cn": "南部胃育蛙",
+    "alias": "胃育蛙、鸭嘴兽蛙",
+    "en": "Southern gastric-brooding frog",
+    "sci": "Rheobatrachus silus",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "龟蟾科",
+    "range": "曾仅分布于澳大利亚昆士兰东南部康多勒和布莱克尔山脉的少数溪流",
+    "env": "淡水（山地雨林溪流）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "灭绝（EX）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "澳大利亚博物馆：Australia's lost frogs",
+        "https://australian.museum/learn/animals/frogs/herpetology-collection-australias-lost-frogs/"
+      ],
+      [
+        "亚利桑那州立大学 Embryo Project：The southern gastric-brooding frog",
+        "https://embryo.asu.edu/pages/southern-gastric-brooding-frog-0"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "INS-018",
+    "cn": "家蚕",
+    "alias": "桑蚕",
+    "en": "Domestic silk moth / Silkworm",
+    "sci": "Bombyx mori",
+    "cls": "昆虫纲",
+    "ord": "鳞翅目",
+    "fam": "蚕蛾科",
+    "range": "由中国的野桑蚕驯化而来，现在全世界人工饲养，野外没有自然种群",
+    "env": "陆地（完全依赖人工饲养）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "幼虫吃桑叶",
+    "iucn": "未评估（NE）",
+    "cn_protect": "家养物种，未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "Science 2009：Complete resequencing of 40 genomes reveals domestication events and genes in silkworm（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3951477"
+      ],
+      [
+        "联合国粮农组织：Silk reeling and testing manual（第3章）",
+        "https://www.fao.org/4/x2099E/x2099e03.htm"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "MOL-008",
+    "cn": "紫贻贝",
+    "alias": "蓝贻贝、海虹（干制品称淡菜）",
+    "en": "Blue mussel / Common mussel",
+    "sci": "Mytilus edulis",
+    "cls": "双壳纲",
+    "ord": "贻贝目",
+    "fam": "贻贝科",
+    "range": "北大西洋两岸沿海等温带海域",
+    "env": "海洋（潮间带岩石、潮下带及养殖绳）",
+    "size": "一般5到10厘米，最大可达15到20厘米",
+    "life": "资料不详",
+    "diet": "滤食海水中的藻类和有机碎屑",
+    "iucn": "未评估（NE）",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "英国海洋生物信息网 MarLIN：Common mussel (Mytilus edulis)",
+        "https://marlin.ac.uk/species/detail/1421"
+      ],
+      [
+        "美国国家海洋渔业局：Blue mussel",
+        "https://www.fisheries.noaa.gov/species/blue-mussel/seafood"
+      ]
+    ],
+    "upd": "2026-12-08"
   }
 ]

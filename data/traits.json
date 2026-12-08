@@ -14183,5 +14183,830 @@
     "st": "已核实",
     "note": "",
     "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0553",
+    "aid": "MAM-025",
+    "sys": "感官",
+    "f": "眼底的“反光镜”夏天是金色，冬天变成深蓝色。",
+    "d": "许多夜行哺乳动物视网膜后方有一层反光组织（照膜），能把光再反射一次，提高暗处视力。北极驯鹿的照膜夏天是常见的金色，冬天变成深蓝色，到夏天又变回来。目前只知道驯鹿的照膜会随季节变色。研究发现，冬季照膜反射蓝光时，视网膜的灵敏度明显高于夏季。",
+    "h": "人眼没有照膜，所以在暗处看不清；猫狗夜里眼睛反光就是照膜的作用。",
+    "m": "以为驯鹿天生蓝眼睛；其实变色的是眼球内部的照膜，不是虹膜。",
+    "w": "研究者认为，漫长极夜里瞳孔持续放大，眼内压升高，挤压照膜中的胶原纤维、缩小纤维间距，于是反射的光从金色变成蓝色，正好匹配北极冬季以蓝光为主的暮光。",
+    "src": [
+      [
+        "Stokkan et al. 2013，Proc R Soc B 280:20132451（伦敦大学学院存档）",
+        "https://discovery-pp.ucl.ac.uk/1424253/1/Proc._R._Soc._B-2013-Stokkan-.pdf",
+        "论文"
+      ],
+      [
+        "伦敦大学学院：How reindeer eyes transform in winter to give them twilight vision",
+        "https://www.ucl.ac.uk/news/2022/jul/opinion-how-reindeer-eyes-transform-winter-give-them-twilight-vision",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0554",
+    "aid": "MAM-025",
+    "sys": "感官",
+    "f": "能看见紫外线。",
+    "d": "大多数白天活动的哺乳动物，角膜和晶状体会挡住紫外线，以免伤害视网膜。驯鹿的角膜和晶状体却能透过最多约60%的紫外线，足以刺激负责色觉的视锥细胞。研究者推测，在紫外线被雪强烈反射的北极，这种能力有助于驯鹿在雪地中分辨植物和地衣，以及发现皮毛会吸收紫外线的捕食者。",
+    "h": "人眼的晶状体会过滤紫外线，正常人看不到紫外光。",
+    "m": "以为在满地白雪中看紫外线没用；实际上雪反射紫外线，而地衣和动物皮毛吸收紫外线，在驯鹿眼中会显得很暗、很显眼。",
+    "w": "",
+    "src": [
+      [
+        "Hogg et al. 2011，Journal of Experimental Biology 214:2014（伦敦城市大学存档）",
+        "https://openaccess.city.ac.uk/id/eprint/2033/1/2014.full.pdf",
+        "论文"
+      ],
+      [
+        "Tyler et al. 2014，Arctic 67:159（卡尔加里大学北极研究所）",
+        "https://pubs.aina.ucalgary.ca/Arctic/Arctic67-2-159.pdf",
+        "论文"
+      ],
+      [
+        "Dominy et al. 2022，Proc R Soc B（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9489282",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "紫外视觉用于寻找地衣的说法仍有争议，2022年后的研究在继续检验。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0555",
+    "aid": "MAM-025",
+    "sys": "神经",
+    "f": "在极昼和极夜里，几乎“关掉”了每日生物钟。",
+    "d": "多数哺乳动物有一个约24小时的内部生物钟，即使没有昼夜变化，激素分泌也会按天起伏。研究者在挪威北部北纬70度观察驯鹿，发现它们的褪黑素没有内在的日节律，而是直接随光线明暗升降；在驯鹿皮肤细胞中，两个常见的生物钟基因也没有像其他动物那样周期性振荡。在持续光照的季节，驯鹿的活动和休息几乎没有固定时间。",
+    "h": "人的生物钟让我们倒时差时难受；驯鹿生活的地方一年中有很长时间没有正常的昼夜交替。",
+    "m": "以为所有哺乳动物都必须靠24小时生物钟生活。",
+    "w": "研究者认为，在没有可靠昼夜周期的环境中，固定的日节律反而可能是负担；驯鹿可能更依赖季节性的“年历钟”来安排交配、增肥和换毛。",
+    "src": [
+      [
+        "曼彻斯特大学：Reindeer stop the clock to cope with polar days and nights",
+        "https://www.manchester.ac.uk/discover/news/reindeer-stop-the-clock-to-cope-with-polar-days-and-nights/",
+        "大学"
+      ],
+      [
+        "ScienceDaily（Cell Press 新闻稿）：To Arctic animals, time of day really doesn't matter",
+        "https://sciencedaily.com/releases/2010/03/100311123516.htm",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "论文为 Lu et al. 2010，Current Biology；研究只检测了一种细胞中的两个时钟基因，结论仍有讨论空间。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0556",
+    "aid": "MAM-025",
+    "sys": "繁殖",
+    "f": "鹿科里唯一雌雄都长角的物种。",
+    "d": "在鹿科动物中，通常只有雄性长角，驯鹿是唯一雌雄都普遍长角的种。成年公鹿的角又大又重，母鹿的角小而细，但也有少数母鹿不长角。成年公鹿在秋季发情期过后脱角，母鹿则可以带着角过冬。",
+    "h": "",
+    "m": "以为圣诞老人的驯鹿冬天有角就一定是公鹿；实际上冬天还带着角的多半是母鹿。",
+    "w": "",
+    "src": [
+      [
+        "阿拉斯加州渔猎部：Caribou species profile",
+        "https://www.adfg.alaska.gov/index.cfm?adfg=caribou.main",
+        "政府机构"
+      ],
+      [
+        "美国国家公园管理局：Caribou — did you know?",
+        "https://www.nps.gov/articles/caribou-did-you-know.htm",
+        "政府机构"
+      ],
+      [
+        "Cronin et al. 2003，Rangifer 23(2)：The frequency of antlerless female caribou and reindeer in Alaska",
+        "https://septentrio.uit.no/index.php/rangifer/article/download/362/352/1382",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0557",
+    "aid": "MAM-026",
+    "sys": "防御",
+    "f": "被抓住时皮肤会大片撕脱，让它逃命。",
+    "d": "非洲刺毛鼠的皮肤非常脆弱，被捕食者咬住或被人抓住时会大块撕裂脱落，像蜥蜴断尾一样借此逃生。2012年的研究在肯尼亚野外捕获的两种刺毛鼠（Acomys kempi 和 A. percivali）身上证实了这种“皮肤自截”，它们撕开皮肤所需的力远小于普通小鼠。之后的研究还注意到，伤口暴露后感染少、出血少，也不会结疤。",
+    "h": "人类的伤口愈合几乎总会留下疤痕。",
+    "m": "以为哺乳动物不能像蜥蜴那样“舍弃”身体的一部分逃生。",
+    "w": "",
+    "src": [
+      [
+        "Seifert et al. 2012，Nature 489:561（PMC）：Skin shedding and tissue regeneration in African spiny mice",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3480082",
+        "论文"
+      ],
+      [
+        "2025 年刺毛鼠研究综述（PMC）：皮肤脱落与相关表型",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12154453",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "2012年的皮肤脱落实验对象是同属的 A. kempi 和 A. percivali，本条按刺毛鼠属的共同特点收录。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0558",
+    "aid": "MAM-026",
+    "sys": "再生",
+    "f": "耳朵上打的洞能完整长回来，包括软骨和毛囊。",
+    "d": "研究者在动物耳朵上打一个直径4毫米的洞来比较再生能力。开罗刺毛鼠几乎全部能在约85天内把洞完全长满，新组织里有毛囊、皮脂腺、真皮和软骨；而普通实验小鼠，包括以愈合能力强著称的 MRL“愈合小鼠”，都只能用疤痕组织部分封口。研究发现刺毛鼠伤口处会形成类似蝾螈断肢再生时的“芽基”。",
+    "h": "人和多数哺乳动物受伤后以结疤修复为主，不能把缺损的复杂组织原样长回来。",
+    "m": "以为哺乳动物完全没有蝾螈那样的再生能力。",
+    "w": "伤口处的细胞能顺利重新进入细胞周期并大量增殖，形成芽基；这种能力让它成为研究“无疤愈合”的新模型。",
+    "src": [
+      [
+        "Gawriluk et al. 2016，Nature Communications 7:11164（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4848467",
+        "论文"
+      ],
+      [
+        "Matias Santos et al. 2016，Regeneration 3:52（PMC）：Ear wound regeneration in Acomys cahirinus",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4857749",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0559",
+    "aid": "MAM-026",
+    "sys": "繁殖",
+    "f": "第一种被发现有月经的啮齿动物。",
+    "d": "月经是子宫内膜在未怀孕时周期性脱落，以前只在部分灵长类、4种蝙蝠和象鼩中发现，约占已知哺乳动物的1.5%。2016年，研究者跟踪14只雌性开罗刺毛鼠的两个生殖周期，发现它们的子宫内膜会自发蜕膜化并周期性脱落、出血，然后修复，这是首次在啮齿动物中记录到自然月经。",
+    "h": "常用的实验小鼠不来月经，所以很难用来研究子宫内膜异位症等疾病；刺毛鼠有望成为新的动物模型。",
+    "m": "以为只有人类和猴子才有月经。",
+    "w": "关键在于子宫内膜不需要胚胎植入就会自发蜕膜化，孕酮下降后这层组织无法维持，于是脱落。",
+    "src": [
+      [
+        "Bellofiore et al. 2017，American Journal of Obstetrics and Gynecology 216:40（莫纳什大学）",
+        "https://research.monash.edu/en/publications/first-evidence-of-a-menstruating-rodent-the-spiny-mouseacomyscahi/",
+        "大学"
+      ],
+      [
+        "Bellofiore & Evans 2019，Journal of Assisted Reproduction and Genetics（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6541669",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0560",
+    "aid": "MAM-026",
+    "sys": "繁殖",
+    "f": "也是第一种被发现会自然绝经的啮齿动物。",
+    "d": "2021年的研究发现，开罗刺毛鼠随着年龄增长，卵巢储备逐渐减少，会出现逐步的绝经过渡。以往的啮齿动物模型里，生殖衰退要么来得很突然，要么只能靠手术切除卵巢来模拟。",
+    "h": "人类女性绝经是卵巢储备逐渐耗尽的过程，刺毛鼠的过程与之更接近。",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Human Reproduction 2021，36(12):3083：刺毛鼠的自然绝经过渡",
+        "https://academic.oup.com/humrep/article/36/12/3083/6380647",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0561",
+    "aid": "AVE-018",
+    "sys": "运动",
+    "f": "世界上最重的鹦鹉，也是唯一不会飞的鹦鹉。",
+    "d": "雄性鸮鹦鹉最重可达约4千克，是体重最大的鹦鹉。它们在没有哺乳类捕食者的新西兰演化，身体变重，失去了飞行能力；翅膀如今主要用来保持平衡和从高处缓慢落下，体重较轻的雌鸟能滑翔3到4米跨过空隙。它们靠强壮的腿和爪子攀爬到树上。鸮鹦鹉可能也是寿命最长的鸟之一，可活60到90年。",
+    "h": "",
+    "m": "以为它们会飞，只是飞得不好；实际上完全不能飞行。",
+    "w": "岛上原本没有地面哺乳类捕食者，飞行的好处变小而成本仍在，于是在演化中逐渐丧失。",
+    "src": [
+      [
+        "新西兰保护部：Kākāpō behaviour",
+        "https://doc.govt.nz/nature/native-animals/birds/birds-a-z/kakapo/behaviour",
+        "政府机构"
+      ],
+      [
+        "新西兰保护部：Kākāpō",
+        "https://www.doc.govt.nz/nature/native-animals/birds/birds-a-z/kakapo/",
+        "政府机构"
+      ],
+      [
+        "新西兰百科 Te Ara：Large forest birds — Kākāpō",
+        "https://teara.govt.nz/mi/large-forest-birds/page-5",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0562",
+    "aid": "AVE-018",
+    "sys": "防御",
+    "f": "受惊时一动不动，靠羽色伪装——这招对付猫和白鼬完全无效。",
+    "d": "鸮鹦鹉受到打扰时会原地僵住，靠斑驳的苔绿色羽毛隐藏自己，这能躲过靠视觉捕猎的天敌，比如已经灭绝的哈斯特鹰。但它们身上有一股浓烈的气味，而人类带来的猫、白鼬等捕食者是靠嗅觉捕猎的，因此鸮鹦鹉对它们几乎毫无防备。到1995年，已知的鸮鹦鹉只剩51只。",
+    "h": "",
+    "m": "以为鸮鹦鹉数量少是因为它们“笨”；实际上是它们的防御方式只适合过去的天敌。",
+    "w": "原有天敌是白天在空中捕猎的猛禽，所以“不动+伪装+夜行”很有效；引入的哺乳类捕食者改变了规则。",
+    "src": [
+      [
+        "新西兰保护部：Kākāpō behaviour",
+        "https://doc.govt.nz/nature/native-animals/birds/birds-a-z/kakapo/behaviour",
+        "政府机构"
+      ],
+      [
+        "英国自然历史博物馆：New Zealand's quirky kākāpō are pulled back from extinction",
+        "https://www.nhm.ac.uk/discover/new-zealands-quirky-kakapo-are-pulled-back-from-extinction.html",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0563",
+    "aid": "AVE-018",
+    "sys": "沟通",
+    "f": "雄鸟在地上挖“音箱坑”，整夜发出低沉的“嘣”声求偶。",
+    "d": "鸮鹦鹉是世界上唯一采用“求偶场”繁殖的鹦鹉：雄鸟聚集在固定地点，各自挖出碗状浅坑，鼓起胸部气囊，每隔一两秒发出一声低沉的“嘣”声，中间夹杂金属般的“叮”声，可连续叫8小时、持续两三个月。曾有一只雄鸟一夜叫了1.7万声。雄鸟不参与育雏，雌鸟独自抚养后代。",
+    "h": "",
+    "m": "以为鸮鹦鹉是一雄一雌共同育雏。",
+    "w": "低频声音在森林中传得远，浅坑和地形能帮助放大声音，吸引远处的雌鸟。",
+    "src": [
+      [
+        "新西兰保护部：Kākāpō behaviour",
+        "https://doc.govt.nz/nature/native-animals/birds/birds-a-z/kakapo/behaviour",
+        "政府机构"
+      ],
+      [
+        "新西兰百科 Te Ara：Large forest birds — Kākāpō",
+        "https://teara.govt.nz/mi/large-forest-birds/page-5",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0564",
+    "aid": "AVE-018",
+    "sys": "繁殖",
+    "f": "只在芮木大量结果的年份繁殖，2026年创下纪录，总数增至325只。",
+    "d": "鸮鹦鹉只在芮木（一种新西兰原生针叶树）大量结果的“大年”繁殖，通常每2到4年一次。2026年芮木大量结果，是有记录以来最大的繁殖季：79只雌鸟筑巢，产下258枚卵，孵出106只雏鸟。到2026年9月1日，有90只雏鸟长到150天、算作独立个体，官方种群数由235只增至325只，是保育工作开始以来的最高值。",
+    "h": "",
+    "m": "以为只要提供足够食物，鸮鹦鹉每年都会繁殖。",
+    "w": "科学家还不清楚鸮鹦鹉如何提前感知芮木即将大量结果；保护部会根据夏季气温和数枝头果实来预测繁殖年份。",
+    "src": [
+      [
+        "新西兰保护部：Kākāpō population reaches new milestone（2026年9月1日）",
+        "https://www.doc.govt.nz/news/media-releases/2026-media-releases/kakapo-population-reaches-new-milestone/",
+        "政府机构"
+      ],
+      [
+        "新西兰保护部：Kākāpō breeding season 2026",
+        "https://blog.doc.govt.nz/2025/06/27/kakapo-breeding-season-2026/",
+        "政府机构"
+      ],
+      [
+        "奥塔哥每日时报：Delight as kākāpō population soars to 325",
+        "https://www.odt.co.nz/news/national/delight-as-kakapo-population-soars-to-325-q5a6d7mj",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0565",
+    "aid": "REP-018",
+    "sys": "生存",
+    "f": "用皮肤“吸管”喝水：鳞片间的细槽把水送进嘴里。",
+    "d": "澳洲魔蜥全身鳞片部分重叠，鳞片之间形成遍布全身的微小沟槽。它站在水洼里时，水会靠毛细作用沿这些沟槽被动地流到嘴角，再靠下颌的开合把水喝下去。研究发现，站在接近饱和的湿沙上时，沟槽只能充满约59%，还不够喝；但野外观察到它会把湿沙铲到背上，实验表明这样借助重力可以把沟槽灌满。",
+    "h": "这一结构被视为仿生学灵感，可用于设计无需动力的输水材料。",
+    "m": "以为它是用皮肤“吸收”水分进入身体；实际上水只是沿皮肤表面的沟槽流到嘴里，仍要用嘴喝。",
+    "w": "沟槽很细，毛细作用的力量足以克服重力，把水从四肢和背部引向头部。",
+    "src": [
+      [
+        "Comanns et al. 2017，Royal Society Open Science 4:170591（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5627102",
+        "论文"
+      ],
+      [
+        "Comanns et al. 2016，Journal of Experimental Biology（西澳博物馆存档）",
+        "https://library.museum.wa.gov.au/internaldocs/71153/Thornydevil2.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0566",
+    "aid": "REP-018",
+    "sys": "防御",
+    "f": "脖子后面长着一个“假头”。",
+    "d": "澳洲魔蜥颈背上有一个长满刺的圆形肉瘤。受到威胁时，它会把真正的头低下夹在两条前腿之间，把这个“假头”顶在原来头的位置。这样捕食者更难下嘴，整只蜥蜴也更难被吞下。它还会把身体鼓起来显得更大。",
+    "h": "",
+    "m": "以为假头是骨质的硬角；实际上它由软组织构成。",
+    "w": "",
+    "src": [
+      [
+        "澳大利亚国家公园局（乌鲁鲁）：Thorny devil",
+        "https://parksaustralia.gov.au/uluru/discover/nature/animals/thorny-devil",
+        "政府机构"
+      ],
+      [
+        "得克萨斯大学奥斯汀分校 Pianka 实验室：Moloch horridus",
+        "https://www.bio.utexas.edu/faculty/pianka/Moloch.html",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0567",
+    "aid": "REP-018",
+    "sys": "代谢",
+    "f": "只吃蚂蚁，一天能吃上千只。",
+    "d": "澳洲魔蜥是专吃蚂蚁的动物，主要吃小型黑蚁（如 Iridomyrmex 属）。它会守在蚁道旁，一只接一只地舔食。蚂蚁营养价值不高，所以它每天要吃数百到上千只。它的牙齿也特化成剪刀状，便于切开蚂蚁坚硬的外壳。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Animal Diversity Web：Moloch horridus（密歇根大学）",
+        "https://animaldiversity.org/accounts/Moloch_horridus/",
+        "大学"
+      ],
+      [
+        "澳大利亚丛林遗产基金会：Thorny devils",
+        "https://www.bushheritage.org.au/species/thorny-devils",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "每天进食数量各来源估计不一，从数百到数千只不等。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0568",
+    "aid": "REP-018",
+    "sys": "运动",
+    "f": "走路前后摇晃，像一片被风吹动的叶子。",
+    "d": "澳洲魔蜥走路时身体会前后来回晃动，走走停停。这种奇特的步态被认为能迷惑在空中搜寻猎物的猛禽。它的移动速度很慢，平时大部分时间都在原地等蚂蚁经过。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "澳大利亚国家公园局（乌鲁鲁）：Thorny devil",
+        "https://parksaustralia.gov.au/uluru/discover/nature/animals/thorny-devil",
+        "政府机构"
+      ]
+    ],
+    "st": "待核实",
+    "note": "摇晃步态的防御功能是推测，仅有一个政府来源，尚无专门研究。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0569",
+    "aid": "FIS-016",
+    "sys": "防御",
+    "f": "眼球表面长满约3000颗“小牙”，还能把眼球缩回眼窝。",
+    "d": "鲸鲨没有眼睑，小眼睛长在方形头部的两侧并向外突出，很容易受伤。2020年的研究发现，鲸鲨眼球虹膜周围密布着皮齿（一种牙齿状鳞片），一只眼上约有3000颗，形状与身体其他部位的皮齿不同，可能主要用于耐磨。研究还记录到，鲸鲨能把眼球大幅度缩进眼窝里保护起来。",
+    "h": "鲨鱼的皮齿在结构上与人的牙齿同源，都有牙本质和髓腔。",
+    "m": "以为“眼睛上长牙”是用来咬东西的；其实这些皮齿只是护甲。",
+    "w": "",
+    "src": [
+      [
+        "Tomita et al. 2020，PLOS ONE 15:e0235342（PMC）：Armored eyes of the whale shark",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7323965",
+        "论文"
+      ],
+      [
+        "冲绳科学技术大学院大学机构库：Armored eyes of the whale shark",
+        "https://oist.repo.nii.ac.jp/records/1607",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0570",
+    "aid": "FIS-016",
+    "sys": "繁殖",
+    "f": "一条雌鲸鲨肚子里曾发现304个胚胎，全部是同一个父亲。",
+    "d": "1995年，在台湾东部海域捕获的一条10.6米长的雌鲸鲨体内有304个胚胎，有的还在卵壳里，有的已经孵出、接近出生。这证明鲸鲨是“卵胎生”：卵在母体内孵化，再产下活的幼鲨。2010年的亲子鉴定检测了其中29个胚胎，发现它们都是同一条雄鲨的后代，暗示雌鲨可能储存精子，分批受精。",
+    "h": "",
+    "m": "以为鲸鲨产卵；1953年在墨西哥湾捞到过一枚鲸鲨卵壳，直到1995年才确认它是卵胎生。",
+    "w": "",
+    "src": [
+      [
+        "Schmidt et al. 2010，Endangered Species Research 12:117",
+        "https://int-res.com/abstracts/esr/v12/n2/p117-124",
+        "论文"
+      ],
+      [
+        "伊利诺伊大学芝加哥分校新闻（EurekAlert）：Whale sharks may produce many litters from one mating",
+        "https://www.eurekalert.org/news-releases/712473",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "仅基于一窝胚胎，研究者提醒结论需要更多样本验证。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0571",
+    "aid": "FIS-016",
+    "sys": "代谢",
+    "f": "世界上最大的杂食动物：会消化海藻。",
+    "d": "鲸鲨一直被认为只滤食磷虾等浮游动物。2022年，研究者分析澳大利亚宁格鲁礁鲸鲨的组织样本，发现其中含有大量来自马尾藻（一种漂浮海藻）的化合物，而缺少以磷虾为主食的动物应有的化学特征。它们的粪便显示吃下了磷虾，但吸收并不多。这让鲸鲨成为已知最大的杂食动物。",
+    "h": "",
+    "m": "以为鲸鲨是纯肉食的滤食者。",
+    "w": "研究者推测，鲸鲨在演化过程中获得了消化随浮游动物一起吞下的马尾藻的能力。",
+    "src": [
+      [
+        "Meekan et al. 2022，Ecology：The world's largest omnivore is a fish（ESA）",
+        "https://esajournals.onlinelibrary.wiley.com/doi/10.1002/ecy.3818",
+        "论文"
+      ],
+      [
+        "澳大利亚海洋科学研究所：World's largest omnivore is a fish",
+        "https://www.aims.gov.au/information-centre/news-and-stories/worlds-largest-omnivore-fish",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0572",
+    "aid": "FIS-016",
+    "sys": "皮肤与体色",
+    "f": "身上的白色斑点像指纹，科学家用天文学的星图算法来“认鲨”。",
+    "d": "每条鲸鲨身上的白色斑点排列都不同，可以用来区分个体。2005年，一位天文学家、一位程序员和一位海洋生物学家合作，把原本用于匹配夜空星图的算法改造后，用来比对鲸鲨体侧照片上的斑点。这样不用接触鲸鲨，就能给它们做“虚拟标记”；游客和潜水员拍的照片也能上传到在线数据库帮助研究。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Arzoumanian, Holmberg & Norman 2005，Journal of Applied Ecology 42:999（默多克大学）",
+        "https://researchportal.murdoch.edu.au/esploro/outputs/journalArticle/An-astronomical-pattern-matching-algorithm-for-computer-aided/991005540360407891",
+        "论文"
+      ],
+      [
+        "NASA Spinoff：Pattern-matching algorithm helps track whale sharks",
+        "https://spinoff.nasa.gov/node/10581",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0573",
+    "aid": "AMP-016",
+    "sys": "繁殖",
+    "f": "雌蛙把受精卵吞进胃里孵化，再从嘴里“生”出小青蛙。",
+    "d": "南部胃育蛙的雌蛙会吞下受精卵，让卵和蝌蚪在自己的胃里发育。这段时间里，它的胃停止消化，结构也发生变化，实际上变成了子宫。约六七周后，最多约25只小青蛙从母亲嘴里爬出来，几天后母蛙的消化功能恢复正常。目前没有任何其他已知动物采用这种繁殖方式。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "澳大利亚博物馆：Australia's lost frogs",
+        "https://australian.museum/learn/animals/frogs/herpetology-collection-australias-lost-frogs/",
+        "博物馆"
+      ],
+      [
+        "亚利桑那州立大学 Embryo Project：The southern gastric-brooding frog",
+        "https://embryo.asu.edu/pages/southern-gastric-brooding-frog-0",
+        "大学"
+      ],
+      [
+        "UNSW：Scientists produce cloned embryos of extinct frog",
+        "https://www.unsw.edu.au/newsroom/news/2013/03/scientists-produce-cloned-embryos-of-extinct-frog",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“约6到7周、最多约25只”的数字来自博物馆展品说明（Google 艺术与文化转载），本条其余内容有多个来源支持。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0574",
+    "aid": "AMP-016",
+    "sys": "代谢",
+    "f": "蝌蚪会分泌一种物质，让妈妈的胃停止分泌胃酸。",
+    "d": "研究者在1983年发现，胃里发育的卵和蝌蚪会释放一种抑制胃酸分泌的物质，经鉴定是前列腺素E2。他们认为，正是这种物质让母蛙的胃在育幼期间不分泌胃酸，直到小蛙发育完成、从嘴里出来。研究者当时曾设想，这一发现有助于研究胃溃疡的治疗。",
+    "h": "前列腺素E2在人体中也参与保护胃黏膜和调节胃酸。",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Tyler et al. 1983，Science 220:609：Inhibition of gastric acid secretion in the gastric brooding frog",
+        "https://scilit.net/publications/6b53583649c79dc6e3182aa162eeed68",
+        "论文"
+      ],
+      [
+        "Fanning, Tyler & Shearman 1982，Gastroenterology 82:62：Converting a stomach to a uterus",
+        "https://searchworks.jioinstitute.edu.in/articles/cmedm__7053337",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0575",
+    "aid": "AMP-016",
+    "sys": "生存",
+    "f": "发现后约十年就灭绝了。",
+    "d": "南部胃育蛙1972年才被发现，只生活在昆士兰东南部几条山区溪流中。1981年后野外再无记录，最后一只人工饲养个体死于1983年，IUCN 已将其列为灭绝。同属的北部胃育蛙1984年被发现，不久也消失了。灭绝原因尚不清楚，研究者怀疑与壶菌病、栖息地变化和入侵物种有关。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "澳大利亚博物馆：Australia's lost frogs",
+        "https://australian.museum/learn/animals/frogs/herpetology-collection-australias-lost-frogs/",
+        "博物馆"
+      ],
+      [
+        "亚利桑那州立大学 Embryo Project：The southern gastric-brooding frog",
+        "https://embryo.asu.edu/pages/southern-gastric-brooding-frog-0",
+        "大学"
+      ],
+      [
+        "美国自然历史博物馆 Amphibian Species of the World：Rheobatrachus silus",
+        "https://amphibiansoftheworld.amnh.org/Amphibia/Anura/Myobatrachoidea/Myobatrachidae/Rheobatrachus/Rheobatrachus-silus",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0576",
+    "aid": "AMP-016",
+    "sys": "遗传",
+    "f": "科学家用冷冻了40年的组织培育出了它的克隆胚胎。",
+    "d": "2013年，澳大利亚“拉撒路计划”的研究团队从20世纪70年代采集、在普通冰箱里冷冻保存了约40年的组织中取出细胞核，移植到另一种蛙的去核卵中。经过五年反复实验，部分卵开始分裂，发育成早期胚胎，但都没有存活超过几天。团队希望最终让这种蛙“复活”。",
+    "h": "",
+    "m": "以为科学家已经让胃育蛙复活了；目前只做到了早期胚胎阶段。",
+    "w": "所用技术是体细胞核移植，也就是克隆羊“多莉”使用的方法。",
+    "src": [
+      [
+        "UNSW：Scientists produce cloned embryos of extinct frog",
+        "https://www.unsw.edu.au/newsroom/news/2013/03/scientists-produce-cloned-embryos-of-extinct-frog",
+        "大学"
+      ],
+      [
+        "纽卡斯尔大学：Lost frog DNA back from the dead — Lazarus Project",
+        "https://www.newcastle.edu.au/news/2013/03/lost-frog-dna-back-from-the-dead-lazarus-project",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0577",
+    "aid": "INS-018",
+    "sys": "生存",
+    "f": "唯一真正被完全驯化的昆虫，离开人就活不下去。",
+    "d": "家蚕由中国的野桑蚕驯化而来，人类养蚕已有5000多年历史。经过长期人工选择，家蚕已经完全依赖人类生存，野外没有自然种群，全世界保存着1000多个近交品系。基因组研究显示，家蚕的野生祖先是中国的野桑蚕，而不是日本的野桑蚕。",
+    "h": "养蚕缫丝起源于中国，经丝绸之路影响了世界。",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Science 2009：Complete resequencing of 40 genomes reveals domestication events and genes in silkworm（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3951477",
+        "论文"
+      ],
+      [
+        "Chen et al. 2019（联合国粮农组织 AGRIS 收录）：家蚕的真正野生祖先与起源",
+        "https://agris.fao.org/search/en/records/65dfa2934c5aef494fe3c545",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "2019年线粒体研究认为祖先是中国北方的野桑蚕种群，起源细节仍有讨论。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0578",
+    "aid": "INS-018",
+    "sys": "运动",
+    "f": "蚕蛾有翅膀却不会飞。",
+    "d": "家蚕蛾的野生祖先野桑蚕能飞，家蚕蛾却失去了飞行能力。研究比较发现，家蚕蛾身体更大、翅膀负荷更高、翅膀更软，飞行肌所占比例更低。雄蛾闻到雌蛾的性信息素后，只会兴奋地原地扇动翅膀打转，被称为“振翅舞”。",
+    "h": "",
+    "m": "",
+    "w": "人工饲养中不需要飞行，选育又偏向大体型、高产丝，飞行能力逐渐退化。",
+    "src": [
+      [
+        "Biology Open 2020（PMC）：家蚕飞行能力丧失的形态学研究",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7240457",
+        "论文"
+      ],
+      [
+        "布里斯托大学化学系“本月分子”：Bombykol",
+        "https://www.chm.bris.ac.uk/motm/bombykol/bombykolc.htm",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0579",
+    "aid": "INS-018",
+    "sys": "代谢",
+    "f": "一个茧由一根丝绕成，长600到1500米。",
+    "d": "家蚕吐丝结茧时，从头部的吐丝管挤出两根丝素蛋白纤维，再由另一对腺体分泌的丝胶把它们粘成一股。整个茧就是这一根连续的丝，长度随品种不同在600到1500米之间，其中约80%能被缫成生丝。丝胶带有颜色，会在脱胶时被洗掉。",
+    "h": "",
+    "m": "以为蚕丝是一根根短纤维纺成的；实际上一个茧就是一根完整的长丝。",
+    "w": "液态的丝蛋白储存在丝腺中，被拉出吐丝管时在牵拉作用下变成固态纤维。",
+    "src": [
+      [
+        "联合国粮农组织：Silk reeling and testing manual（第3章）",
+        "https://www.fao.org/4/x2099E/x2099e03.htm",
+        "政府机构"
+      ],
+      [
+        "MRS Bulletin 1992：蚕丝生产简述（Springer）",
+        "https://link.springer.com/content/pdf/10.1557/S0883769400040677.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0580",
+    "aid": "INS-018",
+    "sys": "沟通",
+    "f": "人类鉴定出的第一种信息素就来自雌蚕蛾。",
+    "d": "1959年，德国化学家布特南特从50多万只雌蚕蛾中提纯并确定了它们吸引雄蛾的性信息素结构，并以家蚕的学名命名为“蚕蛾醇”（bombykol）。这是人类首次确定一种信息素的化学结构，也标志着现代信息素研究的开始。同年，“信息素”（pheromone）一词被正式提出。",
+    "h": "人类是否有信息素至今仍无定论。",
+    "m": "",
+    "w": "雄蛾触角上有专门的结合蛋白和受体，能识别极少量的蚕蛾醇分子。",
+    "src": [
+      [
+        "英国皇家化学会 Education in Chemistry：A challenging synthesis",
+        "https://edu.rsc.org/feature/a-challenging-synthesis/2020169.article",
+        "科研机构"
+      ],
+      [
+        "Nature 2009：Fifty years of pheromones",
+        "https://www.nature.com/nature/journal/v457/n7227/full/457262a.html",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0581",
+    "aid": "MOL-008",
+    "sys": "运动",
+    "f": "用几十根“胡子”把自己拴在岩石上。",
+    "d": "贻贝的“胡子”叫足丝，是由足部分泌的蛋白质纤维。一个贻贝通常有50到100根足丝，每根长约2到5厘米，末端有一个黏附盘牢牢粘在岩石、绳索甚至其他贻贝上。足丝韧性强，还有一定的自愈能力，让贻贝能在浪打的岩岸上站稳。",
+    "h": "吃贻贝前要拔掉的“须”就是足丝。",
+    "m": "以为贻贝的胡子是长出来的毛；实际上是分泌后凝固的蛋白纤维。",
+    "w": "",
+    "src": [
+      [
+        "马克斯·普朗克学会存档：贻贝足丝的结构与仿生生产综述",
+        "https://pure.mpg.de/pubman/item/item_2631904_6/component/file_3154836/Accepted%20Manuscript.pdf",
+        "科研机构"
+      ],
+      [
+        "美国国家海洋渔业局：Blue mussel",
+        "https://www.fisheries.noaa.gov/species/blue-mussel/seafood",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0582",
+    "aid": "MOL-008",
+    "sys": "代谢",
+    "f": "能在水下粘住几乎任何东西的“胶水”。",
+    "d": "人造胶水遇水大多会失效，贻贝却能在海水中牢牢粘住玻璃、塑料、木头、混凝土甚至特氟龙。关键在于足丝黏附盘中的蛋白质含有大量一种叫多巴（DOPA）的特殊氨基酸，它既能与表面形成多种化学结合，又能让蛋白质彼此交联变硬。贻贝的足还会在粘贴前形成一个与海水隔开的“小反应室”。",
+    "h": "受贻贝启发的含多巴材料被研究用于医用黏合剂和防污涂层。",
+    "m": "以为只要把多巴加进合成材料就能复制贻贝胶；研究者指出，还需要理解贻贝如何控制粘贴时的化学环境。",
+    "w": "多巴的还原态负责粘住表面，氧化态负责内部交联，两者都需要。",
+    "src": [
+      [
+        "Waite 2017，Journal of Experimental Biology（PMC）：Mussel adhesion — essential footwork",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5312731",
+        "论文"
+      ],
+      [
+        "Nicklisch & Waite 2012，Biofouling（PMC）：The role of redox in DOPA-mediated marine adhesion",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3463409",
+        "论文"
+      ],
+      [
+        "Marine Biotechnology 2007：Introduction to biological adhesion",
+        "https://link.springer.com/article/10.1007/s10126-007-9053-x/fulltext.html",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0583",
+    "aid": "MOL-008",
+    "sys": "生存",
+    "f": "海水变暖、变酸会让它的“缆绳”变弱。",
+    "d": "实验发现，在高二氧化碳（海洋酸化）条件下，贻贝足丝与基底的粘接变差，个体整体附着力下降约40%。升温的影响更大：在25°C时，贻贝做出的足丝比10°C时弱约60%、少约65%，整体附着力下降64%到88%。足丝变弱意味着贻贝更容易被海浪从岩石或养殖绳上冲走。",
+    "h": "这会影响依赖贻贝床的潮间带生物群落和贻贝养殖业。",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "O'Donnell, George & Carrington 2013，Nature Climate Change：Mussel byssus attachment weakened by ocean acidification",
+        "https://www.nature.com/articles/nclimate1846.pdf",
+        "论文"
+      ],
+      [
+        "Newcomb et al. 2019，Conservation Physiology（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6822540",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "酸化实验对象为同属的太平洋紫贻贝（Mytilus trossulus），本条按贻贝属的共同特点收录。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0584",
+    "aid": "MOL-008",
+    "sys": "繁殖",
+    "f": "一次产卵可达数千万到上亿颗。",
+    "d": "紫贻贝繁殖力极强，一只雌贝一次产卵可达5000万到2亿颗（另有资料估计每次超过100万颗）。卵在海水中受精，幼虫在浮游生物中漂流20天到两个月，然后找地方附着下来。贻贝靠滤食海水中的藻类和有机碎屑为生，大量聚集的贻贝床还能去除水中多余的营养盐，改善水质。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "美国国家海洋渔业局：Blue mussel",
+        "https://www.fisheries.noaa.gov/species/blue-mussel/seafood",
+        "政府机构"
+      ],
+      [
+        "英国海洋生物信息网 MarLIN：Mytilus edulis beds on littoral mixed substrata",
+        "https://www.marlin.ac.uk/habitats/detail/1165",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "产卵数量各来源估计差异较大。",
+    "upd": "2026-12-07"
   }
 ]
