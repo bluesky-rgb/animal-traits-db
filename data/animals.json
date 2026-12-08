@@ -3026,5 +3026,229 @@
       ]
     ],
     "upd": "2026-12-07"
+  },
+  {
+    "aid": "REP-013",
+    "cn": "海鬣蜥",
+    "alias": "加拉帕戈斯海鬣蜥",
+    "en": "Marine iguana",
+    "sci": "Amblyrhynchus cristatus",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "美洲鬣蜥科",
+    "range": "厄瓜多尔加拉帕戈斯群岛特有，分布在13个较大岛屿的岩石海岸",
+    "env": "海陆两栖（潮间带礁岩、近岸海域）",
+    "size": "各岛最大个体体重约0.9到12千克",
+    "life": "资料不详",
+    "diet": "植食，在潮间带和海里啃食红藻、绿藻",
+    "iucn": "易危（VU）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "英国自然历史博物馆：Shrinking Galápagos marine iguanas",
+        "https://www.nhm.ac.uk/discover/shrinking-galapagos-marine-iguanas.html"
+      ],
+      [
+        "Wikelski 2005，Phil. Trans. R. Soc. B（PMC）：Evolution of body size in Galapagos marine iguanas",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1559900"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "REP-014",
+    "cn": "亚达伯拉象龟",
+    "alias": "阿尔达布拉象龟",
+    "en": "Aldabra giant tortoise",
+    "sci": "Aldabrachelys gigantea",
+    "cls": "爬行纲",
+    "ord": "龟鳖目",
+    "fam": "陆龟科",
+    "range": "塞舌尔亚达伯拉环礁特有；被引入毛里求斯、留尼汪及塞舌尔其他岛屿",
+    "env": "陆地（珊瑚灰岩环礁上的草地和灌丛）",
+    "size": "雄性背甲可达约1.2米、体重约250千克；雌性约0.9米、160千克",
+    "life": "常超过100年，有的约150年（准确年龄难以考证）",
+    "diet": "植食为主，吃草和木本植物，偶尔吃腐肉",
+    "iucn": "易危（VU）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "史密森国家动物园：Aldabra tortoise",
+        "https://nationalzoo.si.edu/node/6836"
+      ],
+      [
+        "Naturalis 生物多样性中心 Turtles of the World：Geochelone gigantea",
+        "https://turtles.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=8157"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "AMP-011",
+    "cn": "毛蛙",
+    "alias": "恐怖蛙、金刚狼蛙",
+    "en": "Hairy frog",
+    "sci": "Trichobatrachus robustus",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "节蛙科",
+    "range": "中非，喀麦隆等地的热带森林溪流",
+    "env": "淡水与陆地（雨林溪流）",
+    "size": "资料不详（雄性大于雌性）",
+    "life": "资料不详",
+    "diet": "捕食蛞蝓、多足类、蜘蛛和昆虫等",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Blackburn, Hanken & Jenkins 2008，Biology Letters 4:355（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2610158"
+      ],
+      [
+        "哈佛大学公报：Boning up on frogs' defenses",
+        "https://news.harvard.edu/gazette/story/2008/06/boning-up-on-frogs-defenses/"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "AMP-012",
+    "cn": "非洲爪蟾",
+    "alias": "光滑爪蟾",
+    "en": "African clawed frog",
+    "sci": "Xenopus laevis",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "负子蟾科",
+    "range": "原产撒哈拉以南非洲，是该属分布最广的种；作为实验动物和宠物被带到世界各地",
+    "env": "淡水（池塘、湖泊）",
+    "size": "资料不详",
+    "life": "资料不详（实验室里有雌蛙存活并产卵约10年的记录）",
+    "diet": "资料不详",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Cold Spring Harbor Protocols 2021：Xenopus 作为模式动物的历史",
+        "https://cshprotocols.cshlp.org/content/2021/12/pdb.top107615.long"
+      ],
+      [
+        "Weldon et al. 2004，Emerging Infectious Diseases 10:2100（美国疾控中心）",
+        "https://wwwnc.cdc.gov/eid/article/10/12/03-0804"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "INS-012",
+    "cn": "十七年蝉",
+    "alias": "周期蝉",
+    "en": "17-year periodical cicada",
+    "sci": "Magicicada septendecim",
+    "cls": "昆虫纲",
+    "ord": "半翅目",
+    "fam": "蝉科",
+    "range": "美国东部偏北地区",
+    "env": "陆地（落叶林）",
+    "size": "成虫约2.5厘米",
+    "life": "17年，几乎全在地下度过；成虫在地面上只活约3到4周",
+    "diet": "若虫吸食树根汁液",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "康涅狄格大学周期蝉研究组：General Periodical Cicada Information",
+        "https://cicadas.uconn.edu"
+      ],
+      [
+        "宾州州立大学推广站：Periodical Cicada",
+        "https://extension.psu.edu/periodical-cicada"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "INS-013",
+    "cn": "纳米布沙漠甲虫",
+    "alias": "雾姥甲、倒立甲虫",
+    "en": "Fog-basking beetle",
+    "sci": "Onymacris unguicularis",
+    "cls": "昆虫纲",
+    "ord": "鞘翅目",
+    "fam": "拟步甲科",
+    "range": "非洲西南部纳米布沙漠的沙丘区",
+    "env": "陆地（沿海沙漠沙丘）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以风吹来的碎屑为食",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Hamilton & Seely 1976，Nature 262:284",
+        "https://www.nature.com/articles/262284a0.pdf"
+      ],
+      [
+        "Nørgaard & Dacke 2010，Frontiers in Zoology 7:23（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2918599"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "ARA-008",
+    "cn": "悉尼漏斗网蛛",
+    "alias": "悉尼漏斗蛛",
+    "en": "Sydney funnel-web spider",
+    "sci": "Atrax robustus",
+    "cls": "蛛形纲",
+    "ord": "蜘蛛目",
+    "fam": "澳漏斗蛛科",
+    "range": "澳大利亚新南威尔士州，2025年分类修订后主要在悉尼北岸和中央海岸",
+    "env": "陆地（地下洞穴、石下）",
+    "size": "资料不详",
+    "life": "雌蛛可活8年以上",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "澳大利亚博物馆：Funnel-web Spiders",
+        "https://australianmuseum.net.au/Funnel-web-Spiders-Group"
+      ],
+      [
+        "Loria et al. 2025，BMC Ecology and Evolution（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11727706"
+      ]
+    ],
+    "upd": "2026-12-07"
+  },
+  {
+    "aid": "ARA-009",
+    "cn": "屋尘螨",
+    "alias": "欧洲屋尘螨、尘螨",
+    "en": "European house dust mite",
+    "sci": "Dermatophagoides pteronyssinus",
+    "cls": "蛛形纲",
+    "ord": "疥螨目",
+    "fam": "麦食螨科",
+    "range": "世界各地的室内环境",
+    "env": "室内（床垫、地毯、沙发等）",
+    "size": "不到半毫米",
+    "life": "资料不详",
+    "diet": "以人和宠物脱落的皮屑及其上的霉菌为食",
+    "iucn": "不适用",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "美国国立医学图书馆 StatPearls：Dust mite allergy",
+        "https://www.ncbi.nlm.nih.gov/books/NBK560718/"
+      ],
+      [
+        "肯塔基大学昆虫学：House Dust Mites",
+        "https://entomology.mgcafe.uky.edu/ef646"
+      ]
+    ],
+    "upd": "2026-12-07"
   }
 ]

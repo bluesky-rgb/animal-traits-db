@@ -95,6 +95,10 @@
         [
           "第11批：新增 8 种（川金丝猴、雪豹、长江江豚、朱鹮、游隼、中华鲟、大王乌贼、澳大利亚箱水母），34 条特点（1 条待核实）",
           true
+        ],
+        [
+          "第12批：新增 8 种（海鬣蜥、亚达伯拉象龟、毛蛙、非洲爪蟾、十七年蝉、纳米布沙漠甲虫、悉尼漏斗网蛛、屋尘螨），32 条特点，物种数达到 100",
+          true
         ]
       ]
     },
@@ -296,7 +300,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 12,
+      "target": 14,
       "batch": 2,
       "candidates": [
         [
@@ -342,6 +346,14 @@
         [
           "楔齿蜥",
           "Sphenodon punctatus"
+        ],
+        [
+          "海鬣蜥",
+          "Amblyrhynchus cristatus"
+        ],
+        [
+          "亚达伯拉象龟",
+          "Aldabrachelys gigantea"
         ]
       ]
     },
@@ -406,7 +418,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 10,
+      "target": 12,
       "batch": 3,
       "candidates": [
         [
@@ -448,6 +460,14 @@
         [
           "泰塔山蚓螈",
           "Boulengerula taitana"
+        ],
+        [
+          "毛蛙",
+          "Trichobatrachus robustus"
+        ],
+        [
+          "非洲爪蟾",
+          "Xenopus laevis"
         ]
       ]
     },
@@ -456,7 +476,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 11,
+      "target": 13,
       "batch": 4,
       "candidates": [
         [
@@ -502,6 +522,14 @@
         [
           "兰花螳螂",
           "Hymenopus coronatus"
+        ],
+        [
+          "十七年蝉",
+          "Magicicada septendecim"
+        ],
+        [
+          "纳米布沙漠甲虫",
+          "Onymacris unguicularis"
         ]
       ]
     },
@@ -510,7 +538,7 @@
       "classes": [
         "蛛形纲"
       ],
-      "target": 7,
+      "target": 9,
       "batch": 4,
       "candidates": [
         [
@@ -540,6 +568,14 @@
         [
           "亚马逊巨人食鸟蛛",
           "Theraphosa blondi"
+        ],
+        [
+          "悉尼漏斗网蛛",
+          "Atrax robustus"
+        ],
+        [
+          "屋尘螨",
+          "Dermatophagoides pteronyssinus"
         ]
       ]
     },
