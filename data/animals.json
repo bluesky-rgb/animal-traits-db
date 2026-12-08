@@ -94,7 +94,7 @@
     "life": "至少40年，部分雌性可达60年以上",
     "diet": "肉食：鱼类和头足类",
     "iucn": "无危（LC）",
-    "cn_protect": "待查（分布于中国沿海，需核对2021年《国家重点保护野生动物名录》）",
+    "cn_protect": "国家二级（2021年《国家重点保护野生动物名录》）",
     "src": [
       [
         "NOAA Fisheries：Common Bottlenose Dolphin",
@@ -107,6 +107,10 @@
       [
         "Oceana：Common Bottlenose Dolphin",
         "https://oceana.org/?p=16355"
+      ],
+      [
+        "新华网：江西南昌成功繁育一只宽吻海豚（2026-11-08，文中注明为国家二级保护动物）",
+        "https://www.news.cn/photo/20261108/e3cd07f6e3854b318976e7cb21f46afe/c.html"
       ]
     ],
     "upd": "2026-12-07"
@@ -447,9 +451,9 @@
     "range": "在北美东部至加拿大东南部繁殖，在墨西哥南部到巴拿马北部越冬",
     "env": "多种环境",
     "size": "雄性约3克，雌性约3.5克",
-    "life": "待补",
+    "life": "野外多数只活几年；成年雄鸟年存活率约31%、雌鸟约42%；有环志记录的雌鸟至少活到9岁",
     "diet": "以花蜜为主，也吃小昆虫",
-    "iucn": "无危（LC，待补来源）",
+    "iucn": "无危（LC）",
     "cn_protect": "非中国原生物种，不涉及",
     "src": [
       [
@@ -459,6 +463,18 @@
       [
         "Journey North：All about Ruby-throated Hummingbird migration",
         "https://journeynorth.org/resources/all-about-ruby-throated-hummingbird-migration"
+      ],
+      [
+        "Yunick 2016：阿迪朗达克红喉北蜂鸟24年环志观察（North American Bird Bander）",
+        "https://sora.unm.edu/sites/default/files/NABB_40-4-41-1_1-11.pdf"
+      ],
+      [
+        "美国鸟类保护协会（ABC）：蜂鸟能活多久",
+        "https://abcbirds.org/news/bhow-long-do-hummingbirds-live/"
+      ],
+      [
+        "BirdLife International 物种档案：Ruby-throated Hummingbird",
+        "https://datazone.birdlife.org/species/factsheet/ruby-throated-hummingbird-archilochus-colubris/details"
       ]
     ],
     "upd": "2026-12-07"
@@ -477,7 +493,7 @@
     "size": "体长约80到145厘米，体重约1.9到3公斤",
     "life": "野外寿命不详；人工饲养中位寿命约26.3年",
     "diet": "藻类、硅藻以及甲壳类、软体动物等小型水生无脊椎动物",
-    "iucn": "无危（LC，待补来源）",
+    "iucn": "无危（LC，2021年评估）",
     "cn_protect": "非中国原生物种，不涉及",
     "src": [
       [
@@ -495,6 +511,10 @@
       [
         "圣迭戈动物园野生动物联盟：American flamingo fact sheet",
         "https://ielc.libguides.com/sdzg/factsheets/americanflamingo/reproduction"
+      ],
+      [
+        "BirdLife International 物种档案：American Flamingo",
+        "https://datazone.birdlife.org/species/factsheet/american-flamingo-phoenicopterus-ruber/details"
       ]
     ],
     "upd": "2026-12-07"
@@ -514,7 +534,7 @@
     "life": "常见20到30年，野外最长纪录约34岁",
     "diet": "以小型鱼类为主（如玉筋鱼、鲱鱼、鳕鱼），也吃甲壳类、海洋蠕虫，繁殖季还吃昆虫",
     "iucn": "无危（LC）",
-    "cn_protect": "待查",
+    "cn_protect": "未查到列入2021年《国家重点保护野生动物名录》的依据（待核实）",
     "src": [
       [
         "Egevang et al. 2010，PNAS 107:2078",
@@ -547,7 +567,7 @@
     "range": "南太平洋的新喀里多尼亚",
     "env": "森林雨林",
     "size": "中等体型的乌鸦，体长约40厘米（待核对一级来源）",
-    "life": "待补",
+    "life": "资料不详：未查到可靠的野外寿命数据",
     "diet": "杂食：以昆虫及幼虫等无脊椎动物为主，也吃蜗牛、鸟蛋和雏鸟、小型脊椎动物、果实和种子",
     "iucn": "无危（LC）",
     "cn_protect": "非中国原生物种，不涉及",
@@ -617,7 +637,7 @@
     "size": "刚孵出约8.5厘米；成体全长约18到25厘米（待核对一级来源）",
     "life": "圈养10到20年",
     "diet": "肉食：以昆虫为主",
-    "iucn": "无危（LC，待补来源）",
+    "iucn": "无危（LC）",
     "cn_protect": "非中国原生物种，不涉及",
     "src": [
       [
@@ -627,6 +647,10 @@
       [
         "森林公园动物园：Leopard gecko",
         "https://forestparkzoo.org/animals/leopard-gecko"
+      ],
+      [
+        "贝尔法斯特动物园：豹纹守宫",
+        "https://www.belfastcity.gov.uk/zoo/our-animals/reptiles/leopard-gecko"
       ]
     ],
     "upd": "2026-12-07"
@@ -646,7 +670,7 @@
     "life": "可活70年以上；雌龟25到35岁才成熟",
     "diet": "成体以海草和藻类为主，幼体也吃无脊椎动物",
     "iucn": "濒危（EN）",
-    "cn_protect": "国家重点保护（2018年前为二级；2021年新名录中的级别待核对）",
+    "cn_protect": "国家一级（2021年新名录将中国分布的海龟由二级升为一级）",
     "src": [
       [
         "NOAA Fisheries：Green turtle",
@@ -663,6 +687,10 @@
       [
         "美国国家海洋和大气管理局渔业局：Green turtle",
         "https://www.fisheries.noaa.gov/species/green-turtle/resources"
+      ],
+      [
+        "中国日报：四级检察机关联动救护涉案海龟（2021-04-07）",
+        "https://cn.chinadaily.com.cn/a/202104/07/WS606d5f58a3101e7ce9747f39.html"
       ]
     ],
     "upd": "2026-12-07"
@@ -782,7 +810,7 @@
     "life": "70年以上",
     "diet": "肉食：甲壳类、软体动物、海鸟、海龟，以及海狮、海豹、海豚等海洋哺乳动物",
     "iucn": "易危（VU）",
-    "cn_protect": "待查",
+    "cn_protect": "国家二级（噬人鲨）",
     "src": [
       [
         "佛罗里达自然历史博物馆：White shark",
@@ -791,6 +819,10 @@
       [
         "国家地理：Great white shark",
         "https://www.nationalgeographic.com/animals/fish/facts/great-white-shark"
+      ],
+      [
+        "南方都市报：网红烹食大白鲨事件（引南海水产研究所鉴定，2022-08-02）",
+        "https://m.mp.oeeee.com/a/BAAFRD000020220801708727.html"
       ]
     ],
     "upd": "2026-12-07"
@@ -807,9 +839,9 @@
     "range": "南美洲巴西高原上大致向北流的河流，以及圭亚那高原向南流的河流",
     "env": "淡水湿地",
     "size": "电鳗属体长可达约2.5米",
-    "life": "待补",
+    "life": "资料不详：未查到该种的寿命数据",
     "diet": "肉食：主要吃鱼",
-    "iucn": "待补",
+    "iucn": "据维基百科为无危（LC），尚未从IUCN红色名录页面核实",
     "cn_protect": "非中国原生物种，不涉及",
     "src": [
       [
@@ -832,17 +864,21 @@
     "cls": "辐鳍鱼纲",
     "ord": "鲈形目",
     "fam": "射水鱼科",
-    "range": "印度-西太平洋的红树林和河口（待补来源）",
+    "range": "印度向东至菲律宾，南至印度尼西亚、瓦努阿图、所罗门群岛、巴布亚新几内亚和澳大利亚北部；栖息于淡水、半咸水和沿岸水域",
     "env": "淡水湿地",
-    "size": "待补",
-    "life": "待补",
+    "size": "最大全长约30厘米，常见约20厘米",
+    "life": "资料不详：未查到寿命数据",
     "diet": "水生和陆生小动物，会射落水面上方的昆虫",
-    "iucn": "待补",
-    "cn_protect": "待查",
+    "iucn": "无危（LC，2011年评估）",
+    "cn_protect": "按FishBase分布范围，中国不在其原生分布区内，不涉及",
     "src": [
       [
         "Newport & Schuster：Archerfish vision（牛津大学）",
         "https://www.biology.ox.ac.uk/node/1973866"
+      ],
+      [
+        "FishBase：Toxotes jaculatrix",
+        "https://fishbase.se/summary/8229"
       ]
     ],
     "upd": "2026-12-07"
@@ -856,12 +892,12 @@
     "cls": "辐鳍鱼纲",
     "ord": "鲈形目",
     "fam": "虾虎鱼科（背眼虾虎鱼亚科）",
-    "range": "西太平洋潮间带滩涂，包括中国沿海（分布细节待补）",
+    "range": "西北太平洋：中国、朝鲜半岛、日本和台湾的潮间带泥滩",
     "env": "淡水湿地",
-    "size": "待补",
-    "life": "待补",
-    "diet": "待补",
-    "iucn": "待补",
+    "size": "最大全长约17.5厘米（雌鱼可达22厘米），最大体重约91克",
+    "life": "已报告的最大年龄为4年",
+    "diet": "植食：低潮时在泥面刮食硅藻，偏好较大的硅藻",
+    "iucn": "易危（VU，2024年评估）",
     "cn_protect": "未列入",
     "src": [
       [
@@ -871,6 +907,14 @@
       [
         "FishBase：Boleophthalmus pectinirostris",
         "https://fishbase.se/summary/15864"
+      ],
+      [
+        "FishBase：Boleophthalmus pectinirostris",
+        "https://www.fishbase.se/summary/15864"
+      ],
+      [
+        "Yang等 2003：弹涂鱼对泥滩硅藻的选择性摄食（Marine Biology）",
+        "https://link.springer.com/doi/10.1007/s00227-003-1067-y"
       ]
     ],
     "upd": "2026-12-07"
@@ -887,7 +931,7 @@
     "range": "印度-西太平洋：东印度洋、泰国、马来西亚、澳大利亚西北部至印尼和菲律宾，北达台湾和琉球群岛",
     "env": "海洋",
     "size": "最大全长约11厘米",
-    "life": "待补",
+    "life": "野外约8年；人工饲养可超过20年且仍能繁殖",
     "diet": "会吃宿主海葵的死触手以及海葵捕获后吃剩的猎物",
     "iucn": "未评估（NE）",
     "cn_protect": "未列入",
@@ -903,6 +947,14 @@
       [
         "Reef Life Survey：Amphiprion ocellaris",
         "https://reeflifesurvey.com/species/amphiprion-ocellaris/"
+      ],
+      [
+        "太平洋水族馆：眼斑双锯鱼",
+        "https://aquariumofpacific.org/onlinelearningcenter/species/clown_anemonefish"
+      ],
+      [
+        "Sahm等 2019：小丑鱼寿命演化的分子趋同（BMC Evolutionary Biology）",
+        "https://doi.org/10.1186/s12862-019-1409-0"
       ]
     ],
     "upd": "2026-12-07"
@@ -919,10 +971,10 @@
     "range": "澳大利亚南部和新西兰的温带沿海",
     "env": "海洋",
     "size": "最长约35厘米，常见18到28厘米",
-    "life": "待补",
+    "life": "约5年",
     "diet": "小型甲壳类、浮游动物等无脊椎动物",
-    "iucn": "待补",
-    "cn_protect": "海马属所有种列入2021年《国家重点保护野生动物名录》（级别待核对）",
+    "iucn": "无危（LC，2016年评估）",
+    "cn_protect": "非中国原生物种；2021年名录将中国海域海马属所有种（野外种群）列为国家二级",
     "src": [
       [
         "悉尼大学新闻（2015）：Male seahorse and human pregnancies remarkably alike",
@@ -939,6 +991,18 @@
       [
         "维多利亚博物馆藏品：Bigbelly seahorse",
         "https://collections.museumsvictoria.com.au/species/8329"
+      ],
+      [
+        "澳大利亚国家动物园与水族馆：膨腹海马",
+        "https://www.nationalzoo.com.au/big-bellied-seahorse"
+      ],
+      [
+        "FishBase：Hippocampus abdominalis",
+        "https://fishbase.se/summary/46324"
+      ],
+      [
+        "生物多样性：中国海域海马物种多样性与保护（2024）",
+        "https://www.biodiversity-science.net/CN/Y2024/V32/I1/23282"
       ]
     ],
     "upd": "2026-12-07"
@@ -954,10 +1018,10 @@
     "fam": "鲀科",
     "range": "西北太平洋：日本海西部、东海和黄海，北至日本北海道",
     "env": "海洋",
-    "size": "待补",
-    "life": "待补",
-    "diet": "待补",
-    "iucn": "待补",
+    "size": "最大全长约80厘米，常见约40厘米",
+    "life": "资料不详：未查到寿命数据",
+    "diet": "肉食：幼鱼长到约6厘米后转为底栖，摄食双壳类等底栖动物；野外幼鱼胃中曾发现赤魟残体",
+    "iucn": "近危（NT，2011年评估）",
     "cn_protect": "未列入保护名录；食用受管控：2016年起有条件放开养殖红鳍东方鲀的加工经营",
     "src": [
       [
@@ -971,6 +1035,14 @@
       [
         "FishBase：Takifugu rubripes",
         "https://www.fishbase.se/summary/8198"
+      ],
+      [
+        "Yamane等 2015：人工培育红鳍东方鲀幼鱼的行为与食性变化（水产增殖）",
+        "https://www.jstage.jst.go.jp/article/aquaculturesci/63/2/63_141/_article"
+      ],
+      [
+        "广岛大学：红鳍东方鲀幼鱼捕食赤魟的胃含物证据",
+        "https://ir.lib.hiroshima-u.ac.jp/journals/BiosphereSci/v/54/item/39745?locale=ja"
       ]
     ],
     "upd": "2026-12-07"
@@ -1023,9 +1095,9 @@
     "range": "北美洲，向北越过北极圈到达阿拉斯加",
     "env": "极地高寒",
     "size": "体长不到约7.5厘米",
-    "life": "待补",
-    "diet": "待补",
-    "iucn": "待补",
+    "life": "野外预期寿命雄蛙约4年、雌蛙约5年",
+    "diet": "肉食：昆虫、蜘蛛、蠕虫、蜗牛等小型无脊椎动物",
+    "iucn": "无危（LC）",
     "cn_protect": "非中国原生物种，不涉及",
     "src": [
       [
@@ -1035,6 +1107,18 @@
       [
         "Audubon：Frogs freeze to survive Alaskan winter",
         "https://audubon.org/news/frogs-freeze-survive-alaskan-winter"
+      ],
+      [
+        "Animal Diversity Web：Lithobates sylvaticus（密歇根大学）",
+        "https://animaldiversity.org/accounts/Lithobates_sylvaticus"
+      ],
+      [
+        "印第安纳州自然资源部：林蛙",
+        "https://www.in.gov/dnr/fish-and-wildlife/wildlife-resources/animals/wood-frog"
+      ],
+      [
+        "生命百科全书（EOL）：林蛙",
+        "https://www.eol.org/pages/331212/articles"
       ]
     ],
     "upd": "2026-12-07"
@@ -1112,10 +1196,10 @@
     "cls": "昆虫纲",
     "ord": "蜚蠊目",
     "fam": "蜚蠊科",
-    "range": "随人类贸易遍布全球；虽名为“美洲”，原产地被认为在非洲（待补一手来源）",
+    "range": "原产非洲和中东；约1625年前后经船运从非洲传入北美，现随商业贸易遍布全球",
     "env": "城市人居",
-    "size": "常见蟑螂中体型最大（具体数值待补）",
-    "life": "待补",
+    "size": "成虫体长约34到53毫米，平均约4厘米，是常见蟑螂中最大的",
+    "life": "室温下成年雌虫平均约440天（102到588天，最长913天）；29°C时雌虫约225天、雄虫约200天",
     "diet": "杂食",
     "iucn": "未评估",
     "cn_protect": "未列入",
@@ -1123,6 +1207,14 @@
       [
         "Full & Tu 1991，Journal of Experimental Biology 156:215",
         "https://cob.silverchair.com/jeb/article-pdf/156/1/215/2579388/jexbio_156_1_215.pdf"
+      ],
+      [
+        "Animal Diversity Web：Periplaneta americana（密歇根大学）",
+        "https://animaldiversity.org/accounts/Periplaneta_americana"
+      ],
+      [
+        "佛罗里达大学 IFAS：美洲大蠊（EENY141）",
+        "https://ask.ifas.ufl.edu/publication/in298"
       ]
     ],
     "upd": "2026-12-07"
@@ -1138,15 +1230,31 @@
     "fam": "蜜蜂科",
     "range": "原产欧洲、非洲和西亚，现随养蜂业遍布世界",
     "env": "多种环境",
-    "size": "待补",
-    "life": "待补",
+    "size": "工蜂约10到15毫米，蜂王18到20毫米，雄蜂15到17毫米",
+    "life": "工蜂夏季2到4周、越冬个体可达11个月；雄蜂4到8周；蜂王2到5年",
     "diet": "花蜜和花粉",
-    "iucn": "待补",
+    "iucn": "欧洲区域评估：数据缺乏（DD）；2025年欧盟境内野生种群被评为濒危（EN）",
     "cn_protect": "未列入（中国引进的养殖蜂种）",
     "src": [
       [
         "冯·弗里施诺贝尔奖演讲（1973）",
         "https://www.nobelprize.org/uploads/2018/06/frisch-lecture.pdf"
+      ],
+      [
+        "BioKIDS：Apis mellifera（密歇根大学）",
+        "https://biokids.umich.edu/critters/Apis_mellifera"
+      ],
+      [
+        "Animal Diversity Web：Apis mellifera（密歇根大学）",
+        "https://animaldiversity.org/accounts/Apis_mellifera/"
+      ],
+      [
+        "IUCN：欧洲野生蜂红色名录（2015）",
+        "https://www.iucn.org/content/nearly-one-10-wild-bee-species-face-extinction-europe-while-status-more-half-remains-unknown"
+      ],
+      [
+        "Honey Bee Watch／COLOSS：野生西方蜜蜂IUCN红色名录新评级（2025）",
+        "https://coloss.org/wp-content/uploads/Honey-Bee-Watch_press-release_IUCN-Red-List-for-Apis-mellifera_IMMEDIATE-1.pdf"
       ]
     ],
     "upd": "2026-12-07"
@@ -1198,8 +1306,8 @@
     "fam": "蚁科",
     "range": "中美洲和南美洲热带",
     "env": "森林雨林",
-    "size": "待补",
-    "life": "待补",
+    "size": "工蚁高度多型，可分为多个体型亚级；具体体长数值未查到可靠来源",
+    "life": "蚁后可活10到20年或更久；野外蚁群平均存续约8到9年",
     "diet": "只吃自己种植的真菌",
     "iucn": "未评估",
     "cn_protect": "非中国原生物种，不涉及",
@@ -1207,6 +1315,14 @@
       [
         "史密森尼学会：Mutual attraction – The evolution of agriculture in ants",
         "https://biogenomics.si.edu/research/research-action/mutual-attraction-evolution-agriculture-ants"
+      ],
+      [
+        "圣迭戈动物园野生动物联盟：切叶蚁（Atta cephalotes）资料",
+        "https://ielc.libguides.com/sdzg/factsheets/leafcutter-ant/summary"
+      ],
+      [
+        "Arganda等 2021：头切叶蚁多型工蚁的脑结构差异（J Comp Physiol A）",
+        "https://par.nsf.gov/servlets/purl/10318554"
       ]
     ],
     "upd": "2026-12-07"
@@ -1222,7 +1338,7 @@
     "fam": "蚊科",
     "range": "全球热带和亚热带，靠近人类聚居区",
     "env": "城市人居",
-    "size": "待补",
+    "size": "成虫体长约4到7毫米",
     "life": "成蚊约3周",
     "diet": "雄蚊吸食植物汁液；雌蚊产卵前需要吸血",
     "iucn": "未评估",
@@ -1235,6 +1351,10 @@
       [
         "世界卫生组织：Dengue and severe dengue",
         "https://who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue"
+      ],
+      [
+        "佛罗里达大学 IFAS：埃及伊蚊（EENY434）",
+        "https://ask.ifas.ufl.edu/publication/IN792"
       ]
     ],
     "upd": "2026-12-07"
@@ -1250,8 +1370,8 @@
     "fam": "金龟科",
     "range": "非洲南部",
     "env": "沙漠草原",
-    "size": "待补",
-    "life": "待补",
+    "size": "资料不详：未查到该种体长的可靠数值",
+    "life": "资料不详：未查到寿命数据",
     "diet": "动物粪便",
     "iucn": "未评估",
     "cn_protect": "非中国原生物种，不涉及",
@@ -1274,10 +1394,10 @@
     "fam": "萤科",
     "range": "北美洲东部",
     "env": "多种环境",
-    "size": "待补",
+    "size": "成虫体长约10到14毫米",
     "life": "成虫约5到30天；幼虫期1到2年",
     "diet": "幼虫捕食蜗牛、蛞蝓、蚯蚓等软体小动物；成虫食性不详，可能很少进食",
-    "iucn": "待补",
+    "iucn": "无危（LC，2021年北美萤火虫首批IUCN评估）",
     "cn_protect": "非中国原生物种，不涉及",
     "src": [
       [
@@ -1291,6 +1411,14 @@
       [
         "密苏里州自然保护部：Fireflies",
         "https://mdc.mo.gov/discover-nature/field-guide/fireflies-lightning-bugs"
+      ],
+      [
+        "Fallon等 2021：北美萤火虫首批红色名录评估（PLOS ONE）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8598072"
+      ],
+      [
+        "佐治亚大学推广站：萤火虫会消失吗",
+        "https://site.extension.uga.edu/dekalb/?p=270"
       ]
     ],
     "upd": "2026-12-07"
@@ -1304,10 +1432,10 @@
     "cls": "蛛形纲",
     "ord": "蜘蛛目",
     "fam": "跳蛛科",
-    "range": "北美洲（待补来源）",
+    "range": "北美洲：从加拿大东南部向西到不列颠哥伦比亚，向南到佛罗里达、墨西哥湾沿岸和墨西哥北部",
     "env": "多种环境",
-    "size": "待补",
-    "life": "待补",
+    "size": "雌蛛体长8到15毫米，雄蛛6到13毫米",
+    "life": "资料不详：未查到可靠的寿命数据",
     "diet": "小型昆虫",
     "iucn": "未评估",
     "cn_protect": "非中国原生物种，不涉及",
@@ -1315,6 +1443,10 @@
       [
         "Shamble et al. 2016，Current Biology 26:2913",
         "https://cohengroup.lassp.cornell.edu/userfiles/pubs/Shamble_CurrBio_2016.pdf"
+      ],
+      [
+        "Animal Diversity Web：Phidippus audax（密歇根大学）",
+        "https://animaldiversity.org/accounts/Phidippus_audax"
       ]
     ],
     "upd": "2026-12-07"
@@ -1330,8 +1462,8 @@
     "fam": "球蛛科",
     "range": "美国东南部、墨西哥、加勒比地区",
     "env": "多种环境",
-    "size": "雌蛛远大于雄蛛（具体数值待补）",
-    "life": "待补",
+    "size": "雌蛛体长平均约8到10毫米，雄蛛约3到4毫米",
+    "life": "多数蜘蛛只活一年；野外有活到3年的记录，圈养的寡妇蛛至少可活4年（未区分性别）",
     "diet": "昆虫和其他蜘蛛",
     "iucn": "未评估",
     "cn_protect": "非中国原生物种，不涉及",
@@ -1339,6 +1471,10 @@
       [
         "伯克博物馆：Myth – Black widows eat their mates",
         "https://www.burkemuseum.org/blog/myth-black-widows-eat-their-mates"
+      ],
+      [
+        "Animal Diversity Web：Latrodectus mactans（密歇根大学）",
+        "https://animaldiversity.org/accounts/Latrodectus_mactans"
       ]
     ],
     "upd": "2026-12-07"
@@ -1354,9 +1490,9 @@
     "fam": "钳蝎科",
     "range": "北非和中东的干旱及极干旱地区，常躲在石头下或其他动物废弃的洞穴中",
     "env": "沙漠草原",
-    "size": "待补",
-    "life": "待补",
-    "diet": "待补",
+    "size": "体长约80到110毫米",
+    "life": "该种寿命资料不详；蝎类寿命一般在4到25年之间",
+    "diet": "肉食：主要吃小型昆虫、蜘蛛、蜈蚣、蚯蚓和其他蝎子，伏击或搜寻猎物",
     "iucn": "未评估",
     "cn_protect": "非中国原生物种，不涉及",
     "src": [
@@ -1380,12 +1516,12 @@
     "cls": "头足纲",
     "ord": "乌贼目",
     "fam": "乌贼科",
-    "range": "东北大西洋、地中海（待补来源）",
+    "range": "东北大西洋（从波罗的海口和挪威南部到非洲西北海岸）及地中海；水深0到约200米的沙质或砾石海底",
     "env": "海洋",
-    "size": "待补",
+    "size": "外套膜长常见15到30厘米；温带个体最大约49厘米、4公斤，亚热带个体很少超过30厘米",
     "life": "平均不到2年",
-    "diet": "待补",
-    "iucn": "待补",
+    "diet": "肉食：鱼类、软体动物和甲壳类（虾、蟹等），也吃同类",
+    "iucn": "无危（LC，2009年评估）",
     "cn_protect": "非中国原生物种，不涉及",
     "src": [
       [
@@ -1395,6 +1531,18 @@
       [
         "剑桥大学新闻（2021）",
         "https://cam.ac.uk/node/222441"
+      ],
+      [
+        "SeaLifeBase：Sepia officinalis",
+        "https://sealifebase.org/summary/57474"
+      ],
+      [
+        "诺西卡国家海洋中心（Nausicaá）：普通乌贼",
+        "https://nausicaa.fr/en/my-visit/animals/common-cuttlefish"
+      ],
+      [
+        "MarLIN：Common cuttlefish（英国海洋生物协会）",
+        "https://www.marlin.ac.uk/species/detail/1098"
       ]
     ],
     "upd": "2026-12-07"
@@ -1408,12 +1556,12 @@
     "cls": "软甲纲",
     "ord": "口足目",
     "fam": "齿指虾蛄科",
-    "range": "印度-太平洋珊瑚礁（待补来源）",
+    "range": "印度-太平洋：日本以南、澳大利亚以北，东非至关岛之间的珊瑚礁",
     "env": "海洋",
     "size": "体长约3到18厘米",
-    "life": "待补",
+    "life": "野外约4到6年",
     "diet": "螺、蟹等带硬壳的猎物",
-    "iucn": "待补",
+    "iucn": "未评估（NE）",
     "cn_protect": "未列入",
     "src": [
       [
@@ -1423,6 +1571,18 @@
       [
         "Physics World（2012）：Secret of super-power shrimp revealed",
         "https://physicsworld.com/a/secret-of-super-power-shrimp-revealed"
+      ],
+      [
+        "Animal Diversity Web：Odontodactylus scyllarus（密歇根大学）",
+        "https://animaldiversity.org/accounts/Odontodactylus_scyllarus"
+      ],
+      [
+        "加州科学院：孔雀螳螂虾",
+        "https://calacademy.org/explore-science/peacock-mantis-shrimp"
+      ],
+      [
+        "Reef Life Survey：Odontodactylus scyllarus",
+        "https://reeflifesurvey.com//species/odontodactylus-scyllarus/"
       ]
     ],
     "upd": "2026-12-07"
@@ -1440,7 +1600,7 @@
     "env": "海洋",
     "size": "成体伞径约4.5毫米",
     "life": "理论上可反复返老还童",
-    "diet": "待补",
+    "diet": "肉食：捕食浮游动物、鱼卵、幼体和小型软体动物",
     "iucn": "未评估",
     "cn_protect": "非中国原生物种，不涉及",
     "src": [
@@ -1455,6 +1615,10 @@
       [
         "大英百科全书：Immortal jellyfish",
         "https://www.britannica.com/animal/immortal-jellyfish"
+      ],
+      [
+        "英国皇家生物学会《The Biologist》：‘永生’水母",
+        "https://thebiologist.rsb.org.uk/biologist-features/everlasting-life-the-immortal-jellyfish"
       ]
     ],
     "upd": "2026-12-07"
@@ -1470,8 +1634,8 @@
     "fam": "三角涡虫科",
     "range": "有性品系主要分布在突尼斯及撒丁岛、科西嘉岛、西西里岛的淡水中",
     "env": "淡水湿地",
-    "size": "待补",
-    "life": "待补",
+    "size": "资料不详：未查到可靠的体长数值",
+    "life": "无固定寿命：无性品系靠分裂繁殖并维持端粒长度，被认为可能在个体层面‘永生’",
     "diet": "小型无脊椎动物",
     "iucn": "未评估",
     "cn_protect": "非中国原生物种，不涉及",
@@ -1483,6 +1647,10 @@
       [
         "Guo et al. 2022（PMC）",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC9177419"
+      ],
+      [
+        "Tan等 2012：无性涡虫通过体细胞维持端粒（PNAS）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3306686"
       ]
     ],
     "upd": "2026-12-07"
@@ -1496,17 +1664,29 @@
     "cls": "真缓步纲",
     "ord": "近爪目",
     "fam": "高生熊虫科",
-    "range": "待补",
+    "range": "野外分布未系统研究；常用实验室品系于1987年采自英格兰博尔顿的一处池塘",
     "env": "淡水湿地",
-    "size": "不到1毫米（待补具体数值）",
-    "life": "待补",
-    "diet": "待补",
+    "size": "刚孵出约125微米，成体不到1毫米",
+    "life": "实验室条件下平均约62天，最长75天",
+    "diet": "以单细胞藻类为食，实验室常用绿球藻（Chlorococcum）喂养",
     "iucn": "未评估",
     "cn_protect": "非中国原生物种，不涉及",
     "src": [
       [
         "Clark-Hachtel et al. 2024，Current Biology",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC11078613/"
+      ],
+      [
+        "McNuff 2018：Hypsibius exemplaris 实验室培养（CSH Protocols）",
+        "https://cshprotocols.cshlp.org/content/2018/11/pdb.prot102319.full"
+      ],
+      [
+        "2024：Hypsibius exemplaris 胚后细胞增殖研究（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10924213"
+      ],
+      [
+        "麦克马斯特大学：实验室饲养条件下 Hypsibius exemplaris 的生活史特征",
+        "https://experts.mcmaster.ca/scholarly-works/3262064"
       ]
     ],
     "upd": "2026-12-07"
@@ -1524,7 +1704,7 @@
     "env": "海洋",
     "size": "最大全长约60厘米；最大的雌鲎约4.8千克，雄鲎小25%到30%",
     "life": "有记录的最长寿命约20年",
-    "diet": "待补",
+    "diet": "肉食为主：多在夜间觅食海洋蠕虫和蛤类等底栖动物，也可能吃藻类；幼体食性更杂",
     "iucn": "易危（VU，2016年评估）",
     "cn_protect": "非中国原生物种（中国的中国鲎为国家二级）",
     "src": [
@@ -1539,6 +1719,14 @@
       [
         "Smith et al. 2017，Reviews in Fish Biology and Fisheries 27:135：Conservation status of the American horseshoe crab",
         "https://link.springer.com/doi/10.1007/s11160-016-9461-y"
+      ],
+      [
+        "美国国家野生动物联合会：Horseshoe Crab",
+        "https://nwf.org/Educational-Resources/Wildlife-Guide/Invertebrates/Horseshoe-Crab"
+      ],
+      [
+        "美国鱼类及野生动物管理局：American horseshoe crab",
+        "https://www.fws.gov/species/american-horseshoe-crab-limulus-polyphemus"
       ]
     ],
     "upd": "2026-12-07"
