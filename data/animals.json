@@ -839,7 +839,7 @@
     "range": "南美洲巴西高原上大致向北流的河流，以及圭亚那高原向南流的河流",
     "env": "淡水湿地",
     "size": "电鳗属体长可达约2.5米",
-    "life": "资料不详：未查到该种的寿命数据",
+    "life": "野外不详；电鳗属在人工饲养下雄性约10到15年，雌性约12到22年（资料未区分2019年拆分出的伏打电鳗）",
     "diet": "肉食：主要吃鱼",
     "iucn": "据维基百科为无危（LC），尚未从IUCN红色名录页面核实",
     "cn_protect": "非中国原生物种，不涉及",
@@ -851,6 +851,10 @@
       [
         "康奈尔大学新闻（2019）",
         "https://news.cornell.edu/node/313316"
+      ],
+      [
+        "史密森尼国家动物园：Electric eel",
+        "https://nationalzoo.si.edu/node/10093"
       ]
     ],
     "upd": "2026-12-07"
@@ -867,7 +871,7 @@
     "range": "印度向东至菲律宾，南至印度尼西亚、瓦努阿图、所罗门群岛、巴布亚新几内亚和澳大利亚北部；栖息于淡水、半咸水和沿岸水域",
     "env": "淡水湿地",
     "size": "最大全长约30厘米，常见约20厘米",
-    "life": "资料不详：未查到寿命数据",
+    "life": "野外寿命约2年",
     "diet": "水生和陆生小动物，会射落水面上方的昆虫",
     "iucn": "无危（LC，2011年评估）",
     "cn_protect": "按FishBase分布范围，中国不在其原生分布区内，不涉及",
@@ -879,6 +883,10 @@
       [
         "FishBase：Toxotes jaculatrix",
         "https://fishbase.se/summary/8229"
+      ],
+      [
+        "太平洋水族馆：Banded Archerfish",
+        "https://www.aquariumofpacific.org/onlinelearningcenter/species/banded_archerfish"
       ]
     ],
     "upd": "2026-12-07"
@@ -1019,7 +1027,7 @@
     "range": "西北太平洋：日本海西部、东海和黄海，北至日本北海道",
     "env": "海洋",
     "size": "最大全长约80厘米，常见约40厘米",
-    "life": "资料不详：未查到寿命数据",
+    "life": "日本东海、日本海和濑户内海捕获个体的年龄为0到9岁",
     "diet": "肉食：幼鱼长到约6厘米后转为底栖，摄食双壳类等底栖动物；野外幼鱼胃中曾发现赤魟残体",
     "iucn": "近危（NT，2011年评估）",
     "cn_protect": "未列入保护名录；食用受管控：2016年起有条件放开养殖红鳍东方鲀的加工经营",
@@ -1043,6 +1051,10 @@
       [
         "广岛大学：红鳍东方鲀幼鱼捕食赤魟的胃含物证据",
         "https://ir.lib.hiroshima-u.ac.jp/journals/BiosphereSci/v/54/item/39745?locale=ja"
+      ],
+      [
+        "Ueta et al. 2010，日本水产学会志 76:803（J-STAGE）",
+        "https://www.jstage.jst.go.jp/article/suisan/76/5/76_5_803/_article/-char/en"
       ]
     ],
     "upd": "2026-12-07"
@@ -1634,7 +1646,7 @@
     "fam": "三角涡虫科",
     "range": "有性品系主要分布在突尼斯及撒丁岛、科西嘉岛、西西里岛的淡水中",
     "env": "淡水湿地",
-    "size": "资料不详：未查到可靠的体长数值",
+    "size": "体长随营养状况变化，饥饿时会“缩小”；实验中常用约3到5毫米的个体",
     "life": "无固定寿命：无性品系靠分裂繁殖并维持端粒长度，被认为可能在个体层面‘永生’",
     "diet": "小型无脊椎动物",
     "iucn": "未评估",
@@ -1651,6 +1663,10 @@
       [
         "Tan等 2012：无性涡虫通过体细胞维持端粒（PNAS）",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC3306686"
+      ],
+      [
+        "Sánchez Alvarado et al. 2002，Development：The Schmidtea mediterranea database",
+        "https://cob.silverchair.com/dev/article-pdf/1211357/5659.pdf"
       ]
     ],
     "upd": "2026-12-07"
@@ -1775,7 +1791,7 @@
     "range": "尼泊尔向东经印度东北部、缅甸到中国南方，包括台湾和海南",
     "env": "陆地（亚热带森林、草地）",
     "size": "连尾巴约80到90厘米，体重约2到7千克；雄性比雌性重最多30%",
-    "life": "野外寿命资料不详",
+    "life": "野外不详；人工饲养极难，台北动物园有一只雄性活过20年",
     "diet": "只吃蚂蚁和白蚁",
     "iucn": "极危（CR，2019年评估）",
     "cn_protect": "国家一级（2020年6月由二级升为一级）",
@@ -1795,6 +1811,10 @@
       [
         "IFAW：China moves to protect the pangolin in 2020",
         "https://www.ifaw.org/international/news/china-pangolin-protections-2020"
+      ],
+      [
+        "Zhang et al. 2021，Communications Biology：马来穿山甲人工繁育（Nature）",
+        "https://www.nature.com/articles/s42003-021-02760-4"
       ]
     ],
     "upd": "2026-12-07"
@@ -1959,7 +1979,7 @@
     "range": "大西洋两岸：西起格陵兰到墨西哥湾，东起挪威到摩洛哥",
     "env": "海洋（20到1000米深的泥底）",
     "size": "通常45到60厘米",
-    "life": "资料不详",
+    "life": "无法测定：目前没有可靠的盲鳗定龄方法，生长速度估计约每年2厘米",
     "diet": "食腐为主，也吃蠕虫、甲壳类和鱼",
     "iucn": "无危（LC）",
     "cn_protect": "非中国原生物种",
@@ -1971,6 +1991,10 @@
       [
         "FishBase：Myxine glutinosa",
         "https://fishbase.se/summary/2513"
+      ],
+      [
+        "Add-my-Pet 数据库：Myxine glutinosa（引 Martini & Grant）",
+        "https://www.bio.vu.nl/thb/deb/deblab/add_my_pet/entries_web/Myxine_glutinosa/Myxine_glutinosa_res.html"
       ]
     ],
     "upd": "2026-12-07"
@@ -2243,7 +2267,7 @@
     "range": "墨西哥南部到南美洲西北部的森林溪流边",
     "env": "陆地（溪边植被）",
     "size": "只有几厘米长",
-    "life": "资料不详",
+    "life": "本种资料不详；玻璃蛙科成体一般可活10到14年",
     "diet": "夜间在叶片上捕食小型节肢动物",
     "iucn": "无危（LC）",
     "cn_protect": "非中国原生物种",
@@ -2255,6 +2279,10 @@
       [
         "美国国家科学基金会：Glassfrogs hide red blood cells in their livers",
         "https://www.nsf.gov/news/glassfrogs-hide-red-blood-cells-their-livers-become"
+      ],
+      [
+        "IFAW：Glass frogs",
+        "https://www.ifaw.org/international/animals/glass-frogs"
       ]
     ],
     "upd": "2026-12-07"
@@ -2271,7 +2299,7 @@
     "range": "南美洲东部和特立尼达",
     "env": "淡水（浑浊的池塘、沼泽）",
     "size": "体长约10到17厘米，身体极扁",
-    "life": "资料不详",
+    "life": "人工饲养平均约7.7到8年",
     "diet": "蠕虫、昆虫、甲壳类和小鱼",
     "iucn": "无危（LC）",
     "cn_protect": "非中国原生物种",
@@ -2287,6 +2315,14 @@
       [
         "圣迭戈动物园：Surinam toad",
         "https://animals.sandiegozoo.org/node/124"
+      ],
+      [
+        "国家地理：Surinam toad",
+        "https://www.nationalgeographic.com/animals/amphibians/facts/surinam-toad"
+      ],
+      [
+        "西印度大学：Pipa pipa (Suriname Toad) 物种简介",
+        "https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Pipa_pipa%20-%20Suriname%20Toad.pdf"
       ]
     ],
     "upd": "2026-12-07"
@@ -2363,7 +2399,7 @@
     "range": "中美洲：尼加拉瓜到巴拿马的低地雨林",
     "env": "陆地（雨林落叶层）",
     "size": "体长约17到24毫米",
-    "life": "资料不详",
+    "life": "本种资料很少；箭毒蛙类在人工饲养下一般可活10年以上，近缘的绿黑箭毒蛙圈养可达17年",
     "diet": "螨、蚂蚁、甲虫、马陆等小型节肢动物；蝌蚪只吃母亲产的未受精卵",
     "iucn": "无危（LC）",
     "cn_protect": "非中国原生物种",
@@ -2379,6 +2415,14 @@
       [
         "AmphibiaWeb：Oophaga pumilio",
         "https://amphibiaweb.org/species/1641"
+      ],
+      [
+        "Animal Diversity Web：Oophaga pumilio（密歇根大学）",
+        "https://animaldiversity.org/accounts/Oophaga_pumilio"
+      ],
+      [
+        "史密森尼国家动物园：Poison frogs",
+        "https://www.nationalzoo.si.edu/index%2Ephp/node/7688"
       ]
     ],
     "upd": "2026-12-07"
@@ -2394,15 +2438,23 @@
     "fam": "非洲蚓螈科",
     "range": "肯尼亚东南部泰塔山区",
     "env": "陆地（土壤中）",
-    "size": "资料不详",
+    "size": "森林中个体平均全长约28.6厘米，农田中约21.9厘米；刚孵出的幼体约28毫米",
     "life": "资料不详",
     "diet": "土壤中的小型无脊椎动物",
-    "iucn": "资料不详（待核实）",
+    "iucn": "濒危（EN）",
     "cn_protect": "非中国原生物种",
     "src": [
       [
         "Kupfer et al. 2006，Nature 440:926：Parental investment by skin feeding in a caecilian amphibian",
         "https://www.nature.com/articles/nature04403"
+      ],
+      [
+        "AmphibiaWeb：Boulengerula taitana",
+        "https://amphibiaweb.org/species/1837"
+      ],
+      [
+        "维基百科：Boulengerula taitana",
+        "https://en.wikipedia.org/wiki/Boulengerula_taitana"
       ]
     ],
     "upd": "2026-12-07"
@@ -2418,8 +2470,8 @@
     "fam": "水蛛科",
     "range": "欧洲和亚洲北部的池塘、沼泽等静水水域",
     "env": "淡水",
-    "size": "资料不详",
-    "life": "资料不详",
+    "size": "体长约8到19毫米；少见地雄性大于雌性（雄7.8到18.7毫米，雌7.8到13.1毫米）",
+    "life": "最长约2年",
     "diet": "水生昆虫、小型甲壳类等",
     "iucn": "资料不详",
     "cn_protect": "未列入国家重点保护野生动物名录",
@@ -2427,6 +2479,14 @@
       [
         "阿德莱德大学：How diving bell spiders can breathe under water（2011）",
         "https://adelaide.edu.au/news/news46181.html"
+      ],
+      [
+        "Animal Diversity Web：Argyroneta aquatica（密歇根大学）",
+        "https://animaldiversity.org/accounts/Argyroneta_aquatica"
+      ],
+      [
+        "威斯康星大学史蒂文斯角分校：The Underwater life of Argyroneta aquatica",
+        "https://winvertebrates.uwsp.edu/kaminski_361_2015.html"
       ]
     ],
     "upd": "2026-12-07"
@@ -2497,7 +2557,7 @@
     "size": "按体重算最大的蜘蛛：最重约175克，体长可达13厘米，足展近30厘米",
     "life": "雌性约20年，雄性3到6年",
     "diet": "以昆虫、蠕虫等为主，也吃青蛙、小型哺乳动物，极少数情况下捕食小鸟",
-    "iucn": "资料不详",
+    "iucn": "未评估（NE）",
     "cn_protect": "非中国原生物种",
     "src": [
       [
@@ -2511,6 +2571,10 @@
       [
         "国家地理：Goliath Birdeater",
         "https://nationalgeographic.com/animals/invertebrates/facts/goliath-birdeater"
+      ],
+      [
+        "弗吉尼亚动物园：Goliath Birdeater",
+        "https://virginiazoo.org/animal/goliath-birdeater/"
       ]
     ],
     "upd": "2026-12-07"
@@ -2527,7 +2591,7 @@
     "range": "澳大利亚东南部森林",
     "env": "陆地（森林）",
     "size": "含尾全长约80到100厘米，雄鸟较大；体重约1千克",
-    "life": "资料不详",
+    "life": "可活20年以上；有记录的个体在野外活到约25到26岁",
     "diet": "落叶层中的昆虫、蠕虫等无脊椎动物",
     "iucn": "无危（LC）",
     "cn_protect": "非中国原生物种",
@@ -2543,6 +2607,10 @@
       [
         "PBS Nature：Superb Lyrebird Fact Sheet",
         "https://www.pbs.org/wnet/nature/blog/superb-lyrebird-fact-sheet"
+      ],
+      [
+        "Birds Outside My Window（引 Birds of the World）：When the Superb Lyrebird Sings",
+        "https://www.birdsoutsidemywindow.org/2024/09/27/when-the-superb-lyrebird-sings/"
       ]
     ],
     "upd": "2026-12-07"
@@ -2619,7 +2687,7 @@
     "range": "东南亚热带地区，如马来西亚",
     "env": "陆地（雨林）",
     "size": "雌雄差异极大，雄性可能不到雌性一半大",
-    "life": "资料不详",
+    "life": "雄性约7到10个月，雌性约12到18个月",
     "diet": "捕食蜂、蝶等传粉昆虫",
     "iucn": "资料不详",
     "cn_protect": "未列入国家重点保护野生动物名录",
@@ -2631,6 +2699,10 @@
       [
         "麦考瑞大学：Study shows orchid mantis more attractive to their prey than real orchids",
         "https://lighthouse.mq.edu.au/media-releases/study-shows-orchid-mantis-more-attractive-to-their-prey-than-real-orchids"
+      ],
+      [
+        "蒙特利尔生物圈 Espace pour la vie：Orchid praying mantis",
+        "https://espacepourlavie.ca/en/insects-arthropods/orchid-praying-mantis"
       ]
     ],
     "upd": "2026-12-07"
@@ -2649,7 +2721,7 @@
     "size": "壳径约20到25厘米，体重约1千克",
     "life": "15到20年或更长，10到15岁才成熟",
     "diet": "食腐为主，也吃甲壳类",
-    "iucn": "资料不详",
+    "iucn": "未评估（NE）；美国《濒危物种法》列为受威胁，所有鹦鹉螺列入CITES附录II",
     "cn_protect": "国家一级",
     "src": [
       [
@@ -2659,6 +2731,10 @@
       [
         "NOAA 海洋局：What is a nautilus?",
         "https://oceanservice.noaa.gov:443/facts/nautilus.html"
+      ],
+      [
+        "Reef Life Survey：Nautilus pompilius",
+        "https://reeflifesurvey.com/species/nautilus-pompilius"
       ]
     ],
     "upd": "2026-12-07"
@@ -2675,7 +2751,7 @@
     "range": "东太平洋海隆和加拉帕戈斯裂谷的深海热液喷口",
     "env": "海洋（深海热液区）",
     "size": "管长可超过2米",
-    "life": "资料不详",
+    "life": "寿命较短但生长极快：不到两年就能长到约1.5米并性成熟，是生长最快的海洋无脊椎动物",
     "diet": "没有嘴和消化道，靠体内共生细菌提供营养",
     "iucn": "资料不详",
     "cn_protect": "非中国原生物种",
@@ -2687,6 +2763,14 @@
       [
         "美国自然历史博物馆：Giant tubeworms",
         "https://www.amnh.org/explore/ology/ology-cards/186-giant-tubeworms"
+      ],
+      [
+        "吉尼斯世界纪录：Fastest growth rate for a marine invertebrate",
+        "https://www.guinnessworldrecords.com/world-records/118571-fastest-growth-rate-for-a-marine-invertebrate"
+      ],
+      [
+        "de Oliveira et al. 2022，Genome Biology and Evolution（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8789280"
       ]
     ],
     "upd": "2026-12-07"
