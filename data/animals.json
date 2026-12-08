@@ -534,7 +534,7 @@
     "life": "常见20到30年，野外最长纪录约34岁",
     "diet": "以小型鱼类为主（如玉筋鱼、鲱鱼、鳕鱼），也吃甲壳类、海洋蠕虫，繁殖季还吃昆虫",
     "iucn": "无危（LC）",
-    "cn_protect": "未查到列入2021年《国家重点保护野生动物名录》的依据（待核实）",
+    "cn_protect": "待核实：在中国属罕见过境鸟；2021年名录官方附件为扫描版PDF，无法检索核对，目前未见其被列入国家重点保护名录的任何报道",
     "src": [
       [
         "Egevang et al. 2010，PNAS 107:2078",
@@ -551,9 +551,13 @@
       [
         "康奈尔鸟类学实验室 All About Birds：Arctic tern food",
         "https://www.allaboutbirds.org/guide/Arctic_Tern/food"
+      ],
+      [
+        "国家林草局、农业农村部公告2021年第3号（名录附件）",
+        "https://www.forestry.gov.cn/main/5461/20210205/122418860831352.html"
       ]
     ],
-    "upd": "2026-12-07"
+    "upd": "2026-12-08"
   },
   {
     "aid": "AVE-006",
@@ -2050,7 +2054,7 @@
     "life": "约5年性成熟，寿命可能超过60年",
     "diet": "杂食：果实、坚果、种子、腐肉，也捕食其他蟹类甚至鸟类",
     "iucn": "易危（VU）",
-    "cn_protect": "待核实",
+    "cn_protect": "大陆：待核实（2021年《国家重点保护野生动物名录》官方附件为扫描版PDF，无法检索核对；网上“参照国家二级保护”的说法未见官方出处）。台湾：列为珍贵稀有保育类野生动物（2019年公告）",
     "src": [
       [
         "伦敦自然历史博物馆：Coconut crabs",
@@ -2063,9 +2067,17 @@
       [
         "Cumberlidge et al. 2022，Raffles Bulletin of Zoology 70：Troubled giants",
         "https://treatment.plazi.org/GgServer/html/03A887F2FFC03E41FC47F899491D2C1F"
+      ],
+      [
+        "台湾生物多样性网络 TBN：椰子蟹 Birgus latro",
+        "https://www.tbn.org.tw/taxa/70289a06-2865-44a7-b787-4827c67f2b5b?ft=datatype%3Ao"
+      ],
+      [
+        "国家林草局、农业农村部公告2021年第3号（名录附件）",
+        "https://www.forestry.gov.cn/main/5461/20210205/122418860831352.html"
       ]
     ],
-    "upd": "2026-12-07"
+    "upd": "2026-12-08"
   },
   {
     "aid": "REP-007",
