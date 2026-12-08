@@ -2814,7 +2814,7 @@
     "fam": "猴科（疣猴亚科）",
     "range": "中国特有，分布于中部和西南部的温带山地森林（川、陕、甘、鄂）",
     "env": "陆地（温带山地森林）",
-    "size": "资料不详",
+    "size": "头体长约57到76厘米，尾长约51到72厘米；雄性明显大于雌性",
     "life": "资料不详（约7岁成熟）",
     "diet": "以树叶为主，冬季缺叶时吃地衣和树皮",
     "iucn": "濒危（EN）",
@@ -2827,6 +2827,10 @@
       [
         "威斯康星大学灵长类信息网：Golden Snub-nosed monkey",
         "https://primate.wisc.edu/primate-info-net/pin-factsheets/pin-factsheet-golden-snub-nosed-monkey/"
+      ],
+      [
+        "Animal Diversity Web：Rhinopithecus roxellana（密歇根大学）",
+        "https://animaldiversity.org/site/accounts/information/Rhinopithecus_roxellana.html"
       ]
     ],
     "upd": "2026-12-07"
@@ -2870,8 +2874,8 @@
     "fam": "鼠海豚科",
     "range": "中国特有，长江中下游干流及鄱阳湖、洞庭湖",
     "env": "淡水（大江大湖）",
-    "size": "资料不详",
-    "life": "资料不详",
+    "size": "体长一般约1.2米，最长可达1.9米；新生幼豚约70厘米、5千克",
+    "life": "约20年（科普资料常用说法）",
     "diet": "鱼类",
     "iucn": "极危（CR，2013年起；长江种群）",
     "cn_protect": "国家一级（2021年由二级升为一级）",
@@ -2883,6 +2887,14 @@
       [
         "澎湃新闻：1249头！2022年长江江豚科学考察数据公布",
         "https://m.thepaper.cn/newsDetail_forward_22124172"
+      ],
+      [
+        "新京报：你不知道的“长江宝贝”（2021）",
+        "https://m.bjnews.com.cn/detail/161451992015174.html"
+      ],
+      [
+        "环球网：中科院水生所白鱀豚馆江豚产仔（2024）",
+        "https://china.huanqiu.com/article/4IKkbaEn4fd"
       ]
     ],
     "upd": "2026-12-07"
@@ -2899,8 +2911,8 @@
     "range": "历史上遍布中国、日本、朝鲜半岛和俄罗斯远东；现主要在陕西秦岭一带及各放归地",
     "env": "陆地/湿地（稻田、溪流、林地）",
     "size": "资料不详",
-    "life": "资料不详",
-    "diet": "在稻田和浅水中觅食小型水生动物",
+    "life": "约20年左右，两岁后可繁殖（保护区工作人员说法）",
+    "diet": "在稻田和浅水中觅食泥鳅等小型水生动物；人工饲养以活泥鳅为主",
     "iucn": "濒危（EN，由极危下调）",
     "cn_protect": "国家一级",
     "src": [
@@ -2911,6 +2923,14 @@
       [
         "新华网：朱鹮种群规模稳步扩大（2026）",
         "https://www.news.cn/photo/20260604/a0c9e1f7047443fbbab42955dfc9fcc2/c.html"
+      ],
+      [
+        "凤凰网：朱鹮生态园报道",
+        "https://news.ifeng.com/c/8Zgk2L86wZn"
+      ],
+      [
+        "环球网：10只获救朱鹮放归（2026）",
+        "https://china.huanqiu.com/article/4Rh3Ry7tCr0"
       ]
     ],
     "upd": "2026-12-07"
@@ -2926,8 +2946,8 @@
     "fam": "隼科",
     "range": "除南极洲外各大洲及许多海岛，是分布最广的鸟类之一",
     "env": "陆地（悬崖、海岸、城市高楼等）",
-    "size": "资料不详（雌鸟明显大于雄鸟）",
-    "life": "资料不详",
+    "size": "体长约36到58厘米，翼展约91到112厘米，平均体重约0.9千克；雌鸟明显大于雄鸟",
+    "life": "野外最长记录约16到20年，人工饲养最长25年；多数幼鸟活不过第一年",
     "diet": "几乎只吃中等体型的鸟类",
     "iucn": "无危（LC）",
     "cn_protect": "国家二级",
@@ -2939,6 +2959,10 @@
       [
         "大英百科全书：Peregrine falcon",
         "https://www.britannica.com/animal/peregrine-falcon"
+      ],
+      [
+        "Animal Diversity Web：Falco peregrinus（密歇根大学）",
+        "https://animaldiversity.org/accounts/Falco_peregrinus/"
       ]
     ],
     "upd": "2026-12-07"
@@ -2954,9 +2978,9 @@
     "fam": "鲟科",
     "range": "生于长江、长于海洋，在长江与中国近海之间洄游",
     "env": "淡水与海洋（江海洄游）",
-    "size": "资料不详",
-    "life": "资料不详（性成熟晚）",
-    "diet": "资料不详",
+    "size": "可长到约4.9米（16英尺）；历史记录有约590千克的个体，近几十年已不见如此大的",
+    "life": "长寿鱼类，性成熟晚（超过10年），具体寿命资料不详",
+    "diet": "底栖捕食者，吃小型或行动迟缓的底栖动物，如虾蟹、小鱼、软体动物",
     "iucn": "极危（CR）",
     "cn_protect": "国家一级",
     "src": [
@@ -2967,6 +2991,10 @@
       [
         "光明网/中新网：农业农村部谈中华鲟拯救（2026）",
         "https://m.gmw.cn/2026-01/30/content_1304325164.htm"
+      ],
+      [
+        "NOAA Fisheries：Chinese Sturgeon",
+        "https://www.fisheries.noaa.gov/species/chinese-sturgeon"
       ]
     ],
     "upd": "2026-12-07"
@@ -2983,7 +3011,7 @@
     "range": "全球各大洋深海",
     "env": "海洋（约300到1000多米深）",
     "size": "有记录的最大个体近13米长，可能接近1吨",
-    "life": "资料不详",
+    "life": "不确定：一例颚片日轮估算约1.1到1.8岁，显示生长极快；另一项对近缘个体的同位素研究估计不超过14岁",
     "diet": "捕食性，用两条长触腕捕捉猎物",
     "iucn": "无危（LC）",
     "cn_protect": "未列入国家重点保护野生动物名录",
@@ -2995,6 +3023,10 @@
       [
         "Nilsson et al. 2012，Current Biology 22:683（ADS）",
         "https://ui.adsabs.harvard.edu/abs/2012CBio...22..683N"
+      ],
+      [
+        "Perales-Raya et al.：大王乌贼颚片年龄测定（CORE）",
+        "https://core.ac.uk/download/481437722.pdf"
       ]
     ],
     "upd": "2026-12-07"
@@ -3038,8 +3070,8 @@
     "fam": "美洲鬣蜥科",
     "range": "厄瓜多尔加拉帕戈斯群岛特有，分布在13个较大岛屿的岩石海岸",
     "env": "海陆两栖（潮间带礁岩、近岸海域）",
-    "size": "各岛最大个体体重约0.9到12千克",
-    "life": "资料不详",
+    "size": "平均体长约0.7米，最大约1.5米；各岛最大个体体重约0.9到12千克",
+    "life": "野外约5到12年",
     "diet": "植食，在潮间带和海里啃食红藻、绿藻",
     "iucn": "易危（VU）",
     "cn_protect": "非中国原生物种",
@@ -3051,6 +3083,10 @@
       [
         "Wikelski 2005，Phil. Trans. R. Soc. B（PMC）：Evolution of body size in Galapagos marine iguanas",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC1559900"
+      ],
+      [
+        "加拉帕戈斯保护信托：Marine iguana",
+        "https://galapagosconservation.org.uk/species/marine-iguana"
       ]
     ],
     "upd": "2026-12-07"
@@ -3094,7 +3130,7 @@
     "fam": "节蛙科",
     "range": "中非，喀麦隆等地的热带森林溪流",
     "env": "淡水与陆地（雨林溪流）",
-    "size": "资料不详（雄性大于雌性）",
+    "size": "吻肛长雄性平均约13厘米，雌性约9厘米；是节蛙科中唯一雄性大于雌性的种",
     "life": "资料不详",
     "diet": "捕食蛞蝓、多足类、蜘蛛和昆虫等",
     "iucn": "无危（LC）",
@@ -3107,6 +3143,10 @@
       [
         "哈佛大学公报：Boning up on frogs' defenses",
         "https://news.harvard.edu/gazette/story/2008/06/boning-up-on-frogs-defenses/"
+      ],
+      [
+        "AmphibiaWeb：Trichobatrachus robustus",
+        "https://amphibiaweb.org/species/1506"
       ]
     ],
     "upd": "2026-12-07"
@@ -3122,9 +3162,9 @@
     "fam": "负子蟾科",
     "range": "原产撒哈拉以南非洲，是该属分布最广的种；作为实验动物和宠物被带到世界各地",
     "env": "淡水（池塘、湖泊）",
-    "size": "资料不详",
-    "life": "资料不详（实验室里有雌蛙存活并产卵约10年的记录）",
-    "diet": "资料不详",
+    "size": "吻肛长雄性约4.6到9.8厘米，雌性约5.7到14.7厘米",
+    "life": "野外可活15到16年，人工饲养可达20年",
+    "diet": "杂食性清道夫，吃活的、死的节肢动物，也吃鱼、甲壳类和其他蛙；蝌蚪滤食",
     "iucn": "无危（LC）",
     "cn_protect": "非中国原生物种",
     "src": [
@@ -3135,6 +3175,14 @@
       [
         "Weldon et al. 2004，Emerging Infectious Diseases 10:2100（美国疾控中心）",
         "https://wwwnc.cdc.gov/eid/article/10/12/03-0804"
+      ],
+      [
+        "AmphibiaWeb：Xenopus laevis",
+        "https://amphibiaweb.org/species/5255"
+      ],
+      [
+        "Animal Diversity Web：Xenopus laevis（密歇根大学）",
+        "https://animaldiversity.org/site/accounts/information/Xenopus_laevis.html"
       ]
     ],
     "upd": "2026-12-07"
@@ -3206,9 +3254,9 @@
     "fam": "澳漏斗蛛科",
     "range": "澳大利亚新南威尔士州，2025年分类修订后主要在悉尼北岸和中央海岸",
     "env": "陆地（地下洞穴、石下）",
-    "size": "资料不详",
+    "size": "体长约2到4厘米，雄蛛较纤细",
     "life": "雌蛛可活8年以上",
-    "diet": "资料不详",
+    "diet": "在洞口周围布下丝质“绊线”，捕食甲虫、蟑螂、蜗牛、小蜥蜴等",
     "iucn": "资料不详",
     "cn_protect": "非中国原生物种",
     "src": [
@@ -3219,6 +3267,10 @@
       [
         "Loria et al. 2025，BMC Ecology and Evolution（PMC）",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC11727706"
+      ],
+      [
+        "澳大利亚博物馆：Sydney Funnel-web Spider",
+        "https://australian.museum/Sydney-Funnel-web-Spider"
       ]
     ],
     "upd": "2026-12-07"
@@ -3234,8 +3286,8 @@
     "fam": "麦食螨科",
     "range": "世界各地的室内环境",
     "env": "室内（床垫、地毯、沙发等）",
-    "size": "不到半毫米",
-    "life": "资料不详",
+    "size": "雌螨约0.42毫米，肉眼几乎看不见",
+    "life": "从卵到成螨约3到4周；交配后的雌螨约活2个月",
     "diet": "以人和宠物脱落的皮屑及其上的霉菌为食",
     "iucn": "不适用",
     "cn_protect": "未列入国家重点保护野生动物名录",
@@ -3247,6 +3299,10 @@
       [
         "肯塔基大学昆虫学：House Dust Mites",
         "https://entomology.mgcafe.uky.edu/ef646"
+      ],
+      [
+        "佛罗里达大学 Featured Creatures：House Dust Mites",
+        "https://edis.ifas.ufl.edu/pdffiles/IN/IN21600.pdf"
       ]
     ],
     "upd": "2026-12-07"
