@@ -10983,5 +10983,800 @@
     "st": "已核实",
     "note": "AmphibiaWeb 由加州大学伯克利分校维护。功能推测未见直接研究。",
     "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0425",
+    "aid": "MAM-017",
+    "sys": "感官",
+    "f": "鼻子上长着22条肉质触须，布满2.5万个触觉感受器，是触觉最灵敏的哺乳动物。",
+    "d": "星鼻鼹的鼻孔周围环绕着22条触须，左右各11条。触须表面密布一种叫“艾默氏器”的圆顶状触觉器官，总数约2.5万个，由约10万根有髓神经纤维支配，而整个“星”的直径只有约1厘米。作为对比，人的一只手约有1.7万个神经末梢。",
+    "h": "人的一只手约有1.7万个神经末梢，而星鼻鼹不到1厘米的鼻子上就有约10万个。",
+    "m": "以为这些触须是用来抓东西的；它们没有肌肉和骨头，只负责感觉。",
+    "w": "星鼻鼹几乎看不见，靠触觉在黑暗的地道和泥水里找食物。",
+    "src": [
+      [
+        "范德堡大学 Catania 实验室：Star-nosed mole",
+        "https://as.vanderbilt.edu/catanialab/?p=106",
+        "大学"
+      ],
+      [
+        "英国自然历史博物馆：Star-nosed moles have a hand on their face",
+        "https://www.nhm.ac.uk/discover/star-nosed-moles-have-a-hand-on-their-face.html",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0426",
+    "aid": "MAM-017",
+    "sys": "神经",
+    "f": "吃东西最快的哺乳动物：从碰到到吃下最快只要0.12秒。",
+    "d": "星鼻鼹识别并吃掉一个小猎物最快只需约120毫秒，平均约227毫秒，被吉尼斯世界纪录列为觅食最快的哺乳动物。它不停地把“星”在土壤上快速按压，一旦外围触须碰到可疑物，就把中央最小的一对触须移过去仔细“看”，就像我们转动眼睛用视网膜中央看东西。",
+    "h": "",
+    "m": "",
+    "w": "中央那对触须是触觉的“中央凹”，相当于眼睛视网膜上最清晰的区域，大脑中为它分配的区域格外大。",
+    "src": [
+      [
+        "Catania 2012，PNAS 109:10701（PMC）：Evolution of brains and behavior for optimal foraging",
+        "https://pmc.ncbi.nlm.nih.gov/articles/3386870/",
+        "论文"
+      ],
+      [
+        "范德堡大学 Catania 实验室：Star-nosed mole",
+        "https://as.vanderbilt.edu/catanialab/?p=106",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0427",
+    "aid": "MAM-017",
+    "sys": "感官",
+    "f": "能在水下“闻”东西：吐出气泡再吸回来。",
+    "d": "星鼻鼹在水下会从鼻孔吐出小气泡，让气泡碰到目标物（如一段蚯蚓或小鱼），再把气泡吸回鼻腔，每秒5到10次，频率和其他啮齿动物嗅闻差不多。气泡接触物体时会带上气味分子，从而让它在水下也能嗅出猎物。它是已知少数能在水下嗅闻的哺乳动物之一。",
+    "h": "",
+    "m": "以为哺乳动物在水下无法嗅闻。",
+    "w": "",
+    "src": [
+      [
+        "范德堡大学 Catania 实验室：Star-nosed mole",
+        "https://as.vanderbilt.edu/catanialab/?p=106",
+        "大学"
+      ],
+      [
+        "美国PBS Nature：The beauty of ugly — star-nosed moles",
+        "https://www.pbs.org/wnet/nature/the-beauty-of-ugly-star-nosed-moles/428",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0428",
+    "aid": "MAM-017",
+    "sys": "运动",
+    "f": "半水栖的鼹鼠：地道常直通水中，会用大前爪划水潜泳。",
+    "d": "星鼻鼹像其他鼹鼠一样挖浅层地道找蚯蚓，但它的地道常直接通到水里。它是游泳和潜水的好手，用宽大的前肢像桨一样划水。靠近大水体时，水生环节动物（尤其是水蛭）和水生昆虫占其食物的大部分。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Animal Diversity Web：Condylura cristata（密歇根大学）",
+        "https://animaldiversity.org/accounts/Condylura_cristata/",
+        "大学"
+      ],
+      [
+        "马里兰州自然资源部：Southeastern star-nosed mole",
+        "https://dnr.maryland.gov/wildlife/Pages/plants_wildlife/Southeastern_Star-nosed_Mole.aspx",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0429",
+    "aid": "MAM-018",
+    "sys": "感官",
+    "f": "鼻子能感知红外线，找到猎物皮肤下血流最近的地方。",
+    "d": "在脊椎动物中，只有吸血蝠和蟒、蚺、蝮蛇能感知红外辐射。吸血蝠鼻子周围的神经表达一种“剪短”的TRPV1离子通道，激活温度从一般的40℃以上降到约30℃，因此能感受到猎物体表散发的热量，定位血管靠近皮肤的位置。",
+    "h": "",
+    "m": "",
+    "w": "通过可变剪接，同一个基因在三叉神经节里产生短版本的TRPV1，对较低温度敏感；身体其他部位仍是普通版本。",
+    "src": [
+      [
+        "Gracheva et al. 2011，Nature 476:88（PubMed）",
+        "https://pubmed.ncbi.nlm.nih.gov/21814281/",
+        "论文"
+      ],
+      [
+        "加州大学旧金山分校新闻：What steers vampires to blood",
+        "https://www.ucsf.edu/news/2011/08/98378/what-steers-vampires-blood",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0430",
+    "aid": "MAM-018",
+    "sys": "沟通",
+    "f": "会把吸到的血吐出来喂给挨饿的同伴，包括没有亲缘关系的“朋友”。",
+    "d": "吸血蝠连续两晚吃不到血就可能饿死。雌性吸血蝠会把吸到的血反刍给当晚没吃到的同伴，不只是亲属，也包括有长期社会联系的非亲属个体。实验发现，给过别人血的个体，自己挨饿时更容易得到回报；这种分享关系往往从互相理毛开始逐步升级。",
+    "h": "",
+    "m": "以为吸血蝠是孤僻凶残的动物。",
+    "w": "这种“互惠”像一种保险：今天分出一点血，换来自己饿肚子时的救命一餐。",
+    "src": [
+      [
+        "Carter & Wilkinson 2013，Communicative & Integrative Biology（马里兰大学）",
+        "https://science.umd.edu/faculty/wilkinson/Carter&Wilkinson2013cib.pdf",
+        "论文"
+      ],
+      [
+        "美国国家科学基金会公开存档：吸血蝠野外觅食与分享关系研究",
+        "https://par.nsf.gov/servlets/purl/10311082",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0431",
+    "aid": "MAM-018",
+    "sys": "循环",
+    "f": "唾液里的抗凝蛋白能让伤口血流不止，已被研究开发成溶栓药物。",
+    "d": "吸血蝠唾液中有一种纤溶酶原激活剂（DSPA，也被称为 desmoteplase 或 draculin），能阻止血液凝固，让它在咬开的小伤口上持续舔食。这种蛋白已被人工合成，研究其能否用于预防或溶解人类血栓，例如用于中风治疗。",
+    "h": "从吸血蝠唾液到候选溶栓药，是“从动物身上找药”的经典例子。",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Lab Animal 2013：Vampire bats go with the flow（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7091610",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "desmoteplase 的中风临床试验结果并不理想，目前尚未成为常规药物。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0432",
+    "aid": "MAM-018",
+    "sys": "运动",
+    "f": "是少数能在地上奔跑跳跃的蝙蝠，吃饱后靠一跳起飞。",
+    "d": "普通吸血蝠能用强壮的后肢和特化的长拇指在地面行走、奔跑和跳跃。它通常先落在猎物附近，再跳到猎物身上找吸血位置。吸饱血后身体太重，难以直接从地面起飞，就借助一次有力的跳跃把自己“弹”上天。",
+    "h": "",
+    "m": "以为蝙蝠在地上只能笨拙地爬。",
+    "w": "",
+    "src": [
+      [
+        "Animal Diversity Web：Desmodus rotundus（密歇根大学）",
+        "https://animaldiversity.org/accounts/Desmodus_rotundus/",
+        "大学"
+      ],
+      [
+        "Riskin & Hermanson 2005，Nature 434:292（Lab Animal 综述引用）",
+        "https://www.nature.com/articles/laban.238",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0433",
+    "aid": "MAM-019",
+    "sys": "皮肤与体色",
+    "f": "拥有动物界最浓密的毛：每平方英寸可达约100万根。",
+    "d": "海獭没有其他海洋哺乳动物那样的厚脂肪层，全靠毛皮保暖。它的毛分两层，每平方英寸约35万到100万根，是所有动物中最密的；作为对比，人整个头上只有约10万根头发。毛皮能锁住一层空气，让皮肤保持干燥，所以海獭要花大量时间梳理毛发。",
+    "h": "一平方英寸海獭毛相当于约10个人的头发总量。",
+    "m": "以为海獭靠脂肪保暖。",
+    "w": "",
+    "src": [
+      [
+        "美国鱼类及野生动物管理局：Sea otters are unlikely helpers",
+        "https://www.fws.gov/story/2022-09/sea-otters-are-unlikely-helpers-our-fight-against-climate-change",
+        "政府机构"
+      ],
+      [
+        "佐治亚水族馆：Sea otter facts",
+        "https://www.georgiaaquarium.org/story/we-will-miss-you-oz/",
+        "动物园/水族馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0434",
+    "aid": "MAM-019",
+    "sys": "代谢",
+    "f": "每天要吃掉相当于自身体重25%到30%的食物。",
+    "d": "为了在冷水中维持体温，海獭新陈代谢很高，每天要吃相当于体重25%到30%的食物；哺乳期的雌獭甚至要吃加倍的量。",
+    "h": "",
+    "m": "",
+    "w": "没有脂肪层隔热，只能靠高代谢产热来弥补散失的热量。",
+    "src": [
+      [
+        "美国鱼类及野生动物管理局：Sea otters are unlikely helpers",
+        "https://www.fws.gov/story/2022-09/sea-otters-are-unlikely-helpers-our-fight-against-climate-change",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0435",
+    "aid": "MAM-019",
+    "sys": "生存",
+    "f": "会用石头砸开贝壳，是少数会使用工具的哺乳动物。",
+    "d": "海獭仰浮在水面上，把猎物放在胸口，用石头敲开贝壳或外骨骼；也有的把石头放在胸口，抓着猎物往石头上砸。它们会把好用的石头夹在腋下的皮囊里带着走。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "佐治亚水族馆：Sea otter facts",
+        "https://www.georgiaaquarium.org/story/we-will-miss-you-oz/",
+        "动物园/水族馆"
+      ],
+      [
+        "Encyclopedia of Life：Enhydra lutris",
+        "https://eol.org/pages/46559130/articles",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“腋下皮囊带石头”为常见描述，本条来源未明确提及。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0436",
+    "aid": "MAM-019",
+    "sys": "生存",
+    "f": "关键物种：海獭吃海胆，保住了整片海藻林。",
+    "d": "海胆会啃食海藻的固着器，让海藻漂走，数量失控时能毁掉整片海藻林。海獭大量捕食海胆，一只成年雄獭一天可吃约50只，从而保护了海藻林和海草床。毛皮贸易曾让海獭在1911年只剩不到2000只，签订保护条约后逐步恢复，但IUCN目前仍将其列为濒危。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "佐治亚水族馆：Sea otter facts",
+        "https://www.georgiaaquarium.org/story/we-will-miss-you-oz/",
+        "动物园/水族馆"
+      ],
+      [
+        "不列颠哥伦比亚省环境部：Sea Otter 手册",
+        "https://www.env.gov.bc.ca/van-island/wildweb/pdf/brochure_otter.pdf",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0437",
+    "aid": "AVE-013",
+    "sys": "运动",
+    "f": "不吃不喝不落地，连续飞行11天、约13560公里。",
+    "d": "2022年，一只4到5个月大的幼鸟（卫星标号234684，也叫B6）从阿拉斯加出发，11天1小时后抵达澳大利亚塔斯马尼亚东北部，全程约13560公里，中途没有停下进食或休息。这是有记录以来动物最长的不间断飞行。",
+    "h": "相当于每天飞约1200公里，连续11个昼夜。",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "美国地质调查局：Juvenile bar-tailed godwit B6 sets world record",
+        "https://usgs.gov/centers/alaska-science-center/news/juvenile-bar-tailed-godwit-b6-sets-world-record",
+        "政府机构"
+      ],
+      [
+        "阿拉斯加大学费尔班克斯分校：750 miles per day for 11 days, no rest",
+        "https://www.uaf.edu/news/750-miles-per-day-for-11-days-no-rest.php",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0438",
+    "aid": "AVE-013",
+    "sys": "代谢",
+    "f": "出发前把消化器官缩小，腾出空间储存脂肪。",
+    "d": "斑尾塍鹬在阿拉斯加大量进食约两个月，体重大幅增加。出发前，它们会缩小消化器官等内脏，为高能量的脂肪让出空间。长途飞行中可能消耗掉超过一半的体重。",
+    "h": "",
+    "m": "",
+    "w": "飞行途中用不到消化系统，缩小内脏能减轻负担，同时多装“燃料”。",
+    "src": [
+      [
+        "阿拉斯加大学费尔班克斯分校：750 miles per day for 11 days, no rest",
+        "https://www.uaf.edu/news/750-miles-per-day-for-11-days-no-rest.php",
+        "大学"
+      ],
+      [
+        "吉尼斯世界纪录：Longest non-stop migration by a bird",
+        "https://www.guinnessworldrecords.com/world-records/86385-longest-non-stop-migration-by-a-bird",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0439",
+    "aid": "AVE-013",
+    "sys": "生存",
+    "f": "北迁时依赖中国黄海滩涂停歇补给，滩涂消失让种群急剧下降。",
+    "d": "走东亚-澳大利西亚迁飞路线的两个亚种（menzbieri 和 baueri）北迁时会在黄海沿岸停歇觅食，如辽宁鸭绿江口。由于黄海潮间带湿地大量丧失，这两个亚种数量下降极快，物种因此在2015年由无危上调为近危。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "BirdLife International：Bar-tailed Godwit 红色名录资料",
+        "https://datazone.birdlife.org/species/factsheet/bar-tailed-godwit-limosa-lapponica",
+        "科研机构"
+      ],
+      [
+        "东亚-澳大利西亚迁飞区伙伴关系：Bar-tailed Godwit",
+        "https://www.eaaflyway.net/?p=62575",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0440",
+    "aid": "AVE-013",
+    "sys": "繁殖",
+    "f": "幼鸟第一次迁徙就独自完成，没有父母带路。",
+    "d": "破纪录的B6在出发时只有约4个月大，是第一次迁徙。研究人员在它3周大时给它装上太阳能卫星发射器。阿拉斯加繁殖种群中约65%到70%在新西兰越冬，其余大多在澳大利亚东海岸。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "阿拉斯加大学费尔班克斯分校：750 miles per day for 11 days, no rest",
+        "https://www.uaf.edu/news/750-miles-per-day-for-11-days-no-rest.php",
+        "大学"
+      ],
+      [
+        "美国地质调查局：Juvenile bar-tailed godwit B6 sets world record",
+        "https://usgs.gov/centers/alaska-science-center/news/juvenile-bar-tailed-godwit-b6-sets-world-record",
+        "政府机构"
+      ]
+    ],
+    "st": "待核实",
+    "note": "“没有父母带路”指成鸟通常先于幼鸟离开，本条来源未详述，需进一步核对。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0441",
+    "aid": "AVE-014",
+    "sys": "神经",
+    "f": "鹦鹉亚历克斯能分辨颜色、形状、材料，懂“相同”和“不同”，还理解类似“零”的概念。",
+    "d": "动物心理学家艾琳·佩珀伯格从1977年起训练一只名叫亚历克斯的灰鹦鹉，研究持续30年。亚历克斯能识别约50种物体、7种颜色、5种形状，数到6，理解“更大”“更小”“相同”“不同”，并对“没有”有基本理解。佩珀伯格并不认为它在使用“语言”，而称之为一种双向交流代码。",
+    "h": "",
+    "m": "以为鹦鹉只会机械模仿人话。",
+    "w": "",
+    "src": [
+      [
+        "Pepperberg & Gordon 2005，Journal of Comparative Psychology 119:197（Nature Lab Animal 引用）",
+        "https://nature.com/articles/laban.630.pdf",
+        "论文"
+      ],
+      [
+        "美国心理学会 Monitor：Alex 去世后的访谈",
+        "https://www.apa.org/monitor/2009/02/pepperberg",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0442",
+    "aid": "AVE-014",
+    "sys": "沟通",
+    "f": "鸟脑中的发声学习区与人类数量相同，只是组织方式不同。",
+    "d": "研究发现，鸟类大脑中负责发声学习的区域数量与人类相同，只是排列组织不同。这是灰鹦鹉能学会大量人类词语，并在一定程度上把声音与含义联系起来的神经基础之一。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "哈佛公报：Polly want a vocabulary?",
+        "https://news.harvard.edu/gazette/story/2013/12/polly-want-a-vocabulary/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0443",
+    "aid": "AVE-014",
+    "sys": "生存",
+    "f": "因宠物贸易被大量捕捉，加纳的野生种群在约20年间减少了90%到99%。",
+    "d": "灰鹦鹉是被CITES记录的国际贸易量最大的野生鸟类。研究显示，加纳自1992年以来失去了90%到99%的灰鹦鹉，曾聚集上千只的夜栖地几乎都已消失。它在2016年被IUCN上调为濒危，同年被列入CITES附录I。",
+    "h": "",
+    "m": "",
+    "w": "宠物贸易和砍伐它们筑巢用的大树，是主要原因。",
+    "src": [
+      [
+        "BirdLife International：State of Africa's Birds 2018",
+        "https://www.issuu.com/birdlife-international/docs/state_of_africa_s_birds_2018/15",
+        "科研机构"
+      ],
+      [
+        "康奈尔鸟类学实验室：How can we move minds and hearts to save wild parrots",
+        "https://www.birds.cornell.edu/home/how-can-we-move-minds-and-hearts-to-save-wild-parrots/",
+        "大学"
+      ],
+      [
+        "IFAW：Grey parrots",
+        "https://www.ifaw.org/uk/animals/grey-parrots",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0444",
+    "aid": "FIS-012",
+    "sys": "代谢",
+    "f": "干旱时钻进泥里，用黏液结成“睡袋”，不吃不喝熬过数年。",
+    "d": "旱季水体干涸时，西非肺鱼会钻进泥里，分泌大量黏液，6到8天内干结成包裹全身的茧，然后进入夏眠：代谢大幅降低，鳃被干黏液封住，靠肺呼吸。它可以这样在地下待上约4到5年，等雨季来了再醒过来。",
+    "h": "",
+    "m": "以为鱼离开水很快就会死。",
+    "w": "",
+    "src": [
+      [
+        "Ip & Chew 等 2016，Frontiers in Physiology 7:532",
+        "https://www.frontiersin.org/articles/10.3389/fphys.2016.00532/full",
+        "论文"
+      ],
+      [
+        "非洲肺鱼脑部夏眠基因表达研究（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4977174",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0445",
+    "aid": "FIS-012",
+    "sys": "防御",
+    "f": "夏眠用的黏液茧是“活的”组织，里面有免疫细胞，能困住细菌。",
+    "d": "电子显微镜观察发现，非洲肺鱼的茧并不只是一层干黏液，而是含有活细胞的组织，能把细菌困在里面。转录组分析显示，夏眠时肺鱼皮肤处于全身性炎症状态，大量粒细胞被招募到皮肤。不过西非肺鱼的茧是否真有抗菌作用，2024年的研究认为仍不确定。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Heimroth et al.：The lungfish cocoon is a living tissue（NSF 公开存档）",
+        "https://par.nsf.gov/servlets/purl/10312291",
+        "论文"
+      ],
+      [
+        "2024 预印本：The West African lungfish secretes a living cocoon（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11257426",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0446",
+    "aid": "FIS-012",
+    "sys": "循环",
+    "f": "必须呼吸空气，长时间待在水下反而会淹死。",
+    "d": "西非肺鱼有两个肺，是“专性空气呼吸”的鱼：即使在水里，也必须定期浮到水面换气，否则会淹死。它生活在会干涸的河漫滩和沼泽里，这种能力让它在缺氧的水中也能生存。",
+    "h": "",
+    "m": "以为鱼都靠鳃呼吸、在水里不可能淹死。",
+    "w": "",
+    "src": [
+      [
+        "圣地亚哥动物园：West African lungfish",
+        "https://animals.sandiegozoo.org/node/555",
+        "动物园/水族馆"
+      ],
+      [
+        "FishBase：Protopterus annectens",
+        "https://fishbase.se/summary/2384",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0447",
+    "aid": "FIS-012",
+    "sys": "遗传",
+    "f": "是四足动物现存的近亲之一，研究它有助于理解脊椎动物如何登上陆地。",
+    "d": "肺鱼属于肉鳍鱼类，这一类群已存在超过4亿年。非洲肺鱼被认为是与四足动物（两栖类、爬行类、鸟类和哺乳类）亲缘最近的现存鱼类之一。它们的水生和陆上“双重生活”被用来研究脊椎动物从水到陆的关键演化步骤。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Heimroth et al.：The lungfish cocoon is a living tissue（NSF 公开存档）",
+        "https://par.nsf.gov/servlets/purl/10312291",
+        "论文"
+      ],
+      [
+        "2024 预印本：The West African lungfish secretes a living cocoon（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11257426",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0448",
+    "aid": "MOL-006",
+    "sys": "防御",
+    "f": "唾液里含河豚毒素，咬一口可致人瘫痪甚至死亡。",
+    "d": "大蓝环章鱼后唾液腺中的毒素是河豚毒素（TTX），与河豚体内的是同一种。它能阻断神经钠离子通道，几分钟内引起运动瘫痪和呼吸停止，被咬伤可致人死亡。研究认为这种毒素由共生细菌产生。",
+    "h": "",
+    "m": "以为这么小的章鱼不会伤人。",
+    "w": "河豚毒素堵住神经和肌肉细胞上的钠通道，神经信号传不出去，肌肉无法收缩。",
+    "src": [
+      [
+        "Toxins 2019：Toxicity and toxin composition of the greater blue-ringed octopus（PMC）",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6563023/",
+        "论文"
+      ],
+      [
+        "Animal Diversity Web：Hapalochlaena lunulata（密歇根大学）",
+        "https://animaldiversity.org/accounts/Hapalochlaena_lunulata",
+        "大学"
+      ],
+      [
+        "Marine Biology 1986：Tetrodotoxin-producing bacteria from the blue-ringed octopus",
+        "https://link.springer.com/content/pdf/10.1007/BF00391147.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "本条仅为科普。被蓝环章鱼咬伤应立即呼救并准备人工呼吸，尽快送医。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0449",
+    "aid": "MOL-006",
+    "sys": "皮肤与体色",
+    "f": "受到威胁时，不到三分之一秒就能“亮起”60多个蓝环警告。",
+    "d": "大蓝环章鱼的蓝环由多层反光结构（虹彩细胞）构成，能向很宽的角度反射蓝绿光。平时环上方的肌肉收缩把蓝环遮住；受惊时，环周围的肌肉放松、环外的皮肤变深，蓝环在约三分之一秒内骤然闪现。这种蓝绿光大多数潜在捕食者都看得见。",
+    "h": "",
+    "m": "以为蓝环是靠色素发光。",
+    "w": "蓝色来自光的干涉反射，而不是色素；闪烁靠肌肉控制，而不是常见的色素细胞。",
+    "src": [
+      [
+        "Scientific American 博客：Deadly octopus flashes bright blue warning",
+        "https://www.scientificamerican.com/blog/octopus-chronicles/deadly-octopus-flashes-bright-blue-warning-with-super-reflective-skin-video/",
+        "媒体"
+      ],
+      [
+        "英国自然历史博物馆：Blue-ringed octopuses",
+        "https://nhm.ac.uk/discover/blue-ringed-octopus-small-vibrant-deadly.html",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "研究原文为 Mäthger et al. 2012，Journal of Experimental Biology。“60多个”环的数字来自通行描述。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0450",
+    "aid": "MOL-006",
+    "sys": "防御",
+    "f": "有两种毒：一种用来麻醉猎物蟹，一种用来防身。",
+    "d": "蓝环章鱼属的唾液里有两类毒液。一类用来让捕到的甲壳类动弹不得再进食；另一类是河豚毒素，主要用于防御。蓝环章鱼不喷墨，而是靠毒和警戒色保护自己。",
+    "h": "",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Animal Diversity Web：Hapalochlaena lunulata（密歇根大学）",
+        "https://animaldiversity.org/accounts/Hapalochlaena_lunulata",
+        "大学"
+      ],
+      [
+        "Toxins 2019：Toxicity and toxin composition of the greater blue-ringed octopus（PMC）",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6563023/",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“不喷墨”出自 ADW 描述。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0451",
+    "aid": "MOL-006",
+    "sys": "繁殖",
+    "f": "个体很小：连腕带身只有10到12厘米，平均约80克。",
+    "d": "大蓝环章鱼虽然名字里有“大”，体长含腕也只有约10到12厘米，平均体重约80克。它是蓝环章鱼属四个已确认物种之一，“大”只是指它的蓝环比其他种更大。它偏爱20米以内的浅水。",
+    "h": "",
+    "m": "以为“大蓝环章鱼”是一种大章鱼。",
+    "w": "",
+    "src": [
+      [
+        "英国自然历史博物馆：Blue-ringed octopuses",
+        "https://nhm.ac.uk/discover/blue-ringed-octopus-small-vibrant-deadly.html",
+        "博物馆"
+      ],
+      [
+        "Animal Diversity Web：Hapalochlaena lunulata（密歇根大学）",
+        "https://animaldiversity.org/accounts/Hapalochlaena_lunulata",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0452",
+    "aid": "INS-014",
+    "sys": "运动",
+    "f": "体长只有2毫米左右，平均能跳20厘米远，最远48厘米。",
+    "d": "法国图卢兹兽医学院测量了未吸血的年轻猫蚤：平均跳远19.9厘米，最短2厘米，最长48厘米；跳高约15厘米。同属的狗蚤跳得更远，平均约30厘米。",
+    "h": "按身体比例，相当于人跳出一百多米远。",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "Cadiergues et al. 2000，Veterinary Parasitology 92:239",
+        "https://fridayscience.blogspot.com/2000/10",
+        "论文"
+      ],
+      [
+        "Parasite 2004：猫蚤种群动态建模（引用 Cadiergues 2000）",
+        "https://www.parasite-journal.org/articles/parasite/pdf/2004/04/parasite2004114p387.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“相当于人跳一百多米”为按体长比例的粗略换算。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0453",
+    "aid": "INS-014",
+    "sys": "运动",
+    "f": "跳跃不靠肌肉直接发力，而是先把能量存进胸部的“弹性蛋白弹簧”。",
+    "d": "没有任何已知肌肉能直接产生跳蚤起跳所需的功率。跳蚤先用肌肉慢慢压缩胸部一块含弹性蛋白（节肢弹性蛋白，resilin）的结构储能，再瞬间释放。剑桥大学2011年用高速摄像证明，这股力通过腿部杠杆传到脚（胫节和跗节）上蹬地，而不是像另一种假说说的那样用“膝盖”。",
+    "h": "",
+    "m": "以为跳蚤靠腿部肌肉的爆发力起跳。",
+    "w": "弹簧储能再释放，就像弓箭：拉弓慢，放箭快。",
+    "src": [
+      [
+        "Sutton & Burrows 2011，Journal of Experimental Biology 214:836（PubMed）",
+        "https://pubmed.ncbi.nlm.nih.gov/21307071/",
+        "论文"
+      ],
+      [
+        "剑桥大学新闻：Mystery of how fleas jump resolved",
+        "https://www.cam.ac.uk/research/news/mystery-of-how-fleas-jump-resolved",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "Sutton 与 Burrows 的实验对象是刺猬蚤，弹簧跳跃机制被认为是跳蚤共有的。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0454",
+    "aid": "INS-014",
+    "sys": "生存",
+    "f": "蛹能在茧里“待机”，感到振动和二氧化碳时才破茧而出。",
+    "d": "猫蚤幼虫结茧化蛹，茧外粘着灰尘碎屑作为伪装。蛹对环境中二氧化碳浓度的变化和振动很敏感，宿主经过时会引发成虫破茧。这也是空置很久的房子一有人住进来，就突然冒出大量跳蚤的原因。",
+    "h": "",
+    "m": "",
+    "w": "二氧化碳和振动都说明附近有温血动物，此时出茧最容易找到宿主。",
+    "src": [
+      [
+        "Animal Diversity Web：Ctenocephalides felis（密歇根大学）",
+        "https://animaldiversity.org/accounts/Ctenocephalides_felis/",
+        "大学"
+      ],
+      [
+        "佛罗里达大学 Featured Creatures：Cat flea",
+        "https://edis.ifas.ufl.edu/publication/IN137/pdf",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“空房子冒跳蚤”为常见推论，来源未直接说明。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0455",
+    "aid": "INS-014",
+    "sys": "繁殖",
+    "f": "成虫一直住在宿主身上，每小时可产一枚卵，卵掉进窝里孵化。",
+    "d": "与许多跳蚤不同，猫蚤成虫会一直待在宿主身上，必须吸食新鲜血液才能产卵，产卵速度可达每小时一枚。卵表面光滑干燥，很容易从毛里掉落到宿主的窝里；成虫排出的“蚤粪”是未消化的血，成为幼虫的食物。猫蚤还是犬复孔绦虫的中间宿主。",
+    "h": "",
+    "m": "以为猫蚤只寄生在猫身上；它也常见于狗和许多其他哺乳动物。",
+    "w": "",
+    "src": [
+      [
+        "佛罗里达大学 Featured Creatures：Cat flea",
+        "https://edis.ifas.ufl.edu/publication/IN137/pdf",
+        "大学"
+      ],
+      [
+        "大英百科全书：Flea — natural history",
+        "https://WWW.Britannica.com/animal/flea/Natural-history",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0456",
+    "aid": "AVE-014",
+    "sys": "神经",
+    "f": "能认出一些阿拉伯数字，并知道它们对应多少个东西。",
+    "d": "除了数出物体的数量，亚历克斯还能认出部分阿拉伯数字，并理解数字符号与数量之间的对应关系。2007年亚历克斯因心律失常突然死亡，享年31岁；佩珀伯格之后继续用另外两只灰鹦鹉格里芬和亚瑟开展研究。",
+    "h": "人类儿童通常要到三四岁才能把数字符号和数量对应起来。",
+    "m": "",
+    "w": "",
+    "src": [
+      [
+        "美国心理学会 Monitor：Alex 去世后的访谈",
+        "https://www.apa.org/monitor/2009/02/pepperberg",
+        "科研机构"
+      ],
+      [
+        "Pepperberg 1987，Ethology 75:37：Evidence for conceptual quantitative abilities in the African Grey parrot（Springer 参考条目）",
+        "https://link.springer.com/referenceworkentry/10.1007/978-3-319-47829-6_80-1",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“儿童三四岁”为通行的发展心理学说法，本条来源未提及。",
+    "upd": "2026-12-07"
   }
 ]

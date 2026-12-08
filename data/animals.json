@@ -3362,5 +3362,229 @@
       ]
     ],
     "upd": "2026-12-07"
+  },
+  {
+    "aid": "MAM-017",
+    "cn": "星鼻鼹",
+    "alias": "星鼻鼹鼠",
+    "en": "Star-nosed mole",
+    "sci": "Condylura cristata",
+    "cls": "哺乳纲",
+    "ord": "劳亚食虫目",
+    "fam": "鼹科",
+    "range": "北美洲东部，北到加拿大魁北克和纽芬兰约北纬55度",
+    "env": "陆地与淡水（湿地、溪流和池塘岸边）",
+    "size": "全长约17.5到20.5厘米，体重约35到75克",
+    "life": "野外推测约3到4年，资料有限",
+    "diet": "以水生环节动物和水生昆虫为主，也吃蚯蚓、小型甲壳类和小鱼",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Animal Diversity Web：Condylura cristata（密歇根大学）",
+        "https://animaldiversity.org/accounts/Condylura_cristata/"
+      ],
+      [
+        "范德堡大学 Catania 实验室：Star-nosed mole",
+        "https://as.vanderbilt.edu/catanialab/?p=106"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "MAM-018",
+    "cn": "普通吸血蝠",
+    "alias": "吸血蝙蝠",
+    "en": "Common vampire bat",
+    "sci": "Desmodus rotundus",
+    "cls": "哺乳纲",
+    "ord": "翼手目",
+    "fam": "叶口蝠科",
+    "range": "从墨西哥到阿根廷和智利的美洲温暖地区",
+    "env": "陆地（洞穴、树洞、废弃建筑）",
+    "size": "体长约7.5厘米，翼展可达约38厘米，体重约20到50克",
+    "life": "野外可达约12年",
+    "diet": "只吸食血液，主要是家畜等哺乳动物",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Lab Animal 2013：Vampire bats go with the flow（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7091610"
+      ],
+      [
+        "Animal Diversity Web：Desmodus rotundus（密歇根大学）",
+        "https://animaldiversity.org/accounts/Desmodus_rotundus/"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "MAM-019",
+    "cn": "海獭",
+    "alias": "",
+    "en": "Sea otter",
+    "sci": "Enhydra lutris",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "鼬科",
+    "range": "北太平洋沿岸：从千岛群岛、堪察加经阿留申群岛到北美西海岸",
+    "env": "海洋（近岸海藻林、岩礁）",
+    "size": "体长约1到1.5米，体重约14到45千克，雄性较大",
+    "life": "平均约10到12年，最长记录约25年",
+    "diet": "海胆、蟹、蛤、贻贝、鲍鱼等无脊椎动物，也吃鱼",
+    "iucn": "濒危（EN）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "IUCN 红色名录海獭简介（2011）",
+        "https://www.iucn.org/sites/default/files/import/downloads/sea_otter_factsheet_29_07_2011.pdf"
+      ],
+      [
+        "美国鱼类及野生动物管理局：Sea otters are unlikely helpers",
+        "https://www.fws.gov/story/2022-09/sea-otters-are-unlikely-helpers-our-fight-against-climate-change"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "AVE-013",
+    "cn": "斑尾塍鹬",
+    "alias": "",
+    "en": "Bar-tailed godwit",
+    "sci": "Limosa lapponica",
+    "cls": "鸟纲",
+    "ord": "鸻形目",
+    "fam": "鹬科",
+    "range": "在欧亚大陆北部和阿拉斯加的北极苔原繁殖，在西欧、非洲、亚洲沿海和澳大利亚、新西兰越冬；北迁时在中国黄海沿岸停歇",
+    "env": "陆地与湿地（苔原、沿海滩涂、河口）",
+    "size": "体长约37到41厘米，翼展约70到80厘米，体重约260到630克",
+    "life": "野外最长记录约31年",
+    "diet": "在滩涂中取食沙蚕等多毛类和贝类",
+    "iucn": "近危（NT，2015年由无危上调）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "BirdLife International：Bar-tailed Godwit 红色名录资料",
+        "https://datazone.birdlife.org/species/factsheet/bar-tailed-godwit-limosa-lapponica/details"
+      ],
+      [
+        "美国地质调查局：Juvenile bar-tailed godwit B6 sets world record",
+        "https://usgs.gov/centers/alaska-science-center/news/juvenile-bar-tailed-godwit-b6-sets-world-record"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "AVE-014",
+    "cn": "灰鹦鹉",
+    "alias": "非洲灰鹦鹉、刚果灰鹦鹉",
+    "en": "Grey parrot",
+    "sci": "Psittacus erithacus",
+    "cls": "鸟纲",
+    "ord": "鹦形目",
+    "fam": "鹦鹉科",
+    "range": "西非和中非赤道地区的森林，东到肯尼亚西部",
+    "env": "陆地（热带雨林、林缘）",
+    "size": "体长约30到40厘米，体重约400到650克",
+    "life": "资料不详（长寿，人工饲养可达数十年）",
+    "diet": "以果实、种子等植物性食物为主",
+    "iucn": "濒危（EN，2016年起）",
+    "cn_protect": "非中国原生物种（CITES 附录I）",
+    "src": [
+      [
+        "IFAW：Grey parrots",
+        "https://www.ifaw.org/uk/animals/grey-parrots"
+      ],
+      [
+        "BirdLife International：State of Africa's Birds 2018",
+        "https://www.issuu.com/birdlife-international/docs/state_of_africa_s_birds_2018/15"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "FIS-012",
+    "cn": "西非肺鱼",
+    "alias": "非洲肺鱼",
+    "en": "West African lungfish",
+    "sci": "Protopterus annectens",
+    "cls": "肺鱼纲",
+    "ord": "角齿鱼目",
+    "fam": "非洲肺鱼科",
+    "range": "非洲西部、中部和南部北半部的大型河流盆地",
+    "env": "淡水（沼泽、河流回水区、季节性水体）",
+    "size": "最长约1米，体重可达约4千克",
+    "life": "资料不详",
+    "diet": "肉食为主，吃软体动物、蟹、虾和小鱼",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "FishBase：Protopterus annectens",
+        "https://fishbase.se/summary/2384"
+      ],
+      [
+        "圣地亚哥动物园：West African lungfish",
+        "https://animals.sandiegozoo.org/node/555"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "MOL-006",
+    "cn": "大蓝环章鱼",
+    "alias": "大蓝圈章鱼",
+    "en": "Greater blue-ringed octopus",
+    "sci": "Hapalochlaena lunulata",
+    "cls": "头足纲",
+    "ord": "八腕目",
+    "fam": "蛸科",
+    "range": "印度-西太平洋热带浅海",
+    "env": "海洋（珊瑚礁和浅水区，深至约20米）",
+    "size": "含腕约10到12厘米，平均体重约80克",
+    "life": "资料不详",
+    "diet": "主要捕食甲壳类",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "英国自然历史博物馆：Blue-ringed octopuses",
+        "https://nhm.ac.uk/discover/blue-ringed-octopus-small-vibrant-deadly.html"
+      ],
+      [
+        "Animal Diversity Web：Hapalochlaena lunulata（密歇根大学）",
+        "https://animaldiversity.org/accounts/Hapalochlaena_lunulata"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "INS-014",
+    "cn": "猫蚤",
+    "alias": "猫栉首蚤",
+    "en": "Cat flea",
+    "sci": "Ctenocephalides felis",
+    "cls": "昆虫纲",
+    "ord": "蚤目",
+    "fam": "蚤科",
+    "range": "世界各地",
+    "env": "寄生（猫、狗等哺乳动物身上及其窝中）",
+    "size": "成虫约1到3毫米",
+    "life": "完整生活史约30到75天",
+    "diet": "成虫吸血；幼虫吃成虫排出的“蚤粪”（未消化的血）和有机碎屑",
+    "iucn": "资料不详（很可能未评估）",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "佛罗里达大学 Featured Creatures：Cat flea",
+        "https://edis.ifas.ufl.edu/publication/IN137/pdf"
+      ],
+      [
+        "Animal Diversity Web：Ctenocephalides felis（密歇根大学）",
+        "https://animaldiversity.org/accounts/Ctenocephalides_felis/"
+      ]
+    ],
+    "upd": "2026-12-08"
   }
 ]
