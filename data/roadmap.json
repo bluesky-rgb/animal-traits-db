@@ -187,6 +187,10 @@
         [
           "第32批：新增 8 种（红袋鼠、普通鼩鼱、漫游信天翁、新墨西哥鞭尾蜥、魔鬼蓑鲉、紫蛙、金环胡蜂、仙女水母），32 条特点",
           true
+        ],
+        [
+          "第33批：新增 8 种（十三条纹黄鼠、弓头鲸、欧亚鸲、锦龟、弗氏假鳃鳉、南瓜蟾、雷氏水黾、游荡旋轮虫），32 条特点",
+          true
         ]
       ]
     },
@@ -260,7 +264,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 56,
+      "target": 58,
       "batch": 1,
       "candidates": [
         [
@@ -486,6 +490,14 @@
         [
           "普通鼩鼱",
           "Sorex araneus"
+        ],
+        [
+          "十三条纹黄鼠",
+          "Ictidomys tridecemlineatus"
+        ],
+        [
+          "弓头鲸",
+          "Balaena mysticetus"
         ]
       ]
     },
@@ -494,7 +506,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 33,
+      "target": 34,
       "batch": 2,
       "candidates": [
         [
@@ -624,6 +636,10 @@
         [
           "漫游信天翁",
           "Diomedea exulans"
+        ],
+        [
+          "欧亚鸲",
+          "Erithacus rubecula"
         ]
       ]
     },
@@ -632,7 +648,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 33,
+      "target": 34,
       "batch": 2,
       "candidates": [
         [
@@ -762,6 +778,10 @@
         [
           "新墨西哥鞭尾蜥",
           "Aspidoscelis neomexicanus"
+        ],
+        [
+          "锦龟",
+          "Chrysemys picta"
         ]
       ]
     },
@@ -775,7 +795,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 31,
+      "target": 32,
       "batch": 3,
       "candidates": [
         [
@@ -901,6 +921,10 @@
         [
           "魔鬼蓑鲉",
           "Pterois volitans"
+        ],
+        [
+          "弗氏假鳃鳉",
+          "Nothobranchius furzeri"
         ]
       ]
     },
@@ -909,7 +933,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 31,
+      "target": 32,
       "batch": 3,
       "candidates": [
         [
@@ -1035,6 +1059,10 @@
         [
           "紫蛙",
           "Nasikabatrachus sahyadrensis"
+        ],
+        [
+          "南瓜蟾",
+          "Brachycephalus ephippium"
         ]
       ]
     },
@@ -1043,7 +1071,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 33,
+      "target": 34,
       "batch": 4,
       "candidates": [
         [
@@ -1177,6 +1205,10 @@
         [
           "金环胡蜂",
           "Vespa mandarinia"
+        ],
+        [
+          "雷氏水黾",
+          "Aquarius remigis"
         ]
       ]
     },
@@ -1259,9 +1291,10 @@
         "有触手纲",
         "六放海绵纲",
         "海参纲",
-        "钵水母纲"
+        "钵水母纲",
+        "蛭形轮虫纲"
       ],
-      "target": 32,
+      "target": 33,
       "batch": 5,
       "candidates": [
         [
@@ -1387,6 +1420,10 @@
         [
           "仙女水母",
           "Cassiopea xamachana"
+        ],
+        [
+          "游荡旋轮虫",
+          "Adineta vaga"
         ]
       ]
     }

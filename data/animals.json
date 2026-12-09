@@ -7834,5 +7834,229 @@
       ]
     ],
     "upd": "2026-12-08"
+  },
+  {
+    "aid": "MAM-057",
+    "cn": "十三条纹黄鼠",
+    "alias": "十三纹地松鼠",
+    "en": "Thirteen-lined ground squirrel",
+    "sci": "Ictidomys tridecemlineatus",
+    "cls": "哺乳纲",
+    "ord": "啮齿目",
+    "fam": "松鼠科",
+    "range": "北美中部草原，从加拿大南部到美国得克萨斯州",
+    "env": "草原、牧场和草坪等开阔草地，挖洞穴居",
+    "size": "体重约100–250克（随季节变化大）",
+    "life": "资料不详",
+    "diet": "杂食，以种子、植物和昆虫为食",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "十三条纹黄鼠冬眠期心率与体温研究（PMC3008751）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3008751/"
+      ],
+      [
+        "冬眠动物如何数月不喝水（Current Biology 2019）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6759396/"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "MAM-058",
+    "cn": "弓头鲸",
+    "alias": "北极露脊鲸",
+    "en": "Bowhead whale",
+    "sci": "Balaena mysticetus",
+    "cls": "哺乳纲",
+    "ord": "鲸目",
+    "fam": "露脊鲸科",
+    "range": "北极及亚北极海域",
+    "env": "常年生活在浮冰附近的冷水海域",
+    "size": "体重可超过80吨",
+    "life": "最长寿命估计超过200年，为寿命最长的哺乳动物",
+    "diet": "滤食浮游甲壳类等小型浮游动物",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "弓头鲸DNA修复能力增强的证据（Nature 2025）",
+        "https://pubmed.ncbi.nlm.nih.gov/41162698/"
+      ],
+      [
+        "Secret to a Long Life? In Bowhead Whales, a Protein Repairs Damaged DNA（罗切斯特大学医学中心）",
+        "https://www.urmc.rochester.edu/news/story/secret-to-a-long-life"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "AVE-034",
+    "cn": "欧亚鸲",
+    "alias": "欧洲知更鸟",
+    "en": "European robin",
+    "sci": "Erithacus rubecula",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "鹟科",
+    "range": "欧洲、北非和西亚；北部种群冬季南迁",
+    "env": "林地、灌丛、公园和花园",
+    "size": "体长约14厘米",
+    "life": "资料不详",
+    "diet": "以昆虫、蠕虫等无脊椎动物为主，秋冬也吃浆果",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "候鸟隐花色素4的磁敏感性（Nature 2021，牛津大学存档）",
+        "https://ora.ox.ac.uk/objects/uuid:c1bedca7-c96d-414a-94a2-c9a14aab18fa"
+      ],
+      [
+        "城市噪声促使欧亚鸲在夜间鸣唱（PMC2390663）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2390663/"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "REP-034",
+    "cn": "锦龟",
+    "alias": "彩龟",
+    "en": "Painted turtle",
+    "sci": "Chrysemys picta",
+    "cls": "爬行纲",
+    "ord": "龟鳖目",
+    "fam": "泽龟科",
+    "range": "北美温带地区，从加拿大南部到美国北部和中部",
+    "env": "池塘、沼泽、湖泊和缓流",
+    "size": "背甲长约10–25厘米",
+    "life": "资料不详",
+    "diet": "杂食，以水生植物、昆虫和小型动物为食",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "无氧冬眠：锦龟的生理适应（Journal of Physiology 2002）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2290531/"
+      ],
+      [
+        "龟壳如何帮助龟度过长期缺氧酸中毒（PubMed 11390905）",
+        "https://pubmed.ncbi.nlm.nih.gov/11390905/"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "FIS-032",
+    "cn": "弗氏假鳃鳉",
+    "alias": "青鳉、绿松石鳉",
+    "en": "Turquoise killifish",
+    "sci": "Nothobranchius furzeri",
+    "cls": "辐鳍鱼纲",
+    "ord": "鳉形目",
+    "fam": "假鳃鳉科",
+    "range": "非洲东南部（莫桑比克南部、津巴布韦）",
+    "env": "雨季形成的季节性水塘",
+    "size": "全长可达约6.5厘米",
+    "life": "野外仅数月；圈养寿命约4–6个月，为圈养寿命最短的脊椎动物之一",
+    "diet": "以小型无脊椎动物为食",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "非洲绿松石鳉：研究脊椎动物衰老和滞育的模式生物（Aging Cell 2018）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5946070/"
+      ],
+      [
+        "A model for ageing（马克斯·普朗克学会）",
+        "https://www.mpg.de/9352535/killifish-model-ageing"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "AMP-032",
+    "cn": "南瓜蟾",
+    "alias": "斯皮克斯鞍背蟾",
+    "en": "Pumpkin toadlet",
+    "sci": "Brachycephalus ephippium",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "短头蟾科",
+    "range": "巴西东南部大西洋沿岸森林",
+    "env": "森林地面的落叶层",
+    "size": "吻肛长不足约2厘米",
+    "life": "资料不详",
+    "diet": "以落叶层中的微小节肢动物为食",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "两种蛙听不见自己叫声的证据（Scientific Reports 2017）",
+        "https://link.springer.com/10.1038/s41598-017-12145-5"
+      ],
+      [
+        "南瓜蟾骨骼的荧光图案（Scientific Reports 2019）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6441030/"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "INS-034",
+    "cn": "雷氏水黾（暂译）",
+    "alias": "普通水黾",
+    "en": "Common water strider",
+    "sci": "Aquarius remigis",
+    "cls": "昆虫纲",
+    "ord": "半翅目",
+    "fam": "黾蝽科",
+    "range": "北美洲",
+    "env": "溪流、池塘等淡水水面",
+    "size": "体长约1–1.6厘米（资料不详）",
+    "life": "资料不详",
+    "diet": "捕食落到水面上的昆虫",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "水黾腿的超疏水性（Nature 2004）",
+        "https://www.nature.com/articles/432036a"
+      ],
+      [
+        "水黾运动的流体力学（Nature 2003）",
+        "https://www.nature.com/articles/nature01793"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "ROT-001",
+    "cn": "游荡旋轮虫（暂译）",
+    "alias": "",
+    "en": "Bdelloid rotifer",
+    "sci": "Adineta vaga",
+    "cls": "蛭形轮虫纲",
+    "ord": "Adinetida（中文目名未统一）",
+    "fam": "Adinetidae（中文科名未统一）",
+    "range": "世界广布",
+    "env": "苔藓、土壤和临时性淡水等潮湿微生境",
+    "size": "不足1毫米，需显微镜观察",
+    "life": "资料不详",
+    "diet": "滤食细菌、藻类和有机碎屑",
+    "iucn": "未评估（NE）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "蛭形轮虫无减数分裂演化的基因组证据（Nature 2013，麻省理工学院存档）",
+        "https://dspace.mit.edu/handle/1721.1/87072"
+      ],
+      [
+        "游荡旋轮虫的海藻糖代谢基因来自水平基因转移（PMC4498783）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4498783/"
+      ]
+    ],
+    "upd": "2026-12-09"
   }
 ]
