@@ -8954,5 +8954,229 @@
       ]
     ],
     "upd": "2026-12-09"
+  },
+  {
+    "aid": "MAM-067",
+    "cn": "旷野白足鼠（暂译）",
+    "alias": "老田鼠、海滩鼠（部分亚种）",
+    "en": "Oldfield mouse",
+    "sci": "Peromyscus polionotus",
+    "cls": "哺乳纲",
+    "ord": "啮齿目",
+    "fam": "仓鼠科",
+    "range": "美国东南部",
+    "env": "开阔的旷野、沙地和海滩沙丘",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以种子和昆虫为食",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "离散的遗传模块决定白足鼠复杂洞穴的演化（Nature 2013，哈佛大学存档）",
+        "https://dash.harvard.edu/entities/publication/73120378-d020-6bd4-e053-0100007fdf3b"
+      ],
+      [
+        "Digging for genes that contribute to behavioral evolution（哈佛大学分子与细胞生物学系）",
+        "https://www.mcb.harvard.edu/?p=3003"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "MAM-068",
+    "cn": "中缅树鼩",
+    "alias": "北树鼩（中国亚种）",
+    "en": "Chinese tree shrew",
+    "sci": "Tupaia belangeri chinensis",
+    "cls": "哺乳纲",
+    "ord": "攀鼩目",
+    "fam": "树鼩科",
+    "range": "中国西南部（云南、广西等）及东南亚",
+    "env": "热带、亚热带森林和灌丛",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "杂食，以昆虫、果实和植物为食",
+    "iucn": "无危（LC，物种水平，未复核最新评估）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "树鼩不怕辣的分子机制（PLoS Biology 2018）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6042686/"
+      ],
+      [
+        "Tree Shrew Tolerance for Spicy Foods Unlocked by Researchers（中国科学院）",
+        "https://english.cas.cn/newsroom/archive/research_archive/rp2018/201807/t20180704_194730.shtml"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "AVE-039",
+    "cn": "安氏蜂鸟",
+    "alias": "安娜蜂鸟",
+    "en": "Anna's hummingbird",
+    "sci": "Calypte anna",
+    "cls": "鸟纲",
+    "ord": "雨燕目",
+    "fam": "蜂鸟科",
+    "range": "北美洲西海岸，从加拿大不列颠哥伦比亚到墨西哥北部",
+    "env": "灌丛、公园和城市花园",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以花蜜和小型昆虫为食",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Anna's hummingbird chirps with its tail（加州大学伯克利分校）",
+        "https://newsarchive.berkeley.edu/news/media/releases/2008/01/30_hummingbird.shtml"
+      ],
+      [
+        "气动弹性颤振产生蜂鸟羽毛的“歌声”（Science 2011，加州大学伯克利分校存档）",
+        "https://nature.berkeley.edu/eliaslab/Publications/Clark%20et%20al%202011%20aeroelastic%20flutter.pdf"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "REP-039",
+    "cn": "纳米侏儒变色龙（暂译）",
+    "alias": "纳米变色龙",
+    "en": "Nano-chameleon",
+    "sci": "Brookesia nana",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "避役科",
+    "range": "马达加斯加北部索拉塔山地",
+    "env": "雨林地面落叶层",
+    "size": "雄性吻肛长约13.5毫米，全长约22毫米",
+    "life": "资料不详",
+    "diet": "推测以微小节肢动物为食（资料不详）",
+    "iucn": "资料不详（未复核IUCN评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "新羊膜动物的极端微型化与变色龙生殖器大小的演化（Scientific Reports 2021）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7844282/"
+      ],
+      [
+        "Meet the Nano-Chameleon（巴伐利亚州立自然科学收藏馆）",
+        "https://snsb.de/en/nano-chamaeleon-2/"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "FIS-037",
+    "cn": "七彩神仙鱼",
+    "alias": "盘丽鱼、铁饼鱼",
+    "en": "Discus",
+    "sci": "Symphysodon aequifasciatus",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲈形目",
+    "fam": "慈鲷科",
+    "range": "南美洲亚马孙河流域",
+    "env": "水流平缓、水色较深的支流和淹没林",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以小型无脊椎动物和植物碎屑为食",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "七彩神仙鱼亲鱼体表黏液塑造仔鱼肠道菌群（Scientific Reports 2017）",
+        "https://www.nature.com/articles/s41598-017-05662-w"
+      ],
+      [
+        "七彩神仙鱼双亲以黏液育幼及其免疫成分（Journal of Experimental Biology 2010，存档）",
+        "https://core.ac.uk/download/385011518.pdf"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "AMP-037",
+    "cn": "奇异多指节蟾",
+    "alias": "奇异蛙、缩小蛙",
+    "en": "Paradoxical frog",
+    "sci": "Pseudis paradoxa",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "雨蛙科",
+    "range": "南美洲北部及特立尼达岛",
+    "env": "湖泊、沼泽和水草丰富的静水",
+    "size": "成蛙体长约8厘米以内；蝌蚪可达约22厘米或更长",
+    "life": "资料不详",
+    "diet": "以水生昆虫和其他小型动物为食",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "奇异多指节蟾的幼体解剖特征与性腺成熟（The Herpetological Journal 2009）",
+        "https://www.thebhs.org/publications/the-herpetological-journal/volume-19-number-1-january-2009/536-01-the-paradoxical-frog-i-pseudis-paradoxa-i-larval-anatomical-characteristics-including-gonadal-maturation"
+      ],
+      [
+        "同属 Pseudis platensis 的巨型蝌蚪与延迟变态（Journal of Herpetology 2009，CONICET 存档）",
+        "https://ri.conicet.gov.ar/handle/11336/53231"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "INS-039",
+    "cn": "大洋蟋蟀（暂译）",
+    "alias": "太平洋田蟋",
+    "en": "Pacific field cricket",
+    "sci": "Teleogryllus oceanicus",
+    "cls": "昆虫纲",
+    "ord": "直翅目",
+    "fam": "蟋蟀科",
+    "range": "澳大利亚和太平洋岛屿；已引入夏威夷",
+    "env": "草地和开阔地",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "杂食",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "寂静之夜：被寄生种群中性信号的适应性消失（Biology Letters 2006）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1834006/"
+      ],
+      [
+        "夏威夷大洋蟋蟀“平翅”突变的遗传方式（Heredity）",
+        "https://www.nature.com/articles/6801069"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "ASC-001",
+    "cn": "玻璃海鞘",
+    "alias": "海鞘",
+    "en": "Vase tunicate",
+    "sci": "Ciona intestinalis",
+    "cls": "海鞘纲",
+    "ord": "Phlebobranchia（中文目名未统一）",
+    "fam": "玻璃海鞘科",
+    "range": "北大西洋等温带海域，常随船舶扩散（近缘的 C. robusta 分布更广）",
+    "env": "码头、船底和浅海岩石等硬质表面",
+    "size": "成体高可达十余厘米（资料不详）",
+    "life": "资料不详",
+    "diet": "通过入水管滤食水中的微藻和有机颗粒",
+    "iucn": "未评估（NE）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "玻璃海鞘草图基因组：脊索动物与脊椎动物起源的线索（Science 2002，PubMed）",
+        "https://pubmed.ncbi.nlm.nih.gov/12481130/"
+      ],
+      [
+        "玻璃海鞘的自然史（eLife 2015）",
+        "https://elifesciences.org/articles/6024"
+      ]
+    ],
+    "upd": "2026-12-09"
   }
 ]

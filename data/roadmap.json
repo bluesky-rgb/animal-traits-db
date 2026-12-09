@@ -207,6 +207,10 @@
         [
           "第37批：新增 8 种（须卷尾猴、北极地松鼠、啄羊鹦鹉、玛丽河龟、伯氏妊丽鱼、尾蟾、北方马蜂、多室草苔虫），32 条特点",
           true
+        ],
+        [
+          "第38批：新增 8 种（旷野白足鼠、中缅树鼩、安氏蜂鸟、纳米侏儒变色龙、七彩神仙鱼、奇异多指节蟾、大洋蟋蟀、玻璃海鞘），32 条特点",
+          true
         ]
       ]
     },
@@ -280,7 +284,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 66,
+      "target": 68,
       "batch": 1,
       "candidates": [
         [
@@ -546,6 +550,14 @@
         [
           "北极地松鼠",
           "Urocitellus parryii"
+        ],
+        [
+          "旷野白足鼠",
+          "Peromyscus polionotus"
+        ],
+        [
+          "中缅树鼩",
+          "Tupaia belangeri chinensis"
         ]
       ]
     },
@@ -554,7 +566,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 38,
+      "target": 39,
       "batch": 2,
       "candidates": [
         [
@@ -704,6 +716,10 @@
         [
           "啄羊鹦鹉",
           "Nestor notabilis"
+        ],
+        [
+          "安氏蜂鸟",
+          "Calypte anna"
         ]
       ]
     },
@@ -712,7 +728,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 38,
+      "target": 39,
       "batch": 2,
       "candidates": [
         [
@@ -862,6 +878,10 @@
         [
           "玛丽河龟",
           "Elusor macrurus"
+        ],
+        [
+          "纳米侏儒变色龙",
+          "Brookesia nana"
         ]
       ]
     },
@@ -875,7 +895,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 36,
+      "target": 37,
       "batch": 3,
       "candidates": [
         [
@@ -1021,6 +1041,10 @@
         [
           "伯氏妊丽鱼",
           "Astatotilapia burtoni"
+        ],
+        [
+          "七彩神仙鱼",
+          "Symphysodon aequifasciatus"
         ]
       ]
     },
@@ -1029,7 +1053,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 36,
+      "target": 37,
       "batch": 3,
       "candidates": [
         [
@@ -1175,6 +1199,10 @@
         [
           "尾蟾",
           "Ascaphus truei"
+        ],
+        [
+          "奇异多指节蟾",
+          "Pseudis paradoxa"
         ]
       ]
     },
@@ -1183,7 +1211,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 38,
+      "target": 39,
       "batch": 4,
       "candidates": [
         [
@@ -1337,6 +1365,10 @@
         [
           "北方马蜂",
           "Polistes fuscatus"
+        ],
+        [
+          "大洋蟋蟀",
+          "Teleogryllus oceanicus"
         ]
       ]
     },
@@ -1424,9 +1456,10 @@
         "蛇尾纲",
         "舌形贝纲",
         "有爪纲",
-        "裸唇纲"
+        "裸唇纲",
+        "海鞘纲"
       ],
-      "target": 37,
+      "target": 38,
       "batch": 5,
       "candidates": [
         [
@@ -1572,6 +1605,10 @@
         [
           "多室草苔虫",
           "Bugula neritina"
+        ],
+        [
+          "玻璃海鞘",
+          "Ciona intestinalis"
         ]
       ]
     }
