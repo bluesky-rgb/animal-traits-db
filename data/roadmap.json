@@ -171,6 +171,10 @@
         [
           "第28批：新增 8 种（日本猕猴、狮、大山雀、普通束带蛇、金鱼、冠欧螈、七星瓢虫、淡海栉水母），32 条特点",
           true
+        ],
+        [
+          "第29批：新增 8 种（家马、倭黑猩猩、欧亚喜鹊、大壁虎、海七鳃鳗、非洲巨蛙、尖黑吉丁、偕老同穴），32 条特点",
+          true
         ]
       ]
     },
@@ -244,7 +248,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 48,
+      "target": 50,
       "batch": 1,
       "candidates": [
         [
@@ -438,6 +442,14 @@
         [
           "狮",
           "Panthera leo"
+        ],
+        [
+          "家马",
+          "Equus caballus"
+        ],
+        [
+          "倭黑猩猩",
+          "Pan paniscus"
         ]
       ]
     },
@@ -446,7 +458,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 29,
+      "target": 30,
       "batch": 2,
       "candidates": [
         [
@@ -560,6 +572,10 @@
         [
           "大山雀",
           "Parus major"
+        ],
+        [
+          "欧亚喜鹊",
+          "Pica pica"
         ]
       ]
     },
@@ -568,7 +584,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 29,
+      "target": 30,
       "batch": 2,
       "candidates": [
         [
@@ -682,6 +698,10 @@
         [
           "普通束带蛇",
           "Thamnophis sirtalis"
+        ],
+        [
+          "大壁虎",
+          "Gekko gecko"
         ]
       ]
     },
@@ -692,9 +712,10 @@
         "软骨鱼纲",
         "盲鳗纲",
         "肺鱼纲",
-        "腔棘鱼纲"
+        "腔棘鱼纲",
+        "七鳃鳗纲"
       ],
-      "target": 27,
+      "target": 28,
       "batch": 3,
       "candidates": [
         [
@@ -804,6 +825,10 @@
         [
           "金鱼",
           "Carassius auratus"
+        ],
+        [
+          "海七鳃鳗",
+          "Petromyzon marinus"
         ]
       ]
     },
@@ -812,7 +837,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 27,
+      "target": 28,
       "batch": 3,
       "candidates": [
         [
@@ -922,6 +947,10 @@
         [
           "冠欧螈",
           "Triturus cristatus"
+        ],
+        [
+          "非洲巨蛙",
+          "Conraua goliath"
         ]
       ]
     },
@@ -930,7 +959,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 29,
+      "target": 30,
       "batch": 4,
       "candidates": [
         [
@@ -1048,6 +1077,10 @@
         [
           "七星瓢虫",
           "Coccinella septempunctata"
+        ],
+        [
+          "尖黑吉丁",
+          "Melanophila acuminata"
         ]
       ]
     },
@@ -1127,9 +1160,10 @@
         "海胆纲",
         "鳃足纲",
         "头索纲",
-        "有触手纲"
+        "有触手纲",
+        "六放海绵纲"
       ],
-      "target": 28,
+      "target": 29,
       "batch": 5,
       "candidates": [
         [
@@ -1239,6 +1273,10 @@
         [
           "淡海栉水母",
           "Mnemiopsis leidyi"
+        ],
+        [
+          "偕老同穴",
+          "Euplectella aspergillum"
         ]
       ]
     }

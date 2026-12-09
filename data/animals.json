@@ -6942,5 +6942,229 @@
       ]
     ],
     "upd": "2026-12-08"
+  },
+  {
+    "aid": "MAM-049",
+    "cn": "家马",
+    "alias": "马",
+    "en": "Domestic horse",
+    "sci": "Equus caballus",
+    "cls": "哺乳纲",
+    "ord": "奇蹄目",
+    "fam": "马科",
+    "range": "全球家养；现代家马起源于欧亚大陆西部草原（伏尔加河—顿河下游一带）",
+    "env": "草原、牧场及人类饲养环境",
+    "size": "因品种差异极大，体重约200–1000千克",
+    "life": "约25–30年",
+    "diet": "草食：以禾草为主",
+    "iucn": "不适用（家养动物）",
+    "cn_protect": "不适用（家畜）",
+    "src": [
+      [
+        "Librado et al. 2021：The origins and spread of domestic horses from the Western Eurasian steppes（Nature，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8550961"
+      ],
+      [
+        "Gaunitz et al. 2018：Ancient genomes revisit the ancestry of domestic and Przewalski's horses（Science，NASA ADS）",
+        "https://ui.adsabs.harvard.edu/abs/2018Sci...360..111G"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "MAM-050",
+    "cn": "倭黑猩猩",
+    "alias": "侏儒黑猩猩、波诺波",
+    "en": "Bonobo",
+    "sci": "Pan paniscus",
+    "cls": "哺乳纲",
+    "ord": "灵长目",
+    "fam": "人科",
+    "range": "仅分布于刚果民主共和国刚果河以南的热带雨林",
+    "env": "低地热带雨林",
+    "size": "体重约30–45千克，体形比黑猩猩略纤细",
+    "life": "野外约40年",
+    "diet": "以果实为主，兼食树叶、草本植物和少量动物",
+    "iucn": "濒危（EN）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Drivers of female power in bonobos（2025，PMC）",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12022330/"
+      ],
+      [
+        "Tan & Hare 2013：Bonobos share with strangers（PLoS ONE，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3534679"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "AVE-030",
+    "cn": "欧亚喜鹊",
+    "alias": "喜鹊（广义）",
+    "en": "Eurasian magpie",
+    "sci": "Pica pica",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "鸦科",
+    "range": "欧洲至中亚、西伯利亚；在中国仅见于最北部和西部（中国东部常见的喜鹊现多被划为东亚喜鹊 Pica serica）",
+    "env": "农田、林缘、城镇等开阔地带",
+    "size": "体长约44–46厘米，其中尾长约一半",
+    "life": "野外通常数年",
+    "diet": "杂食：昆虫、小动物、腐肉、种子和果实",
+    "iucn": "无危（LC）",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "Prior, Schwarz & Güntürkün 2008：Mirror-induced behavior in the magpie（PLoS Biology，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2517622"
+      ],
+      [
+        "Shephard et al.：'The thieving magpie'? No evidence for attraction to shiny objects（Animal Cognition，埃克塞特大学机构库）",
+        "https://ore.exeter.ac.uk/repository/handle/10871/16723"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "REP-030",
+    "cn": "大壁虎",
+    "alias": "蛤蚧、大守宫",
+    "en": "Tokay gecko",
+    "sci": "Gekko gecko",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "壁虎科",
+    "range": "南亚和东南亚，从印度东北部到印度尼西亚；中国南部（广西、广东、云南、香港等）",
+    "env": "热带森林、岩壁、树干及房屋墙壁",
+    "size": "世界第二大的壁虎，全长雄性约30–40厘米",
+    "life": "可达十余年",
+    "diet": "昆虫等节肢动物，也吃小型脊椎动物",
+    "iucn": "无危（LC）",
+    "cn_protect": "国家二级",
+    "src": [
+      [
+        "Autumn et al. 2002：Evidence for van der Waals adhesion in gecko setae（PNAS，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC129431"
+      ],
+      [
+        "香港大学：香港爬行动物 Gekko gecko",
+        "https://www.biosch.hku.hk/ecology/hkreptiles/lizard/Gekko_gecko.html"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "FIS-028",
+    "cn": "海七鳃鳗",
+    "alias": "七鳃鳗",
+    "en": "Sea lamprey",
+    "sci": "Petromyzon marinus",
+    "cls": "七鳃鳗纲",
+    "ord": "七鳃鳗目",
+    "fam": "七鳃鳗科",
+    "range": "原产北大西洋两岸，溯河洄游到淡水产卵；经运河入侵北美五大湖",
+    "env": "海洋与河流；幼体在河床泥沙中生活数年",
+    "size": "成体全长约50–90厘米",
+    "life": "幼体期数年，寄生期约12–18个月，产卵后死亡",
+    "diet": "幼体滤食；成体以口吸盘附着在鱼体上吸食血液和体液",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "美国鱼类及野生动物管理局：Invasive sea lamprey",
+        "https://www.fws.gov/invasive-sea-lamprey"
+      ],
+      [
+        "Smith et al. 2018：The sea lamprey germline genome（Nature Genetics，肯塔基大学记录）",
+        "https://bio.as.uky.edu/bibcite/reference/11931"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "AMP-028",
+    "cn": "非洲巨蛙",
+    "alias": "歌利亚蛙",
+    "en": "Goliath frog",
+    "sci": "Conraua goliath",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "巨蛙科",
+    "range": "仅分布于喀麦隆西南部和赤道几内亚",
+    "env": "热带雨林中水流湍急、清澈富氧的河流瀑布和急流附近",
+    "size": "现存最大的蛙类，吻肛长可超过30厘米，体重可达约3.3千克",
+    "life": "野外约15年",
+    "diet": "成体捕食昆虫、甲壳类、鱼类、小型哺乳动物和其他两栖类；蝌蚪只吃一种河苔草",
+    "iucn": "濒危（EN）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "AmphibiaWeb：Conraua goliath",
+        "https://amphibiaweb.org/species/4691"
+      ],
+      [
+        "Taylor & Francis 新闻稿（EurekAlert）：World's largest frogs build their own ponds",
+        "https://www.eurekalert.org/news-releases/486662"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "INS-030",
+    "cn": "尖黑吉丁",
+    "alias": "火甲虫（黑吉丁属）",
+    "en": "Fire-chaser beetle",
+    "sci": "Melanophila acuminata",
+    "cls": "昆虫纲",
+    "ord": "鞘翅目",
+    "fam": "吉丁虫科",
+    "range": "全北区广布（欧亚大陆和北美）",
+    "env": "针叶林；成虫被森林火灾吸引",
+    "size": "体长约1厘米，通体黑色",
+    "life": "资料不详",
+    "diet": "幼虫在火烧后的死树木质部中钻蛀取食",
+    "iucn": "未评估（NE）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "Schmitz & Bleckmann 1998：The photomechanic infrared receptor for the detection of forest fires（J Comp Physiol A）",
+        "https://doi.org/10.1007/s003590050210"
+      ],
+      [
+        "黑吉丁红外器官主动放大机制研究（Frontiers in Physiology 2015，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4685094"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "POR-001",
+    "cn": "偕老同穴",
+    "alias": "维纳斯花篮、阿氏偕老同穴海绵",
+    "en": "Venus' flower basket",
+    "sci": "Euplectella aspergillum",
+    "cls": "六放海绵纲",
+    "ord": "松骨海绵目",
+    "fam": "偕老同穴科",
+    "range": "西太平洋深海（如菲律宾附近海域）",
+    "env": "深海软质海底，通常在500米以下",
+    "size": "高约10–30厘米的管状玻璃骨架",
+    "life": "资料不详",
+    "diet": "滤食水中的细菌和有机颗粒",
+    "iucn": "未评估（NE）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "Aizenberg et al. 2004：Biological glass fibers: correlation between optical and structural properties（PNAS，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC373466"
+      ],
+      [
+        "Nature News & Views 2021：Fluid flow through a deep-sea sponge could inspire engineering designs",
+        "https://www.nature.com/articles/d41586-021-01891-2.pdf"
+      ]
+    ],
+    "upd": "2026-12-08"
   }
 ]
