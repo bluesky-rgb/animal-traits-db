@@ -6494,5 +6494,229 @@
       ]
     ],
     "upd": "2026-12-08"
+  },
+  {
+    "aid": "MAM-045",
+    "cn": "北极狐",
+    "alias": "白狐、蓝狐",
+    "en": "Arctic fox",
+    "sci": "Vulpes lagopus",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "犬科",
+    "range": "环北极地区：欧亚大陆和北美北部苔原、格陵兰、冰岛、斯瓦尔巴等北极岛屿",
+    "env": "北极与高山苔原、海冰与海岸",
+    "size": "头体长约50–70厘米，体重约3–5千克",
+    "life": "野外通常3–4年",
+    "diet": "以旅鼠等小型啮齿类为主，也吃鸟卵、雏鸟、腐肉、浆果和海边食物",
+    "iucn": "无危（LC）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "Prestrud 1991：Adaptations by the arctic fox to the polar winter（Arctic）",
+        "https://journalhosting.ucalgary.ca/index.php/arctic/article/view/64583"
+      ],
+      [
+        "Fuglei & Tarroux 2019：Arctic fox dispersal from Svalbard to Canada（Polar Research，DOAJ）",
+        "https://doaj.org/article/08f3827a3dea4dc69a3eafa43489e95b"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "MAM-046",
+    "cn": "河马",
+    "alias": "普通河马、尼罗河马",
+    "en": "Common hippopotamus",
+    "sci": "Hippopotamus amphibius",
+    "cls": "哺乳纲",
+    "ord": "鲸偶蹄目",
+    "fam": "河马科",
+    "range": "撒哈拉以南非洲的河流、湖泊与湿地",
+    "env": "白天泡在河湖中，夜间上岸到草地取食",
+    "size": "成年体重通常1.3–3吨以上，雄性更大",
+    "life": "野外约40年",
+    "diet": "以陆地上的草为主",
+    "iucn": "易危（VU）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Saikawa et al. 2004：Pigment chemistry: the red sweat of the hippopotamus（Nature）",
+        "https://www.nature.com/articles/429363a"
+      ],
+      [
+        "Dutton et al. 2018：Organic matter loading by hippopotami（Nature Communications，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5956076"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "AVE-028",
+    "cn": "斑胸草雀",
+    "alias": "珍珠鸟、斑马雀",
+    "en": "Zebra finch",
+    "sci": "Taeniopygia guttata",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "梅花雀科",
+    "range": "原产澳大利亚内陆（另有亚种分布于印度尼西亚小巽他群岛），世界各地广泛笼养",
+    "env": "干旱草原、稀树林地，靠近水源",
+    "size": "体长约10厘米，体重约12克",
+    "life": "野外通常不足5年，笼养可更长",
+    "diet": "以草籽为主",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Warren et al. 2010：The genome of a songbird（Nature，PubMed）",
+        "https://pubmed.ncbi.nlm.nih.gov/20360741/"
+      ],
+      [
+        "Haesler et al. 2007：FoxP2 knockdown in Area X（PLoS Biology，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2100148"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "REP-028",
+    "cn": "红耳龟",
+    "alias": "巴西龟、红耳彩龟、密西西比红耳龟",
+    "en": "Red-eared slider",
+    "sci": "Trachemys scripta elegans",
+    "cls": "爬行纲",
+    "ord": "龟鳖目",
+    "fam": "泽龟科",
+    "range": "原产美国密西西比河流域至墨西哥北部；因宠物贸易和放生，已在除南极洲外各大洲建立野外种群，包括中国",
+    "env": "静水或缓流的池塘、湖泊、沼泽与水库，常在岸边晒背",
+    "size": "背甲长约12–20厘米，最大可近30厘米",
+    "life": "可达数十年",
+    "diet": "杂食：水生植物、昆虫、螺类、小鱼及腐肉",
+    "iucn": "无危（LC，按物种 Trachemys scripta 评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "IUCN 全球入侵物种数据库：Trachemys scripta elegans",
+        "https://www.iucngisd.org/gisd/species.php?sc=71"
+      ],
+      [
+        "Ge et al. 2018：KDM6B regulates temperature-dependent sex determination in a turtle（Science，Duke Scholars）",
+        "https://scholars.duke.edu/publication/1317741"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "FIS-026",
+    "cn": "斑马鱼",
+    "alias": "斑马鿕、蓝条鱼",
+    "en": "Zebrafish",
+    "sci": "Danio rerio",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲤形目",
+    "fam": "鿕科",
+    "range": "原产南亚（印度、孟加拉国、尼泊尔等）的河流与稻田水体；全球实验室广泛饲养",
+    "env": "浅水、缓流或静水的淡水水体",
+    "size": "体长约3–4厘米",
+    "life": "实验室约2–3年，最长可达5年左右",
+    "diet": "浮游动物、昆虫幼虫及藻类",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Poss et al. 2002：Heart regeneration in zebrafish（Science，ZFIN 记录）",
+        "https://zfin.org/ZDB-PUB-030102-1"
+      ],
+      [
+        "Wellcome Sanger Institute（YourGenome）：The story of the zebrafish",
+        "https://www.yourgenome.org/theme/tiny-fish-big-splash-the-story-of-the-zebrafish/"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "AMP-026",
+    "cn": "普通蟾蜍",
+    "alias": "欧洲蟾蜍、大蟾蜍（欧洲）",
+    "en": "Common toad",
+    "sci": "Bufo bufo",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "蟾蜍科",
+    "range": "欧洲大部分地区及北非、西亚部分地区",
+    "env": "林地、农田、花园等多种陆地生境，春季到池塘繁殖",
+    "size": "体长约8–15厘米，雌性大于雄性",
+    "life": "野外可达十余年",
+    "diet": "昆虫、蠕虫、蛞蝓等小型无脊椎动物",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Petrovan & Schmidt 2016：Negative population trends of the common toad（PLoS ONE，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5051710"
+      ],
+      [
+        "Grant & Halliday 2010：Pre-seismic anticipatory behaviour in the common toad（Journal of Zoology，NASA ADS）",
+        "https://ui.adsabs.harvard.edu/abs/2010JZoo..281..263G"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "INS-028",
+    "cn": "亮斑扁角水虻",
+    "alias": "黑水虻",
+    "en": "Black soldier fly",
+    "sci": "Hermetia illucens",
+    "cls": "昆虫纲",
+    "ord": "双翅目",
+    "fam": "水虻科",
+    "range": "原产美洲，现已随人类活动扩散到全球热带、亚热带和温带地区",
+    "env": "腐烂有机物、粪便与堆肥周边",
+    "size": "成虫体长约1.5–2厘米，黑色，外形似胡蜂",
+    "life": "全生命周期约数周至数月，因温度和食物而异",
+    "diet": "幼虫取食各类腐烂有机物",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Wang & Shelomi 2017：Review of Black Soldier Fly as Animal Feed and Human Food（Foods，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5664030"
+      ],
+      [
+        "FAO Feedipedia：Black soldier fly larvae",
+        "https://feedipedia.review.fao.org/node/16388"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "MOL-010",
+    "cn": "番红砗磲",
+    "alias": "长砗磲（部分资料）、钻孔砗磲",
+    "en": "Crocus giant clam (boring clam)",
+    "sci": "Tridacna crocea",
+    "cls": "双壳纲",
+    "ord": "鸟蛤目",
+    "fam": "鸟蛤科（砗磲亚科）",
+    "range": "印度—西太平洋珊瑚礁，包括中国南海",
+    "env": "浅水珊瑚礁，嵌入礁岩之中",
+    "size": "砗磲中最小的种类，壳长一般约15厘米以内",
+    "life": "可达数十年",
+    "diet": "主要依赖体内共生藻光合作用提供营养，也滤食浮游生物",
+    "iucn": "未核实",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "Hill et al. 2018：Acid secretion by the boring organ of the burrowing giant clam, Tridacna crocea（Biology Letters，筑波大学机构库）",
+        "https://tsukuba.repo.nii.ac.jp/record/47720/files/BL_14-6.pdf"
+      ],
+      [
+        "Holt et al. 2014：虹彩细胞与砗磲共生光合作用的光照分配研究（J. R. Soc. Interface，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4223897"
+      ]
+    ],
+    "upd": "2026-12-08"
   }
 ]

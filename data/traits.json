@@ -22183,5 +22183,785 @@
     "st": "已核实",
     "note": "",
     "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0873",
+    "aid": "MAM-045",
+    "sys": "运动",
+    "f": "76天跨越3506千米的海冰长跑",
+    "d": "挪威极地研究所给一只幼年雌性北极狐戴上卫星项圈。它于2018年3月26日离开斯瓦尔巴群岛，穿越海冰和冰川，76天后抵达加拿大埃尔斯米尔岛，累计行程3506千米，平均每天约46千米，是该物种有记录以来最快的长距离移动之一，也是首次用卫星追踪到北极狐跨大陆扩散。",
+    "h": "说明海冰是北极陆地动物在岛屿和大陆之间迁移的“桥梁”，海冰减少会切断种群之间的基因交流。",
+    "m": "“小型狐狸活动范围很小”——北极狐能在冬春季沿海冰长途扩散。",
+    "w": "海冰上缺少食物，狐狸倾向快速通过；厚实皮毛和脂肪储备支撑它在低温下持续移动。",
+    "src": [
+      [
+        "Fuglei & Tarroux 2019：Arctic fox dispersal from Svalbard to Canada（Polar Research，DOAJ）",
+        "https://doaj.org/article/08f3827a3dea4dc69a3eafa43489e95b",
+        "论文"
+      ],
+      [
+        "Eye on the Arctic（RCI）：Arctic fox's rapid journey from Svalbard to Northern Canada",
+        "https://www.rcinet.ca/eye-on-the-arctic/2019/06/27/arctic-fox-migration-svalbard-canada-greenland-research-norway/",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "只是一只个体的记录；研究者在媒体中提到，随海冰消失，冰岛等地的种群已与其他地区隔离。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0874",
+    "aid": "MAM-045",
+    "sys": "皮肤与体色",
+    "f": "哺乳动物中顶级的保暖皮毛",
+    "d": "北极狐的冬季皮毛被认为是哺乳动物中保温性能最好的之一。经典研究认为其下临界温度（需要提高代谢产热的环境温度）低于-40°C，即在自然低温下基本无需额外“烧能量”取暖；它还会把身体蜷成一团、用蓬松的尾巴盖住口鼻和四肢。",
+    "h": "极地动物的隔热方案为户外保暖材料设计提供了参考。",
+    "m": "“北极狐靠拼命发抖产热”——它主要靠隔热，而不是靠提高代谢。",
+    "w": "致密的多层底绒和长针毛困住大量静止空气；冬毛比夏毛厚得多，使整体热传导降低。",
+    "src": [
+      [
+        "Prestrud 1991：Adaptations by the arctic fox to the polar winter（Arctic，卡尔加里大学）",
+        "https://journalhosting.ucalgary.ca/index.php/arctic/article/view/64583",
+        "论文"
+      ],
+      [
+        "Prestrud 1991 全文 PDF（Arctic 44(2)）",
+        "https://pubs.aina.ucalgary.ca/arctic/Arctic44-2-132.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "较新的测量给出的冬季下临界温度不如“低于-40°C”那么极端，具体数值存在分歧。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0875",
+    "aid": "MAM-045",
+    "sys": "代谢",
+    "f": "储脂和藏食过冬",
+    "d": "北极狐夏秋季会囤积脂肪、并把多余的食物（如鸟卵、旅鼠）埋藏起来，供食物匮乏的冬季取用；冬季它还会降低活动量和基础代谢率来节省能量。",
+    "h": "季节性储能策略是研究动物应对食物短缺的经典材料。",
+    "m": "“动物冬天要么冬眠，要么正常觅食”——北极狐不冬眠，而是用储脂、藏食和节能三管齐下。",
+    "w": "脂肪既是能量库也是额外的隔热层；降低代谢可以延长储备能量的使用时间。",
+    "src": [
+      [
+        "Prestrud 1991：Adaptations by the arctic fox to the polar winter（Arctic，卡尔加里大学）",
+        "https://journalhosting.ucalgary.ca/index.php/arctic/article/view/64583",
+        "论文"
+      ],
+      [
+        "Prestrud 1991 全文 PDF（Arctic 44(2)）",
+        "https://pubs.aina.ucalgary.ca/arctic/Arctic44-2-132.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0876",
+    "aid": "MAM-045",
+    "sys": "皮肤与体色",
+    "f": "白色型与蓝色型",
+    "d": "北极狐有两种由遗传决定的体色型：白色型冬季雪白、夏季转为灰褐；蓝色型全年较深，呈蓝灰或褐色。白色型在内陆苔原更常见，蓝色型在海岸和岛屿种群中比例更高。",
+    "h": "体色型与生境的对应关系，常被用来讨论伪装色和自然选择。",
+    "m": "“蓝狐是另一个物种”——蓝狐只是北极狐的一种体色型。",
+    "w": "白色在积雪环境中更隐蔽；海岸地区冬季少雪、岩石裸露，深色型可能更不显眼。",
+    "src": [
+      [
+        "Prestrud 1991 全文 PDF（Arctic 44(2)）",
+        "https://pubs.aina.ucalgary.ca/arctic/Arctic44-2-132.pdf",
+        "论文"
+      ],
+      [
+        "IFAW：Arctic foxes",
+        "https://www.ifaw.org/international/animals/arctic-foxes",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "两种色型由遗传固定见 Prestrud 1991；“海岸/岛屿蓝色型更多”的分布规律为常见概括，未附专门研究。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0877",
+    "aid": "MAM-046",
+    "sys": "皮肤与体色",
+    "f": "会“流血汗”的皮肤",
+    "d": "河马皮肤分泌的液体起初无色，几分钟内变红、再变成褐色，古人因此以为河马“流血汗”。研究分离出其中的红色色素“河马汗酸”和橙色色素“去甲河马汗酸”，两者都能吸收紫外线，并具有抑菌作用。",
+    "h": "这类天然防晒抗菌分子被认为可能为药物和防晒材料研发提供思路。",
+    "m": "“河马会流血”或“河马奶是粉色的”——红色来自皮肤分泌物中的色素，河马奶并非粉色。",
+    "w": "分泌液由皮下腺体产生（严格说不是汗液）；色素不稳定，会在空气中聚合变色。",
+    "src": [
+      [
+        "Saikawa et al. 2004：Pigment chemistry: the red sweat of the hippopotamus（Nature）",
+        "https://www.nature.com/articles/429363a",
+        "论文"
+      ],
+      [
+        "Nature 新闻：Hippos beat the burn",
+        "https://www.nature.com/news/2004/040524/full/news040524-7.html",
+        "媒体"
+      ],
+      [
+        "Pure and Applied Chemistry 2007：Studies on the red sweat of the Hippopotamus amphibius（IUPAC）",
+        "https://www.iupac.org/publications/pac/79/4/0507/index.html",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0878",
+    "aid": "MAM-046",
+    "sys": "生存",
+    "f": "鲸的最近亲",
+    "d": "分子研究多次表明，现生动物中与鲸类亲缘最近的是河马。2005年化石研究进一步提出，已灭绝的石炭兽类是连接河马与鲸类祖先的“缺失环节”，两者可能有一个喜水的共同祖先，生活在约5000万至6000万年前。",
+    "h": "这一发现改写了偶蹄类的分类，鲸和偶蹄类如今常合称“鲸偶蹄目”。",
+    "m": "“河马和猪是近亲”——形态上像猪，但遗传和化石证据都指向鲸类。",
+    "w": "河马与鲸类祖先都可能具有半水生习性，这被认为是两者亲缘关系的生态背景。",
+    "src": [
+      [
+        "Boisserie et al. 2005：The position of Hippopotamidae within Cetartiodactyla（PNAS，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC547867",
+        "论文"
+      ],
+      [
+        "UC Berkeley 新闻：Fossil study links whales and hippos",
+        "https://newsarchive.berkeley.edu/news/media/releases/2005/01/24_hippos.shtml",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "河马的具体祖先类群仍有争论，2015年又有新化石研究补充了这一谱系。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0879",
+    "aid": "MAM-046",
+    "sys": "运动",
+    "f": "泡在水里却不会游泳",
+    "d": "河马大部分白天泡在水里，但它并不真正游泳，而是在水底以慢动作般的“奔跑/弹跳”前进；在陆地行走时，它通常保持三条腿着地来支撑庞大的身体。",
+    "h": "提醒人们“生活在水里”不等于“会游泳”，河马在水中的速度和爆发力仍很危险。",
+    "m": "“河马是游泳健将”——它主要是在水底行走和蹬跳。",
+    "w": "体密度高、四肢短粗，使它能沉在水底借助蹬地推进，并利用浮力减轻关节负担。",
+    "src": [
+      [
+        "Encyclopedia of Life：Hippopotamidae 介绍",
+        "https://media.eol.org/pages/7683/articles",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0880",
+    "aid": "MAM-046",
+    "sys": "代谢",
+    "f": "把草原养分“搬进”河流",
+    "d": "河马夜里上岸吃草、白天在河中排泄，相当于把陆地养分源源不断地输送进河流。在肯尼亚马拉河的研究发现，这些粪便既为鱼类和水生昆虫提供食物，也可能在低流量时期造成河水缺氧甚至鱼类死亡。",
+    "h": "说明大型动物是生态系统中的养分“传送带”，人为改变水文会改变这种作用的利弊。",
+    "m": "“动物粪便进入河流只会造成污染”——在天然条件下它也是河流食物网的重要来源。",
+    "w": "大量有机物进入水体后被微生物分解，消耗氧气；洪水冲刷时，积累的粪便会一次性流向下游。",
+    "src": [
+      [
+        "Dutton et al. 2018：Organic matter loading by hippopotami causes subsidy overload（Nature Communications，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5956076",
+        "论文"
+      ],
+      [
+        "Hippopotamus nutrient subsidies and river ecosystems（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5984519",
+        "论文"
+      ],
+      [
+        "Inside Science：Hippo Droppings Drive River Food Webs",
+        "https://www.aip.org/inside-science/hippo-droppings-drive-river-food-webs",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0881",
+    "aid": "AVE-028",
+    "sys": "神经",
+    "f": "学唱歌离不开 FoxP2",
+    "d": "幼年雄性斑胸草雀在学唱期间，鸣唱专用基底神经节核团“X区”的 FoxP2 表达升高。2007年研究用病毒介导的 RNA 干扰降低该区 FoxP2，结果幼鸟对老师歌曲的模仿变得不完整、不准确。",
+    "h": "人类 FOXP2 突变会导致言语与语言障碍，鸣禽因此成为研究言语学习神经机制的重要模型。",
+    "m": "“FOXP2 是语言基因”——它是调控许多基因的转录因子，与学习发声相关，但并不“编码语言”。",
+    "w": "FoxP2 影响基底神经节回路的可塑性，使发声动作能根据听觉反馈逐步修正。",
+    "src": [
+      [
+        "Haesler et al. 2007：Incomplete and inaccurate vocal imitation after knockdown of FoxP2（PLoS Biology，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2100148",
+        "论文"
+      ],
+      [
+        "Heston & White 2015：Behavior-linked FoxP2 regulation enables zebra finch vocal learning（J Neurosci，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4331621",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0882",
+    "aid": "AVE-028",
+    "sys": "神经",
+    "f": "睡梦中“默唱”歌曲",
+    "d": "研究记录到，睡眠中的斑胸草雀运动前区神经元会自发放电，其时间模式与白天唱歌时高度吻合，相当于在不出声的情况下“回放”歌曲；幼鸟白天听老师唱歌后，当晚这类神经元的放电也会发生相应变化。",
+    "h": "为“睡眠帮助巩固技能学习”提供了单个神经元层面的证据。",
+    "m": "“睡觉时大脑在休息”——睡眠中学习相关回路仍在活跃地重放和调整。",
+    "w": "夜间回放可能让鸟脑在没有声音输出的情况下调整运动程序，属于离线学习的一种形式。",
+    "src": [
+      [
+        "Dave & Margoliash 2000：Song replay during sleep（Science，Weill Cornell 记录）",
+        "https://vivo.weill.cornell.edu/display/pubid11052946",
+        "论文"
+      ],
+      [
+        "Shank & Margoliash 2009：Sleep and sensorimotor integration during early vocal learning（Nature，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2651989",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "幼鸟早晨歌曲质量会先变差再恢复，睡眠与学习的确切因果仍在研究中。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0883",
+    "aid": "AVE-028",
+    "sys": "沟通",
+    "f": "只有雄鸟学唱，而且有“关键期”",
+    "d": "斑胸草雀只有雄鸟唱歌，幼年雄鸟要先记住一位成年雄性“老师”的歌，再经过咿呀学语般的“亚鸣”和不稳定的“可塑鸣唱”，最终形成终生基本不变的“定型歌曲”。",
+    "h": "这一过程与婴儿学说话的阶段高度相似，是研究语言习得的经典类比。",
+    "m": "“鸟叫都是天生的”——鸣禽的歌需要后天学习，缺少老师的幼鸟会唱出异常的歌。",
+    "w": "学习有时间窗口，过了关键期后歌曲“结晶”，神经回路的可塑性明显下降。",
+    "src": [
+      [
+        "Margoliash & Schmidt 2010：Sleep, offline processing, and vocal learning（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2891378",
+        "论文"
+      ],
+      [
+        "Heston & White 2015（J Neurosci，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4331621",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0884",
+    "aid": "AVE-028",
+    "sys": "遗传",
+    "f": "第一个测序的鸣禽基因组",
+    "d": "2010年斑胸草雀成为继鸡之后第二种、也是第一种完成基因组测序的鸣禽。研究发现唱歌行为会调动脑中的基因调控网络（包括长链非编码 RNA 和 microRNA），且与唱歌经历相关的基因在鸣禽谱系中演化得更快；研究还鉴定出800多个可能与雄鸟学唱有关的基因。",
+    "h": "为在基因层面比较鸟类与人类的发声学习提供了基础。",
+    "m": "“非编码 DNA 都是垃圾”——这些区域参与了唱歌相关的基因调控。",
+    "w": "听歌和唱歌会迅速改变特定脑区的基因表达，使神经回路随经验调整。",
+    "src": [
+      [
+        "Warren et al. 2010：The genome of a songbird（Nature，PubMed）",
+        "https://pubmed.ncbi.nlm.nih.gov/20360741/",
+        "论文"
+      ],
+      [
+        "NIH/NHGRI 新闻稿：Songbird genome analysis reveals new insights into vocal behavior",
+        "https://www.genome.gov/27538645/2010-release-songbird-genome-analysis-reveals-new-insights-into-vocal-behavior",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0885",
+    "aid": "REP-028",
+    "sys": "繁殖",
+    "f": "孵化温度决定性别",
+    "d": "红耳龟没有决定性别的性染色体，蛋在约26°C孵化几乎全为雄性，约32°C孵化则全为雌性。2018年研究发现，低温会提高胚胎性腺中 Kdm6b 基因的表达，它通过去除组蛋白上的抑制性甲基化标记，激活雄性决定基因 Dmrt1；在26°C下敲低 Kdm6b，超过80%存活胚胎发生由雄转雌的性反转。",
+    "h": "气候变暖可能使许多温度决定性别的龟类后代偏向雌性，这一机制有助于评估风险。",
+    "m": "“动物性别都由性染色体决定”——许多爬行动物由环境温度决定。",
+    "w": "温度通过表观遗传开关影响基因表达：2020年研究进一步发现，高温下活化的 pSTAT3 会抑制 Kdm6b。",
+    "src": [
+      [
+        "Ge et al. 2018：KDM6B regulates temperature-dependent sex determination in a turtle（Science，Duke Scholars）",
+        "https://scholars.duke.edu/publication/1317741",
+        "论文"
+      ],
+      [
+        "Weber et al. 2020：TSD is mediated by pSTAT3 repression of Kdm6b（Science，eScholarship）",
+        "https://escholarship.org/content/qt02m495z0/qt02m495z0.pdf",
+        "论文"
+      ],
+      [
+        "Duke Today：How turning down the heat makes a baby turtle male",
+        "https://today.duke.edu/2018/05/how-turning-down-heat-makes-baby-turtle-male",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0886",
+    "aid": "REP-028",
+    "sys": "生存",
+    "f": "全球分布最广的入侵龟",
+    "d": "红耳龟是宠物贸易中最常见的龟，1989–1997年间仅从美国出口就超过5200万只。因弃养和放生，它已在世界多地建立野外种群，被列入“世界百大入侵物种”；在中国，它是最早、危害最大的外来入侵物种之一。香港自约1980年红耳龟定居后，本地乌龟显著减少。",
+    "h": "提醒公众不要随意放生宠物龟——“放生”可能对本地物种造成严重伤害。",
+    "m": "“巴西龟来自巴西”——它原产美国和墨西哥北部，“巴西龟”只是商品名。",
+    "w": "杂食、适应力强、繁殖快，使其在新环境中能与本地龟类争夺食物和晒背场所。",
+    "src": [
+      [
+        "IUCN 全球入侵物种数据库：Trachemys scripta elegans",
+        "https://www.iucngisd.org/gisd/species.php?sc=71",
+        "科研机构"
+      ],
+      [
+        "红耳龟在中国的入侵风险研究（Ecological Indicators 2024，DOAJ）",
+        "https://doaj.org/article/1d9c35c19fc7440bbfca8d51fbc038fe",
+        "论文"
+      ],
+      [
+        "香港大学：香港爬行动物 Trachemys scripta elegans",
+        "https://www.biosch.hku.hk/ecology/hkreptiles/turtle/Trachemys_scripta_elegans.html",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "香港本地乌龟减少与红耳龟定居的时间对应，但因果关系可能还涉及其他因素。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0887",
+    "aid": "REP-028",
+    "sys": "皮肤与体色",
+    "f": "标志性的“红耳朵”",
+    "d": "红耳龟头部两侧眼后各有一块红色或橙黄色斑块，这就是“红耳”名称的由来；它并不是耳朵，老年个体的红斑可能褪色甚至消失。",
+    "h": "便于公众辨认这一入侵物种，参与野外监测与上报。",
+    "m": "“红耳龟的红斑是耳朵”——龟类没有外耳，红斑只是头部的颜色斑纹。",
+    "w": "斑纹来自皮肤色素细胞，随年龄增长色素沉着变化，使斑块变淡。",
+    "src": [
+      [
+        "香港大学：香港爬行动物 Trachemys scripta elegans",
+        "https://www.biosch.hku.hk/ecology/hkreptiles/turtle/Trachemys_scripta_elegans.html",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“红斑褪色机制”为一般性解释，未附专门研究。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0888",
+    "aid": "REP-028",
+    "sys": "生存",
+    "f": "耐寒耐热又耐咸",
+    "d": "红耳龟偏好温暖气候，但能忍受寒冷冬季和高达40°C的夏季水温；它主要生活在淡水中，却能耐受盐度高达40 PSU 的水体，这种广泛的耐受性是其成功入侵的原因之一。",
+    "h": "耐受范围宽的物种更容易在新地区定居，是入侵风险评估的重要指标。",
+    "m": "“宠物龟放到野外活不了”——红耳龟恰恰在野外适应得很好。",
+    "w": "冬季可在水底降低代谢越冬；对盐度和温度的耐受使它能进入河口等多种水体。",
+    "src": [
+      [
+        "Smithsonian NEMESIS：Trachemys scripta 物种概要",
+        "https://invasions.si.edu/nemesis/species_summary/173820",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0889",
+    "aid": "FIS-026",
+    "sys": "再生",
+    "f": "心脏切掉一块也能长回来",
+    "d": "2002年研究发现，切除约20%心室后，斑马鱼能在约2个月内完全再生心肌，而不是像哺乳动物那样形成瘢痕；一种细胞周期调控激酶突变的斑马鱼则无法再生、只能结疤。",
+    "h": "成年人心肌梗死后心肌几乎无法再生，斑马鱼是寻找“唤醒”人类心脏再生能力线索的核心模型。",
+    "m": "“心脏受伤后只能结疤”——在斑马鱼中，新心肌的生成比结疤更高效。",
+    "w": "残存心肌细胞部分去分化并重新分裂，补充失去的心肌。",
+    "src": [
+      [
+        "Poss et al. 2002：Heart regeneration in zebrafish（Science，ZFIN 记录）",
+        "https://zfin.org/ZDB-PUB-030102-1",
+        "论文"
+      ],
+      [
+        "González-Rosa et al. 2017：Zebrafish heart regeneration: 15 years of discoveries（Regeneration，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5617908",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0890",
+    "aid": "FIS-026",
+    "sys": "遗传",
+    "f": "约70%的人类基因能在斑马鱼中找到对应",
+    "d": "斑马鱼基因组测序于2013年完成，发现它有超过26000个蛋白编码基因（比人类还多），约70%的人类基因在斑马鱼中至少有一个相似基因。",
+    "h": "这使斑马鱼成为研究人类疾病相关基因、筛选药物的常用脊椎动物模型。",
+    "m": "“鱼和人差得太远，没法研究人类疾病”——大量基因和器官发育机制是共享的。",
+    "w": "硬骨鱼祖先经历过一次额外的全基因组复制，因此不少基因在斑马鱼中有两份拷贝。",
+    "src": [
+      [
+        "Wellcome Sanger Institute（YourGenome）：The story of the zebrafish",
+        "https://www.yourgenome.org/theme/tiny-fish-big-splash-the-story-of-the-zebrafish/",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“硬骨鱼额外基因组复制”为背景知识，未附专门来源。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0891",
+    "aid": "FIS-026",
+    "sys": "皮肤与体色",
+    "f": "条纹是细胞“自己排”出来的图灵斑图",
+    "d": "斑马鱼的条纹由黑色素细胞、黄色素细胞和虹彩细胞三种色素细胞镶嵌组成。研究测得这些细胞之间存在相互促进和抑制的作用网络，具备形成图灵斑图的条件；用激光杀死局部色素细胞后，新细胞会重新长出并恢复条纹。",
+    "h": "为数学家图灵提出的“反应—扩散”斑图理论提供了活体证据，也有助于理解生物图案如何自组织形成。",
+    "m": "“条纹是按预设模板画上去的”——条纹主要由细胞间相互作用自组织产生。",
+    "w": "条纹起始于体侧水平肌隔处出现的虹彩细胞，之后依靠细胞间的短程和长程相互作用自我组织。",
+    "src": [
+      [
+        "Nakamasu et al. 2009：Interactions between zebrafish pigment cells responsible for the generation of Turing patterns（PNAS，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2689028",
+        "论文"
+      ],
+      [
+        "Frohnhöfer et al. 2013：Iridophores and their interactions are required for stripe formation（Development，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3912879",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0892",
+    "aid": "FIS-026",
+    "sys": "皮肤与体色",
+    "f": "透明的“卡斯珀”斑马鱼",
+    "d": "斑马鱼胚胎本身是透明的。研究者进一步把两个色素突变组合，培育出成年后身体也基本透明的品系“casper”，它同时缺少黑色素细胞和虹彩细胞，可以在活体中直接观察肿瘤生长、细胞迁移等过程。",
+    "h": "让研究者能在不解剖的情况下长期追踪同一个体体内的变化，减少实验动物用量。",
+    "m": "“透明鱼是天然物种”——casper 是实验室培育的突变组合品系。",
+    "w": "皮肤透明主要因为缺少吸收光（黑色素）和反射光（虹彩）的细胞。",
+    "src": [
+      [
+        "White et al. 2008：Transparent adult zebrafish as a tool for in vivo transplantation analysis（Cell Stem Cell，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2292119/figure/F1",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0893",
+    "aid": "AMP-026",
+    "sys": "感官",
+    "f": "地震前几天集体“撤离”",
+    "d": "2009年意大利拉奎拉地震前，研究者恰好在距震中74千米处监测繁殖期普通蟾蜍。震前5天，繁殖点的雄性数量骤降约96%，抱对的配对在震前3天降到零，直到最后一次较强余震后才恢复正常繁殖。行为变化与震前电离层扰动在时间上吻合。",
+    "h": "这是少数在地震前、中、后系统记录动物行为的研究，为动物能否感知震前信号的讨论提供了数据。",
+    "m": "“动物能可靠地预报地震”——这只是一次偶然观测，机制不明，无法用于预报。",
+    "w": "研究者推测蟾蜍可能感知到某种震前环境变化（如地下水或气体、电场变化），但具体是什么信号尚未确定。",
+    "src": [
+      [
+        "Grant & Halliday 2010：Predicting the unpredictable; pre-seismic anticipatory behaviour in the common toad（Journal of Zoology，NASA ADS）",
+        "https://ui.adsabs.harvard.edu/abs/2010JZoo..281..263G",
+        "论文"
+      ],
+      [
+        "Nature 博客：Toads 'predict earthquakes'",
+        "https://blogs.nature.com/blog/toads_predict_earthquakes/",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "单一地点、单次事件的观察，结论需谨慎；“96%”来自媒体对论文的转述。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0894",
+    "aid": "AMP-026",
+    "sys": "繁殖",
+    "f": "春季“爆发式”集体迁徙繁殖",
+    "d": "普通蟾蜍是典型的爆发式繁殖者：春季在短短10天到1个月内，大批个体从越冬地迁往繁殖池塘，繁殖地雄多雌少，雄蟾会紧紧抱住雌蟾（抱对）争夺交配机会。",
+    "h": "大规模集中迁徙使它们极易在穿越道路时大量死亡，催生了欧洲各地的“护蟾巡逻”和动物通道。",
+    "m": "“蟾蜍随便找个水坑就产卵”——许多个体会年复一年返回同一繁殖池。",
+    "w": "气温和降雨触发集体迁徙；短时间集中繁殖提高了找到配偶的概率。",
+    "src": [
+      [
+        "蟾蜍繁殖迁徙中路杀个体与存活个体的年龄结构（European Journal of Wildlife Research）",
+        "https://link.springer.com/article/10.1007/s10344-018-1240-8",
+        "论文"
+      ],
+      [
+        "Petrovan & Schmidt 2016（PLoS ONE，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5051710",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“返回同一池塘”为常见概括，此处未附专门的归巢研究。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0895",
+    "aid": "AMP-026",
+    "sys": "生存",
+    "f": "常见种也在急剧减少",
+    "d": "利用英国和瑞士志愿者数十年“护蟾巡逻”数据的研究显示，普通蟾蜍自1980年代以来持续下降，英国平均下降约68%，降幅几乎达到 IUCN 受威胁标准，尽管它目前仍被列为无危。",
+    "h": "说明“常见物种”也需要长期监测；公民科学数据可以揭示专业调查难以覆盖的趋势。",
+    "m": "“数量多的动物不用保护”——常见种的衰退会对生态系统产生更大影响。",
+    "w": "道路死亡、栖息地破碎、繁殖池消失以及暖冬对冬眠的不利影响，被认为是可能的原因。",
+    "src": [
+      [
+        "Petrovan & Schmidt 2016：Volunteer conservation action data reveals negative population trends of the common toad（PLoS ONE，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5051710",
+        "论文"
+      ],
+      [
+        "Froglife：Toad declines（2016年10月）",
+        "https://www.froglife.org/2016/10/",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0896",
+    "aid": "AMP-026",
+    "sys": "运动",
+    "f": "动物隧道并不是万能药",
+    "d": "荷兰一项标记重捕研究评估了专为蟾蜍修建的两条隧道和导向围栏：被标记的蟾蜍只有31%使用隧道过路，而多年下来约28%尝试过路的蟾蜍仍然爬上了路面。研究建议按蟾蜍移动距离设计隧道密度，或在道路两侧都建繁殖水塘。",
+    "h": "说明野生动物通道需要按物种行为精细设计，并在建成后持续评估效果。",
+    "m": "“修了隧道就解决了路杀”——不少个体并不会使用隧道。",
+    "w": "蟾蜍沿导向围栏移动的距离有限，隧道间距过大时，部分个体在到达隧道前就掉头或翻越。",
+    "src": [
+      [
+        "Ottburg & van der Grift 2019：Effectiveness of road mitigation for common toads in the Netherlands（Frontiers in Ecology and Evolution）",
+        "https://www.frontiersin.org/articles/10.3389/fevo.2019.00023",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0897",
+    "aid": "INS-028",
+    "sys": "代谢",
+    "f": "把厨余和粪便变成蛋白质",
+    "d": "黑水虻幼虫能取食厨余、畜禽粪便、农业残余等多种有机废弃物，把它们转化为富含蛋白质和脂肪的虫体，可加工成动物饲料，剩余虫粪还能作土壤改良剂或肥料。",
+    "h": "被视为“废物—饲料”循环的代表，可减少有机垃圾、替代部分鱼粉和豆粕。",
+    "m": "“苍蝇幼虫都是害虫”——黑水虻幼虫被大规模养殖用于处理废弃物。",
+    "w": "幼虫口器和消化道微生物能分解多种有机质，并把其中的养分高效转化为自身生物量。",
+    "src": [
+      [
+        "Liu et al. 2019：Comprehensive resource utilization of waste using the black soldier fly（Animals，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6616655",
+        "论文"
+      ],
+      [
+        "黑水虻有机废弃物处理综述（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9925914",
+        "论文"
+      ],
+      [
+        "黑水虻生物转化率提升策略综述（Environment, Development and Sustainability 2023）",
+        "https://link.springer.com/article/10.1007/s10668-023-04306-6",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0898",
+    "aid": "INS-028",
+    "sys": "代谢",
+    "f": "蛋白质转化效率胜过鸡猪鱼",
+    "d": "综述根据文献数据计算，黑水虻幼虫把食物中的蛋白质转化为自身体重的效率高于肉鸡、猪和鱼，但在利用食物总能量方面不及肉鸡和鱼；生长效率还会因所喂的废弃物种类差异很大。",
+    "h": "为评估昆虫蛋白作为可持续饲料提供了量化依据。",
+    "m": "“昆虫在所有方面都比家畜高效”——在能量利用上并不总是占优。",
+    "w": "幼虫生长极快、变温不需耗能维持体温，有利于把蛋白质转化为体重。",
+    "src": [
+      [
+        "Seyedalmoosavi et al. 2022：Growth efficiency of black soldier fly larvae compared to monogastric livestock（J Anim Sci Biotechnol，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9069764",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“变温不需耗能维持体温”为一般性解释。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0899",
+    "aid": "INS-028",
+    "sys": "生存",
+    "f": "极其耐“折腾”",
+    "d": "黑水虻抗逆性很强，能应对干旱、食物短缺乃至缺氧等不利环境条件，这也是它适合工厂化养殖的原因之一。",
+    "h": "强抗逆性降低了养殖管理难度，有利于在不同地区推广。",
+    "m": "“养虫很娇气”——黑水虻幼虫对环境波动的耐受度相当高。",
+    "w": "幼虫能在多种基质中生活，并可通过调整发育速度应对食物或环境条件变化。",
+    "src": [
+      [
+        "FAO Feedipedia：Black soldier fly larvae",
+        "https://feedipedia.review.fao.org/node/16388",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0900",
+    "aid": "INS-028",
+    "sys": "繁殖",
+    "f": "长得像胡蜂的无害苍蝇",
+    "d": "黑水虻成虫体长约1.5–2厘米，通体黑色，外形似胡蜂，但它是双翅目的蝇类，不蜇人。黑水虻能用于人类食物和动物饲料，最大的优势在于把废物转化为食物、闭合养分循环。",
+    "h": "拟态外形可能帮助它躲避捕食者；了解这一点有助于公众接受昆虫养殖。",
+    "m": "“长得像黄蜂就会蜇人”——黑水虻没有螫针。",
+    "w": "模仿有刺昆虫的外形（贝氏拟态）可让天敌误以为它危险。",
+    "src": [
+      [
+        "FAO Feedipedia：Black soldier fly larvae",
+        "https://feedipedia.review.fao.org/node/16388",
+        "科研机构"
+      ],
+      [
+        "Wang & Shelomi 2017：Review of Black Soldier Fly as Animal Feed and Human Food（Foods，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5664030",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“拟态胡蜂可躲避捕食者”为常见推测，未附专门实验。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0901",
+    "aid": "MOL-010",
+    "sys": "防御",
+    "f": "用“酸”在珊瑚礁岩里钻洞",
+    "d": "番红砗磲是最小的砗磲，也是唯一能完全钻入珊瑚礁岩的砗磲，被认为是珊瑚礁生物侵蚀的主要因素之一。2018年研究用二维 pH 感应膜证明，它的足部外套膜能使接触面的 pH 降低超过2个单位，用酸溶解碳酸钙礁岩。",
+    "h": "揭示了一个困扰研究者数十年的谜题，也说明砗磲本身参与塑造珊瑚礁结构。",
+    "m": "“砗磲靠贝壳机械摩擦钻洞”——关键是组织分泌的酸。",
+    "w": "足部外套膜细胞富含质子泵，把氢离子排到与岩石接触的界面，溶解碳酸钙。",
+    "src": [
+      [
+        "Hill et al. 2018：Acid secretion by the boring organ of the burrowing giant clam, Tridacna crocea（Biology Letters，筑波大学机构库）",
+        "https://tsukuba.repo.nii.ac.jp/record/47720/files/BL_14-6.pdf",
+        "论文"
+      ],
+      [
+        "Scripps 海洋研究所：Photo of the week: caustic relationship",
+        "https://scripps.ucsd.edu/news/photo-week-caustic-relationship",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“质子泵”机制为对酸分泌的一般解释，具体分子细节以原文为准。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0902",
+    "aid": "MOL-010",
+    "sys": "皮肤与体色",
+    "f": "为共生藻“调光”的虹彩细胞",
+    "d": "砗磲外套膜中的虹彩细胞能把适合光合作用的光侧向、向前散射到组织深处，同时把不能被利用的波长反射回去，使强烈阳光变成均匀柔和的照明，供体内数以百万计的共生藻使用。野外测量显示，有虹彩细胞的个体组织内可用于光合作用的光子是没有虹彩细胞个体的约5倍。",
+    "h": "其“光照分配”原理被认为可为提高人工光合作用或光生物反应器效率提供启发。",
+    "m": "“砗磲的艳丽颜色只是为了好看”——颜色来自具有光学功能的结构。",
+    "w": "虹彩细胞内的纳米级层状结构像布拉格反射镜，对不同波长和角度的光选择性散射或反射。",
+    "src": [
+      [
+        "Holt et al. 2014：虹彩细胞与砗磲共生光合作用的光照分配研究（J. R. Soc. Interface，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4223897",
+        "论文"
+      ],
+      [
+        "SICB 会议摘要：Photonic enhancement of symbiotic photosynthesis in giant clams",
+        "https://sicb.org/abstracts/photonic-enhancement-of-symbiotic-photosynthesis-in-giant-clams",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0903",
+    "aid": "MOL-010",
+    "sys": "代谢",
+    "f": "体内“种田”的贝类",
+    "d": "砗磲在外套膜中养殖与珊瑚同类的光合共生藻，这些藻位于从胃部消化盲管延伸到外套膜的特殊管道系统中，可提供砗磲高达100%的呼吸碳需求；砗磲的虹彩细胞还能吸收有害紫外线并转换成藻类可利用的较长波长光。",
+    "h": "动物与藻类的共生关系是珊瑚礁生态系统高生产力的基础，也让砗磲对海水升温造成的“白化”同样敏感。",
+    "m": "“贝类都靠滤食为生”——砗磲大部分能量来自共生藻的光合作用。",
+    "w": "砗磲提供栖所、二氧化碳和氮等营养，共生藻提供光合产物。",
+    "src": [
+      [
+        "Rossbach et al. 2020：Iridocytes mediate photonic cooperation between giant clams and their photosynthetic symbionts（Frontiers in Marine Science）",
+        "https://www.frontiersin.org/article/10.3389/fmars.2020.00465/full",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“100%呼吸碳需求”是砗磲类的研究结论，不同种类和条件下比例不同；白化敏感为一般性推论。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0904",
+    "aid": "MOL-010",
+    "sys": "感官",
+    "f": "外套膜边缘的数百只“针孔眼”",
+    "d": "砗磲外套膜边缘分布着大量简单的“针孔眼”，没有晶状体和视网膜。比较研究发现，番红砗磲的视觉分辨率在三种常见砗磲中最高，而长砗磲眼睛数量最多、鳞砗磲眼睛最大；这些眼睛可以感知阴影和移动，触发闭壳等防御反应。",
+    "h": "展示了视觉器官在软体动物中多次独立演化的多样形式。",
+    "m": "“贝类没有眼睛”——许多双壳类在外套膜边缘有简单的眼。",
+    "w": "针孔眼通过小孔成像在感光细胞上形成粗略的明暗图像，足以检测靠近的天敌。",
+    "src": [
+      [
+        "三种砗磲眼睛结构与视觉分辨率比较（MDPI Biology 2026, 15:363）",
+        "https://www.mdpi.com/2079-7737/15/4/363",
+        "论文"
+      ],
+      [
+        "Wilkens 1986：The visual system of the giant clam Tridacna（Biological Bulletin）",
+        "https://archive.org/download/biostor-10039/biostor-10039.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“数百只”为对砗磲类的一般描述，具体数量因种类和个体而异。",
+    "upd": "2026-12-07"
   }
 ]

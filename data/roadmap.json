@@ -163,6 +163,10 @@
         [
           "第26批：新增 8 种（中华小熊猫、麋鹿、丹顶鹤、蛇岛蝮、白鲟、峨眉髭蟾、中华蜜蜂、白氏文昌鱼），32 条特点",
           true
+        ],
+        [
+          "第27批：新增 8 种（北极狐、河马、斑胸草雀、红耳龟、斑马鱼、普通蟾蜍、亮斑扁角水虻、番红砗磲），32 条特点",
+          true
         ]
       ]
     },
@@ -236,7 +240,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 44,
+      "target": 46,
       "batch": 1,
       "candidates": [
         [
@@ -414,6 +418,14 @@
         [
           "麋鹿",
           "Elaphurus davidianus"
+        ],
+        [
+          "北极狐",
+          "Vulpes lagopus"
+        ],
+        [
+          "河马",
+          "Hippopotamus amphibius"
         ]
       ]
     },
@@ -422,7 +434,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 27,
+      "target": 28,
       "batch": 2,
       "candidates": [
         [
@@ -528,6 +540,10 @@
         [
           "丹顶鹤",
           "Grus japonensis"
+        ],
+        [
+          "斑胸草雀",
+          "Taeniopygia guttata"
         ]
       ]
     },
@@ -536,7 +552,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 27,
+      "target": 28,
       "batch": 2,
       "candidates": [
         [
@@ -642,6 +658,10 @@
         [
           "蛇岛蝮",
           "Gloydius shedaoensis"
+        ],
+        [
+          "红耳龟",
+          "Trachemys scripta elegans"
         ]
       ]
     },
@@ -654,7 +674,7 @@
         "肺鱼纲",
         "腔棘鱼纲"
       ],
-      "target": 25,
+      "target": 26,
       "batch": 3,
       "candidates": [
         [
@@ -756,6 +776,10 @@
         [
           "白鲟",
           "Psephurus gladius"
+        ],
+        [
+          "斑马鱼",
+          "Danio rerio"
         ]
       ]
     },
@@ -764,7 +788,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 25,
+      "target": 26,
       "batch": 3,
       "candidates": [
         [
@@ -866,6 +890,10 @@
         [
           "峨眉髭蟾",
           "Leptobrachium boringii"
+        ],
+        [
+          "普通蟾蜍",
+          "Bufo bufo"
         ]
       ]
     },
@@ -874,7 +902,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 27,
+      "target": 28,
       "batch": 4,
       "candidates": [
         [
@@ -984,6 +1012,10 @@
         [
           "中华蜜蜂",
           "Apis cerana"
+        ],
+        [
+          "亮斑扁角水虻",
+          "Hermetia illucens"
         ]
       ]
     },
@@ -1064,7 +1096,7 @@
         "鳃足纲",
         "头索纲"
       ],
-      "target": 26,
+      "target": 27,
       "batch": 5,
       "candidates": [
         [
@@ -1166,6 +1198,10 @@
         [
           "白氏文昌鱼",
           "Branchiostoma belcheri"
+        ],
+        [
+          "番红砗磲",
+          "Tridacna crocea"
         ]
       ]
     }
