@@ -199,6 +199,10 @@
         [
           "第35批：新增 8 种（草原田鼠、加州海狮、大杜鹃、沙鱼蜥、黑鳍冰鱼、加里曼丹扁头蛙、高山霭灰蝶、鸭嘴海豆芽），32 条特点",
           true
+        ],
+        [
+          "第36批：新增 8 种（东部狐松鼠、埃及果蝠、白颊林莺、绿安乐蜥、大西洋蓝鳍金枪鱼、的的喀喀湖蛙、球象蜡蝉、罗氏栉蚕），32 条特点",
+          true
         ]
       ]
     },
@@ -272,7 +276,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 62,
+      "target": 64,
       "batch": 1,
       "candidates": [
         [
@@ -522,6 +526,14 @@
         [
           "加州海狮",
           "Zalophus californianus"
+        ],
+        [
+          "东部狐松鼠",
+          "Sciurus niger"
+        ],
+        [
+          "埃及果蝠",
+          "Rousettus aegyptiacus"
         ]
       ]
     },
@@ -530,7 +542,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 36,
+      "target": 37,
       "batch": 2,
       "candidates": [
         [
@@ -672,6 +684,10 @@
         [
           "大杜鹃",
           "Cuculus canorus"
+        ],
+        [
+          "白颊林莺",
+          "Setophaga striata"
         ]
       ]
     },
@@ -680,7 +696,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 36,
+      "target": 37,
       "batch": 2,
       "candidates": [
         [
@@ -822,6 +838,10 @@
         [
           "沙鱼蜥",
           "Scincus scincus"
+        ],
+        [
+          "绿安乐蜥",
+          "Anolis carolinensis"
         ]
       ]
     },
@@ -835,7 +855,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 34,
+      "target": 35,
       "batch": 3,
       "candidates": [
         [
@@ -973,6 +993,10 @@
         [
           "黑鳍冰鱼",
           "Chaenocephalus aceratus"
+        ],
+        [
+          "大西洋蓝鳍金枪鱼",
+          "Thunnus thynnus"
         ]
       ]
     },
@@ -981,7 +1005,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 34,
+      "target": 35,
       "batch": 3,
       "candidates": [
         [
@@ -1119,6 +1143,10 @@
         [
           "加里曼丹扁头蛙",
           "Barbourula kalimantanensis"
+        ],
+        [
+          "的的喀喀湖蛙",
+          "Telmatobius culeus"
         ]
       ]
     },
@@ -1127,7 +1155,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 36,
+      "target": 37,
       "batch": 4,
       "candidates": [
         [
@@ -1273,6 +1301,10 @@
         [
           "高山霭灰蝶",
           "Phengaris rebeli"
+        ],
+        [
+          "球象蜡蝉",
+          "Issus coleoptratus"
         ]
       ]
     },
@@ -1358,9 +1390,10 @@
         "钵水母纲",
         "蛭形轮虫纲",
         "蛇尾纲",
-        "舌形贝纲"
+        "舌形贝纲",
+        "有爪纲"
       ],
-      "target": 35,
+      "target": 36,
       "batch": 5,
       "candidates": [
         [
@@ -1498,6 +1531,10 @@
         [
           "鸭嘴海豆芽",
           "Lingula anatina"
+        ],
+        [
+          "罗氏栉蚕",
+          "Euperipatoides rowelli"
         ]
       ]
     }

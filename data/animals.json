@@ -8506,5 +8506,229 @@
       ]
     ],
     "upd": "2026-12-09"
+  },
+  {
+    "aid": "MAM-063",
+    "cn": "东部狐松鼠",
+    "alias": "狐松鼠",
+    "en": "Eastern fox squirrel",
+    "sci": "Sciurus niger",
+    "cls": "哺乳纲",
+    "ord": "啮齿目",
+    "fam": "松鼠科",
+    "range": "北美洲东部和中部，已引入美国西部部分城市",
+    "env": "落叶林、林缘和城市公园",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以坚果、种子、果实为主",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "为“在哪”和“是什么”而储藏：分散储食者的记忆策略（Royal Society Open Science 2017，加州大学伯克利分校存档）",
+        "https://jacobs.berkeley.edu/wp-content/uploads/2022/12/Delgado-2017-Roy-Soc-Open-Sci.pdf"
+      ],
+      [
+        "Fox squirrels use 'chunking' to organize their favorite nuts（加州大学伯克利分校）",
+        "https://news.berkeley.edu/2017/09/12/nut-chunking/"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "MAM-064",
+    "cn": "埃及果蝠",
+    "alias": "埃及棕果蝠",
+    "en": "Egyptian fruit bat",
+    "sci": "Rousettus aegyptiacus",
+    "cls": "哺乳纲",
+    "ord": "翼手目",
+    "fam": "狐蝠科",
+    "range": "非洲大部、中东至巴基斯坦",
+    "env": "洞穴栖息，夜间到果树觅食",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以水果和花蜜为食",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "野生蝙蝠基于认知地图的导航（Science 2020，希伯来大学）",
+        "https://cris.huji.ac.il/en/publications/cognitive-map-based-navigation-in-wild-bats-revealed-by-a-new-hig/"
+      ],
+      [
+        "埃及果蝠大尺度“认知地图”的GPS证据（PNAS 2011，PMC3174628）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3174628/"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "AVE-037",
+    "cn": "白颊林莺",
+    "alias": "黑顶白颊林莺",
+    "en": "Blackpoll warbler",
+    "sci": "Setophaga striata",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "森莺科",
+    "range": "繁殖于北美洲北方针叶林，越冬于南美洲北部",
+    "env": "针叶林",
+    "size": "体重约12克",
+    "life": "资料不详",
+    "diet": "以昆虫为主",
+    "iucn": "近危（NT，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "12克鸣禽的跨洋迁徙（Biology Letters 2015）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4424611/"
+      ],
+      [
+        "同上论文（史密森学会存档）",
+        "https://repository.si.edu/items/0f7b5206-191b-446c-a6fd-9dbd38647f90"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "REP-037",
+    "cn": "绿安乐蜥",
+    "alias": "美洲变色蜥",
+    "en": "Green anole",
+    "sci": "Anolis carolinensis",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "安乐蜥科",
+    "range": "美国东南部；已引入夏威夷、日本小笠原群岛等地",
+    "env": "树木、灌丛和建筑物周围",
+    "size": "全长约12–20厘米（资料不详）",
+    "life": "资料不详",
+    "diet": "以昆虫等小型节肢动物为食",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "冬季风暴引发绿安乐蜥快速的表型、调控与基因组变化（Science 2017，圣路易斯华盛顿大学）",
+        "https://profiles.wustl.edu/en/publications/winter-storms-drive-rapid-phenotypic-regulatory-and-genomic-shift/"
+      ],
+      [
+        "Lizard blizzard survivors tell story of natural selection（伊利诺伊大学）",
+        "https://sib.illinois.edu/news/2017-08-03t000000/lizard-blizzard-survivors-tell-story-natural-selection"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "FIS-035",
+    "cn": "大西洋蓝鳍金枪鱼",
+    "alias": "北方蓝鳍金枪鱼",
+    "en": "Atlantic bluefin tuna",
+    "sci": "Thunnus thynnus",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲈形目",
+    "fam": "鲭科",
+    "range": "大西洋及地中海",
+    "env": "大洋表层至深水",
+    "size": "体重可超过680千克",
+    "life": "资料不详",
+    "diet": "以鱼类、乌贼和甲壳类为食",
+    "iucn": "无危（LC，2021年评估后上调，未复核原文）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "大西洋蓝鳍金枪鱼的电子标记与种群结构（Nature 2005）",
+        "https://www.nature.com/articles/nature03463"
+      ],
+      [
+        "大西洋蓝鳍金枪鱼的迁徙、深度偏好与体温（Science 2001，PubMed）",
+        "https://pubmed.ncbi.nlm.nih.gov/11509729/"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "AMP-035",
+    "cn": "的的喀喀湖蛙",
+    "alias": "的的喀喀湖巨蛙、阴囊蛙",
+    "en": "Titicaca water frog",
+    "sci": "Telmatobius culeus",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "水栖蛙科（Telmatobiidae）",
+    "range": "秘鲁和玻利维亚交界的的的喀喀湖流域特有",
+    "env": "海拔约3812米的高原湖泊，完全水栖",
+    "size": "吻肛长可达约20厘米",
+    "life": "资料不详",
+    "diet": "以水生无脊椎动物和小鱼为食",
+    "iucn": "濒危或极危（各来源不一，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Telmatobius culeus（AmphibiaWeb）",
+        "https://amphibiaweb.org/species/2695"
+      ],
+      [
+        "Telmatobius culeus（密歇根大学动物多样性网站）",
+        "https://animaldiversity.org/accounts/Telmatobius_culeus"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "INS-037",
+    "cn": "球象蜡蝉（暂译）",
+    "alias": "",
+    "en": "Issus planthopper",
+    "sci": "Issus coleoptratus",
+    "cls": "昆虫纲",
+    "ord": "半翅目",
+    "fam": "象蜡蝉科（Issidae）",
+    "range": "欧洲",
+    "env": "花园、林地中的灌木和树木",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "吸食植物汁液",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Mechanical gears in jumping insects（剑桥大学）",
+        "https://www.cam.ac.uk/research/news/functioning-mechanical-gears-seen-in-nature-for-the-first-time"
+      ],
+      [
+        "Toothed gears enable young plant hoppers to synchronize limbs（Nature 新闻 2013）",
+        "https://www.nature.com/articles/nature.2013.13723"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "ONY-001",
+    "cn": "罗氏栉蚕（暂译）",
+    "alias": "天鹅绒虫",
+    "en": "Velvet worm",
+    "sci": "Euperipatoides rowelli",
+    "cls": "有爪纲",
+    "ord": "Euonychophora（中文目名未统一）",
+    "fam": "Peripatopsidae（中文科名未统一）",
+    "range": "澳大利亚东南部",
+    "env": "潮湿森林中的朽木和落叶层",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "捕食小型节肢动物",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "机械响应性脂质—蛋白纳米球使栉蚕黏液纤维可逆形成（Nature Communications 2017）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5645397/"
+      ],
+      [
+        "Stiff fibres spun from slime（马克斯·普朗克学会）",
+        "https://www.mpg.de/11550818/velvet-worms-recyclable-polymer"
+      ]
+    ],
+    "upd": "2026-12-09"
   }
 ]
