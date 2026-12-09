@@ -183,6 +183,10 @@
         [
           "第31批：新增 8 种（家猫、港海豹、白头海雕、中华鳖、泰国斗鱼、红背无肺螈、欧洲球螋、刺参），32 条特点",
           true
+        ],
+        [
+          "第32批：新增 8 种（红袋鼠、普通鼩鼱、漫游信天翁、新墨西哥鞭尾蜥、魔鬼蓑鲉、紫蛙、金环胡蜂、仙女水母），32 条特点",
+          true
         ]
       ]
     },
@@ -256,7 +260,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 54,
+      "target": 56,
       "batch": 1,
       "candidates": [
         [
@@ -474,6 +478,14 @@
         [
           "港海豹",
           "Phoca vitulina"
+        ],
+        [
+          "红袋鼠",
+          "Osphranter rufus"
+        ],
+        [
+          "普通鼩鼱",
+          "Sorex araneus"
         ]
       ]
     },
@@ -482,7 +494,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 32,
+      "target": 33,
       "batch": 2,
       "candidates": [
         [
@@ -608,6 +620,10 @@
         [
           "白头海雕",
           "Haliaeetus leucocephalus"
+        ],
+        [
+          "漫游信天翁",
+          "Diomedea exulans"
         ]
       ]
     },
@@ -616,7 +632,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 32,
+      "target": 33,
       "batch": 2,
       "candidates": [
         [
@@ -742,6 +758,10 @@
         [
           "中华鳖",
           "Pelodiscus sinensis"
+        ],
+        [
+          "新墨西哥鞭尾蜥",
+          "Aspidoscelis neomexicanus"
         ]
       ]
     },
@@ -755,7 +775,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 30,
+      "target": 31,
       "batch": 3,
       "candidates": [
         [
@@ -877,6 +897,10 @@
         [
           "泰国斗鱼",
           "Betta splendens"
+        ],
+        [
+          "魔鬼蓑鲉",
+          "Pterois volitans"
         ]
       ]
     },
@@ -885,7 +909,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 30,
+      "target": 31,
       "batch": 3,
       "candidates": [
         [
@@ -1007,6 +1031,10 @@
         [
           "红背无肺螈",
           "Plethodon cinereus"
+        ],
+        [
+          "紫蛙",
+          "Nasikabatrachus sahyadrensis"
         ]
       ]
     },
@@ -1015,7 +1043,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 32,
+      "target": 33,
       "batch": 4,
       "candidates": [
         [
@@ -1145,6 +1173,10 @@
         [
           "欧洲球螋",
           "Forficula auricularia"
+        ],
+        [
+          "金环胡蜂",
+          "Vespa mandarinia"
         ]
       ]
     },
@@ -1226,9 +1258,10 @@
         "头索纲",
         "有触手纲",
         "六放海绵纲",
-        "海参纲"
+        "海参纲",
+        "钵水母纲"
       ],
-      "target": 31,
+      "target": 32,
       "batch": 5,
       "candidates": [
         [
@@ -1350,6 +1383,10 @@
         [
           "刺参",
           "Apostichopus japonicus"
+        ],
+        [
+          "仙女水母",
+          "Cassiopea xamachana"
         ]
       ]
     }
