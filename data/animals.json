@@ -8058,5 +8058,229 @@
       ]
     ],
     "upd": "2026-12-09"
+  },
+  {
+    "aid": "MAM-059",
+    "cn": "甘尼森草原犬鼠",
+    "alias": "甘氏土拨鼠",
+    "en": "Gunnison's prairie dog",
+    "sci": "Cynomys gunnisoni",
+    "cls": "哺乳纲",
+    "ord": "啮齿目",
+    "fam": "松鼠科",
+    "range": "美国西南部四角地区（亚利桑那、新墨西哥、科罗拉多、犹他）",
+    "env": "高原草地和灌丛，群居挖洞",
+    "size": "体重约0.5–1千克（资料不详）",
+    "life": "资料不详",
+    "diet": "以草、草本植物和种子为食",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "草原犬鼠警报叫声编码捕食者颜色（Animal Cognition 2009，北亚利桑那大学存档）",
+        "https://jan.ucc.nau.edu/~shuster/shustercourses/BIO%20666/Documents/Slobochikoff/SlobodchikoffPasekaVerdolin2009.pdf"
+      ],
+      [
+        "Size and shape information serve as labels in the alarm calls of Gunnison's prairie dogs（Current Zoology 2012）",
+        "https://www.wellbeingintlstudiesrepository.org/acwp_vsm/54"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "MAM-060",
+    "cn": "叉角羚",
+    "alias": "叉角羊",
+    "en": "Pronghorn",
+    "sci": "Antilocapra americana",
+    "cls": "哺乳纲",
+    "ord": "偶蹄目",
+    "fam": "叉角羚科",
+    "range": "北美洲西部，从加拿大南部到墨西哥北部",
+    "env": "开阔草原、灌丛草原和荒漠",
+    "size": "肩高约1米，平均体重约30–60千克（资料不详）",
+    "life": "资料不详",
+    "diet": "植食，以草本植物、灌木和草为食",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "叉角羚的奔跑能量学（Nature 1991）",
+        "https://www.nature.com/articles/353748a0"
+      ],
+      [
+        "Running energetics in the pronghorn antelope（北亚利桑那大学学者库）",
+        "https://experts.nau.edu/en/publications/running-energetics-in-the-pronghorn-antelope/"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "AVE-035",
+    "cn": "西丛鸦",
+    "alias": "加州丛鸦",
+    "en": "California scrub-jay",
+    "sci": "Aphelocoma californica",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "鸦科",
+    "range": "北美洲西部太平洋沿岸",
+    "env": "橡树林、灌丛和城郊",
+    "size": "体长约27–31厘米（资料不详）",
+    "life": "资料不详",
+    "diet": "杂食，以橡子、种子和昆虫为食，会大量储藏食物",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "丛鸦取回储藏食物时的类情景记忆（Nature 1998）",
+        "https://www.doi.org/10.1038/26216"
+      ],
+      [
+        "动物类情景记忆的要素（PMC1088530）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1088530/"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "REP-035",
+    "cn": "角响尾蛇",
+    "alias": "侧进响尾蛇",
+    "en": "Sidewinder",
+    "sci": "Crotalus cerastes",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "蝰科",
+    "range": "美国西南部和墨西哥西北部沙漠",
+    "env": "沙丘和松软沙地",
+    "size": "全长约50–80厘米（资料不详）",
+    "life": "资料不详",
+    "diet": "以蜥蜴和小型啮齿动物为食",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "侧进运动最小滑移：蛇与机器人爬上沙坡（Science 2014，佐治亚理工学院存档）",
+        "https://crablab.gatech.edu/pages/publications/pdf/MarviScience2014_ALL.pdf"
+      ],
+      [
+        "Snakes and Snake-like Robots Show How Sidewinders Conquer Sandy Slopes（卡内基梅隆大学）",
+        "https://www.cmu.edu/news/stories/archives/2014/october/october9_snakesconquerslopes.html"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "FIS-033",
+    "cn": "欧洲鲫",
+    "alias": "黑鲫",
+    "en": "Crucian carp",
+    "sci": "Carassius carassius",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲤形目",
+    "fam": "鲤科",
+    "range": "欧洲大部分地区（中国新疆额尔齐斯河流域有分布，资料待核）",
+    "env": "池塘、湖泊和水草丰富的静水",
+    "size": "体长一般约15–35厘米（资料不详）",
+    "life": "资料不详",
+    "diet": "杂食，以水生无脊椎动物、植物和碎屑为食",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "鲫和金鱼通过复制基因新功能化产生乙醇，实现极端耐缺氧（Scientific Reports 2017）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5554223/"
+      ],
+      [
+        "同上论文的奥斯陆大学存档",
+        "https://duo.uio.no/handle/10852/62294"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "AMP-033",
+    "cn": "仙琴蛙",
+    "alias": "峨眉仙琴蛙、仙琴水蛙",
+    "en": "Emei music frog",
+    "sci": "Nidirana daunchina",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "蛙科",
+    "range": "中国西南部，以四川峨眉山一带为代表",
+    "env": "山区池塘、沼泽和稻田边缘",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以昆虫等小型无脊椎动物为食",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "仙琴蛙雄蛙叫声传递巢穴结构信息（PMC3367746）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3367746/"
+      ],
+      [
+        "Musical frog reveals talent for advertising（英国皇家学会）",
+        "https://royalsociety.org/news/2011/Musical-frog-reveals-talent-for-advertising"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "INS-035",
+    "cn": "豌豆蚜",
+    "alias": "",
+    "en": "Pea aphid",
+    "sci": "Acyrthosiphon pisum",
+    "cls": "昆虫纲",
+    "ord": "半翅目",
+    "fam": "蚜科",
+    "range": "原产欧亚大陆，现已广泛分布于温带地区",
+    "env": "豌豆、苜蓿等豆科植物上",
+    "size": "体长约2.5–4毫米（资料不详）",
+    "life": "资料不详",
+    "diet": "吸食豆科植物韧皮部汁液",
+    "iucn": "未评估（NE）",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "真菌基因横向转移使蚜虫能合成类胡萝卜素（Science 2010）",
+        "https://pubmed.ncbi.nlm.nih.gov/20431015/"
+      ],
+      [
+        "蚜虫类胡萝卜素合成基因在古老转移后的多样化（Molecular Biology and Evolution 2012）",
+        "https://academic.oup.com/mbe/article/29/1/313/1749788"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "OPH-001",
+    "cn": "文氏蛇尾（暂译）",
+    "alias": "红蛇尾；旧学名 Ophiocoma wendtii",
+    "en": "Red brittle star",
+    "sci": "Ophiomastix wendtii",
+    "cls": "蛇尾纲",
+    "ord": "真蛇尾目（分类有调整）",
+    "fam": "栉蛇尾科",
+    "range": "加勒比海和西大西洋热带海域",
+    "env": "珊瑚礁缝隙和岩礁",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以有机碎屑和小型生物为食",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "蛇尾全身光感受器网络与“透镜”无关（Proc R Soc B 2018）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5805950/"
+      ],
+      [
+        "蛇尾的眼外视觉由色素细胞运动介导（Current Biology 2020，牛津大学存档）",
+        "https://ora.ox.ac.uk/objects/uuid:af5e50c0-661b-4c83-8557-387984ecaedb"
+      ]
+    ],
+    "upd": "2026-12-09"
   }
 ]

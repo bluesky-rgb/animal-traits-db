@@ -191,6 +191,10 @@
         [
           "第33批：新增 8 种（十三条纹黄鼠、弓头鲸、欧亚鸲、锦龟、弗氏假鳃鳉、南瓜蟾、雷氏水黾、游荡旋轮虫），32 条特点",
           true
+        ],
+        [
+          "第34批：新增 8 种（甘尼森草原犬鼠、叉角羚、西丛鸦、角响尾蛇、欧洲鲫、仙琴蛙、豌豆蚜、文氏蛇尾），32 条特点",
+          true
         ]
       ]
     },
@@ -264,7 +268,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 58,
+      "target": 60,
       "batch": 1,
       "candidates": [
         [
@@ -498,6 +502,14 @@
         [
           "弓头鲸",
           "Balaena mysticetus"
+        ],
+        [
+          "甘尼森草原犬鼠",
+          "Cynomys gunnisoni"
+        ],
+        [
+          "叉角羚",
+          "Antilocapra americana"
         ]
       ]
     },
@@ -506,7 +518,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 34,
+      "target": 35,
       "batch": 2,
       "candidates": [
         [
@@ -640,6 +652,10 @@
         [
           "欧亚鸲",
           "Erithacus rubecula"
+        ],
+        [
+          "西丛鸦",
+          "Aphelocoma californica"
         ]
       ]
     },
@@ -648,7 +664,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 34,
+      "target": 35,
       "batch": 2,
       "candidates": [
         [
@@ -782,6 +798,10 @@
         [
           "锦龟",
           "Chrysemys picta"
+        ],
+        [
+          "角响尾蛇",
+          "Crotalus cerastes"
         ]
       ]
     },
@@ -795,7 +815,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 32,
+      "target": 33,
       "batch": 3,
       "candidates": [
         [
@@ -925,6 +945,10 @@
         [
           "弗氏假鳃鳉",
           "Nothobranchius furzeri"
+        ],
+        [
+          "欧洲鲫",
+          "Carassius carassius"
         ]
       ]
     },
@@ -933,7 +957,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 32,
+      "target": 33,
       "batch": 3,
       "candidates": [
         [
@@ -1063,6 +1087,10 @@
         [
           "南瓜蟾",
           "Brachycephalus ephippium"
+        ],
+        [
+          "仙琴蛙",
+          "Nidirana daunchina"
         ]
       ]
     },
@@ -1071,7 +1099,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 34,
+      "target": 35,
       "batch": 4,
       "candidates": [
         [
@@ -1209,6 +1237,10 @@
         [
           "雷氏水黾",
           "Aquarius remigis"
+        ],
+        [
+          "豌豆蚜",
+          "Acyrthosiphon pisum"
         ]
       ]
     },
@@ -1292,9 +1324,10 @@
         "六放海绵纲",
         "海参纲",
         "钵水母纲",
-        "蛭形轮虫纲"
+        "蛭形轮虫纲",
+        "蛇尾纲"
       ],
-      "target": 33,
+      "target": 34,
       "batch": 5,
       "candidates": [
         [
@@ -1424,6 +1457,10 @@
         [
           "游荡旋轮虫",
           "Adineta vaga"
+        ],
+        [
+          "文氏蛇尾",
+          "Ophiomastix wendtii"
         ]
       ]
     }
