@@ -33098,5 +33098,780 @@
     "st": "已核实",
     "note": "",
     "upd": "2026-12-09"
+  },
+  {
+    "tid": "T-1321",
+    "aid": "MAM-073",
+    "sys": "生存",
+    "f": "世界上最稀有的灵长类",
+    "d": "由于栖息地丧失和捕猎，海南长臂猿在1978年仅剩两个家庭群、约7只个体，只分布在海南霸王岭，被认为是世界上最稀有的灵长类，也是最稀有的脊椎动物之一。",
+    "h": "是中国特有的长臂猿物种，保护意义极大。",
+    "m": "“长臂猿在中国很常见”——海南长臂猿曾濒临灭绝。",
+    "w": "长期的森林砍伐和捕猎使种群急剧萎缩。",
+    "src": [
+      [
+        "重建世界上最稀有灵长类的种群恢复动态（PMC11303811）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11303811/",
+        "论文"
+      ],
+      [
+        "世界最稀有灵长类近期恢复与栖息地质量提升并无直接关联（Frontiers in Ecology and Evolution 2022）",
+        "https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2022.953637/pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-09"
+  },
+  {
+    "tid": "T-1322",
+    "aid": "MAM-073",
+    "sys": "生存",
+    "f": "从个位数恢复到40多只",
+    "d": "经过数十年的保护，海南长臂猿种群逐渐恢复。研究显示截至2024年，全球仅存的约42只个体分布在霸王岭片区的7个家庭群中；2011年以来陆续形成了多个新的家庭群。",
+    "h": "说明建立保护区、巡护、禁伐和打击盗猎等措施能够挽救极小种群。",
+    "m": "“极度濒危物种注定会灭绝”——有效保护可以让种群回升。",
+    "w": "新家庭群的形成扩大了种群分布范围。",
+    "src": [
+      [
+        "海南长臂猿幼崽死亡率及其原因（Frontiers in Conservation Science 2025）",
+        "https://www.frontiersin.org/journals/conservation-science/articles/10.3389/fcosc.2025.1652155/pdf",
+        "论文"
+      ],
+      [
+        "Efforts pay off, Hainan gibbon population grows（中国日报 2024）",
+        "https://www.chinadaily.com.cn/a/202412/27/WS676df95ea310f1265a1d5311.html",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-09"
+  },
+  {
+    "tid": "T-1323",
+    "aid": "MAM-073",
+    "sys": "生存",
+    "f": "恢复并不完全取决于栖息地变好",
+    "d": "利用21年的种群数据和遥感影像分析发现，栖息地质量的大幅提升与种群增长存在约一年的滞后关联，但并不是种群恢复的直接决定因素，其他环境或人为因素也起了作用。",
+    "h": "提醒保护工作需要综合考虑多方面因素。",
+    "m": "“只要森林变多，动物就会变多”——种群恢复还受社会结构等因素影响。",
+    "w": "家庭群的形成速度、幼崽存活率等行为与种群因素可能更关键。",
+    "src": [
+      [
+        "世界最稀有灵长类近期恢复与栖息地质量提升并无直接关联（Frontiers in Ecology and Evolution 2022）",
+        "https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2022.953637/pdf",
+        "论文"
+      ],
+      [
+        "重建世界上最稀有灵长类的种群恢复动态（PMC11303811）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11303811/",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-09"
+  },
+  {
+    "tid": "T-1324",
+    "aid": "MAM-073",
+    "sys": "遗传",
+    "f": "两个古老谱系的“遗传遗产”助力反弹",
+    "d": "2026年发表在《科学进展》上的研究分析了18只个体（约占现存种群的40%）的基因组，发现海南长臂猿的恢复不仅得益于保护措施，也与两个古老谱系近期交汇所带来的遗传多样性有关。",
+    "h": "为理解极小种群的遗传健康提供了新视角。",
+    "m": "“极小种群一定遗传多样性极低”——历史谱系可能保留了重要的遗传资源。",
+    "w": "不同谱系个体的交配可能降低近交带来的负面影响。",
+    "src": [
+      [
+        "Genetic secrets behind the rarest primate's remarkable comeback（北京林业大学）",
+        "https://a.bjfu.edu.cn/News/News2/e21cd2c73c8d4e5fb3a6190af27bb2b8.htm",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "来源为北京林业大学新闻，需核对论文原文。",
+    "upd": "2026-12-09"
+  },
+  {
+    "tid": "T-1325",
+    "aid": "MAM-074",
+    "sys": "繁殖",
+    "f": "每胎都是同卵四胞胎",
+    "d": "九带犰狳每胎几乎总是产下四只同性别、基因完全相同的幼崽：一个受精卵分裂成四个胚胎，分别发育成个体，这种现象称为“多胚”。早在1909年就有研究者描述了这种同卵四胞胎。",
+    "h": "多胚现象在哺乳动物中极为罕见。",
+    "m": "“同卵多胞胎只是偶然”——对九带犰狳来说这是常规。",
+    "w": "单个胚胎在早期分裂成四个，各自发育。",
+    "src": [
+      [
+        "同上文章摘要（ADS）",
+        "https://ui.adsabs.harvard.edu/abs/1998AmSci..86..274L/abstract",
+        "科研机构"
+      ],
+      [
+        "九带犰狳正常同卵四胞胎的研究（Biological Bulletin 1909）",
+        "https://www.journals.uchicago.edu/doi/reader/10.2307/1536114",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-09"
+  },
+  {
+    "tid": "T-1326",
+    "aid": "MAM-074",
+    "sys": "繁殖",
+    "f": "子宫只有一个“着床位”",
+    "d": "研究者认为，雌性九带犰狳子宫中可供胚胎着床的位置非常小，只能容纳一个受精卵。胚胎分裂成四个，使它能在这种限制下产下较多的后代。",
+    "h": "体现了生殖结构如何塑造繁殖策略。",
+    "m": "“一胎多崽一定是多个卵子受精”——九带犰狳是一个卵子变出四个孩子。",
+    "w": "通过胚胎分裂绕开子宫结构的限制。",
+    "src": [
+      [
+        "Polyembryony in Armadillos（American Scientist 1998）",
+        "https://www.americanscientist.org/article/humbled-by-evolution",
+        "科研机构"
+      ],
+      [
+        "同上文章摘要（ADS）",
+        "https://ui.adsabs.harvard.edu/abs/1998AmSci..86..274L/abstract",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "这一解释为研究者的假说。",
+    "upd": "2026-12-09"
+  },
+  {
+    "tid": "T-1327",
+    "aid": "MAM-074",
+    "sys": "遗传",
+    "f": "用分子方法证实“克隆”同胞",
+    "d": "研究者用分子遗传标记确认了野外九带犰狳同窝幼崽确实是基因相同的“克隆”，并研究了这些克隆同胞成年后在空间上的分布，以检验亲缘个体之间是否存在合作（亲缘选择）。",
+    "h": "为研究亲缘关系与社会行为提供了天然的“克隆”实验材料。",
+    "m": "“基因相同的兄弟姐妹会一直待在一起”——研究关注了它们是否真的彼此协作。",
+    "w": "同卵同胞的遗传相关度为100%，是检验亲缘选择理论的理想对象。",
+    "src": [
+      [
+        "九带犰狳多胚现象的分子证据与克隆同胞的空间分布（加州大学欧文分校存档）",
+        "https://escholarship.org/content/qt8zb658jr/qt8zb658jr.pdf?t=q1vza1",
+        "大学"
+      ],
+      [
+        "Polyembryony in Armadillos（American Scientist 1998）",
+        "https://www.americanscientist.org/article/humbled-by-evolution",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-09"
+  },
+  {
+    "tid": "T-1328",
+    "aid": "MAM-074",
+    "sys": "防御",
+    "f": "“小铠甲”并不完全护住全身",
+    "d": "九带犰狳的骨质甲壳由肩部和骨盆处两块主要甲板构成，中间由一系列可活动的带状甲连接，带数通常为9条，但可在7到10条之间变化；腹部没有骨板，只有坚韧的皮肤。",
+    "h": "可活动的带状甲让它在有防护的同时保持灵活。",
+    "m": "“九带犰狳都正好有九条带”——带数会有变化。",
+    "w": "皮肤中的骨质小板（皮骨）组成了铠甲。",
+    "src": [
+      [
+        "Armadillos: Identical Quadruplets Every Time（卡内基自然历史博物馆）",
+        "https://carnegiemnh.org/armadillo-identical-quadruplets-every-time/",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-09"
+  },
+  {
+    "tid": "T-1329",
+    "aid": "AVE-042",
+    "sys": "繁殖",
+    "f": "一个繁殖季要编织几十个巢",
+    "d": "南部面罩织雀的雄鸟用草叶编织结构复杂的悬挂式巢，而且一个繁殖季要建造许多个巢，常常多达几十个，这让研究者可以比较同一只鸟建造的不同巢。",
+    "h": "复杂的编织巢被认为可能反映一定的认知能力。",
+    "m": "“鸟巢都是随便堆起来的”——织雀的巢是精心编织的。",
+    "w": "雄鸟用喙和脚把草叶打结、穿插，编成巢体。",
+    "src": [
+      [
+        "Feathered friends are far from bird-brained（圣安德鲁斯大学）",
+        "https://news.st-andrews.ac.uk/archive/feathered-friends-are-far-from-bird-brained/",
+        "大学"
+      ],
+      [
+        "筑巢的个体差异：南部面罩织雀雄鸟的筑巢行为是否不同？（Behavioural Processes 2011，格拉斯哥大学存档）",
+        "https://eprints.gla.ac.uk/57453",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-09"
+  },
+  {
+    "tid": "T-1330",
+    "aid": "AVE-042",
+    "sys": "神经",
+    "f": "筑巢并非纯粹靠本能",
+    "d": "研究者在博茨瓦纳拍摄雄鸟筑巢，发现同一只鸟每次筑巢的方式并不完全相同，有时从右向左，有时从左向右编织，个体之间也有差异。",
+    "h": "这一发现挑战了“鸟类筑巢完全是天生本能”的传统观点。",
+    "m": "“鸟天生就会筑巢，不需要学”——经验在筑巢中起作用。",
+    "w": "如果只按遗传模板筑巢，每次方式应当相同。",
+    "src": [
+      [
+        "Feathered friends are far from bird-brained（圣安德鲁斯大学）",
+        "https://news.st-andrews.ac.uk/archive/feathered-friends-are-far-from-bird-brained/",
+        "大学"
+      ],
+      [
+        "筑巢的个体差异：南部面罩织雀雄鸟的筑巢行为是否不同？（Behavioural Processes 2011，格拉斯哥大学存档）",
+        "https://eprints.gla.ac.uk/57453",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-09"
+  },
+  {
+    "tid": "T-1331",
+    "aid": "AVE-042",
+    "sys": "神经",
+    "f": "越有经验，掉的草越少",
+    "d": "研究发现，随着筑巢经验的增加，雄鸟在编织过程中掉落草叶的次数减少；初期固定草叶的阶段行为不稳定，后续“编环”阶段的行为则更有规律。",
+    "h": "说明筑巢技能会随练习而提高，“熟能生巧”。",
+    "m": "“动物的本能行为一出生就完美”——它们也需要练习。",
+    "w": "通过反复实践改进动作的协调性和效率。",
+    "src": [
+      [
+        "论文摘要（开普敦大学动物人口统计单元织雀项目）",
+        "https://weavers.adu.org.za/newstable.php?id=133",
+        "大学"
+      ],
+      [
+        "筑巢的个体差异：南部面罩织雀雄鸟的筑巢行为是否不同？（Behavioural Processes 2011，格拉斯哥大学存档）",
+        "https://eprints.gla.ac.uk/57453",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "研究者指出，需要进一步工作确认这些变化是否涉及认知过程。",
+    "upd": "2026-12-09"
+  },
+  {
+    "tid": "T-1332",
+    "aid": "AVE-042",
+    "sys": "神经",
+    "f": "复杂的巢可能用简单规则建成？",
+    "d": "白蚁、蚂蚁等可以用简单规则建造复杂结构。研究者尝试检验织雀是否也只靠局部线索（类似“共识主动性”）等简单规则来判断何时完成筑巢。",
+    "h": "帮助区分“复杂行为”和“复杂认知”。",
+    "m": "“结构复杂说明建造者一定很聪明”——复杂结构有时可以由简单规则产生。",
+    "w": "比较不同规则模型对实际筑巢过程的解释能力。",
+    "src": [
+      [
+        "复杂的鸟巢是用简单规则建成的吗？（圣安德鲁斯大学）",
+        "https://research-portal.st-andrews.ac.uk/en/publications/are-elaborate-bird-nests-built-using-simple-rules/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-09"
+  },
+  {
+    "tid": "T-1333",
+    "aid": "REP-042",
+    "sys": "防御",
+    "f": "突然张开的“大伞”吓退敌人",
+    "d": "伞蜥颈部有一圈巨大的皮膜，平时折叠贴在身上，受到威胁时会猛然张开，形成壮观的伞状展示，用来吓退捕食者和竞争者。",
+    "h": "这种外形还启发了电影中恐龙的形象设计。",
+    "m": "“伞膜是用来散热或滑翔的”——主要用于威吓展示。",
+    "w": "突然增大的外观让对手误以为它体型更大、更危险。",
+    "src": [
+      [
+        "How the dragon got its frill（eLife 通俗摘要）",
+        "https://elifesciences.org/digests/44455/how-the-dragon-got-its-frill",
+        "论文"
+      ],
+      [
+        "How the Chlamydosaurus dragon got its frill（日内瓦大学）",
+        "https://www.unige.ch/medias/en/2019/comment-le-dragon-developpe-sa-collerette",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-09"
+  },
+  {
+    "tid": "T-1334",
+    "aid": "REP-042",
+    "sys": "生存",
+    "f": "伞膜源自胚胎的“鳃弓”",
+    "d": "日内瓦大学团队发现，伞蜥的伞膜以及支撑它的骨骼和软骨都发育自胚胎的鳃弓——在鱼类中演化为鳃支撑结构、在陆生脊椎动物中形成耳和颈部多种结构的组织带。",
+    "h": "展示了古老的胚胎结构如何被“改造”出新功能。",
+    "m": "“伞膜是从皮肤上额外长出来的”——它来自古老的鳃弓组织。",
+    "w": "舌弓外胚层没有完全与后方鳃弓融合，形成颈部褶，并在伞蜥中大幅扩张。",
+    "src": [
+      [
+        "发育中的弹性失稳导致伞蜥颈部伞膜的折叠（eLife 2019）",
+        "https://elifesciences.org/articles/44455",
+        "论文"
+      ],
+      [
+        "How the Chlamydosaurus dragon got its frill（日内瓦大学）",
+        "https://www.unige.ch/medias/en/2019/comment-le-dragon-developpe-sa-collerette",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-09"
+  },
+  {
+    "tid": "T-1335",
+    "aid": "REP-042",
+    "sys": "生存",
+    "f": "折痕是“物理力”而非“基因程序”造成的",
+    "d": "伞膜每侧有三条固定的折痕。研究发现，这些折痕并不是因为特定位置长得更快，而是伞膜皮肤均匀生长时，因边缘附着在颈部和头部受到约束，产生“弹性失稳”而自然起皱形成的。",
+    "h": "说明物理力在动物形态发生中可以起关键作用。",
+    "m": "“身体的每个形状都由基因精确设定”——有些形状由力学过程自发形成。",
+    "w": "类似一张受约束的薄片在生长中被迫起皱。",
+    "src": [
+      [
+        "发育中的弹性失稳导致伞蜥颈部伞膜的折叠（eLife 2019）",
+        "https://elifesciences.org/articles/44455",
+        "论文"
+      ],
+      [
+        "How the dragon got its frill（eLife 通俗摘要）",
+        "https://elifesciences.org/digests/44455/how-the-dragon-got-its-frill",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-09"
+  },
+  {
+    "tid": "T-1336",
+    "aid": "REP-042",
+    "sys": "生存",
+    "f": "计算机模拟重现了折痕的形成",
+    "d": "研究者利用真实的胚胎组织生长速度、厚度和硬度数据进行物理模型实验和三维计算模拟，成功重现了伞膜折痕从两条变为三条的发育过程。",
+    "h": "为“物理驱动形态发生”的观点提供了有力证据。",
+    "m": "“生物形态无法用物理模型解释”——简单的力学模型就能重现复杂褶皱。",
+    "w": "组织的均匀生长与边界约束共同决定折痕的位置和数量。",
+    "src": [
+      [
+        "发育中的弹性失稳导致伞蜥颈部伞膜的折叠（eLife 2019）",
+        "https://elifesciences.org/articles/44455",
+        "论文"
+      ],
+      [
+        "同上论文（日内瓦大学开放档案）",
+        "https://archive-ouverte.unige.ch/unige:176724",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-09"
+  },
+  {
+    "tid": "T-1337",
+    "aid": "FIS-040",
+    "sys": "繁殖",
+    "f": "天敌多的地方“早熟早育”",
+    "d": "在特立尼达的溪流中，生活在有大型捕食鱼的下游水潭里的孔雀鱼死亡率高，它们性成熟早、成熟时体型小、繁殖更频繁；而上游瀑布阻隔捕食者的水域中，孔雀鱼成熟较晚、体型更大。",
+    "h": "是研究捕食压力如何塑造生活史的经典系统。",
+    "m": "“同一种鱼在哪里都一样”——不同水潭的孔雀鱼生活史差异明显。",
+    "w": "死亡风险高时，尽早繁殖更有利于留下后代。",
+    "src": [
+      [
+        "孔雀鱼自然种群演化速率的评估（Science 1997，加州大学河滨分校存档）",
+        "https://faculty.ucr.edu/~gupy/Reznick%20edit/Publications/Science1997.pdf",
+        "论文"
+      ],
+      [
+        "Natural Selection Study Shows Animals Can Adapt Dramatically Fast（美国国家科学基金会 1997）",
+        "https://webharvest.gov/peth04/20041101121445/http:/nsf.gov/od/lpa/news/press/pr9725.htm",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-09"
+  },
+  {
+    "tid": "T-1338",
+    "aid": "FIS-040",
+    "sys": "繁殖",
+    "f": "搬家后几年内就发生演化",
+    "d": "研究者把孔雀鱼从高捕食压力的水潭移到没有大型捕食者的上游水域，几年后发现移居种群的成熟年龄和体型等性状已发生显著的遗传性变化。",
+    "h": "这是在野外用实验直接观察到自然选择的著名案例。",
+    "m": "“演化慢到人类看不见”——孔雀鱼在几年内就演化了。",
+    "w": "捕食压力的改变导致自然选择方向改变。",
+    "src": [
+      [
+        "孔雀鱼自然种群演化速率的评估（Science 1997，加州大学河滨分校存档）",
+        "https://faculty.ucr.edu/~gupy/Reznick%20edit/Publications/Science1997.pdf",
+        "论文"
+      ],
+      [
+        "加州科学院 California Wild 1997 年秋季刊关于孔雀鱼研究的报道",
+        "https://researcharchive.calacademy.org/calwild/1997fall/stories/horizons.html",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-09"
+  },
+  {
+    "tid": "T-1339",
+    "aid": "FIS-040",
+    "sys": "遗传",
+    "f": "演化速度可比化石记录快千万倍",
+    "d": "研究估算孔雀鱼性状的演化速率约为3700到45000“达尔文”（一种演化速率单位），可与人工选择相比；美国国家科学基金会称其比化石记录推断的速率快一万到一千万倍。",
+    "h": "提示仅从化石记录推断演化速度可能会产生误导。",
+    "m": "“自然界中的演化总是很慢”——在强选择下可以非常快。",
+    "w": "强烈而持续的选择压力可以迅速改变种群的遗传组成。",
+    "src": [
+      [
+        "加州科学院 California Wild 1997 年秋季刊关于孔雀鱼研究的报道",
+        "https://researcharchive.calacademy.org/calwild/1997fall/stories/horizons.html",
+        "博物馆"
+      ],
+      [
+        "Natural Selection Study Shows Animals Can Adapt Dramatically Fast（美国国家科学基金会 1997）",
+        "https://webharvest.gov/peth04/20041101121445/http:/nsf.gov/od/lpa/news/press/pr9725.htm",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "不同来源对倍数的表述不同，此处按原新闻稿记录。",
+    "upd": "2026-12-09"
+  },
+  {
+    "tid": "T-1340",
+    "aid": "FIS-040",
+    "sys": "遗传",
+    "f": "演化与生态相互影响",
+    "d": "后续研究发现，没有捕食者后孔雀鱼种群密度上升，又改变了它们自身的生存环境（如食物资源），这种“生态—演化反馈”会影响演化发生的快慢和时间进程。",
+    "h": "说明生物不仅被环境塑造，也在改变环境。",
+    "m": "“环境改变生物，生物不改变环境”——两者是双向互动的。",
+    "w": "种群密度变化引起资源竞争变化，进而改变选择压力。",
+    "src": [
+      [
+        "生态—演化反馈预测快速生活史演化的时间进程（American Naturalist 2019，不列颠哥伦比亚大学存档）",
+        "https://www.zoology.ubc.ca/edg/pdfs/Reznick2019.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-09"
+  },
+  {
+    "tid": "T-1341",
+    "aid": "AMP-040",
+    "sys": "繁殖",
+    "f": "直接产下小蟾蜍",
+    "d": "与大多数蛙类产卵不同，基汉西喷雾蟾是胎生的，直接产下发育好的小蟾蜍。",
+    "h": "在蛙类中胎生非常罕见。",
+    "m": "“青蛙蟾蜍都要经过蝌蚪阶段”——这种蟾蜍跳过了自由生活的蝌蚪期。",
+    "w": "胚胎在母体内完成发育。",
+    "src": [
+      [
+        "Nearly Extinct Toad to Be Re-Introduced Into the Wild（耶鲁大学 Yale Environment 360）",
+        "https://e360.yale.edu/digest/nearly-extinct-toad-to-be-re-introduced-into-the-wild",
+        "大学"
+      ],
+      [
+        "Extinct Toad on Exhibit at WCS's Bronx Zoo（国际野生生物保护学会）",
+        "https://programs.wcs.org/press/News-Releases/articleType/ArticleView/articleId/5009/Extinct-Toad-on-Exhibit-at-WCSs-Bronx-Zoo.aspx",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-09"
+  },
+  {
+    "tid": "T-1342",
+    "aid": "AMP-040",
+    "sys": "生存",
+    "f": "只生活在一片瀑布水雾里",
+    "d": "这种小蟾蜍原本只生活在坦桑尼亚基汉西峡谷瀑布水雾形成的约2公顷湿润区域。1999年建成的水电站大坝使流经瀑布的水量大幅减少，水雾消失，栖息地随之崩溃。",
+    "h": "是栖息地极度狭窄的物种面对开发项目时极其脆弱的典型例子。",
+    "m": "“一个物种只要还有一点栖息地就安全”——微生境改变就可能导致灭绝。",
+    "w": "失去持续水雾后，湿度和小气候发生巨变。",
+    "src": [
+      [
+        "Nearly Extinct Toad to Be Re-Introduced Into the Wild（耶鲁大学 Yale Environment 360）",
+        "https://e360.yale.edu/digest/nearly-extinct-toad-to-be-re-introduced-into-the-wild",
+        "大学"
+      ],
+      [
+        "Extinct Toad on Exhibit at WCS's Bronx Zoo（国际野生生物保护学会）",
+        "https://programs.wcs.org/press/News-Releases/articleType/ArticleView/articleId/5009/Extinct-Toad-on-Exhibit-at-WCSs-Bronx-Zoo.aspx",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-09"
+  },
+  {
+    "tid": "T-1343",
+    "aid": "AMP-040",
+    "sys": "生存",
+    "f": "被宣布“野外灭绝”",
+    "d": "野外最后一批个体在2000年代中期之后再未被发现，国际自然保护联盟于2009年将其列为“野外灭绝”，此时它只存在于动物园中。",
+    "h": "提醒人们“异地保护”有时是物种存续的最后一道防线。",
+    "m": "“灭绝了就不可能再回来”——人工种群为物种保留了希望。",
+    "w": "栖息地丧失叠加种群骤减，野外种群消失。",
+    "src": [
+      [
+        "Extinct Toad on Exhibit at WCS's Bronx Zoo（国际野生生物保护学会）",
+        "https://programs.wcs.org/press/News-Releases/articleType/ArticleView/articleId/5009/Extinct-Toad-on-Exhibit-at-WCSs-Bronx-Zoo.aspx",
+        "科研机构"
+      ],
+      [
+        "Once Extinct in the Wild, Kihansi Spray Toad Returns to Tanzania（Scientific American 博客）",
+        "https://www.scientificamerican.com/blog/extinction-countdown/once-extinct-kihansi-spray-toad-returns/",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "最后野外记录年份不同来源略有差异。",
+    "upd": "2026-12-09"
+  },
+  {
+    "tid": "T-1344",
+    "aid": "AMP-040",
+    "sys": "生存",
+    "f": "首个重返故乡的“野外灭绝”两栖动物",
+    "d": "2000年，美国布朗克斯动物园应坦桑尼亚政府邀请从峡谷中带走了约500只个体建立保种种群，部分转到托莱多动物园。经过多年繁育，2010年首批100只被送回坦桑尼亚，之后约2000只被放归在安装了人工喷淋系统的峡谷中，这是首个被重新引入原生地的“野外灭绝”两栖动物。",
+    "h": "展示了国际合作与人工繁育在物种保护中的作用。",
+    "m": "“动物园只是展示动物的地方”——它们也是物种的“诺亚方舟”。",
+    "w": "人工喷淋系统重建了蟾蜍所需的水雾微生境。",
+    "src": [
+      [
+        "Kihansi spray toads make historic return to Tanzania（世界银行 2010）",
+        "https://www.worldbank.org/en/news/press-release/2010/08/17/kihansi-spray-toads-make-historic-return-to-tanzania",
+        "政府机构"
+      ],
+      [
+        "Once Extinct in the Wild, Kihansi Spray Toad Returns to Tanzania（Scientific American 博客）",
+        "https://www.scientificamerican.com/blog/extinction-countdown/once-extinct-kihansi-spray-toad-returns/",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-09"
+  },
+  {
+    "tid": "T-1345",
+    "aid": "INS-042",
+    "sys": "运动",
+    "f": "不用腿也能弹起20多个身长",
+    "d": "叩甲仰面朝天时，能不借助腿部、仅靠胸部的铰链结构把自己弹射到超过身长20倍的高度，同时发出“咔哒”声并翻身。",
+    "h": "为设计小型跳跃机器人提供了灵感。",
+    "m": "“昆虫跳跃都靠腿”——叩甲靠胸部的“弹簧”跳起。",
+    "w": "胸部铰链储存弹性能量，瞬间释放使身体猛然弯折。",
+    "src": [
+      [
+        "伊利诺伊大学研究生院关于叩甲研究的报道",
+        "https://grad.illinois.edu/node/27432",
+        "大学"
+      ],
+      [
+        "叩甲胸部铰链的锁扣机制（普林斯顿大学存档）",
+        "https://bamlab.princeton.edu/_files/ugd/8339e9_a60370477dcf44aea71f93af382ea9c8.pdf",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "跳跃研究涉及包括本种在内的多种叩甲。",
+    "upd": "2026-12-09"
+  },
+  {
+    "tid": "T-1346",
+    "aid": "INS-042",
+    "sys": "运动",
+    "f": "像“弹跳玩具”一样急速反弹",
+    "d": "高速同步辐射X光成像显示，叩甲的弹跳分为锁扣、蓄能和释放三个阶段；铰链一侧的“钉”扣在另一侧的“唇”上，当它滑脱时，储存的能量以“突跳屈曲”的方式瞬间释放，原理与儿童的弹跳玩具相同。",
+    "h": "说明昆虫使用了与工程设计相同的基本力学原理。",
+    "m": "“小昆虫的力量全靠肌肉”——它们利用弹性结构突破肌肉的限制。",
+    "w": "肌肉缓慢蓄能，锁扣机构控制瞬间释放。",
+    "src": [
+      [
+        "非线性弹性与阻尼决定叩甲的超快动力学（PNAS 2021）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7865152/",
+        "论文"
+      ],
+      [
+        "Latch, load and release: Elastic motion makes click beetles click（伊利诺伊大学）",
+        "https://news.illinois.edu/latch-load-and-release-elastic-motion-makes-click-beetles-click-study-finds/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-09"
+  },
+  {
+    "tid": "T-1347",
+    "aid": "INS-042",
+    "sys": "运动",
+    "f": "反复弹跳也不受伤",
+    "d": "研究发现，铰链中的柔软表皮参与储存能量，而组织的阻尼作用能消耗释放后多余的能量，这解释了为什么叩甲能反复弹跳而不造成明显的身体损伤。",
+    "h": "为设计耐用的弹射装置提供了参考。",
+    "m": "“剧烈的弹射一定会损伤身体”——阻尼结构起到了保护作用。",
+    "w": "弹性储能与阻尼耗能的平衡使动作既快又安全。",
+    "src": [
+      [
+        "非线性弹性与阻尼决定叩甲的超快动力学（PNAS 2021）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7865152/",
+        "论文"
+      ],
+      [
+        "Latch, load and release: Elastic motion makes click beetles click（伊利诺伊大学）",
+        "https://news.illinois.edu/latch-load-and-release-elastic-motion-makes-click-beetles-click-study-finds/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-09"
+  },
+  {
+    "tid": "T-1348",
+    "aid": "INS-042",
+    "sys": "防御",
+    "f": "背上一对“假眼睛”",
+    "d": "东方眼斑叩甲的前胸背板上有一对带白边的大黑斑，看起来像一双大眼睛，而真正的眼睛很小、位于头部两侧。",
+    "h": "眼斑被认为可以吓唬或迷惑捕食者。",
+    "m": "“背上的大黑斑就是眼睛”——那只是图案。",
+    "w": "醒目的假眼可能让捕食者误以为面对的是更大的动物。",
+    "src": [
+      [
+        "Alaus oculatus and A. myops, Eyed Click Beetles（路易斯安那州立大学农业中心）",
+        "https://www.lsuagcenter.com/articles/page1749824030919",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "眼斑的防御功能为一般性推测。",
+    "upd": "2026-12-09"
+  },
+  {
+    "tid": "T-1349",
+    "aid": "COP-001",
+    "sys": "代谢",
+    "f": "在深海里“冬眠”半年以上",
+    "d": "夏末，飞马哲水蚤的第五期桡足幼体会中断发育，下沉到深水中进入休眠（滞育），持续约6到9个月，在黑暗寒冷的深水中降低代谢、躲避视觉捕食者，到冬末春初再上浮、成熟并产卵。",
+    "h": "其生活史与北大西洋春季浮游植物大爆发紧密同步。",
+    "m": "“微小的浮游动物都在表层生活”——它们每年会进行大规模垂直迁移。",
+    "w": "降低基础代谢，依靠体内储存的脂质维持生命。",
+    "src": [
+      [
+        "高纬度桡足类生活史中食物与储存脂质的作用及其碳封存影响（Frontiers in Marine Science 2022，NERC 存档）",
+        "https://nora.nerc.ac.uk/id/eprint/533091/1/fmars-09-928209.pdf",
+        "科研机构"
+      ],
+      [
+        "进入休眠的飞马哲水蚤的碳和脂质含量及其对北方与北极脂质泵的贡献（Frontiers in Marine Science 2022）",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2022.926462",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-09"
+  },
+  {
+    "tid": "T-1350",
+    "aid": "COP-001",
+    "sys": "代谢",
+    "f": "体内装着一个“油囊”",
+    "d": "为了度过漫长的休眠并在醒来后成熟产卵，飞马哲水蚤在春夏季大量积累脂质，储存在体内的油囊中；休眠期间它们还会分解一部分体蛋白来维持身体结构。",
+    "h": "这些富含脂质的桡足类是鲱鱼、鲸等许多海洋动物的重要食物。",
+    "m": "“小动物不需要储存能量”——它们储存了大量“过冬口粮”。",
+    "w": "脂质能量密度高，还影响个体在水中的浮力。",
+    "src": [
+      [
+        "高纬度桡足类生活史中食物与储存脂质的作用及其碳封存影响（Frontiers in Marine Science 2022，NERC 存档）",
+        "https://nora.nerc.ac.uk/id/eprint/533091/1/fmars-09-928209.pdf",
+        "科研机构"
+      ],
+      [
+        "桡足类季节性“脂质泵”促进北大西洋深海碳封存（PNAS 2015）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4593097/",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-09"
+  },
+  {
+    "tid": "T-1351",
+    "aid": "COP-001",
+    "sys": "代谢",
+    "f": "把碳带进深海的“脂质泵”",
+    "d": "研究发现，飞马哲水蚤在深水休眠时消耗脂质，相当于把表层吸收的碳输送到深海并封存。这一季节性“脂质泵”的规模可能与下沉颗粒带来的碳封存相当，而且它几乎不带走表层的营养元素。",
+    "h": "对理解海洋碳循环和气候变化有重要意义，但尚未被纳入全球气候模型。",
+    "m": "“海洋碳封存主要靠下沉的死亡残骸”——活的浮游动物也在搬运碳。",
+    "w": "脂质主要由碳和氢构成，在深水被呼吸消耗后碳留在深海。",
+    "src": [
+      [
+        "桡足类季节性“脂质泵”促进北大西洋深海碳封存（PNAS 2015）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4593097/",
+        "论文"
+      ],
+      [
+        "高纬度桡足类生活史中食物与储存脂质的作用及其碳封存影响（Frontiers in Marine Science 2022，NERC 存档）",
+        "https://nora.nerc.ac.uk/id/eprint/533091/1/fmars-09-928209.pdf",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-09"
+  },
+  {
+    "tid": "T-1352",
+    "aid": "COP-001",
+    "sys": "生存",
+    "f": "随着变暖向北极扩张",
+    "d": "研究在弗拉姆海峡发现飞马哲水蚤数量可观，估算整个物种的脂质泵约为每年1930万吨碳；随着北极变暖，它向北扩张可能部分弥补北极近缘种退缩带来的变化。",
+    "h": "物种分布的变化会影响整个海洋生态系统和碳循环。",
+    "m": "“气候变暖只会让物种减少”——有些物种会扩张分布范围。",
+    "w": "被洋流带入北极海域并在变暖条件下更易存活。",
+    "src": [
+      [
+        "进入休眠的飞马哲水蚤的碳和脂质含量及其对北方与北极脂质泵的贡献（Frontiers in Marine Science 2022）",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2022.926462",
+        "论文"
+      ],
+      [
+        "同上论文（普利茅斯海洋实验室存档）",
+        "https://plymsea.ac.uk/id/eprint/9745/1/10.3389/fmars.2022.926462/full",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-09"
   }
 ]

@@ -219,6 +219,10 @@
         [
           "第40批：新增 8 种（亚洲象、普通狨、绿头鸭、东部蓝舌石龙子、牙鲆、欧非肋突螈、非洲螳螂、巨型南极海蜘蛛），32 条特点",
           true
+        ],
+        [
+          "第41批：新增 8 种（海南长臂猿、九带犰狳、南部面罩织雀、伞蜥、孔雀鱼、基汉西喷雾蟾、东方眼斑叩甲、飞马哲水蚤），32 条特点",
+          true
         ]
       ]
     },
@@ -292,7 +296,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 72,
+      "target": 74,
       "batch": 1,
       "candidates": [
         [
@@ -582,6 +586,14 @@
         [
           "普通狨",
           "Callithrix jacchus"
+        ],
+        [
+          "海南长臂猿",
+          "Nomascus hainanus"
+        ],
+        [
+          "九带犰狳",
+          "Dasypus novemcinctus"
         ]
       ]
     },
@@ -590,7 +602,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 41,
+      "target": 42,
       "batch": 2,
       "candidates": [
         [
@@ -752,6 +764,10 @@
         [
           "绿头鸭",
           "Anas platyrhynchos"
+        ],
+        [
+          "南部面罩织雀",
+          "Ploceus velatus"
         ]
       ]
     },
@@ -760,7 +776,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 41,
+      "target": 42,
       "batch": 2,
       "candidates": [
         [
@@ -922,6 +938,10 @@
         [
           "东部蓝舌石龙子",
           "Tiliqua scincoides"
+        ],
+        [
+          "伞蜥",
+          "Chlamydosaurus kingii"
         ]
       ]
     },
@@ -935,7 +955,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 39,
+      "target": 40,
       "batch": 3,
       "candidates": [
         [
@@ -1093,6 +1113,10 @@
         [
           "牙鲆",
           "Paralichthys olivaceus"
+        ],
+        [
+          "孔雀鱼",
+          "Poecilia reticulata"
         ]
       ]
     },
@@ -1101,7 +1125,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 39,
+      "target": 40,
       "batch": 3,
       "candidates": [
         [
@@ -1259,6 +1283,10 @@
         [
           "欧非肋突螈",
           "Pleurodeles waltl"
+        ],
+        [
+          "基汉西喷雾蟾",
+          "Nectophrynoides asperginis"
         ]
       ]
     },
@@ -1267,7 +1295,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 41,
+      "target": 42,
       "batch": 4,
       "candidates": [
         [
@@ -1433,6 +1461,10 @@
         [
           "非洲螳螂",
           "Sphodromantis lineola"
+        ],
+        [
+          "东方眼斑叩甲",
+          "Alaus oculatus"
         ]
       ]
     },
@@ -1523,9 +1555,10 @@
         "裸唇纲",
         "海鞘纲",
         "倍足纲",
-        "海蜘蛛纲"
+        "海蜘蛛纲",
+        "桡足纲"
       ],
-      "target": 40,
+      "target": 41,
       "batch": 5,
       "candidates": [
         [
@@ -1683,6 +1716,10 @@
         [
           "巨型南极海蜘蛛",
           "Colossendeis megalonyx"
+        ],
+        [
+          "飞马哲水蚤",
+          "Calanus finmarchicus"
         ]
       ]
     }

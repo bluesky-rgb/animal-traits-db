@@ -9626,5 +9626,229 @@
       ]
     ],
     "upd": "2026-12-09"
+  },
+  {
+    "aid": "MAM-073",
+    "cn": "海南长臂猿",
+    "alias": "海南黑冠长臂猿",
+    "en": "Hainan gibbon",
+    "sci": "Nomascus hainanus",
+    "cls": "哺乳纲",
+    "ord": "灵长目",
+    "fam": "长臂猿科",
+    "range": "中国海南岛特有，仅见于海南热带雨林国家公园霸王岭片区",
+    "env": "热带山地雨林",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以果实、嫩叶和花为食",
+    "iucn": "极危（CR）",
+    "cn_protect": "国家一级（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "重建世界上最稀有灵长类的种群恢复动态（PMC11303811）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11303811/"
+      ],
+      [
+        "世界最稀有灵长类近期恢复与栖息地质量提升并无直接关联（Frontiers in Ecology and Evolution 2022）",
+        "https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2022.953637/pdf"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "MAM-074",
+    "cn": "九带犰狳",
+    "alias": "",
+    "en": "Nine-banded armadillo",
+    "sci": "Dasypus novemcinctus",
+    "cls": "哺乳纲",
+    "ord": "有甲目",
+    "fam": "犰狳科",
+    "range": "南美洲至美国东南部，仍在向北扩散",
+    "env": "森林、草地和灌丛，挖洞穴居",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以昆虫和其他无脊椎动物为主",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Polyembryony in Armadillos（American Scientist 1998）",
+        "https://www.americanscientist.org/article/humbled-by-evolution"
+      ],
+      [
+        "九带犰狳多胚现象的分子证据与克隆同胞的空间分布（加州大学欧文分校存档）",
+        "https://escholarship.org/content/qt8zb658jr/qt8zb658jr.pdf?t=q1vza1"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "AVE-042",
+    "cn": "南部面罩织雀（暂译）",
+    "alias": "",
+    "en": "Southern masked weaver",
+    "sci": "Ploceus velatus",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "织雀科",
+    "range": "非洲南部",
+    "env": "稀树草原、灌丛和村庄附近",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以种子和昆虫为食",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "筑巢的个体差异：南部面罩织雀雄鸟的筑巢行为是否不同？（Behavioural Processes 2011，格拉斯哥大学存档）",
+        "https://eprints.gla.ac.uk/57453"
+      ],
+      [
+        "Feathered friends are far from bird-brained（圣安德鲁斯大学）",
+        "https://news.st-andrews.ac.uk/archive/feathered-friends-are-far-from-bird-brained/"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "REP-042",
+    "cn": "伞蜥",
+    "alias": "褶伞蜥",
+    "en": "Frilled dragon",
+    "sci": "Chlamydosaurus kingii",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "鬣蜥科",
+    "range": "澳大利亚北部和新几内亚南部",
+    "env": "热带稀树林地",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以昆虫等小型动物为食",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "发育中的弹性失稳导致伞蜥颈部伞膜的折叠（eLife 2019）",
+        "https://elifesciences.org/articles/44455"
+      ],
+      [
+        "How the Chlamydosaurus dragon got its frill（日内瓦大学）",
+        "https://www.unige.ch/medias/en/2019/comment-le-dragon-developpe-sa-collerette"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "FIS-040",
+    "cn": "孔雀鱼",
+    "alias": "虹鳉",
+    "en": "Guppy",
+    "sci": "Poecilia reticulata",
+    "cls": "辐鳍鱼纲",
+    "ord": "鳉形目",
+    "fam": "花鳉科",
+    "range": "原产南美洲东北部和特立尼达岛，现被广泛引入世界各地",
+    "env": "溪流、池塘等淡水",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "杂食，以藻类、碎屑和小型无脊椎动物为食",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "孔雀鱼自然种群演化速率的评估（Science 1997，加州大学河滨分校存档）",
+        "https://faculty.ucr.edu/~gupy/Reznick%20edit/Publications/Science1997.pdf"
+      ],
+      [
+        "Natural Selection Study Shows Animals Can Adapt Dramatically Fast（美国国家科学基金会 1997）",
+        "https://webharvest.gov/peth04/20041101121445/http:/nsf.gov/od/lpa/news/press/pr9725.htm"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "AMP-040",
+    "cn": "基汉西喷雾蟾",
+    "alias": "",
+    "en": "Kihansi spray toad",
+    "sci": "Nectophrynoides asperginis",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "蟾蜍科",
+    "range": "坦桑尼亚基汉西峡谷特有",
+    "env": "瀑布水雾形成的约2公顷湿润微生境",
+    "size": "成体最长约2.9厘米",
+    "life": "资料不详",
+    "diet": "以小型昆虫为食",
+    "iucn": "野外灭绝（EW，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Kihansi spray toads make historic return to Tanzania（世界银行 2010）",
+        "https://www.worldbank.org/en/news/press-release/2010/08/17/kihansi-spray-toads-make-historic-return-to-tanzania"
+      ],
+      [
+        "Extinct Toad on Exhibit at WCS's Bronx Zoo（国际野生生物保护学会）",
+        "https://programs.wcs.org/press/News-Releases/articleType/ArticleView/articleId/5009/Extinct-Toad-on-Exhibit-at-WCSs-Bronx-Zoo.aspx"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "INS-042",
+    "cn": "东方眼斑叩甲（暂译）",
+    "alias": "眼斑叩头虫",
+    "en": "Eastern eyed click beetle",
+    "sci": "Alaus oculatus",
+    "cls": "昆虫纲",
+    "ord": "鞘翅目",
+    "fam": "叩甲科",
+    "range": "北美洲东部",
+    "env": "林地，幼虫生活在腐朽木材中",
+    "size": "美国最大的叩甲之一",
+    "life": "资料不详",
+    "diet": "幼虫捕食朽木中的其他昆虫幼虫；成虫取食植物汁液（资料不详）",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "非线性弹性与阻尼决定叩甲的超快动力学（PNAS 2021）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7865152/"
+      ],
+      [
+        "Alaus oculatus and A. myops, Eyed Click Beetles（路易斯安那州立大学农业中心）",
+        "https://www.lsuagcenter.com/articles/page1749824030919"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "COP-001",
+    "cn": "飞马哲水蚤",
+    "alias": "",
+    "en": "Calanus copepod",
+    "sci": "Calanus finmarchicus",
+    "cls": "桡足纲",
+    "ord": "哲水蚤目",
+    "fam": "哲水蚤科",
+    "range": "北大西洋亚北极海域，正向北扩展至北极边缘",
+    "env": "海洋浮游，冬季下沉到深水休眠",
+    "size": "成体约2–4毫米（资料不详）",
+    "life": "通常一年一代（资料不详）",
+    "diet": "以浮游植物（尤其是硅藻）为食",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "桡足类季节性“脂质泵”促进北大西洋深海碳封存（PNAS 2015）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4593097/"
+      ],
+      [
+        "高纬度桡足类生活史中食物与储存脂质的作用及其碳封存影响（Frontiers in Marine Science 2022，NERC 存档）",
+        "https://nora.nerc.ac.uk/id/eprint/533091/1/fmars-09-928209.pdf"
+      ]
+    ],
+    "upd": "2026-12-09"
   }
 ]
