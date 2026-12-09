@@ -20588,5 +20588,785 @@
     "st": "已核实",
     "note": "",
     "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0809",
+    "aid": "MAM-041",
+    "sys": "皮肤与体色",
+    "f": "条纹让吸血马蝇“降落失败”",
+    "d": "2019年的研究在英国一家同时饲养斑马和马的农场观察：马蝇接近和触碰斑马、马的频率差不多，但真正停落在斑马身上的次数不到马的四分之一。给马披上黑、白、黑白条纹三种外衣后，落在条纹外衣上的马蝇少得多，而马裸露的头部照样被叮。录像显示，马蝇在马身旁会减速降落，接近斑马时却不减速，常常直接撞上再飞走。",
+    "h": "马蝇会传播多种疾病，这项研究也启发了给马、牛使用条纹外衣或彩绘以减少叮咬。",
+    "m": "伪装、迷惑捕食者、社交信号、散热等常见解释都没有经受住严格实验检验，目前证据最多的是防蚊蝇叮咬。",
+    "w": "条纹并不阻止马蝇从远处被吸引，而是在最后几米干扰它们控制降落。",
+    "src": [
+      [
+        "EurekAlert（PLOS ONE 2019 新闻稿）：The stripes of a zebra deter horse flies from landing",
+        "https://www.eurekalert.org/news-releases/798118",
+        "媒体"
+      ],
+      [
+        "加州大学戴维斯分校新闻：How Zebra Stripes Disrupt Flies' Flight Patterns",
+        "https://www.ucdavis.edu/news/how-zebra-stripes-disrupt-flies-flight-patterns",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0810",
+    "aid": "MAM-041",
+    "sys": "皮肤与体色",
+    "f": "起作用的是“高对比度”",
+    "d": "2023年的研究给家马穿上印有不同图案的外衣，发现马蝇只回避高对比度的条纹，对低对比度条纹没有明显回避；研究也没有发现马蝇会被更能反射偏振光的外衣吸引。早先关于“条纹能降温”的说法，相关实验也没有找到支持。",
+    "h": "这些细节有助于设计更有效的防蝇用品。",
+    "m": "“条纹能散热”是常见说法，但实验证据不支持。",
+    "w": "研究者认为，高对比度条纹可能干扰马蝇对运动和距离的视觉判断，具体机制仍不完全清楚。",
+    "src": [
+      [
+        "PMC 2023：斑马条纹对比度与马蝇降落的实验",
+        "https://pmc.ncbi.nlm.nih.gov/articles/pmid/36700395",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "条纹干扰马蝇的具体视觉机制仍在研究中。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0811",
+    "aid": "MAM-041",
+    "sys": "运动",
+    "f": "非洲最长的陆地哺乳动物迁徙之一",
+    "d": "研究者给8头雌性斑马戴上卫星项圈，发现数千头斑马在纳米比亚和博茨瓦纳之间来回迁徙，往返的直线距离约500千米，历时数月，且连续多年重复。研究发表时，这是非洲已记录的大型哺乳动物中最长的迁徙。",
+    "h": "迁徙路线跨越多个国家，说明保护需要维持跨境的野生动物通道，而不只是保护几块孤立的保护区。",
+    "m": "人们常以为非洲最长的迁徙是塞伦盖蒂角马大迁徙；角马数量更多、路线更曲折，但这批斑马起点到终点的距离更远。",
+    "w": "研究者推测，斑马迁徙可能与雨季草场和水源的变化有关。",
+    "src": [
+      [
+        "Oryx：A newly discovered wildlife migration in Namibia and Botswana is the longest in Africa（剑桥大学出版社）",
+        "https://www.cambridge.org/core/journals/oryx/article/newly-discovered-wildlife-migration-in-namibia-and-botswana-is-the-longest-in-africa/2E54A55B5EB63E70E4FE918CDD904704",
+        "论文"
+      ],
+      [
+        "ScienceDaily（世界自然基金会新闻稿）",
+        "https://www.sciencedaily.com/releases/2014/05/140527100639.htm",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0812",
+    "aid": "MAM-041",
+    "sys": "运动",
+    "f": "“最长迁徙”的头衔有争议",
+    "d": "论文发表后，有研究者指出埃塞俄比亚和南苏丹的白耳水羚迁徙可能更长。原作者回应说，按每头斑马北上和南下实际路程相加，平均约955千米（735到1170千米），7头中有5头比对方记录的水羚更远，比较标准不同会得出不同结论。",
+    "h": "这场讨论说明“最长”“最大”这类纪录很依赖测量方法。",
+    "m": "科普中常见的“世界之最”往往只在特定定义下成立。",
+    "w": "直线距离和实际行走路程是两种不同指标，比较时需要统一标准。",
+    "src": [
+      [
+        "Oryx 通信：Namibia and Botswana's zebra migration: still the longest, but for how long?",
+        "https://www.cambridge.org/core/product/1C530D22F1E371708BF196793E938A00/core-reader",
+        "论文"
+      ],
+      [
+        "牛津大学研究库：Wildlife migration in Ethiopia and South Sudan longer than 'the longest in Africa'",
+        "https://ora.ox.ac.uk/objects/uuid:125318e7-1992-4f46-a7b2-2ecc4e00e38a",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“非洲最长迁徙”的说法存在学术争论。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0813",
+    "aid": "MAM-042",
+    "sys": "繁殖",
+    "f": "北部白犀只剩两头雌性",
+    "d": "北部白犀是白犀的一个亚种，最后一头雄性“苏丹”于2018年死亡，现在只剩一对母女Najin和Fatu，生活在肯尼亚奥佩杰塔保护区，有武装人员24小时看护。两头雌性都无法自然怀孕，这个亚种已功能性灭绝。",
+    "h": "北部白犀成为人类首次尝试用辅助生殖技术挽救一个“功能性灭绝”动物的案例。",
+    "m": "“只要还有活着的个体就能繁殖”并不成立；没有能繁殖的雄性和能怀孕的雌性，种群无法自然延续。",
+    "w": "长期盗猎犀牛角是北部白犀走向灭绝的主要原因。",
+    "src": [
+      [
+        "世界自然基金会：White rhino",
+        "https://www.worldwildlife.org/species/white-rhino?link=pic",
+        "科研机构"
+      ],
+      [
+        "莱布尼茨动物园与野生动物研究所：World's first successful embryo transfer in rhinos",
+        "https://www.izw-berlin.de/en/press-release/world-s-first-successful-embryo-transfer-in-rhinos-paves-the-way-for-saving-the-northern-white-rhinos-from-extinction.html",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0814",
+    "aid": "MAM-042",
+    "sys": "繁殖",
+    "f": "世界首例犀牛试管胚胎移植怀孕",
+    "d": "国际团队BioRescue从Fatu体内取卵，用已死亡雄性保存的精子制作了北部白犀胚胎，冷冻保存在柏林和意大利。2023年9月，团队先把两枚南部白犀试管胚胎移植给代孕母犀Curra，确认怀孕70天，这是犀牛的首例胚胎移植妊娠；但Curra在孕检前死亡。此后团队于2024年7月、2024年12月和2025年5月进行了北部白犀胚胎移植。",
+    "h": "这为挽救其他极度濒危的大型哺乳动物提供了技术路线。",
+    "m": "试管胚胎不等于物种已获拯救；即使成功产仔，种群的遗传多样性仍然极低，团队还在研究用干细胞技术补充。",
+    "w": "南部白犀与北部白犀亲缘接近，可作为代孕母亲。",
+    "src": [
+      [
+        "莱布尼茨动物园与野生动物研究所：World's first successful embryo transfer in rhinos",
+        "https://www.izw-berlin.de/en/press-release/world-s-first-successful-embryo-transfer-in-rhinos-paves-the-way-for-saving-the-northern-white-rhinos-from-extinction.html",
+        "科研机构"
+      ],
+      [
+        "IDW（莱布尼茨研究所新闻）：BioRescue scientists produced three new embryos and began embryo transfers",
+        "https://idw-online.de/en/news857070",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "北部白犀胚胎移植是否已成功怀孕，所引来源未说明，需后续更新。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0815",
+    "aid": "MAM-042",
+    "sys": "生存",
+    "f": "南部白犀：从不足百头恢复到约1.7万头",
+    "d": "南部白犀一度被认为在19世纪末灭绝，1895年在南非夸祖鲁-纳塔尔发现了一个不足100头的小种群。经过一个多世纪的保护，现在约有1.6万到1.8万头，是五种犀牛中唯一未被列为受威胁的。不过约98.8%集中在南非、纳米比亚、津巴布韦和肯尼亚四国，盗猎仍是主要威胁。",
+    "h": "这是全球最成功的大型哺乳动物保护案例之一。",
+    "m": "白犀其实是灰色的。“白”源于荷兰语“wijd（宽）”的说法流传很广，但语言学研究并未找到可靠证据。",
+    "w": "严格保护、迁地放归和私人保护区的参与，使种群逐步扩大。",
+    "src": [
+      [
+        "世界自然基金会：White rhino",
+        "https://www.worldwildlife.org/species/white-rhino?ftag=MSF0951a18",
+        "科研机构"
+      ],
+      [
+        "世界自然基金会：White rhino（分布）",
+        "https://www.worldwildlife.org/species/rhino/white-rhino/",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“白犀”名称来源仍无定论。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0816",
+    "aid": "MAM-042",
+    "sys": "生存",
+    "f": "犀牛角只是角蛋白",
+    "d": "犀牛角由角蛋白构成，和人的头发、指甲是同一种材料，核心含有钙和黑色素；它没有可靠证据显示有任何药用价值。然而对犀牛角的需求导致犀牛数量从曾经的50多万头降到约2.9万头。",
+    "h": "了解犀牛角的成分，有助于减少因误信“药效”而产生的需求。",
+    "m": "“犀牛角能治病”是没有科学依据的说法。",
+    "w": "犀牛角是皮肤的衍生物，并非骨头，前侧角蛋白生长较快，所以角会向后弯曲。",
+    "src": [
+      [
+        "圣地亚哥动物园：Behind the Horn",
+        "https://adminzoonooz.sandiegozoo.org/?p=120588",
+        "动物园/水族馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0817",
+    "aid": "AVE-026",
+    "sys": "繁殖",
+    "f": "雌燕偏爱尾巴更长的雄燕",
+    "d": "雄性家燕外侧尾羽比雌燕长得多。1988年的经典实验人为加长或剪短雄燕尾羽，发现尾巴加长的雄燕更早找到配偶，繁殖成功率更高；后来的研究还发现雌燕偏爱尾羽对称的雄燕。代价是尾巴越长，捕食效率越低。",
+    "h": "家燕的长尾一直是教科书中“性选择”的经典例子，达尔文也曾提到。",
+    "m": "性选择和自然选择可能方向相反：长尾吸引配偶，却可能降低飞行和觅食效率。",
+    "w": "长而对称的尾羽可能反映雄燕的健康状况和遗传质量。",
+    "src": [
+      [
+        "Nature 1988：Female choice selects for male sexual tail ornaments in the monogamous swallow",
+        "https://www.nature.com/articles/332640a0.pdf",
+        "论文"
+      ],
+      [
+        "PMC：Sexual selection and tail streamers in the barn swallow（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1688894",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0818",
+    "aid": "AVE-026",
+    "sys": "运动",
+    "f": "长尾巴也许主要是为了飞行",
+    "d": "另一些研究者认为，家燕尾羽的长度主要由空气动力学决定。埃克塞特大学和剑桥大学的研究认为，尾羽中被认为是“装饰”的部分在个体间几乎没有差异，长尾有助于机动飞行；雌燕选择的可能是飞行性能更好的整体尾长，而不是“好看但没用”的装饰。",
+    "h": "这场争论说明，同一个性状可能同时受到性选择和自然选择的作用。",
+    "m": "“长尾燕尾只是装饰”可能过于简单。",
+    "w": "外侧尾羽在急转弯等机动飞行中起作用，有利于在空中捕捉昆虫。",
+    "src": [
+      [
+        "Behavioral Ecology 2001：家燕和崖沙燕尾羽的飞行功能比较",
+        "https://academic.oup.com/beheco/article-pdf/12/2/157/9742063/120157.pdf",
+        "论文"
+      ],
+      [
+        "EurekAlert（埃克塞特大学/剑桥大学新闻稿）",
+        "https://www.eurekalert.org/news-releases/856279",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "家燕尾羽的功能在性选择与空气动力学两种解释之间仍有争论。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0819",
+    "aid": "AVE-026",
+    "sys": "运动",
+    "f": "从英国飞到南非过冬",
+    "d": "英国的家燕大多在南非过冬，每年3月到达英国，停留到10月，单程约1万千米。过去有人（甚至一些科学家）以为燕子冬天在池塘底下冬眠；直到20世纪初鸟类环志兴起，1912年12月在南非纳塔尔一个农场抓到一只在英国戴环的家燕，才揭开它们的去向。",
+    "h": "鸟类环志让人类第一次弄清候鸟迁徙的路线。",
+    "m": "“燕子冬天钻进水里冬眠”是历史上的误解。",
+    "w": "冬季欧洲缺少飞虫，燕子只能迁往食物充足的南半球。",
+    "src": [
+      [
+        "英国鸟类学信托新闻（2022）：Swallows have started spending the winter in Britain",
+        "https://www.bto.org/node/81869",
+        "科研机构"
+      ],
+      [
+        "英国鸟类学信托：Swallow",
+        "https://ociweb.bto.org/learn/about-birds/birdfacts/swallow",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0820",
+    "aid": "AVE-026",
+    "sys": "生存",
+    "f": "开始有家燕留在英国过冬",
+    "d": "英国鸟类学信托报告，近年有少数家燕尝试留在英国过冬，有些年份还成功了，主要出现在较温暖的英格兰南部、西南部和爱尔兰。同时，英国家燕数量自约2010年以来出现下降。",
+    "h": "这些变化被认为可能与气候变化有关，家燕成为观察候鸟应对气候变化的指标物种。",
+    "m": "“候鸟一定按固定路线迁徙”并不绝对；个别个体和种群的行为会随环境改变。",
+    "w": "冬季温度升高可能让少量飞虫存活，为留守的燕子提供食物。",
+    "src": [
+      [
+        "英国鸟类学信托：Swallow",
+        "https://bto.org/understanding-birds/birdfacts/swallow",
+        "科研机构"
+      ],
+      [
+        "英国鸟类学信托新闻（2022）：Swallows have started spending the winter in Britain",
+        "https://www.bto.org/node/81869",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "留英过冬与气候变化的关系为推测。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0821",
+    "aid": "REP-026",
+    "sys": "防御",
+    "f": "头太大，缩不进壳",
+    "d": "平胸龟头部特别大，无法缩进龟壳，这在龟类中很少见。作为替代，它的头部覆盖着坚硬的鳞甲，上喙弯曲如鹰嘴，因此得名“鹰嘴龟”。它的背甲和腹甲都很扁平，遇到危险时会迅速钻进石缝躲藏。",
+    "h": "平胸龟是平胸龟科平胸龟属唯一的物种，在龟类演化研究中很特别。",
+    "m": "人们常以为所有乌龟遇险都会把头缩进壳里，平胸龟做不到。",
+    "w": "扁平的身体适合在湍急溪流的石缝中活动和藏身。",
+    "src": [
+      [
+        "PMC 2023：海南热带雨林国家公园平胸龟研究",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10587799",
+        "论文"
+      ],
+      [
+        "香港大学生物科学学院：Platysternon megacephalum",
+        "https://biosch.hku.hk/ecology/hkreptiles/turtle/Platysternon_megacephalum.html",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0822",
+    "aid": "REP-026",
+    "sys": "运动",
+    "f": "不擅长游泳，却很会攀爬",
+    "d": "平胸龟生活在山间溪流，却不太擅长游泳；它四肢强壮、爪子锋利，能用尾巴支撑身体、用钩状喙帮忙，攀越溪中的岩石和障碍，据报道还能爬上灌木。它主要在夜间活动，有标记个体被发现移动相当远的距离。",
+    "h": "这些习性说明它对溪流结构的依赖，河道整治、修坝会破坏它的栖息地。",
+    "m": "“乌龟行动迟缓”的印象不适用于平胸龟，它在溪石间相当敏捷。",
+    "w": "长尾巴几乎与身体等长，可以作为攀爬时的支点。",
+    "src": [
+      [
+        "香港大学生物科学学院：Platysternon megacephalum",
+        "https://biosch.hku.hk/ecology/hkreptiles/turtle/Platysternon_megacephalum.html",
+        "大学"
+      ],
+      [
+        "香港自然生态网：大头龟",
+        "https://www.oasistrek.com/big_headed_turtle.php",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“能爬上灌木”来自报道，未见系统研究。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0823",
+    "aid": "REP-026",
+    "sys": "生存",
+    "f": "只生活在干净的山溪中",
+    "d": "在海南热带雨林国家公园，平胸龟主要分布在吊罗山、黎母山、五指山等地的溪流，因为它只出现在未受污染的水体中，被当作评估水系健康状况的指示物种。",
+    "h": "保护平胸龟就是保护山区溪流的水质和生态。",
+    "m": "平胸龟不适合在普通池塘或鱼缸中饲养，私自捕捉和饲养也属违法。",
+    "w": "对水质和栖息环境要求高，使它对污染和河道改变特别敏感。",
+    "src": [
+      [
+        "PMC 2023：海南热带雨林国家公园平胸龟研究",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10587799",
+        "论文"
+      ],
+      [
+        "新湖南：中方县林业局救助国家二级保护动物鹰嘴龟（2026）",
+        "https://m.voc.com.cn/rmt/article/17051645.html",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0824",
+    "aid": "REP-026",
+    "sys": "生存",
+    "f": "极危：被列入CITES附录I",
+    "d": "平胸龟被IUCN评为极危，被列入CITES附录I，是最濒危的淡水龟之一；在中国属于国家二级重点保护野生动物。它过去被认为是纯肉食，但对粪便的研究发现植物种子（如润楠属果核）占很大比例，说明它其实是杂食的。",
+    "h": "非法贸易和捕捉是平胸龟面临的主要威胁之一，私自捕捉、饲养、买卖都违法。",
+    "m": "“平胸龟只吃肉”是过去的误解，野外研究显示它也吃不少果实。",
+    "w": "一次通常只产约2枚卵，繁殖率低，难以承受捕捉压力。",
+    "src": [
+      [
+        "PMC 2023：海南热带雨林国家公园平胸龟研究",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10587799",
+        "论文"
+      ],
+      [
+        "香港大学生物科学学院：Platysternon megacephalum",
+        "https://biosch.hku.hk/ecology/hkreptiles/turtle/Platysternon_megacephalum.html",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0825",
+    "aid": "FIS-024",
+    "sys": "繁殖",
+    "f": "前半生是雌性，后半生变雄性",
+    "d": "黄鳝是雌雄同体、“先雌后雄”的鱼：从出生到第一次性成熟都是雌性，产卵后卵巢逐渐退化，体内原有的精原细胞发育成精巢，转变为雄性，而且这种转变是单向的。1944年，中国鱼类学家刘建康在世界上首次发现了黄鳝的这一特性。",
+    "h": "黄鳝已成为研究脊椎动物性别分化机制的重要模型。现在已知约6%的硬骨鱼类（约1500种）有自然性逆转现象。",
+    "m": "人们常以为动物的性别出生时就固定不变；在许多鱼类中，性别可以在一生中改变。",
+    "w": "排卵后体内雌激素水平下降，原本处于静止状态的雄性生殖细胞开始发育。",
+    "src": [
+      [
+        "水生生物学报 2025：黄鳝性逆转机理与品种培育研究进展",
+        "https://www.sciengine.com/doi/pdfView/8205088271A349BAAD1268BD7936CD14",
+        "论文"
+      ],
+      [
+        "水生生物学报：黄鳝性别转变研究",
+        "https://www.sciengine.com/doi/pdf/9E5BDACF921643328993521A6AADB7E2",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0826",
+    "aid": "FIS-024",
+    "sys": "生存",
+    "f": "又粗又大的黄鳝不是吃了避孕药",
+    "d": "市场上流传近30年的“黄鳝喂避孕药催肥”是谣言。上海市农业科学院专家解释，粗大的黄鳝往往是已完成性逆转的雄性，雄性不需耗能产卵，生长更快。农业农村部有关实验室的对比试验发现，喂避孕药的黄鳝一个月内生长速度与对照组没有显著差异，之后大批死亡，死亡率最高超过50%。",
+    "h": "这个例子说明，了解动物的生物学特性可以帮助辨别食品谣言。",
+    "m": "常见误解是“养殖黄鳝长得大一定是用了激素”。实际上主要是性别和养殖条件的差异。",
+    "w": "雌性黄鳝需要大量能量用于产卵，转为雄性后营养可集中于生长。",
+    "src": [
+      [
+        "环球网健康：黄鳝喂避孕药？谣言传了近30年",
+        "https://health.huanqiu.com/article/4RLKiK84cRR",
+        "媒体"
+      ],
+      [
+        "水生生物学报 2025：黄鳝性逆转机理与品种培育研究进展",
+        "https://www.sciengine.com/doi/pdfView/8205088271A349BAAD1268BD7936CD14",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0827",
+    "aid": "FIS-024",
+    "sys": "繁殖",
+    "f": "性逆转让人工繁育非常困难",
+    "d": "因为黄鳝先雌后雄，同一时期很难同时获得足够数量、成熟度合适的雌鱼和雄鱼，规模化人工繁育和遗传育种长期受阻，养殖苗种主要依赖野外捕捞，导致野生资源减少。近年中国学者在催产繁殖、基因编辑和雌核发育等技术上取得突破，开始培育优良品种。",
+    "h": "黄鳝在中国年养殖产量约35万吨，是重要的淡水养殖鱼类，育种突破有很大的经济意义。",
+    "m": "“养殖鱼都是人工繁殖的”并不总成立，黄鳝苗种长期大多来自野外。",
+    "w": "雌核发育等技术可以获得遗传上更纯合的群体，帮助选育稳定品种。",
+    "src": [
+      [
+        "水生生物学报 2025：黄鳝性逆转机理与品种培育研究进展",
+        "https://www.sciengine.com/doi/pdfView/8205088271A349BAAD1268BD7936CD14",
+        "论文"
+      ],
+      [
+        "水生生物学报：黄鳝减数分裂雌核发育技术研究",
+        "https://www.sciengine.com/doi/pdf/ACE5E19AC8FF4C829094B3278DE19682",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0828",
+    "aid": "FIS-024",
+    "sys": "生存",
+    "f": "已入侵美国和澳大利亚",
+    "d": "黄鳝原产东亚、东南亚和南亚，现在在澳大利亚北部和美国东南部也已发现。它们喜欢在泥中钻洞，适应力强。",
+    "h": "外来黄鳝可能与本地物种竞争、捕食本地动物，放生和随意倒弃活鱼会助长入侵。",
+    "m": "“放生是行善”并不一定，把外来物种放入野外可能造成生态破坏。",
+    "w": "能在泥洞中生活、耐受恶劣水质，使它容易在新环境中立足。",
+    "src": [
+      [
+        "水生生物学报 2025：黄鳝性逆转机理与品种培育研究进展",
+        "https://www.sciengine.com/doi/pdfView/8205088271A349BAAD1268BD7936CD14",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "对入侵地生态影响的具体数据未在本条来源中展开。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0829",
+    "aid": "AMP-024",
+    "sys": "防御",
+    "f": "遇险时露出“红肚皮”警告",
+    "d": "东方铃蟾背部是绿色或褐色带黑斑，从上方看能融入环境；受到威胁时，它会把背部向下弯成凹形、举起四肢、抬头，露出腹部和四肢下侧鲜艳的红色或橙色，这种姿势叫“铃蟾反射”（Unken reflex）。如果继续被攻击，它会翻过身露出整个红肚皮。",
+    "h": "这是动物“警戒色”和防御行为的经典例子。",
+    "m": "鲜艳的红色不是为了吸引异性，而是向捕食者发出“我有毒”的信号。",
+    "w": "背部保护色用于平时隐蔽，腹部警戒色在危险时突然展示，二者配合。",
+    "src": [
+      [
+        "史密森尼国家动物园：Oriental fire-bellied toad",
+        "https://nationalzoo.si.edu/node/6866",
+        "动物园/水族馆"
+      ],
+      [
+        "美国自然历史博物馆：Flashers（Frogs: A Chorus of Colors 展览）",
+        "https://amnh.org/exhibitions/frogs-a-chorus-of-colors/featured-frog-species/flashers",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0830",
+    "aid": "AMP-024",
+    "sys": "防御",
+    "f": "皮肤分泌刺激性乳汁",
+    "d": "东方铃蟾皮肤会分泌乳白色物质，能刺激攻击者的口腔和眼睛。人接触后应洗手，避免揉眼睛。",
+    "h": "铃蟾常被作为宠物饲养，接触后要注意清洁。",
+    "m": "铃蟾的毒性相对温和，但并非完全无害。",
+    "w": "皮肤腺体分泌物使捕食者感到不适，从而学会回避。",
+    "src": [
+      [
+        "史密森尼国家动物园：Oriental fire-bellied toad",
+        "https://nationalzoo.si.edu/node/6866",
+        "动物园/水族馆"
+      ],
+      [
+        "密歇根大学 Animal Diversity Web：Bombina orientalis",
+        "https://animaldiversity.org/accounts/Bombina_orientalis/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0831",
+    "aid": "AMP-024",
+    "sys": "感官",
+    "f": "三角形瞳孔，没有鼓膜",
+    "d": "和大多数蛙蟾不同，东方铃蟾的瞳孔呈三角形（也有描述为心形）。铃蟾属也没有鼓膜。",
+    "h": "这些特征可以帮助区分铃蟾与其他蛙类。",
+    "m": "没有鼓膜不代表听不见，铃蟾可以通过其他途径感知声音振动。",
+    "w": "瞳孔形状与动物的活动时间和视觉需要有关。",
+    "src": [
+      [
+        "史密森尼国家动物园：Oriental fire-bellied toad",
+        "https://nationalzoo.si.edu/node/6866",
+        "动物园/水族馆"
+      ],
+      [
+        "弗吉尼亚动物园：Fire-bellied Toad",
+        "https://virginiazoo.org/animal/fire-bellied-toad/",
+        "动物园/水族馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“通过其他途径感知声音”为一般推断，未在所引来源中核实。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0832",
+    "aid": "AMP-024",
+    "sys": "运动",
+    "f": "舌头不能伸出，靠扑咬捕食",
+    "d": "铃蟾属的舌头不能像大多数蛙那样弹出去粘住猎物，它们是向前跳扑、用嘴咬住猎物。东方铃蟾野外寿命估计可达约20年，圈养可达约30年。",
+    "h": "这种原始的捕食方式反映了铃蟾在蛙类演化中较早分化的地位。",
+    "m": "“青蛙都用长舌头捉虫”并不适用于所有蛙类。",
+    "w": "舌头固定在口底，无法向外翻出。",
+    "src": [
+      [
+        "弗吉尼亚动物园：Fire-bellied Toad",
+        "https://virginiazoo.org/animal/fire-bellied-toad/",
+        "动物园/水族馆"
+      ],
+      [
+        "密歇根大学 Animal Diversity Web：Bombina orientalis",
+        "https://animaldiversity.org/accounts/Bombina_orientalis/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0833",
+    "aid": "INS-026",
+    "sys": "代谢",
+    "f": "三角形银毛反射阳光、辐射散热",
+    "d": "撒哈拉银蚁身体顶部和两侧覆盖着截面呈三角形的银色细毛。2015年的研究发现，这些毛一方面大量反射可见光和近红外阳光，另一方面在中红外波段增强身体向外辐射热量，两种作用共同让蚂蚁保持较低体温。",
+    "h": "这一发现可能启发用于建筑、车辆等的被动降温材料。",
+    "m": "银色外表不只是“好看”，它是一套精巧的光学降温系统。",
+    "w": "三角形截面使光线在毛内发生全反射等光学效应，形成宽波段的反射涂层。",
+    "src": [
+      [
+        "Science 2015：Keeping cool: Enhanced optical reflection and heat dissipation in silver ants（哈佛大学）",
+        "https://murimetasurfaces.hsites.harvard.edu/resource/full-text-6",
+        "论文"
+      ],
+      [
+        "Science News：Silver ant hairs reflect sunlight, keeping Sahara dweller cool",
+        "https://www.sciencenews.org/article/silver-ant-hairs-reflect-sunlight-keeping-sahara-dweller-cool",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0834",
+    "aid": "INS-026",
+    "sys": "生存",
+    "f": "专挑一天中最热的时候出门",
+    "d": "撒哈拉银蚁在体温超过50°C时仍能觅食，地表温度可达约70°C，其临界最高温约为53.6°C。它们在正午最热的几分钟里集中出动，捡拾被热死的昆虫，活动温度区间只有约7°C（46.5°C到53.6°C）。研究者认为，选择这个时段可以避开捕食它们的蜥蜴。",
+    "h": "它被认为是已知最耐热的陆地动物之一。",
+    "m": "人们常以为沙漠动物都躲开正午的高温，银蚁却反其道而行之。",
+    "w": "蜥蜴在极端高温下也要躲避，银蚁利用这段“安全窗口”觅食。",
+    "src": [
+      [
+        "PNAS 1995：Heat shock protein synthesis and thermotolerance in Cataglyphis（苏黎世大学）",
+        "https://www.imls.uzh.ch/static/CMS_publications/wehner/literatur/pdf95/wehner19951.pdf",
+        "论文"
+      ],
+      [
+        "佛罗里达大学昆虫纪录之书第21章：Most Heat Tolerant",
+        "https://entnemdept.ufl.edu/walker/ufbir/chapters/chapter_21.shtml",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0835",
+    "aid": "INS-026",
+    "sys": "代谢",
+    "f": "出门前就备好“热休克蛋白”",
+    "d": "大多数动物在受热后才合成热休克蛋白来保护细胞，撒哈拉银蚁则在出巢前、尚未受热时就已经积累了这类蛋白；它们的蛋白质合成在45°C时仍能继续，而普通蚂蚁和果蝇在39°C就停止了。研究者认为这是一种“预适应”。",
+    "h": "这项研究帮助理解生物如何在极端高温下保护蛋白质结构。",
+    "m": "热休克蛋白通常被看作“受伤后的修复工具”，银蚁则把它当作“出门前的防护装备”。",
+    "w": "觅食时间只有几分钟，来不及在受热后再合成保护蛋白。",
+    "src": [
+      [
+        "PNAS 1995：Heat shock protein synthesis and thermotolerance in Cataglyphis（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC42345/",
+        "论文"
+      ],
+      [
+        "Journal of Experimental Biology 2017：Proteome stability, heat hardening and heat-shock protein expression profiles in Cataglyphis desert ants",
+        "https://cob.silverchair.com/jeb/article-pdf/220/9/1721/1899002/jeb154161.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0836",
+    "aid": "INS-026",
+    "sys": "运动",
+    "f": "世界上跑得最快的蚂蚁",
+    "d": "撒哈拉银蚁最高速度接近每秒1米，约为每秒108个身长，是已知最快的蚂蚁。它的腿比近缘的另一种沙漠蚁短约18%，靠极高的步频弥补；全速奔跑时六条腿会同时离地，类似“飞奔”。",
+    "h": "研究它的运动方式可为小型机器人设计提供参考。",
+    "m": "腿长不是速度的唯一决定因素，步频和步态同样重要。",
+    "w": "跑得快可以缩短在灼热沙面上暴露的时间。",
+    "src": [
+      [
+        "Science News：Saharan silver ants are the world's fastest despite relatively short legs",
+        "https://sciencenews.org/article/sahara-silver-ants-world-fastest-despite-relatively-short-legs",
+        "媒体"
+      ],
+      [
+        "美国物理联合会 Inside Science：Quicksilver Ants Break Sprint Records",
+        "https://www.aip.org/inside-science/quicksilver-ants-break-sprint-records",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0837",
+    "aid": "CRU-004",
+    "sys": "繁殖",
+    "f": "淡水里长大，到海边繁殖",
+    "d": "中华绒螯蟹是降海洄游的蟹：在淡水中生长，成熟后向下游迁移，到河口半咸水或海水中交配、产卵，幼体在河口下游发育，再逐步上溯到淡水。在英国泰晤士河，成蟹的主要下行洄游期是8月到11月初，9月至10月初最多。",
+    "h": "了解洄游时间有助于控制入侵种群，也与中国大闸蟹养殖的苗种来源有关。",
+    "m": "人们常以为螃蟹都生活在海里，中华绒螯蟹却主要生活在淡水中，只是繁殖离不开咸水。",
+    "w": "幼体需要一定盐度才能正常发育，所以成蟹必须回到河口繁殖。",
+    "src": [
+      [
+        "Management of Biological Invasions 2013：泰晤士河中华绒螯蟹洄游监测",
+        "https://doaj.org/article/a9d0cdfec119437997cc50628e1d9c19",
+        "论文"
+      ],
+      [
+        "加州鱼类和野生动物部：California's Invaders: Chinese Mitten Crab",
+        "https://wildlife.ca.gov/Conservation/Invasives/Species/Mitten-Crab",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0838",
+    "aid": "CRU-004",
+    "sys": "生存",
+    "f": "在欧洲和北美是“世界百大入侵物种”",
+    "d": "中华绒螯蟹被IUCN列为全球100种最严重的入侵物种之一，已在欧洲西北部和北美建立种群；欧盟把它列为需重点管控的入侵物种。它很可能是随船舶压舱水被带到欧洲和加州的，1953年首次在泰晤士河被记录。",
+    "h": "在原产地是美味“大闸蟹”，在异国却是生态和经济上的麻烦，体现了物种入侵的“错位”问题。",
+    "m": "同一个物种在原产地和入侵地的价值可能完全相反。",
+    "w": "适应广、繁殖力强、能借助船舶长距离扩散，是它入侵成功的原因。",
+    "src": [
+      [
+        "Management of Biological Invasions 2013：泰晤士河中华绒螯蟹洄游监测",
+        "https://doaj.org/article/a9d0cdfec119437997cc50628e1d9c19",
+        "论文"
+      ],
+      [
+        "加州鱼类和野生动物部：California's Invaders: Chinese Mitten Crab",
+        "https://wildlife.ca.gov/Conservation/Invasives/Species/Mitten-Crab",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0839",
+    "aid": "CRU-004",
+    "sys": "生存",
+    "f": "在河岸挖洞，加剧侵蚀",
+    "d": "中华绒螯蟹会在松软的河岸、堤坝和潮间带挖掘长长的洞穴，导致河岸侵蚀、水道淤积，增加洪水风险；它们还会损坏渔具，与本地物种竞争。在泰晤士河，研究者担心未加保护的河岸上蟹洞会越来越密。",
+    "h": "入侵物种的危害不仅是“吃掉本地物种”，也可能破坏河道等基础设施。",
+    "m": "小小的螃蟹也能对堤坝造成明显损害。",
+    "w": "大量个体长期在同一段河岸挖洞，削弱了土体的稳定性。",
+    "src": [
+      [
+        "Springer 2011：The Global Spread of the Chinese Mitten Crab Eriocheir sinensis",
+        "https://rd.springer.com/chapter/10.1007/978-94-007-0591-3_3",
+        "论文"
+      ],
+      [
+        "Springer 2011：泰晤士河中华绒螯蟹与鳗鱼渔业",
+        "https://dx.doi.org/10.1007%2F978-94-007-0591-3_19",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0840",
+    "aid": "CRU-004",
+    "sys": "繁殖",
+    "f": "繁殖一次后走向生命终点",
+    "d": "中华绒螯蟹一般在生命末期进行繁殖，交配产卵后体力严重耗竭、逐渐衰亡。雌蟹在河口深水处越冬，春季回到半咸水中孵化卵。",
+    "h": "这一生活史特点意味着每一只成功洄游的成蟹对种群繁衍都很重要。",
+    "m": "人们常以为螃蟹能年年繁殖，中华绒螯蟹通常一生只繁殖一季。",
+    "w": "把大量能量一次性投入繁殖，是许多短寿洄游动物的共同策略。",
+    "src": [
+      [
+        "Journal of the Marine Biological Association of the UK 1998：The alien Chinese mitten crab in the Thames catchment（普利茅斯海洋实验室）",
+        "https://plymsea.ac.uk/id/eprint/2068/1/The_alien_chinese_mitten_crab,_Eriocheir_sinensis_(Crustacea_Decapoda_Brachyura),_in_the_Thames_catchment.pdf",
+        "论文"
+      ]
+    ],
+    "st": "待核实",
+    "note": "“繁殖后衰亡”目前主要依据百科类资料，所引论文只描述了洄游与越冬，需补充直接来源。",
+    "upd": "2026-12-07"
   }
 ]

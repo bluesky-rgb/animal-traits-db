@@ -6054,5 +6054,229 @@
       ]
     ],
     "upd": "2026-12-08"
+  },
+  {
+    "aid": "MAM-041",
+    "cn": "平原斑马",
+    "alias": "普通斑马、伯切尔斑马",
+    "en": "Plains zebra / Burchell's zebra",
+    "sci": "Equus quagga",
+    "cls": "哺乳纲",
+    "ord": "奇蹄目",
+    "fam": "马科",
+    "range": "非洲东部和南部的草原与稀树草原",
+    "env": "陆地（草原、稀树草原、开阔林地）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以草为主",
+    "iucn": "近危（NT）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "PLOS ONE 2019：斑马条纹阻止马蝇降落的研究（EurekAlert 新闻稿）",
+        "https://www.eurekalert.org/news-releases/798118"
+      ],
+      [
+        "Oryx：A newly discovered wildlife migration in Namibia and Botswana is the longest in Africa",
+        "https://www.cambridge.org/core/journals/oryx/article/newly-discovered-wildlife-migration-in-namibia-and-botswana-is-the-longest-in-africa/2E54A55B5EB63E70E4FE918CDD904704"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "MAM-042",
+    "cn": "白犀",
+    "alias": "方吻犀、宽吻犀",
+    "en": "White rhinoceros",
+    "sci": "Ceratotherium simum",
+    "cls": "哺乳纲",
+    "ord": "奇蹄目",
+    "fam": "犀科",
+    "range": "南部白犀主要在南非、纳米比亚、津巴布韦和肯尼亚；北部白犀仅剩2头雌性，生活在肯尼亚奥佩杰塔保护区",
+    "env": "陆地（稀树草原、草地）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以草为主（宽而平的上唇适合啃食地面的草）",
+    "iucn": "近危（NT，整个物种）；北部白犀亚种功能性灭绝",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "世界自然基金会：White rhino",
+        "https://www.worldwildlife.org/species/white-rhino"
+      ],
+      [
+        "莱布尼茨动物园与野生动物研究所：World's first successful embryo transfer in rhinos",
+        "https://www.izw-berlin.de/en/press-release/world-s-first-successful-embryo-transfer-in-rhinos-paves-the-way-for-saving-the-northern-white-rhinos-from-extinction.html"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "AVE-026",
+    "cn": "家燕",
+    "alias": "燕子、拙燕",
+    "en": "Barn swallow",
+    "sci": "Hirundo rustica",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "燕科",
+    "range": "几乎遍布北半球繁殖，冬季迁到非洲、南亚、东南亚、南美等地；包括中国",
+    "env": "陆地（农田、村庄、城镇，常在建筑物内筑巢）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "飞行中捕食昆虫",
+    "iucn": "无危（LC）",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "英国鸟类学信托：Swallow",
+        "https://bto.org/understanding-birds/birdfacts/swallow"
+      ],
+      [
+        "Nature 1988：Female choice selects for male sexual tail ornaments in the monogamous swallow",
+        "https://www.nature.com/articles/332640a0"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "REP-026",
+    "cn": "平胸龟",
+    "alias": "鹰嘴龟、大头龟",
+    "en": "Big-headed turtle",
+    "sci": "Platysternon megacephalum",
+    "cls": "爬行纲",
+    "ord": "龟鳖目",
+    "fam": "平胸龟科",
+    "range": "中国南方（包括海南、香港），以及柬埔寨、老挝、缅甸、泰国、越南",
+    "env": "淡水（山间清澈湍急的溪流）",
+    "size": "背甲长约20厘米（香港大学资料）",
+    "life": "资料不详",
+    "diet": "杂食：鱼、蟹、蛙等，也吃果实",
+    "iucn": "极危（CR）",
+    "cn_protect": "国家二级",
+    "src": [
+      [
+        "PMC 2023：海南热带雨林国家公园平胸龟研究",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10587799"
+      ],
+      [
+        "香港大学生物科学学院：Platysternon megacephalum",
+        "https://biosch.hku.hk/ecology/hkreptiles/turtle/Platysternon_megacephalum.html"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "FIS-024",
+    "cn": "黄鳝",
+    "alias": "鳝鱼、田鳝、长鱼",
+    "en": "Asian swamp eel / Rice paddy eel",
+    "sci": "Monopterus albus",
+    "cls": "辐鳍鱼纲",
+    "ord": "合鳃鱼目",
+    "fam": "合鳃鱼科",
+    "range": "东亚、东南亚和南亚；已出现在澳大利亚北部和美国东南部",
+    "env": "淡水（稻田、池塘、沟渠的泥洞中）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "肉食：小虾、蟹、蚯蚓、昆虫等",
+    "iucn": "无危（LC）",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "水生生物学报 2025：黄鳝性逆转机理与品种培育研究进展",
+        "https://www.sciengine.com/doi/pdfView/8205088271A349BAAD1268BD7936CD14"
+      ],
+      [
+        "环球网健康：黄鳝喂避孕药？谣言传了近30年",
+        "https://health.huanqiu.com/article/4RLKiK84cRR"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "AMP-024",
+    "cn": "东方铃蟾",
+    "alias": "红肚皮蛤蟆、火腹铃蟾",
+    "en": "Oriental fire-bellied toad",
+    "sci": "Bombina orientalis",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "铃蟾科",
+    "range": "中国东北、朝鲜半岛及俄罗斯远东地区",
+    "env": "水陆两栖（缓流水体、池塘、山溪和温带森林）",
+    "size": "约4到5厘米",
+    "life": "野外估计最长约20年，圈养最长约30年（密歇根大学ADW）",
+    "diet": "昆虫等小型无脊椎动物",
+    "iucn": "无危（LC）",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "史密森尼国家动物园：Oriental fire-bellied toad",
+        "https://nationalzoo.si.edu/node/6866"
+      ],
+      [
+        "密歇根大学 Animal Diversity Web：Bombina orientalis",
+        "https://animaldiversity.org/accounts/Bombina_orientalis/"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "INS-026",
+    "cn": "撒哈拉银蚁",
+    "alias": "银蚁",
+    "en": "Saharan silver ant",
+    "sci": "Cataglyphis bombycina",
+    "cls": "昆虫纲",
+    "ord": "膜翅目",
+    "fam": "蚁科",
+    "range": "撒哈拉沙漠",
+    "env": "陆地（沙漠）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "食腐：拾取被高温热死的昆虫等节肢动物",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Science 2015：Keeping cool: Enhanced optical reflection and heat dissipation in silver ants（哈佛大学）",
+        "https://murimetasurfaces.hsites.harvard.edu/resource/full-text-6"
+      ],
+      [
+        "PNAS 1995：Heat shock protein synthesis and thermotolerance in Cataglyphis（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC42345/"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "CRU-004",
+    "cn": "中华绒螯蟹",
+    "alias": "大闸蟹、河蟹、毛蟹",
+    "en": "Chinese mitten crab",
+    "sci": "Eriocheir sinensis",
+    "cls": "软甲纲",
+    "ord": "十足目",
+    "fam": "弓蟹科",
+    "range": "原产东亚，从中国福建向北到朝鲜半岛；已入侵欧洲和北美",
+    "env": "洄游：淡水中生长，到河口半咸水和海水中繁殖",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "杂食",
+    "iucn": "未评估（NE）",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "Journal of the Marine Biological Association of the UK 1998：The alien Chinese mitten crab in the Thames catchment（普利茅斯海洋实验室）",
+        "https://plymsea.ac.uk/id/eprint/2068/1/The_alien_chinese_mitten_crab,_Eriocheir_sinensis_(Crustacea_Decapoda_Brachyura),_in_the_Thames_catchment.pdf"
+      ],
+      [
+        "加州鱼类和野生动物部：California's Invaders: Chinese Mitten Crab",
+        "https://wildlife.ca.gov/Conservation/Invasives/Species/Mitten-Crab"
+      ]
+    ],
+    "upd": "2026-12-08"
   }
 ]
