@@ -8282,5 +8282,229 @@
       ]
     ],
     "upd": "2026-12-09"
+  },
+  {
+    "aid": "MAM-061",
+    "cn": "草原田鼠",
+    "alias": "",
+    "en": "Prairie vole",
+    "sci": "Microtus ochrogaster",
+    "cls": "哺乳纲",
+    "ord": "啮齿目",
+    "fam": "仓鼠科",
+    "range": "北美洲中部草原",
+    "env": "草原和农田边缘，挖地道生活",
+    "size": "体长约13–18厘米（资料不详）",
+    "life": "资料不详",
+    "diet": "以草、根茎和种子为食",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "操纵单个基因增强乱交物种的伴侣偏好（Nature 2004，佛罗里达州立大学存档）",
+        "https://psy.fsu.edu/~wanglab/PDF-papers/2004/04.Nature.pdf"
+      ],
+      [
+        "Young: Gene holds key to vole monogamy（埃默里大学）",
+        "https://news.emory.edu/emory-report-archive/erarchive/2004/July/er%20july%2019/monogamy.html"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "MAM-062",
+    "cn": "加州海狮",
+    "alias": "",
+    "en": "California sea lion",
+    "sci": "Zalophus californianus",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "海狮科",
+    "range": "北美洲太平洋沿岸，从加拿大到墨西哥",
+    "env": "沿海水域、岩岸和海滩",
+    "size": "雄性体重可达300千克以上，雌性约100千克（资料不详）",
+    "life": "资料不详",
+    "diet": "以鱼类和乌贼为食",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Sea lion defies theory and keeps the beat（加州大学圣克鲁兹分校）",
+        "https://news.ucsc.edu/2013/04/sea-lion-beat/"
+      ],
+      [
+        "海狮的节拍同步可视为耦合振荡（Frontiers in Neuroscience 2016）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4891632/"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "AVE-036",
+    "cn": "大杜鹃",
+    "alias": "布谷鸟",
+    "en": "Common cuckoo",
+    "sci": "Cuculus canorus",
+    "cls": "鸟纲",
+    "ord": "鹃形目",
+    "fam": "杜鹃科",
+    "range": "繁殖于欧亚大陆（包括中国大部分地区），越冬于非洲和南亚",
+    "env": "林地、芦苇荡、草地等多种生境",
+    "size": "体长约32–34厘米",
+    "life": "资料不详",
+    "diet": "以昆虫为主，尤其喜食毛虫",
+    "iucn": "无危（LC）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "雌杜鹃叫声把宿主防御引向错误的敌人（Nature Ecology & Evolution 2017，剑桥大学存档）",
+        "https://core.ac.uk/download/96707153.pdf"
+      ],
+      [
+        "剑桥大学动物学系关于雌杜鹃叫声研究的介绍",
+        "https://www.zoo.cam.ac.uk/node/830"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "REP-036",
+    "cn": "沙鱼蜥",
+    "alias": "沙鱼",
+    "en": "Sandfish skink",
+    "sci": "Scincus scincus",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "石龙子科",
+    "range": "北非撒哈拉沙漠及阿拉伯半岛",
+    "env": "松软沙丘",
+    "size": "体长约10–20厘米",
+    "life": "资料不详",
+    "diet": "以昆虫等小型无脊椎动物为食",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "沙中的波动游泳：沙鱼蜥的地下运动（Science 2009，arXiv 摘要页）",
+        "https://www.arxiv.org/abs/0910.3248"
+      ],
+      [
+        "Study Reveals Sandfish Tucks Legs to Slither Like Snake Through Sand（佐治亚理工学院）",
+        "https://hg.gatech.edu/node/46266"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "FIS-034",
+    "cn": "黑鳍冰鱼",
+    "alias": "南极冰鱼",
+    "en": "Blackfin icefish",
+    "sci": "Chaenocephalus aceratus",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲈形目",
+    "fam": "鳄冰鱼科",
+    "range": "南极半岛周边及斯科舍海",
+    "env": "接近冰点的南大洋冷水，近底层",
+    "size": "平均体长约30厘米",
+    "life": "资料不详",
+    "diet": "以鱼类和磷虾等甲壳类为食",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "南极黑鳍冰鱼基因组揭示对极端环境的适应（Nature Ecology & Evolution 2019）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7307600/"
+      ],
+      [
+        "Cool adaptations to the cold（维尔茨堡大学生物中心）",
+        "https://www.biozentrum.uni-wuerzburg.de/en/news/archive/news-single/news/cool-adaptations-to-the-cold-1"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "AMP-034",
+    "cn": "加里曼丹扁头蛙",
+    "alias": "婆罗洲扁头蛙",
+    "en": "Bornean flat-headed frog",
+    "sci": "Barbourula kalimantanensis",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "铃蟾科",
+    "range": "印度尼西亚婆罗洲（加里曼丹西部）",
+    "env": "寒冷、湍急的山区溪流",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "濒危（EN，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "婆罗洲发现无肺蛙（Current Biology 2008，万隆理工学院存档）",
+        "https://sith.itb.ac.id/wp-content/uploads/sites/56/2018/01/A-lungless-frog.pdf"
+      ],
+      [
+        "同上论文（马来西亚生物多样性信息系统存档）",
+        "https://www.mybis.gov.my/pd/234"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "INS-036",
+    "cn": "高山霭灰蝶（暂译）",
+    "alias": "旧学名 Maculinea rebeli",
+    "en": "Mountain Alcon blue",
+    "sci": "Phengaris rebeli",
+    "cls": "昆虫纲",
+    "ord": "鳞翅目",
+    "fam": "灰蝶科",
+    "range": "欧洲山区",
+    "env": "长有龙胆属植物的山地草甸",
+    "size": "资料不详",
+    "life": "幼虫期约11个月以上在蚁巢中度过",
+    "diet": "幼虫早期取食龙胆花蕾，之后由寄主红蚁喂养",
+    "iucn": "资料不详（分类地位存在争议）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "蚁后发出独特声音并被蝴蝶社会寄生者模仿（Science 2009，NERC 存档）",
+        "https://nora.nerc.ac.uk/id/eprint/5291/"
+      ],
+      [
+        "Maculinea 蝴蝶模仿蚁后声音在寄主社会中获得高地位（PMC2889977）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2889977/"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "LIN-001",
+    "cn": "鸭嘴海豆芽",
+    "alias": "海豆芽、舌形贝",
+    "en": "Lingula",
+    "sci": "Lingula anatina",
+    "cls": "舌形贝纲",
+    "ord": "舌形贝目",
+    "fam": "海豆芽科",
+    "range": "西太平洋和印度洋沿岸，包括中国、日本沿海",
+    "env": "潮间带泥沙中，以肉茎在洞穴中固着",
+    "size": "壳长数厘米（资料不详）",
+    "life": "资料不详",
+    "diet": "滤食水中的微小颗粒和浮游生物",
+    "iucn": "未评估（NE）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "海豆芽基因组揭示腕足动物演化与磷酸盐生物矿化起源（Nature Communications 2015）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4595640/"
+      ],
+      [
+        "“Living Fossil” Genome Decoded（冲绳科学技术大学院大学）",
+        "https://www.oist.jp/node/21413"
+      ]
+    ],
+    "upd": "2026-12-09"
   }
 ]

@@ -195,6 +195,10 @@
         [
           "第34批：新增 8 种（甘尼森草原犬鼠、叉角羚、西丛鸦、角响尾蛇、欧洲鲫、仙琴蛙、豌豆蚜、文氏蛇尾），32 条特点",
           true
+        ],
+        [
+          "第35批：新增 8 种（草原田鼠、加州海狮、大杜鹃、沙鱼蜥、黑鳍冰鱼、加里曼丹扁头蛙、高山霭灰蝶、鸭嘴海豆芽），32 条特点",
+          true
         ]
       ]
     },
@@ -268,7 +272,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 60,
+      "target": 62,
       "batch": 1,
       "candidates": [
         [
@@ -510,6 +514,14 @@
         [
           "叉角羚",
           "Antilocapra americana"
+        ],
+        [
+          "草原田鼠",
+          "Microtus ochrogaster"
+        ],
+        [
+          "加州海狮",
+          "Zalophus californianus"
         ]
       ]
     },
@@ -518,7 +530,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 35,
+      "target": 36,
       "batch": 2,
       "candidates": [
         [
@@ -656,6 +668,10 @@
         [
           "西丛鸦",
           "Aphelocoma californica"
+        ],
+        [
+          "大杜鹃",
+          "Cuculus canorus"
         ]
       ]
     },
@@ -664,7 +680,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 35,
+      "target": 36,
       "batch": 2,
       "candidates": [
         [
@@ -802,6 +818,10 @@
         [
           "角响尾蛇",
           "Crotalus cerastes"
+        ],
+        [
+          "沙鱼蜥",
+          "Scincus scincus"
         ]
       ]
     },
@@ -815,7 +835,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 33,
+      "target": 34,
       "batch": 3,
       "candidates": [
         [
@@ -949,6 +969,10 @@
         [
           "欧洲鲫",
           "Carassius carassius"
+        ],
+        [
+          "黑鳍冰鱼",
+          "Chaenocephalus aceratus"
         ]
       ]
     },
@@ -957,7 +981,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 33,
+      "target": 34,
       "batch": 3,
       "candidates": [
         [
@@ -1091,6 +1115,10 @@
         [
           "仙琴蛙",
           "Nidirana daunchina"
+        ],
+        [
+          "加里曼丹扁头蛙",
+          "Barbourula kalimantanensis"
         ]
       ]
     },
@@ -1099,7 +1127,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 35,
+      "target": 36,
       "batch": 4,
       "candidates": [
         [
@@ -1241,6 +1269,10 @@
         [
           "豌豆蚜",
           "Acyrthosiphon pisum"
+        ],
+        [
+          "高山霭灰蝶",
+          "Phengaris rebeli"
         ]
       ]
     },
@@ -1325,9 +1357,10 @@
         "海参纲",
         "钵水母纲",
         "蛭形轮虫纲",
-        "蛇尾纲"
+        "蛇尾纲",
+        "舌形贝纲"
       ],
-      "target": 34,
+      "target": 35,
       "batch": 5,
       "candidates": [
         [
@@ -1461,6 +1494,10 @@
         [
           "文氏蛇尾",
           "Ophiomastix wendtii"
+        ],
+        [
+          "鸭嘴海豆芽",
+          "Lingula anatina"
         ]
       ]
     }
