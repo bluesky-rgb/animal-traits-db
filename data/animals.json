@@ -9178,5 +9178,229 @@
       ]
     ],
     "upd": "2026-12-09"
+  },
+  {
+    "aid": "MAM-069",
+    "cn": "高原鼠兔",
+    "alias": "黑唇鼠兔",
+    "en": "Plateau pika",
+    "sci": "Ochotona curzoniae",
+    "cls": "哺乳纲",
+    "ord": "兔形目",
+    "fam": "鼠兔科",
+    "range": "青藏高原（中国青海、西藏、四川、甘肃等）及周边",
+    "env": "海拔约3000米以上的高寒草甸，挖洞群居",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "植食，以草本植物为主，冬季在部分地区也吃牦牛粪",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "青藏高原越冬：鼠兔降低能量需求并利用牦牛粪过冬（PNAS 2021）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8325355/"
+      ],
+      [
+        "阿伯丁大学关于高原鼠兔13年研究的新闻",
+        "https://abdn.ac.uk/news/15175"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "MAM-070",
+    "cn": "藏羚",
+    "alias": "藏羚羊、chiru",
+    "en": "Tibetan antelope",
+    "sci": "Pantholops hodgsonii",
+    "cls": "哺乳纲",
+    "ord": "偶蹄目",
+    "fam": "牛科",
+    "range": "青藏高原特有（中国西藏、青海、新疆，少量在印度拉达克）",
+    "env": "海拔约4000–5000米的高寒草原和荒漠",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "植食，以禾草和莎草为食",
+    "iucn": "近危（NT，未复核最新评估）",
+    "cn_protect": "国家一级（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "藏羚基因组草图（Nature Communications 2013）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3674232/"
+      ],
+      [
+        "The genome sequence of Tibetan antelope sheds new light on high-altitude adaptation（华大基因新闻稿）",
+        "https://www.eurekalert.org/news-releases/836775"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "AVE-040",
+    "cn": "爪哇金丝燕",
+    "alias": "白巢金丝燕、食用金丝燕",
+    "en": "Edible-nest swiftlet",
+    "sci": "Aerodramus fuciphagus",
+    "cls": "鸟纲",
+    "ord": "雨燕目",
+    "fam": "雨燕科",
+    "range": "东南亚（中国南部沿海及海南岛也有分布，资料待核）",
+    "env": "海岸和岛屿的洞穴，现多在人工燕屋中繁殖",
+    "size": "体长约12–14厘米",
+    "life": "资料不详",
+    "diet": "在空中捕食小型飞虫",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "人工燕屋中白巢金丝燕的栖息与筑巢行为（Raffles Bulletin of Zoology 2013，新加坡国立大学李光前自然历史博物馆）",
+        "https://lkcnhm.nus.edu.sg/app/uploads/2017/06/s29rbz225-235.pdf"
+      ],
+      [
+        "混合物种回声定位鸟类群落中的时空资源分配（Ecology and Evolution，PMC9936513）",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9936513/"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "REP-040",
+    "cn": "犰狳环尾蜥",
+    "alias": "犰狳蜥",
+    "en": "Armadillo girdled lizard",
+    "sci": "Ouroborus cataphractus",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "环尾蜥科",
+    "range": "南非西海岸干旱地区",
+    "env": "多肉植物台地高原的岩石缝隙",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以白蚁等节肢动物为主",
+    "iucn": "资料不详（未复核IUCN评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "群居蜥蜴犰狳环尾蜥身体铠甲的成因与后果（斯泰伦博斯大学学位论文）",
+        "https://scholar.sun.ac.za/handle/10019.1/96602"
+      ],
+      [
+        "Cordylus cataphractus（密歇根大学动物多样性网站）",
+        "https://animaldiversity.org/accounts/Cordylus_cataphractus/"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "FIS-038",
+    "cn": "欧洲鳑鲏",
+    "alias": "",
+    "en": "European bitterling",
+    "sci": "Rhodeus amarus",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲤形目",
+    "fam": "鲤科",
+    "range": "欧洲中部和东部至小亚细亚",
+    "env": "有淡水蚌分布的缓流河段、湖泊和池塘",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "杂食，以藻类和小型无脊椎动物为食",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "入侵蚌类逆转了鳑鲏与蚌的宿主—寄生关系（Biology Letters 2012，PMC3391448）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3391448/"
+      ],
+      [
+        "欧洲鳑鲏对四种淡水蚌的感染动态（PMC5306149）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5306149/"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "AMP-038",
+    "cn": "泡蟾",
+    "alias": "通加拉蛙",
+    "en": "Túngara frog",
+    "sci": "Engystomops pustulosus",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "细趾蟾科",
+    "range": "墨西哥南部至南美洲北部",
+    "env": "低地森林、草地和路边的临时水坑",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以白蚁、蚂蚁等小型节肢动物为食",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "信号复杂度对循声捕蛙蝙蝠定位能力的影响（Animal Behaviour 2008，史密森学会存档）",
+        "https://repository.si.edu/items/d8714ee8-58ea-4946-8866-57ffe3b8369d/full"
+      ],
+      [
+        "泡蟾“咯咯”声由声带上的纤维团产生（Nature 2006）",
+        "https://www.nature.com/articles/441038a"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "INS-040",
+    "cn": "荣耀丽金龟（暂译）",
+    "alias": "宝石金龟",
+    "en": "Glorious beetle",
+    "sci": "Chrysina gloriosa",
+    "cls": "昆虫纲",
+    "ord": "鞘翅目",
+    "fam": "金龟科",
+    "range": "美国西南部（亚利桑那、新墨西哥、得克萨斯西部）及墨西哥北部",
+    "env": "长有刺柏的山地林地",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "成虫取食刺柏叶片（资料不详）",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "宝石甲虫圆偏振虹彩的结构起源（Science 2009，ADS 摘要）",
+        "https://ui.adsabs.harvard.edu/abs/2009Sci...325..449S"
+      ],
+      [
+        "Scientists Unlock Optical & Chemical Secrets of Jeweled Beetles（佐治亚理工学院）",
+        "https://hg.gatech.edu/node/46258"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "DIP-001",
+    "cn": "冥后真千足（暂译）",
+    "alias": "",
+    "en": "Eumillipes persephone",
+    "sci": "Eumillipes persephone",
+    "cls": "倍足纲",
+    "ord": "Polyzoniida（中文目名未统一）",
+    "fam": "Siphonotidae（中文科名未统一）",
+    "range": "西澳大利亚东戈德菲尔兹地区地下",
+    "env": "地下约60米深的岩层空隙",
+    "size": "体长约95.7毫米，宽约0.95毫米",
+    "life": "资料不详",
+    "diet": "推测以真菌等为食（资料不详）",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "第一种真正的“千足虫”——1306条腿（Scientific Reports 2021）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8677783/"
+      ],
+      [
+        "Newly Discovered Millipede Has More Than 1,000 Legs（美国物理联合会 Inside Science）",
+        "https://www.aip.org/inside-science/newly-discovered-millipede-has-more-than-1-000-legs"
+      ]
+    ],
+    "upd": "2026-12-09"
   }
 ]

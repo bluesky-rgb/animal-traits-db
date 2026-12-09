@@ -211,6 +211,10 @@
         [
           "第38批：新增 8 种（旷野白足鼠、中缅树鼩、安氏蜂鸟、纳米侏儒变色龙、七彩神仙鱼、奇异多指节蟾、大洋蟋蟀、玻璃海鞘），32 条特点",
           true
+        ],
+        [
+          "第39批：新增 8 种（高原鼠兔、藏羚、爪哇金丝燕、犰狳环尾蜥、欧洲鳑鲏、泡蟾、荣耀丽金龟、冥后真千足），32 条特点",
+          true
         ]
       ]
     },
@@ -284,7 +288,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 68,
+      "target": 70,
       "batch": 1,
       "candidates": [
         [
@@ -558,6 +562,14 @@
         [
           "中缅树鼩",
           "Tupaia belangeri chinensis"
+        ],
+        [
+          "高原鼠兔",
+          "Ochotona curzoniae"
+        ],
+        [
+          "藏羚",
+          "Pantholops hodgsonii"
         ]
       ]
     },
@@ -566,7 +578,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 39,
+      "target": 40,
       "batch": 2,
       "candidates": [
         [
@@ -720,6 +732,10 @@
         [
           "安氏蜂鸟",
           "Calypte anna"
+        ],
+        [
+          "爪哇金丝燕",
+          "Aerodramus fuciphagus"
         ]
       ]
     },
@@ -728,7 +744,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 39,
+      "target": 40,
       "batch": 2,
       "candidates": [
         [
@@ -882,6 +898,10 @@
         [
           "纳米侏儒变色龙",
           "Brookesia nana"
+        ],
+        [
+          "犰狳环尾蜥",
+          "Ouroborus cataphractus"
         ]
       ]
     },
@@ -895,7 +915,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 37,
+      "target": 38,
       "batch": 3,
       "candidates": [
         [
@@ -1045,6 +1065,10 @@
         [
           "七彩神仙鱼",
           "Symphysodon aequifasciatus"
+        ],
+        [
+          "欧洲鳑鲏",
+          "Rhodeus amarus"
         ]
       ]
     },
@@ -1053,7 +1077,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 37,
+      "target": 38,
       "batch": 3,
       "candidates": [
         [
@@ -1203,6 +1227,10 @@
         [
           "奇异多指节蟾",
           "Pseudis paradoxa"
+        ],
+        [
+          "泡蟾",
+          "Engystomops pustulosus"
         ]
       ]
     },
@@ -1211,7 +1239,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 39,
+      "target": 40,
       "batch": 4,
       "candidates": [
         [
@@ -1369,6 +1397,10 @@
         [
           "大洋蟋蟀",
           "Teleogryllus oceanicus"
+        ],
+        [
+          "荣耀丽金龟",
+          "Chrysina gloriosa"
         ]
       ]
     },
@@ -1457,9 +1489,10 @@
         "舌形贝纲",
         "有爪纲",
         "裸唇纲",
-        "海鞘纲"
+        "海鞘纲",
+        "倍足纲"
       ],
-      "target": 38,
+      "target": 39,
       "batch": 5,
       "candidates": [
         [
@@ -1609,6 +1642,10 @@
         [
           "玻璃海鞘",
           "Ciona intestinalis"
+        ],
+        [
+          "冥后真千足",
+          "Eumillipes persephone"
         ]
       ]
     }
