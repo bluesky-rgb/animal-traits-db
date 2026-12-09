@@ -7166,5 +7166,229 @@
       ]
     ],
     "upd": "2026-12-08"
+  },
+  {
+    "aid": "MAM-051",
+    "cn": "家犬",
+    "alias": "狗",
+    "en": "Domestic dog",
+    "sci": "Canis familiaris",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "犬科",
+    "range": "全球与人类共处",
+    "env": "人类居住环境",
+    "size": "因品种差异极大，体重从1千克到90千克以上",
+    "life": "约10–15年，因品种而异",
+    "diet": "杂食偏肉食，可消化淀粉",
+    "iucn": "不适用（家养动物）",
+    "cn_protect": "不适用（家养动物）",
+    "src": [
+      [
+        "Axelsson et al. 2013：The genomic signature of dog domestication reveals adaptation to a starch-rich diet（Nature，PubMed）",
+        "https://pubmed.ncbi.nlm.nih.gov/23354050/"
+      ],
+      [
+        "Kaminski et al. 2019：Evolution of facial muscle anatomy in dogs（PNAS，PubMed）",
+        "https://pubmed.ncbi.nlm.nih.gov/31209036/"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "MAM-052",
+    "cn": "白鲸",
+    "alias": "贝鲁加鲸、海中金丝雀",
+    "en": "Beluga whale",
+    "sci": "Delphinapterus leucas",
+    "cls": "哺乳纲",
+    "ord": "鲸偶蹄目",
+    "fam": "一角鲸科",
+    "range": "北极及亚北极海域，部分种群夏季进入河口（如加拿大哈德逊湾、圣劳伦斯河）",
+    "env": "冰缘海域、浅海湾和河口",
+    "size": "成体体长约3.5–5.5米，雄性更大",
+    "life": "可达50年以上",
+    "diet": "鱼类、软体动物、甲壳类，食性是小型鲸类中最多样的之一",
+    "iucn": "无危（LC，部分亚种群受威胁）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "Ellis et al. 2018：Analyses of ovarian activity reveal repeated evolution of post-reproductive lifespans in toothed whales（Scientific Reports，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6110730"
+      ],
+      [
+        "加拿大国家公园管理局：5 facts about beluga whales in Manitoba",
+        "https://pc.gc.ca/pn-np/mb/wapusk/culture/blog/beluga"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "AVE-031",
+    "cn": "家鸡",
+    "alias": "鸡",
+    "en": "Domestic chicken",
+    "sci": "Gallus gallus domesticus",
+    "cls": "鸟纲",
+    "ord": "鸡形目",
+    "fam": "雉科",
+    "range": "全球（南极洲除外）；野生祖先红原鸡分布于东南亚和中国南部",
+    "env": "人类饲养环境",
+    "size": "因品种而异，肉鸡成体约2–5千克",
+    "life": "可达5–10年，但肉鸡通常约6周龄即出栏",
+    "diet": "杂食：谷物、种子、昆虫",
+    "iucn": "不适用（家养动物）",
+    "cn_protect": "不适用（家禽）",
+    "src": [
+      [
+        "Peters et al. 2022：The biocultural origins and dispersal of domestic chickens（PNAS，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9214543"
+      ],
+      [
+        "Bennett et al. 2018：The broiler chicken as a signal of a human reconfigured biosphere（R Soc Open Sci，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6304135"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "REP-031",
+    "cn": "密西西比鳄",
+    "alias": "美洲短吻鳄",
+    "en": "American alligator",
+    "sci": "Alligator mississippiensis",
+    "cls": "爬行纲",
+    "ord": "鳄目",
+    "fam": "短吻鳄科",
+    "range": "美国东南部（北卡罗来纳州至得克萨斯州，以佛罗里达和路易斯安那最多）",
+    "env": "淡水沼泽、湖泊、河流及河口",
+    "size": "雄性通常约3.4–4.6米，雌性较小",
+    "life": "野外可达30–50年",
+    "diet": "鱼、龟、鸟类、小型哺乳动物等",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "美国鱼类及野生动物管理局1987年新闻稿：American alligator recovers（PDF）",
+        "https://www.fws.gov/sites/default/files/documents/historic-news-releases/1987/19870616A.PDF"
+      ],
+      [
+        "Farmer & Sanders 2010：Unidirectional airflow in the lungs of alligators（Science，NASA ADS）",
+        "https://ui.adsabs.harvard.edu/abs/2010Sci...327..338F"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "FIS-029",
+    "cn": "墨西哥丽脂鲤",
+    "alias": "墨西哥盲鱼、盲眼洞穴鱼",
+    "en": "Mexican tetra (blind cavefish)",
+    "sci": "Astyanax mexicanus",
+    "cls": "辐鳍鱼纲",
+    "ord": "脂鲤目",
+    "fam": "脂鲤科",
+    "range": "墨西哥东北部及美国得克萨斯州南部；洞穴种群集中在墨西哥东北部的洞穴中",
+    "env": "地表河流与地下洞穴水体两种生态型",
+    "size": "体长约8–12厘米",
+    "life": "资料不详",
+    "diet": "杂食：无脊椎动物、碎屑，洞穴种群依赖季节性冲入的有机物",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Riddle et al. 2018：Insulin resistance in cavefish as an adaptation to a nutrient-limited environment（Nature，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5989729"
+      ],
+      [
+        "Jaggard et al. 2018：Hypocretin underlies the evolution of sleep loss in the Mexican cavefish（eLife）",
+        "https://elifesciences.org/articles/32637"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "AMP-029",
+    "cn": "粗皮渍螈",
+    "alias": "粗皮蝾螈",
+    "en": "Rough-skinned newt",
+    "sci": "Taricha granulosa",
+    "cls": "两栖纲",
+    "ord": "有尾目",
+    "fam": "蝾螈科",
+    "range": "北美太平洋沿岸，从阿拉斯加东南部到加利福尼亚",
+    "env": "湿润森林及附近的池塘、湖泊和缓流",
+    "size": "全长约12–20厘米",
+    "life": "资料不详",
+    "diet": "无脊椎动物、两栖类卵和幼体",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Vaelli et al. 2020：The skin microbiome facilitates adaptive tetrodotoxin production in poisonous newts（eLife）",
+        "https://elifesciences.org/articles/53898"
+      ],
+      [
+        "Hague et al. 2020：The geographic mosaic of arms race coevolution（Evolution Letters，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7403720"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "INS-031",
+    "cn": "海伦娜闪蝶",
+    "alias": "蓝闪蝶（属的统称）",
+    "en": "Common blue morpho",
+    "sci": "Morpho helenor",
+    "cls": "昆虫纲",
+    "ord": "鳞翅目",
+    "fam": "蛱蝶科",
+    "range": "中美洲至南美洲热带地区",
+    "env": "热带雨林林下、河边",
+    "size": "翅展约12–15厘米",
+    "life": "成虫约2–3周",
+    "diet": "成虫吸食腐烂水果和树汁；幼虫取食豆科植物",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "闪蝶翅鳞虹彩的双层机制研究（J Comp Physiol A 2016，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4841846"
+      ],
+      [
+        "Vukusic & Stavenga 2009：Physical methods for investigating structural colours in biological systems（J R Soc Interface，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2706471"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "CRU-005",
+    "cn": "普通卷甲虫",
+    "alias": "鼠妇（俗称之一）、球潮虫",
+    "en": "Common pill-bug",
+    "sci": "Armadillidium vulgare",
+    "cls": "软甲纲",
+    "ord": "等足目",
+    "fam": "卷甲虫科",
+    "range": "原产地中海地区，现已随人类扩散到世界各地（包括中国）",
+    "env": "潮湿的落叶、石块和朽木下",
+    "size": "体长约1–1.8厘米",
+    "life": "约2–3年",
+    "diet": "腐烂植物、真菌等有机质",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Wolbachia 水平基因转移催生W性染色体（PNAS 2016，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5206520"
+      ],
+      [
+        "陆生等足目微生物组综述（Frontiers in Microbiology 2016，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5033963"
+      ]
+    ],
+    "upd": "2026-12-08"
   }
 ]

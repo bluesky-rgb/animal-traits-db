@@ -175,6 +175,10 @@
         [
           "第29批：新增 8 种（家马、倭黑猩猩、欧亚喜鹊、大壁虎、海七鳃鳗、非洲巨蛙、尖黑吉丁、偕老同穴），32 条特点",
           true
+        ],
+        [
+          "第30批：新增 8 种（家犬、白鲸、家鸡、密西西比鳄、墨西哥丽脂鲤、粗皮渍螈、海伦娜闪蝶、普通卷甲虫），32 条特点",
+          true
         ]
       ]
     },
@@ -248,7 +252,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 50,
+      "target": 52,
       "batch": 1,
       "candidates": [
         [
@@ -450,6 +454,14 @@
         [
           "倭黑猩猩",
           "Pan paniscus"
+        ],
+        [
+          "家犬",
+          "Canis familiaris"
+        ],
+        [
+          "白鲸",
+          "Delphinapterus leucas"
         ]
       ]
     },
@@ -458,7 +470,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 30,
+      "target": 31,
       "batch": 2,
       "candidates": [
         [
@@ -576,6 +588,10 @@
         [
           "欧亚喜鹊",
           "Pica pica"
+        ],
+        [
+          "家鸡",
+          "Gallus gallus domesticus"
         ]
       ]
     },
@@ -584,7 +600,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 30,
+      "target": 31,
       "batch": 2,
       "candidates": [
         [
@@ -702,6 +718,10 @@
         [
           "大壁虎",
           "Gekko gecko"
+        ],
+        [
+          "密西西比鳄",
+          "Alligator mississippiensis"
         ]
       ]
     },
@@ -715,7 +735,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 28,
+      "target": 29,
       "batch": 3,
       "candidates": [
         [
@@ -829,6 +849,10 @@
         [
           "海七鳃鳗",
           "Petromyzon marinus"
+        ],
+        [
+          "墨西哥丽脂鲤",
+          "Astyanax mexicanus"
         ]
       ]
     },
@@ -837,7 +861,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 28,
+      "target": 29,
       "batch": 3,
       "candidates": [
         [
@@ -951,6 +975,10 @@
         [
           "非洲巨蛙",
           "Conraua goliath"
+        ],
+        [
+          "粗皮渍螈",
+          "Taricha granulosa"
         ]
       ]
     },
@@ -959,7 +987,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 30,
+      "target": 31,
       "batch": 4,
       "candidates": [
         [
@@ -1081,6 +1109,10 @@
         [
           "尖黑吉丁",
           "Melanophila acuminata"
+        ],
+        [
+          "海伦娜闪蝶",
+          "Morpho helenor"
         ]
       ]
     },
@@ -1163,7 +1195,7 @@
         "有触手纲",
         "六放海绵纲"
       ],
-      "target": 29,
+      "target": 30,
       "batch": 5,
       "candidates": [
         [
@@ -1277,6 +1309,10 @@
         [
           "偕老同穴",
           "Euplectella aspergillum"
+        ],
+        [
+          "普通卷甲虫",
+          "Armadillidium vulgare"
         ]
       ]
     }
