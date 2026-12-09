@@ -167,6 +167,10 @@
         [
           "第27批：新增 8 种（北极狐、河马、斑胸草雀、红耳龟、斑马鱼、普通蟾蜍、亮斑扁角水虻、番红砗磲），32 条特点",
           true
+        ],
+        [
+          "第28批：新增 8 种（日本猕猴、狮、大山雀、普通束带蛇、金鱼、冠欧螈、七星瓢虫、淡海栉水母），32 条特点",
+          true
         ]
       ]
     },
@@ -240,7 +244,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 46,
+      "target": 48,
       "batch": 1,
       "candidates": [
         [
@@ -426,6 +430,14 @@
         [
           "河马",
           "Hippopotamus amphibius"
+        ],
+        [
+          "日本猕猴",
+          "Macaca fuscata"
+        ],
+        [
+          "狮",
+          "Panthera leo"
         ]
       ]
     },
@@ -434,7 +446,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 28,
+      "target": 29,
       "batch": 2,
       "candidates": [
         [
@@ -544,6 +556,10 @@
         [
           "斑胸草雀",
           "Taeniopygia guttata"
+        ],
+        [
+          "大山雀",
+          "Parus major"
         ]
       ]
     },
@@ -552,7 +568,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 28,
+      "target": 29,
       "batch": 2,
       "candidates": [
         [
@@ -662,6 +678,10 @@
         [
           "红耳龟",
           "Trachemys scripta elegans"
+        ],
+        [
+          "普通束带蛇",
+          "Thamnophis sirtalis"
         ]
       ]
     },
@@ -674,7 +694,7 @@
         "肺鱼纲",
         "腔棘鱼纲"
       ],
-      "target": 26,
+      "target": 27,
       "batch": 3,
       "candidates": [
         [
@@ -780,6 +800,10 @@
         [
           "斑马鱼",
           "Danio rerio"
+        ],
+        [
+          "金鱼",
+          "Carassius auratus"
         ]
       ]
     },
@@ -788,7 +812,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 26,
+      "target": 27,
       "batch": 3,
       "candidates": [
         [
@@ -894,6 +918,10 @@
         [
           "普通蟾蜍",
           "Bufo bufo"
+        ],
+        [
+          "冠欧螈",
+          "Triturus cristatus"
         ]
       ]
     },
@@ -902,7 +930,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 28,
+      "target": 29,
       "batch": 4,
       "candidates": [
         [
@@ -1016,6 +1044,10 @@
         [
           "亮斑扁角水虻",
           "Hermetia illucens"
+        ],
+        [
+          "七星瓢虫",
+          "Coccinella septempunctata"
         ]
       ]
     },
@@ -1094,9 +1126,10 @@
         "珊瑚纲",
         "海胆纲",
         "鳃足纲",
-        "头索纲"
+        "头索纲",
+        "有触手纲"
       ],
-      "target": 27,
+      "target": 28,
       "batch": 5,
       "candidates": [
         [
@@ -1202,6 +1235,10 @@
         [
           "番红砗磲",
           "Tridacna crocea"
+        ],
+        [
+          "淡海栉水母",
+          "Mnemiopsis leidyi"
         ]
       ]
     }

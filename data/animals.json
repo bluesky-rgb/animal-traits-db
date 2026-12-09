@@ -6718,5 +6718,229 @@
       ]
     ],
     "upd": "2026-12-08"
+  },
+  {
+    "aid": "MAM-047",
+    "cn": "日本猕猴",
+    "alias": "雪猴",
+    "en": "Japanese macaque",
+    "sci": "Macaca fuscata",
+    "cls": "哺乳纲",
+    "ord": "灵长目",
+    "fam": "猴科",
+    "range": "日本特有，分布于本州、四国、九州及部分离岛",
+    "env": "温带落叶林与亚高山森林，冬季多雪",
+    "size": "体长约50–60厘米，尾很短，雄性体重约10千克以上",
+    "life": "野外雌性可达20余年",
+    "diet": "杂食：果实、种子、树叶、树皮、昆虫等",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "京都大学：Spa therapy helps Japan's snow monkeys cope with the cold",
+        "https://www.kyoto-u.ac.jp/en/research-news/2018-04-04"
+      ],
+      [
+        "Hirata, Watanabe & Kawai 2001：\"Sweet-potato washing\" revisited（日本猴中心 PDF）",
+        "https://www.j-monkey.jp/lng/pdf/sweet-potato-washing/Hirata-2001-Sweet-potato-washing-revisited.pdf"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "MAM-048",
+    "cn": "狮",
+    "alias": "狮子、非洲狮",
+    "en": "Lion",
+    "sci": "Panthera leo",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "猫科",
+    "range": "撒哈拉以南非洲；另有一个小种群分布于印度吉尔森林",
+    "env": "稀树草原、灌丛和开阔林地",
+    "size": "雄性体重约150–250千克，雌性较轻",
+    "life": "野外约10–14年",
+    "diet": "以角马、斑马、羚羊、水牛等大型有蹄类为主",
+    "iucn": "易危（VU）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "IUCN 红色名录：Panthera leo 评估（2016，CMS 转载 PDF）",
+        "https://www.cms.int/cami/sites/default/files/document/cites-cms_aci2_inf.13_lion-iucn-red-list_e.pdf"
+      ],
+      [
+        "West & Packer 2002：Sexual selection, temperature, and the lion's mane（Science，PubMed）",
+        "https://pubmed.ncbi.nlm.nih.gov/12193785/"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "AVE-029",
+    "cn": "大山雀",
+    "alias": "白脸山雀、四喜",
+    "en": "Great tit",
+    "sci": "Parus major",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "山雀科",
+    "range": "欧洲、北非、中亚至西亚广布（东亚的远东山雀 P. minor 有时被并入本种）",
+    "env": "林地、公园、花园，常利用树洞和巢箱繁殖",
+    "size": "体长约14厘米，体重约16–21克",
+    "life": "野外平均约2–3年",
+    "diet": "繁殖期以毛虫等昆虫为主，冬季兼食种子",
+    "iucn": "无危（LC）",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "Aplin et al. 2015：Experimentally induced innovations lead to persistent culture via conformity in wild birds（Nature，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4344839"
+      ],
+      [
+        "Estók et al. 2010：Great tits search for, capture, kill and eat hibernating bats（Biology Letters，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2817260"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "REP-029",
+    "cn": "普通束带蛇",
+    "alias": "束带蛇、袜带蛇",
+    "en": "Common garter snake",
+    "sci": "Thamnophis sirtalis",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "游蛇科",
+    "range": "北美洲广布，从加拿大南部到美国大部分地区，是分布最北的北美爬行动物之一",
+    "env": "草地、湿地、林缘和水边",
+    "size": "全长一般约50–100厘米",
+    "life": "野外数年到十余年",
+    "diet": "蚯蚓、两栖类、小鱼等",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Mason & Crews 1985：Female mimicry in garter snakes（Nature）",
+        "https://www.nature.com/articles/316059a0"
+      ],
+      [
+        "Hague et al. 2020：The geographic mosaic of arms race coevolution（Evolution Letters，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7403720"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "FIS-027",
+    "cn": "金鱼",
+    "alias": "金鲫",
+    "en": "Goldfish",
+    "sci": "Carassius auratus",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲤形目",
+    "fam": "鲤科",
+    "range": "由中国本土鲫鱼驯化而来，现作为观赏鱼遍布全球",
+    "env": "池塘、湖泊与观赏水体",
+    "size": "常见10–20厘米，品种差异大",
+    "life": "可达10年以上",
+    "diet": "杂食：浮游动物、昆虫幼虫、水草与碎屑",
+    "iucn": "无危（LC）",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "Chen et al. 2020：The evolutionary origin and domestication history of goldfish（PNAS，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7703540"
+      ],
+      [
+        "Fagernes et al. 2017：Extreme anoxia tolerance in crucian carp and goldfish（Scientific Reports，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5554223"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "AMP-027",
+    "cn": "冠欧螈",
+    "alias": "大冠蝾螈、北方冠螈",
+    "en": "Great crested newt",
+    "sci": "Triturus cristatus",
+    "cls": "两栖纲",
+    "ord": "有尾目",
+    "fam": "蝾螈科",
+    "range": "欧洲中北部，从英国、法国到俄罗斯西部",
+    "env": "繁殖期在无鱼的池塘，其余时间在附近林地、草地和树篱中活动",
+    "size": "全长约15厘米，雌性略大，最大可达约18厘米",
+    "life": "野外可达十余年",
+    "diet": "水生和陆生无脊椎动物，也吃其他蝾螈的幼体",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Grossen et al. 2012：The balanced lethal system of crested newts（American Naturalist）",
+        "https://www.journals.uchicago.edu/doi/10.1086/668076"
+      ],
+      [
+        "英国政府：Great crested newts: protection, surveys and licences",
+        "https://www.gov.uk/guidance/great-crested-newts-protection-surveys-and-licences"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "INS-029",
+    "cn": "七星瓢虫",
+    "alias": "七星花大姐、红娘",
+    "en": "Seven-spot ladybird",
+    "sci": "Coccinella septempunctata",
+    "cls": "昆虫纲",
+    "ord": "鞘翅目",
+    "fam": "瓢虫科",
+    "range": "原产欧亚大陆（含中国），20世纪中期起被引入北美用于生物防治",
+    "env": "农田、草地、园林等有蚜虫的地方",
+    "size": "体长约5–8毫米",
+    "life": "成虫可存活约1年，以成虫越冬",
+    "diet": "成虫和幼虫均主要捕食蚜虫",
+    "iucn": "未评估（NE）",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "Saito et al. 2017：Investigation of hindwing folding in ladybird beetles（PNAS，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5465895"
+      ],
+      [
+        "Holloway et al. 1991：Chemical defence in ladybird beetles（Chemoecology，莱顿大学机构库）",
+        "https://scholarlypublications.universiteitleiden.nl/access/item%3A2727294/view"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "CTE-001",
+    "cn": "淡海栉水母",
+    "alias": "海核桃、美洲栉水母",
+    "en": "Warty comb jelly (sea walnut)",
+    "sci": "Mnemiopsis leidyi",
+    "cls": "有触手纲",
+    "ord": "兜水母目",
+    "fam": "Mnemiidae（中文科名未统一）",
+    "range": "原产美洲大西洋沿岸河口；1980年代起入侵黑海、亚速海、里海、地中海及北海、波罗的海",
+    "env": "沿岸和河口的浮游水层，耐受温度和盐度范围很宽",
+    "size": "体长可达约10厘米，透明",
+    "life": "资料不详",
+    "diet": "浮游动物、鱼卵和仔鱼",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "IUCN 全球入侵物种数据库：Mnemiopsis leidyi",
+        "https://www.iucngisd.org/gisd/species.php?sc=95"
+      ],
+      [
+        "Jokura et al. 2024：Rapid physiological integration of fused ctenophores（Current Biology，南丹麦大学记录）",
+        "https://portal.findresearcher.sdu.dk/da/publications/rapid-physiological-integration-of-fused-ctenophores/"
+      ]
+    ],
+    "upd": "2026-12-08"
   }
 ]
