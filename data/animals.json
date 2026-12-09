@@ -9402,5 +9402,229 @@
       ]
     ],
     "upd": "2026-12-09"
+  },
+  {
+    "aid": "MAM-071",
+    "cn": "亚洲象",
+    "alias": "",
+    "en": "Asian elephant",
+    "sci": "Elephas maximus",
+    "cls": "哺乳纲",
+    "ord": "长鼻目",
+    "fam": "象科",
+    "range": "南亚和东南亚，中国云南南部有分布",
+    "env": "热带和亚热带森林、草地",
+    "size": "亚洲最大的陆生动物",
+    "life": "资料不详",
+    "diet": "植食，以草、树叶、树皮和果实为食",
+    "iucn": "濒危（EN，未复核最新评估）",
+    "cn_protect": "国家一级（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "亚洲象的镜像自我识别（PNAS 2006）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1636577/"
+      ],
+      [
+        "Self-recognition in an Asian elephant（国际野生生物保护学会）",
+        "https://global.wcs.org/Resources/Publications/Publications-Search-II/ctl/view/mid/13340/pubid/PUB10802.aspx"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "MAM-072",
+    "cn": "普通狨",
+    "alias": "白耳狨",
+    "en": "Common marmoset",
+    "sci": "Callithrix jacchus",
+    "cls": "哺乳纲",
+    "ord": "灵长目",
+    "fam": "卷尾猴科（狨亚科）",
+    "range": "巴西东北部",
+    "env": "大西洋沿岸森林和干旱灌丛",
+    "size": "体重约300–500克（资料不详）",
+    "life": "资料不详",
+    "diet": "以树胶、昆虫和果实为食",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "幼年狨猴与父母的轮流发声塑造其叫声（Phil Trans R Soc B 2016，PMC4843608）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4843608/"
+      ],
+      [
+        "幼年狨猴通过社会强化学习发声（Current Biology 2017，普林斯顿大学）",
+        "https://collaborate.princeton.edu/en/publications/vocal-learning-via-social-reinforcement-by-infant-marmoset-monkey/"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "AVE-041",
+    "cn": "绿头鸭",
+    "alias": "野鸭",
+    "en": "Mallard",
+    "sci": "Anas platyrhynchos",
+    "cls": "鸟纲",
+    "ord": "雁形目",
+    "fam": "鸭科",
+    "range": "北半球广布（包括中国大部分地区），是多数家鸭的祖先",
+    "env": "湖泊、河流、湿地和城市公园水域",
+    "size": "体长约50–65厘米",
+    "life": "资料不详",
+    "diet": "杂食，以水生植物、种子和小型无脊椎动物为食",
+    "iucn": "无危（LC）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "半醒以防捕食风险（Nature 1999）",
+        "https://www.nature.com/articles/17037"
+      ],
+      [
+        "捕食风险下鸟类单半球睡眠的灵活控制（俄克拉何马州立大学学者库）",
+        "https://scholars.okstate.edu/en/publications/facultative-control-of-avian-unihemispheric-sleep-under-the-risk-/"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "REP-041",
+    "cn": "东部蓝舌石龙子",
+    "alias": "蓝舌蜥",
+    "en": "Common blue-tongued skink",
+    "sci": "Tiliqua scincoides",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "石龙子科",
+    "range": "澳大利亚北部和东部、新几内亚及印度尼西亚东部",
+    "env": "草地、林地和郊区花园",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "杂食，以昆虫、蜗牛、花和果实为食",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "为什么是蓝舌头？蜥蜴可能基于紫外的威吓展示（Behavioral Ecology and Sociobiology 2018，麦考瑞大学）",
+        "https://researchers.mq.edu.au/en/publications/why-blue-tongue-a-potential-uv-based-deimatic-display-in-a-lizard/"
+      ],
+      [
+        "蓝舌石龙子舌面反射及其视觉意义（Naturwissenschaften 2015）",
+        "https://link.springer.com/10.1007/s00114-015-1293-4"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "FIS-039",
+    "cn": "牙鲆",
+    "alias": "褐牙鲆、比目鱼",
+    "en": "Japanese flounder",
+    "sci": "Paralichthys olivaceus",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲽形目",
+    "fam": "牙鲆科",
+    "range": "西北太平洋，包括中国黄渤海、东海及日本、朝鲜半岛沿海",
+    "env": "沿岸沙泥底",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "肉食，以小鱼和甲壳类为食",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "牙鲆基因组与转录组揭示比目鱼不对称的成因（Nature Genetics 2017）",
+        "https://dx.doi.org/10.1038/ng.3732"
+      ],
+      [
+        "Why the flounder is flat（维尔茨堡大学）",
+        "https://www.biozentrum.uni-wuerzburg.de/en/news/archive/news-single/news/why-the-flounder-is-flat-1/"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "AMP-039",
+    "cn": "欧非肋突螈",
+    "alias": "西班牙肋突螈、尖肋螈",
+    "en": "Iberian ribbed newt",
+    "sci": "Pleurodeles waltl",
+    "cls": "两栖纲",
+    "ord": "有尾目",
+    "fam": "蝾螈科",
+    "range": "伊比利亚半岛和摩洛哥",
+    "env": "池塘、水沟和缓流水域",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以水生无脊椎动物和小型动物为食",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "伤己以伤敌：肋突螈奇特防御机制的新认识（Journal of Zoology 2010）",
+        "https://pure.fh-ooe.at/en/publications/hurt-yourself-to-hurt-your-enemy-new-insights-on-the-function-of-/"
+      ],
+      [
+        "Defense Mechanisms of the Spanish Ribbed Newt（Caudata.org 综述）",
+        "https://caudata.org/cc/articles/Pleurodeles_defense.shtml"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "INS-041",
+    "cn": "非洲螳螂（暂译）",
+    "alias": "",
+    "en": "African mantis",
+    "sci": "Sphodromantis lineola",
+    "cls": "昆虫纲",
+    "ord": "螳螂目",
+    "fam": "螳科",
+    "range": "非洲",
+    "env": "草地和灌丛",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "伏击捕食昆虫",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "用3D昆虫影院证明昆虫的立体视觉（Scientific Reports 2016）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4703989/"
+      ],
+      [
+        "New form of 3D vision discovered in praying mantis（纽卡斯尔大学）",
+        "https://www.ncl.ac.uk/press/articles/archive/2018/02/newformof3dvisiondiscoveredinprayingmantis/"
+      ]
+    ],
+    "upd": "2026-12-09"
+  },
+  {
+    "aid": "PYC-001",
+    "cn": "巨型南极海蜘蛛（暂译）",
+    "alias": "",
+    "en": "Antarctic giant sea spider",
+    "sci": "Colossendeis megalonyx",
+    "cls": "海蜘蛛纲",
+    "ord": "海蜘蛛目",
+    "fam": "Colossendeidae（中文科名未统一）",
+    "range": "南大洋及周边冷水海域",
+    "env": "海底",
+    "size": "腿展可达数十厘米（资料不详）",
+    "life": "资料不详",
+    "diet": "以吻吸食软体无脊椎动物的组织",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "海蜘蛛的呼吸性肠道蠕动（Current Biology 2017，蒙大拿大学）",
+        "https://umimpact.umt.edu/en/publications/respiratory-gut-peristalsis-by-sea-spiders/"
+      ],
+      [
+        "Sea spiders move oxygen with pumping guts (not hearts)（Cell Press 新闻稿，ScienceDaily）",
+        "https://www.sciencedaily.com/releases/2017/07/170710122947.htm"
+      ]
+    ],
+    "upd": "2026-12-09"
   }
 ]
