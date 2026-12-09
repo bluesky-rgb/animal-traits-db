@@ -21368,5 +21368,820 @@
     "st": "待核实",
     "note": "“繁殖后衰亡”目前主要依据百科类资料，所引论文只描述了洄游与越冬，需补充直接来源。",
     "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0841",
+    "aid": "MAM-043",
+    "sys": "遗传",
+    "f": "小熊猫其实是两个物种",
+    "d": "2020年中国科学院团队对数十只野生小熊猫做全基因组、线粒体和Y染色体分析，支持把小熊猫分为中华小熊猫和喜马拉雅小熊猫两个系统发育种，两者大约在25万年前分化，分界线是雅鲁藏布江，而不是过去常认为的怒江。",
+    "h": "物种划分直接决定保护单元：两个种需要分别评估和管理，跨种混合繁育可能削弱各自的遗传独特性。",
+    "m": "“小熊猫只有一种，只是两个亚种外观略有差别”——基因组证据显示两者已是独立演化的谱系。",
+    "w": "大河峡谷构成地理屏障，两侧种群长期隔离，基因流中断后逐渐积累遗传差异。",
+    "src": [
+      [
+        "Hu et al. 2020：Genomic evidence for two phylogenetic species in red pandas（Science Advances，PubMed）",
+        "https://pubmed.ncbi.nlm.nih.gov/32133395/",
+        "论文"
+      ],
+      [
+        "中国科学院：小熊猫分为两个物种（EurekAlert 新闻稿）",
+        "https://www.eurekalert.org/news-releases/631070",
+        "媒体"
+      ],
+      [
+        "Hu et al. 2020 摘要（NASA ADS）",
+        "https://ui.adsabs.harvard.edu/abs/2020SciA....6.5751H/abstract",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "分界河流的划定基于该研究的取样；部分学者仍按亚种处理，IUCN 目前仍按单一物种评估。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0842",
+    "aid": "MAM-043",
+    "sys": "遗传",
+    "f": "喜马拉雅小熊猫遗传状况更差",
+    "d": "同一研究发现，喜马拉雅小熊猫的遗传多样性低于中华小熊猫，并携带更高的遗传负荷（有害突变累积），提示其种群更脆弱。",
+    "h": "遗传多样性是种群应对疾病和环境变化的“储备”；这类基因组指标可帮助确定保护优先级。",
+    "m": "“数量看起来还行就说明种群健康”——种群数量和遗传健康度不是一回事。",
+    "w": "种群小且长期隔离时，近亲繁殖和遗传漂变会降低多样性，使有害突变更难被淘汰。",
+    "src": [
+      [
+        "Hu et al. 2020：Genomic evidence for two phylogenetic species in red pandas（Science Advances，PubMed）",
+        "https://pubmed.ncbi.nlm.nih.gov/32133395/",
+        "论文"
+      ],
+      [
+        "中国科学院：小熊猫分为两个物种（EurekAlert 新闻稿）",
+        "https://www.eurekalert.org/news-releases/631070",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0843",
+    "aid": "MAM-043",
+    "sys": "运动",
+    "f": "“伪拇指”最初可能是为爬树演化的",
+    "d": "小熊猫前掌有一块增大的桡侧籽骨，形成可对握的“伪拇指”。化石研究认为，它在小熊猫的祖先中可能先用于树上攀爬抓握，之后才被用于抓握竹子；它与大熊猫的伪拇指是各自独立演化的。",
+    "h": "这是“扩展适应”（功能挪用）的经典例子：一个结构最初演化出的用途，未必是它今天的主要用途。",
+    "m": "“小熊猫的伪拇指是为吃竹子而生的”——化石证据提示其最初功能更可能与攀爬有关。",
+    "w": "籽骨原本是肌腱中的小骨，增大后在掌侧形成支点，可配合其他指头夹住细枝或竹秆。",
+    "src": [
+      [
+        "Salesa et al. 2006：Evidence of a false thumb in a fossil carnivore clarifies the evolution of pandas（PNAS，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1326154/",
+        "论文"
+      ],
+      [
+        "小熊猫前肢桡侧籽骨解剖研究（Journal of Anatomy，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2049003/",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“先为攀爬、后用于竹子”是基于化石近亲 Simocyon 的推断。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0844",
+    "aid": "MAM-043",
+    "sys": "代谢",
+    "f": "与大熊猫在基因组上“殊途同归”",
+    "d": "2017年比较基因组研究发现，大熊猫和小熊猫虽然亲缘关系很远，却在与肢体发育相关的基因（如 DYNC2H1、PCNT）以及营养利用相关基因上出现了趋同的适应性变化，与两者都以竹子为主食、都有伪拇指相对应。",
+    "h": "趋同演化研究能帮助识别与特定性状真正相关的基因，对理解骨骼发育等基础生物学有参考价值。",
+    "m": "“小熊猫是大熊猫的近亲”——两者分属不同的科，相似性主要来自趋同演化。",
+    "w": "相似的食物和取食方式带来相似的选择压力，在不同谱系中独立筛选出功能相近的基因变化。",
+    "src": [
+      [
+        "Hu et al. 2017：Comparative genomics reveals convergent evolution between the bamboo-eating giant and red pandas（PNAS，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5293045/",
+        "论文"
+      ],
+      [
+        "Nature 新闻：Pandas' fake thumbs evolved in parallel",
+        "https://www.nature.com/articles/nature.2017.21300",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0845",
+    "aid": "MAM-044",
+    "sys": "生存",
+    "f": "在原产地消失、靠海外圈养种群延续",
+    "d": "麋鹿约在1900年前后在中国本土消失，物种依靠英国乌邦寺（Woburn Abbey）贝德福德公爵收集的少量个体延续下来；今天全世界的麋鹿都源自这一小批祖先。",
+    "h": "说明迁地保护（动物园、私人保种）在物种野外灭绝时可以成为最后的“备份”。",
+    "m": "“麋鹿一直生活在中国野外”——它曾在原产地完全消失，现在的种群都是重引入的。",
+    "w": "极少数奠基个体意味着严重的遗传瓶颈，但麋鹿种群在此后仍得以恢复增长。",
+    "src": [
+      [
+        "中国麋鹿重引入种群数量变化研究（野生动物学报 2020，DOAJ）",
+        "https://doaj.org/article/9247a96e907746f58578055f67b2882a",
+        "论文"
+      ],
+      [
+        "中国生态系统研究网络：麋鹿相关资料（PDF）",
+        "https://www.cern.ac.cn/manage/ewebeditor/uploadfile/20051229163016394.pdf",
+        "科研机构"
+      ],
+      [
+        "China Daily：Here are Milu deer",
+        "https://www.chinadaily.com.cn/a/201908/23/WS5d5fc351a310cf3e35567995.html",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "南海子皇家猎苑的最后一群因1900年战乱灭绝；第十一世贝德福德公爵收集18只的说法来自媒体与科普资料，未核对原始档案。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0846",
+    "aid": "MAM-044",
+    "sys": "繁殖",
+    "f": "重引入后种群快速增长",
+    "d": "1985年起麋鹿从英国陆续回到中国（北京南海子、江苏大丰等地）。研究统计，中国麋鹿从最初的79只增长到2018年底近7000只；另一研究称到2020年9月已超过8000只，其中江苏大丰是最大的种群。",
+    "h": "麋鹿常被视为中国重引入保护的成功案例，其经验被用于其他物种的放归规划。",
+    "m": "“重引入就是把动物放出去”——实际上需要先圈养扩群、再半散放、最后野放，历时数十年。",
+    "w": "食物充足、缺少天敌的保护区环境，加上较高的繁殖率，使种群呈快速增长。",
+    "src": [
+      [
+        "中国麋鹿重引入种群数量变化研究（野生动物学报 2020，DOAJ）",
+        "https://doaj.org/article/9247a96e907746f58578055f67b2882a",
+        "论文"
+      ],
+      [
+        "中国麋鹿种群现状研究（生态学报）",
+        "https://www.ecologica.cn/stxb/article/pdf/stxb202105131250",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "各地首批引入数量（如南海子22只、大丰39只）来自媒体报道；不同文献统计口径和年份不同。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0847",
+    "aid": "MAM-044",
+    "sys": "生存",
+    "f": "洪水“放生”出的长江野生种群",
+    "d": "湖北石首麋鹿保护区1993–1994年从北京南海子引入64头麋鹿，放入不投喂的长江故道湿地自然放养，1995年出生了首批幼仔。1998年长江特大洪水冲走34头麋鹿，部分游过长江，在杨波坦、三合垸和湖南洞庭湖等芦苇湿地定居繁衍，形成了真正的野生种群；2017年航拍在11处共记录到320头。",
+    "h": "一次意外的洪水成为物种自然扩散的起点，说明连通的湿地廊道对大型动物恢复很重要。",
+    "m": "“重引入的动物离开保护区就活不下去”——长江中游的扩散种群已在野外自行繁衍多年。",
+    "w": "长江古河道和沿岸芦苇湿地与麋鹿的历史生境相似，个体沿河道由西向东扩散建群。",
+    "src": [
+      [
+        "长江中游野生麋鹿种群调查（野生动物学报 2018，DOAJ）",
+        "https://www.doaj.org/article/169939d9324a4491a4a1a530eecacfea",
+        "论文"
+      ],
+      [
+        "湖北日报：亲历者见证中国麋鹿保护（极目新闻）",
+        "https://www.ctdsb.net/c1676_202512/2608498.html",
+        "媒体"
+      ],
+      [
+        "新华网：长江故道 麋鹿天堂",
+        "https://www.news.cn/photo/20260424/09856c0180fe44adb5ae084ebbec8351/c.html?page=1",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "1995年首批幼仔和引入批次数来自媒体；新华网2026年报道称保护区三批共引入94头（含2002年一批），截至2025年底核心种群2901头，各报道统计口径不同。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0848",
+    "aid": "MAM-044",
+    "sys": "生存",
+    "f": "“四不像”的名字与发现史",
+    "d": "麋鹿俗称“四不像”，传统说法是它像牛的蹄、骆驼的颈、鹿的角、驴的尾，却又都不是。19世纪后期，世界上最后一群麋鹿养在北京南苑皇家猎苑；1865年法国传教士谭卫道（Armand David）在那里获得标本送往巴黎，1866年由米尔恩-爱德华兹正式描述，英文名 Père David's deer 即由此而来。",
+    "h": "麋鹿的发现和流失史把博物学、动物园保种和近代历史联系在一起。",
+    "m": "“四不像是几种动物的杂交”——它是鹿科麋鹿属唯一现存的独立物种。",
+    "w": "其角的分叉方式与多数鹿不同，加上长尾、宽蹄，使外形显得“不像”常见的鹿。",
+    "src": [
+      [
+        "曼彻斯特博物馆多语种展品说明：麋鹿",
+        "https://multilingualmuseum.manchester.ac.uk/object-translation/麋鹿-3/",
+        "博物馆"
+      ],
+      [
+        "1911年《大英百科全书》：Père David's Deer（Wikisource）",
+        "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/P%C3%A8re_David%27s_Deer",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“四不像”具体指哪四种动物有不同版本（也有“面似马”之说）；近年中国保护机构推动在国际上使用中文音译名“Milu”。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0849",
+    "aid": "AVE-027",
+    "sys": "皮肤与体色",
+    "f": "“丹顶”是裸露的红色皮肤",
+    "d": "丹顶鹤头顶的红色并非羽毛，而是一块裸露的皮肤，繁殖季节会变得更加鲜艳；幼鸟头顶覆盖灰褐色羽毛，还没有红冠。",
+    "h": "裸露皮肤颜色随状态变化，是研究鸟类信号与健康状况的一个窗口。",
+    "m": "“红顶是红色羽毛”“红顶有毒（鹤顶红）”——红顶是皮肤，传说中的“鹤顶红”与丹顶鹤无关。",
+    "w": "皮肤下丰富的血管使其呈红色，激素与兴奋程度会影响血流和颜色深浅。",
+    "src": [
+      [
+        "International Crane Foundation：Red-crowned Crane",
+        "https://savingcranes.org/species/red-crowned-crane/",
+        "科研机构"
+      ],
+      [
+        "National Geographic：Red-crowned crane",
+        "https://www.nationalgeographic.com/animals/birds/facts/red-crowned-crane",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“鹤顶红”一般认为指砒霜（三氧化二砷）等，属文化常识，未附专门来源。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0850",
+    "aid": "AVE-027",
+    "sys": "生存",
+    "f": "一个物种，两种生活方式",
+    "d": "丹顶鹤有两个相互隔离的野生种群：大陆种群在中国东北和俄罗斯远东繁殖、南迁越冬，是候鸟；日本北海道种群则全年留居。北海道种群一度被认为已经灭绝，1924年在钏路湿地重新发现约10只，经冬季投喂和保护后恢复到约1800只。",
+    "h": "北海道的恢复说明冬季补饲等干预可以挽救极小种群，但也带来对人工食物依赖的问题。",
+    "m": "“丹顶鹤都会迁徙”——北海道种群是留鸟。",
+    "w": "北海道冬季有不冻泉流和人工投喂点，使鹤群不必南迁也能越冬。",
+    "src": [
+      [
+        "日本国土交通省多语言解说：丹顶鹤",
+        "https://www.mlit.go.jp/tagengo-db/common/001647443.pdf",
+        "政府机构"
+      ],
+      [
+        "International Crane Foundation：Red-crowned Crane",
+        "https://savingcranes.org/species/red-crowned-crane/",
+        "科研机构"
+      ],
+      [
+        "中国动物园圈养丹顶鹤的数量和分布格局（生态与农村环境学报 2014）",
+        "https://ere.ac.cn/cn/article/pdf/preview/10771.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "重新发现时的数量有约10只和33只两种说法；BirdLife 记录2020年日本计数约1900只。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0851",
+    "aid": "AVE-027",
+    "sys": "沟通",
+    "f": "配对鹤的“二重唱”",
+    "d": "丹顶鹤配偶之间会进行齐鸣（unison call）：雌雄双方按固定配合轮流鸣叫，用于巩固配对关系和宣示领地；求偶时还会跳跃、鞠躬、抛掷草枝，形成著名的“鹤舞”。",
+    "h": "鹤类齐鸣是研究动物声音合作与配偶关系的经典材料。",
+    "m": "“鹤舞只在繁殖期出现”——幼鸟和非繁殖期个体也会跳舞，舞蹈还有社交与缓解紧张等功能。",
+    "w": "鹤类气管很长并盘绕在胸骨内，起到共鸣作用，使鸣声洪亮、传得很远。",
+    "src": [
+      [
+        "International Crane Foundation：Red-crowned Crane",
+        "https://savingcranes.org/species/red-crowned-crane/",
+        "科研机构"
+      ],
+      [
+        "National Geographic：Red-crowned crane",
+        "https://www.nationalgeographic.com/animals/birds/facts/red-crowned-crane",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“非繁殖期也跳舞”与“气管盘绕胸骨”为鹤类通用特征的概括，未附该种专门研究。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0852",
+    "aid": "AVE-027",
+    "sys": "生存",
+    "f": "盐城越冬种群的起落",
+    "d": "江苏盐城国家级自然保护区是大陆种群最重要的越冬地之一。保护区越冬丹顶鹤从建区前的230只增加到2000年春的1128只，但此后下降，2008年1月仅有640只；BirdLife 汇总的近年计数中，中国越冬地约353只。",
+    "h": "说明即使有保护区，周边开发带来的栖息地缩小和破碎化仍会削弱保护成效。",
+    "m": "“建了保护区数量就会一直增长”——保护区外的土地利用同样关键。",
+    "w": "滩涂围垦、养殖和工农业开发压缩了鹤群的觅食和夜栖湿地。",
+    "src": [
+      [
+        "盐城越冬丹顶鹤栖息地保护与经济发展之间的关系（野生动物学报 2009，DOAJ）",
+        "https://doaj.org/article/933a7293c7ec4ab6b5e80cc42d2e654e",
+        "论文"
+      ],
+      [
+        "BirdLife International：Red-crowned Crane 物种档案",
+        "https://datazone.birdlife.org/species/factsheet/red-crowned-crane-grus-japonensis/text",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "353只为 BirdLife 引用的未发表网络数据，不同调查年份与范围不完全可比。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0853",
+    "aid": "REP-027",
+    "sys": "生存",
+    "f": "一座小岛上的极高密度",
+    "d": "蛇岛蝮只生活在渤海中的蛇岛上，岛屿面积仅约0.6–0.7平方千米，却长期维持着极高的蛇类种群密度，是该岛唯一的蛇类。",
+    "h": "单岛特有种对偷捕、火灾或疾病极其敏感，是岛屿保护的典型案例。",
+    "m": "“蛇多是因为岛上老鼠多”——成体的主要食物其实是迁徙鸟类。",
+    "w": "岛屿位于候鸟迁徙通道上，每年两季大量过境鸟类为蛇提供集中而丰富的食物来源。",
+    "src": [
+      [
+        "Sun et al. 2001：Biotic and abiotic influences on activity patterns of insular pit-vipers（Biological Conservation，Macquarie University）",
+        "https://researchers.mq.edu.au/en/publications/biotic-and-abiotic-influences-on-activity-patterns-of-insular-pit/",
+        "大学"
+      ],
+      [
+        "Transcriptome comparison of the Shedao pit-viper and its mainland relative（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7202027",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0854",
+    "aid": "REP-027",
+    "sys": "代谢",
+    "f": "一年只“吃两季”",
+    "d": "成年蛇岛蝮几乎只在春、秋两季候鸟过境的几周内进食，其余时间经历长达约8个月的冬眠和夏眠。转录组比较显示，它的分子演化速率低于大陆近缘种，可能与代谢抑制有关。",
+    "h": "极端的“饱一顿、饿半年”生活方式为研究代谢调控和能量储存提供了天然模型。",
+    "m": "“蛇需要经常进食”——许多蛇类能长时间不进食，蛇岛蝮把这一点推到了极端。",
+    "w": "进食窗口短，促使其在短时间内大量摄食并储存能量，非进食期则降低活动与代谢。",
+    "src": [
+      [
+        "Shine et al.：A radiotelemetric study of movements and thermal biology of insular Chinese pit-vipers（Macquarie University）",
+        "https://researchers.mq.edu.au/en/publications/a-radiotelemetric-study-of-movements-and-thermal-biology-of-insul/",
+        "大学"
+      ],
+      [
+        "Transcriptome comparison of the Shedao pit-viper and its mainland relative（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7202027",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“分子演化速率低与代谢抑制相关”是作者提出的可能解释。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0855",
+    "aid": "REP-027",
+    "sys": "生存",
+    "f": "在树上还是在地上伏击",
+    "d": "蛇岛蝮会在树枝上或地面上伏击落下歇脚的小鸟。研究发现两种伏击点的温度条件差别很大，蛇对伏击点的选择会在捕猎机会与体温需求之间权衡；秋季雌蛇常在树上觅食，雄蛇则更多在地面活动（可能在寻找配偶）。",
+    "h": "展示了变温动物如何在“吃”和“保持合适体温”之间做取舍。",
+    "m": "“蝮蛇只在地面活动”——蛇岛蝮会大量利用树枝作为伏击点。",
+    "w": "树枝上更容易接近停歇的鸟类，但暴露在风和阳光下，体温条件与地面不同。",
+    "src": [
+      [
+        "Thermal correlates of foraging-site selection by Chinese pit-vipers（Journal of Thermal Biology）",
+        "https://www.doi.org/10.1016/S0306-4565(02)00009-8",
+        "论文"
+      ],
+      [
+        "Shine et al.：A radiotelemetric study of movements and thermal biology of insular Chinese pit-vipers（Macquarie University）",
+        "https://researchers.mq.edu.au/en/publications/a-radiotelemetric-study-of-movements-and-thermal-biology-of-insul/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0856",
+    "aid": "REP-027",
+    "sys": "生存",
+    "f": "“意外的利他”",
+    "d": "研究者观察到，小个体蛇常常咬杀体型过大、自己吞不下的鸟，这些鸟随后会被地面上的大个体蛇捡食。作者称之为“意外的利他行为”，并认为它可能有助于维持岛上极高的蛇密度。",
+    "h": "提示群体中的“浪费”行为也可能产生重要的生态后果。",
+    "m": "“利他行为一定是有意的合作”——这里的利他只是行为的客观结果。",
+    "w": "幼蛇捕猎时无法判断猎物能否吞下，被放弃的猎物成为大蛇的食物来源。",
+    "src": [
+      [
+        "Shine et al.：Accidental altruism in insular pit-vipers（Evolutionary Ecology）",
+        "https://www.doi.org/10.1023/A:1021671122848",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0857",
+    "aid": "FIS-025",
+    "sys": "生存",
+    "f": "长江“淡水鱼之王”已经灭绝",
+    "d": "研究推断白鲟约在1993年已功能性灭绝（不再能繁殖维持种群），2005–2010年间彻底灭绝；最后一次确认的活体记录在2003年。2017–2018年长江大规模调查共记录332种鱼，未发现白鲟。IUCN 于2022年将其列为灭绝。",
+    "h": "白鲟的消失促成了公众对长江生态的关注，也被用来说明“十年禁渔”等措施的紧迫性。",
+    "m": "“只要没找到尸体就不能说灭绝”——灭绝判定依据长期系统调查和统计推断。",
+    "w": "过度捕捞（1970年代年均捕获约25吨）与水坝是主因：1981年葛洲坝截流把种群一分为二，阻断了向上游产卵场的洄游。",
+    "src": [
+      [
+        "Zhang et al. 2020：The extinction of the Chinese paddlefish（Science of the Total Environment 710:136242，AGRIS 记录）",
+        "https://agris.fao.org/search/en/records/65df3cb7b766d82b1800b093",
+        "论文"
+      ],
+      [
+        "Zhang et al. 2020 文献记录（Loughborough University 图书馆）",
+        "https://vufind.lboro.ac.uk/PrimoRecord/cdi_proquest_miscellaneous_2334697040",
+        "大学"
+      ],
+      [
+        "National Geographic：The Chinese paddlefish, one of world's largest fish, has gone extinct",
+        "https://www.nationalgeographic.com/animals/article/chinese-paddlefish-one-of-largest-fish-extinct",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "灭绝时间区间为模型推断；同一调查中另有140种历史记录鱼类也未被发现。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0858",
+    "aid": "FIS-025",
+    "sys": "运动",
+    "f": "体长可达7米的巨型淡水鱼",
+    "d": "白鲟是已知体型最大的淡水鱼类之一，文献记录最大体长可达7米，体型修长，有一个长而扁的剑状吻部。",
+    "h": "巨型淡水鱼普遍成熟晚、繁殖慢，是对人类活动最敏感、最先消失的一类鱼。",
+    "m": "“它是鲟鱼的一种”——白鲟属于匙吻鲟科，与鲟科是近亲但不同科。",
+    "w": "体型大使成鱼几乎没有天敌，但也意味着需要很长时间才能长到性成熟。",
+    "src": [
+      [
+        "Zhang et al. 2020：The extinction of the Chinese paddlefish（Science of the Total Environment 710:136242，AGRIS 记录）",
+        "https://agris.fao.org/search/en/records/65df3cb7b766d82b1800b093",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "7米为历史记录上限，常见个体远小于此。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0859",
+    "aid": "FIS-025",
+    "sys": "遗传",
+    "f": "古老谱系的终点",
+    "d": "匙吻鲟科是一个古老的孑遗类群，其多样性高峰出现在约3400万至7500万年前；白鲟灭绝后，该科只剩北美的匙吻鲟一种。",
+    "h": "孑遗类群代表独特的演化历史，失去一种往往意味着失去整条演化支。",
+    "m": "“灭绝的只是一个物种”——白鲟同时带走了匙吻鲟科在亚洲的唯一代表。",
+    "w": "古老类群经历多次环境变迁后仅存少数物种，剩余物种分布狭窄，一旦受威胁便难以恢复。",
+    "src": [
+      [
+        "Zhang et al. 2020：The extinction of the Chinese paddlefish（Science of the Total Environment 710:136242，AGRIS 记录）",
+        "https://agris.fao.org/search/en/records/65df3cb7b766d82b1800b093",
+        "论文"
+      ],
+      [
+        "Zhang et al. 2020 文献记录（Loughborough University 图书馆）",
+        "https://vufind.lboro.ac.uk/PrimoRecord/cdi_proquest_miscellaneous_2334697040",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0860",
+    "aid": "FIS-025",
+    "sys": "感官",
+    "f": "吻部可能用于感知电场",
+    "d": "白鲟长长的吻部被认为与近亲匙吻鲟一样布满电感受器，可感知猎物产生的微弱电场，帮助在浑浊的江水中定位猎物。",
+    "h": "电感受研究启发了水下探测和仿生传感技术的设计思路。",
+    "m": "“长吻只是用来挖泥的”——在匙吻鲟中，吻部主要是感觉器官。",
+    "w": "吻部表面的电感受器（类似壶腹器官）对低频电场敏感，可检测鱼类等猎物肌肉活动产生的电信号。",
+    "src": [
+      [
+        "National Geographic：Chinese paddlefish 物种档案",
+        "https://www.nationalgeographic.com/animals/fish/facts/chinese-paddlefish",
+        "媒体"
+      ]
+    ],
+    "st": "待核实",
+    "note": "电感受的实验证据主要来自北美匙吻鲟，白鲟本身缺少直接研究；仅有媒体来源。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0861",
+    "aid": "AMP-025",
+    "sys": "皮肤与体色",
+    "f": "季节性的“胡子”",
+    "d": "繁殖季节到来前，雄性峨眉髭蟾上唇会长出10–16枚角质化的刺，形似胡须，繁殖季结束后脱落，来年再长。",
+    "h": "可再生的季节性角质结构为研究皮肤附属物发育提供了新模型。",
+    "m": "“胡子是骨质的獠牙”——这些刺由皮肤角质化形成，每年脱落再生。",
+    "w": "繁殖期激素变化诱导上唇皮肤局部角质化增厚，形成坚硬的刺。",
+    "src": [
+      [
+        "Hudson & Fu 2013：Male-Biased Sexual Size Dimorphism, Resource Defense Polygyny, and Multiple Paternity in the Emei Moustache Toad（PLoS ONE，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3696078",
+        "论文"
+      ],
+      [
+        "Natural history and combat behaviour of the Emei Moustache Toad（Asian Herpetological Research 2011，Peeref 记录）",
+        "https://peeref.com/zh/works/16527182",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0862",
+    "aid": "AMP-025",
+    "sys": "繁殖",
+    "f": "雄蛙用“胡子”打架抢巢",
+    "d": "雄性在溪流石下筑造水下巢穴并鸣叫吸引雌性，彼此用唇刺进行水下打斗争夺巢穴，野外记录到多次夺巢。该种雄性体型大于雌性，这在蛙类中很少见（只有约5%的无尾类如此）。基因分析还发现同一巢甚至同一卵团存在多个父亲，提示部分雄性采用“偷配”策略。",
+    "h": "为“雄性争斗推动雄性体型变大”的性选择假说提供了两栖类实例。",
+    "m": "“蛙类都是雌大雄小”——在雄性需要打斗的物种中，雄性可以更大。",
+    "w": "能占据好巢穴的雄性获得更多交配机会，选择偏向体大、刺强的雄性；无巢雄性则通过偷配获得部分繁殖。",
+    "src": [
+      [
+        "Hudson & Fu 2013：Male-Biased Sexual Size Dimorphism, Resource Defense Polygyny, and Multiple Paternity in the Emei Moustache Toad（PLoS ONE，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3696078",
+        "论文"
+      ],
+      [
+        "雷山髭蟾两性异形研究（Asian Herpetological Research，SciEngine）",
+        "https://www.sciengine.com/doi/pdf/1FE62F1D4AEF4EC6825735B974DD814E",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“约5%”出自对无尾类整体的统计（Shine 1979），非本种数据。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0863",
+    "aid": "AMP-025",
+    "sys": "循环",
+    "f": "繁殖期变“松”的皮肤",
+    "d": "进入繁殖溪流的雄性除了前臂粗壮、长出唇刺，皮肤也会变得松弛，增加呼吸表面积，并伴随皮肤毛细血管分布的变化，可能帮助它们在水下长时间鸣叫和打斗。",
+    "h": "皮肤呼吸研究有助于理解两栖类对水中缺氧和气候变化的敏感性。",
+    "m": "“蛙只靠肺呼吸”——许多两栖类相当一部分气体交换通过皮肤完成。",
+    "w": "松弛的皮肤褶皱扩大了与水接触的面积，表皮下毛细血管更贴近体表，便于从水中吸收氧气。",
+    "src": [
+      [
+        "Zoological Letters 2023：峨眉髭蟾皮肤呼吸表面研究",
+        "https://zoologicalletters.biomedcentral.com/articles/10.1186/s40851-023-00219-4",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“帮助水下鸣叫和打斗”为功能推测。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0864",
+    "aid": "AMP-025",
+    "sys": "遗传",
+    "f": "唇刺背后的角蛋白基因",
+    "d": "对6种髭蟾属物种的泛基因组研究发现，角蛋白基因家族的扩增早于唇刺的出现，为新的角质化皮肤结构提供了“原料”；新近复制的毛发角蛋白基因获得了 Hoxc13 结合位点，Hoxc13 表达差异可能决定哪些物种长出唇刺。",
+    "h": "Hoxc13 在哺乳动物中也参与毛发和指甲发育，提示不同动物的皮肤附属物可能共享古老的调控工具。",
+    "m": "“新结构需要全新的基因”——更常见的是旧基因被复制后获得新的调控方式。",
+    "w": "基因复制提供冗余拷贝，调控序列的变化让这些拷贝在特定部位（上唇皮肤）被激活。",
+    "src": [
+      [
+        "Pangenome and transcriptomics reveal the genomic basis of sexually dimorphic nuptial spines in moustache toads（Genome Research）",
+        "https://genome.cshlp.org/content/36/11/2278",
+        "论文"
+      ],
+      [
+        "Genomic and transcriptomic insights into nuptial spines in Leptobrachium leishanense（Nature Communications 2019）",
+        "https://www.nature.com/articles/s41467-019-13531-5",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "该研究在髭蟾属层面开展，未核实峨眉髭蟾是否为6个测序物种之一。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0865",
+    "aid": "INS-027",
+    "sys": "防御",
+    "f": "用“热球”闷死胡蜂",
+    "d": "胡蜂来袭时，数百只东方蜜蜂工蜂会一拥而上把胡蜂包成一个“蜂球”，靠振动飞行肌产热，使球心温度在几分钟内升到约46°C，超过胡蜂的致死温度，而蜜蜂自身耐热略高。后来研究发现，蜂球内二氧化碳升高会进一步降低胡蜂的耐热能力。",
+    "h": "这是集体防御和协同演化的经典案例；参与结球的工蜂寿命会缩短，说明防御有代价。",
+    "m": "“蜜蜂主要靠蜇刺杀死胡蜂”——大型胡蜂外骨骼坚硬，热球才是关键手段。",
+    "w": "工蜂不扇动翅膀而收缩飞行肌产热；胡蜂的致死温度约45.7°C，与蜂球最高温度非常接近，安全余量很小。",
+    "src": [
+      [
+        "Ono et al. 1995：Unusual thermal defence by a honeybee against mass attack by hornets（Nature）",
+        "https://www.nature.com/articles/377334a0",
+        "论文"
+      ],
+      [
+        "Ono et al. 1987：Heat production by balling in the Japanese honeybee（Experientia）",
+        "https://link.springer.com/doi/10.1007/BF01952231",
+        "论文"
+      ],
+      [
+        "Nature 研究亮点 2009：Smothered by a swarm",
+        "https://www.nature.com/articles/460308a",
+        "论文"
+      ],
+      [
+        "Behavioral Ecology and Sociobiology 2018：结球对工蜂寿命的影响",
+        "https://link.springer.com/content/pdf/10.1007/s00265-018-2545-z.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "经典研究多在日本亚种 A. cerana japonica 上完成；中华亚种对金环胡蜂、黄腰胡蜂也有结球报道。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0866",
+    "aid": "INS-027",
+    "sys": "防御",
+    "f": "蜇向胡蜂的“脖子”",
+    "d": "对蜂巢附近死亡胡蜂的调查发现，蜜蜂的螫针最常留在胡蜂头胸之间细窄的颈部连接区。实验表明，在这一部位蜇刺能显著提高胡蜂死亡率，而“蜇刺+加热”的组合杀伤力最强。",
+    "h": "提示热球之外，蜇刺仍是蜜蜂防御体系的重要一环。",
+    "m": "“蜜蜂的螫针刺不穿胡蜂”——在外骨骼较薄的连接部位可以刺入。",
+    "w": "颈部节间膜较软，是坚硬外骨骼上的薄弱点，毒液在此注入更易起效。",
+    "src": [
+      [
+        "蜜蜂蜇刺可杀死胡蜂（MDPI Biology 2021, 10:484）",
+        "https://www.mdpi.com/2079-7737/10/6/484/htm",
+        "论文"
+      ],
+      [
+        "Nieh lab：Honey bee stings and hornets（UC San Diego）",
+        "https://labs.biology.ucsd.edu/nieh/papers/Beestinghornet.pdf",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0867",
+    "aid": "INS-027",
+    "sys": "沟通",
+    "f": "闻到胡蜂的“标记”就加派守卫",
+    "d": "大胡蜂的侦察个体会在蜂巢附近涂抹标记信息素，召集同伴集体进攻；东方蜜蜂能察觉这种信息素，随即增加巢门口的守卫数量，提前准备结球防御。",
+    "h": "“窃听”捕食者的化学信号是协同演化中常见的反制策略。",
+    "m": "“信息素只在同种之间起作用”——猎物可以截获捕食者的信息素。",
+    "w": "长期与胡蜂同域生活，使蜜蜂演化出对胡蜂信息素的识别和相应的防御反应。",
+    "src": [
+      [
+        "Ono et al. 1995：Unusual thermal defence by a honeybee against mass attack by hornets（Nature）",
+        "https://www.nature.com/articles/377334a0",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0868",
+    "aid": "INS-027",
+    "sys": "生存",
+    "f": "狄斯瓦螨的“老宿主”",
+    "d": "狄斯瓦螨原本寄生于东方蜜蜂，二者长期共存而不会导致蜂群死亡；当西方蜜蜂被引入亚洲后，螨转移到新宿主上，成为全球养蜂业的头号威胁。东方蜜蜂能共存，主要因为螨几乎只能在季节性出现的雄蜂巢房中繁殖，加上工蜂的梳理、清除被寄生幼虫等行为。",
+    "h": "研究东方蜜蜂的抗性机制，是培育抗螨西方蜜蜂的重要思路。",
+    "m": "“东方蜜蜂天生更会梳理”——近年综述指出，梳理行为的作用被早期研究放大了，螨不能在工蜂巢房繁殖可能更关键。",
+    "w": "螨的繁殖被限制在雄蜂房，只有雄蜂培育季才能增殖，种群难以失控。",
+    "src": [
+      [
+        "Host–parasite coevolution: Varroa on its original host Apis cerana（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5817142",
+        "论文"
+      ],
+      [
+        "van Alphen & Fernhout 2020：Natural selection and Varroa resistance（Zoological Letters，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7236208",
+        "论文"
+      ],
+      [
+        "Apidologie 2022：Varroa resistance traits in Apis cerana 综述",
+        "https://link.springer.com/10.1007/s13592-022-00977-8",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "宿主转移约发生在70年前；梳理行为的重要性存在争议。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0869",
+    "aid": "CEP-001",
+    "sys": "运动",
+    "f": "脊椎动物祖先的“活模型”",
+    "d": "文昌鱼属于头索动物，具有贯穿全身的脊索、背神经管、分节的肌肉和咽鳃裂——这正是脊索动物的基本体制，但它没有脊椎、骨骼和神经嵴，结构比脊椎动物简单得多，因此被视为最接近脊椎动物共同祖先的现生动物之一。",
+    "h": "常被用作研究脊椎动物身体结构如何起源的模式动物。",
+    "m": "“文昌鱼是鱼”——它不是鱼，也不是脊椎动物。",
+    "w": "脊索提供弹性支撑，两侧分节肌肉交替收缩，使身体左右摆动，可快速钻入沙中。",
+    "src": [
+      [
+        "JGI：Branchiostoma floridae 基因组项目介绍",
+        "https://mycocosm.jgi.doe.gov/Brafl1",
+        "科研机构"
+      ],
+      [
+        "Holland et al. 2008：The amphioxus genome illuminates vertebrate origins（Genome Research）",
+        "https://genome.cshlp.org/content/genome/18/7/1100.full.pdf",
+        "论文"
+      ],
+      [
+        "文昌鱼分类学研究回顾（动物学研究 2005，厦门大学）",
+        "https://core.ac.uk/download/323939927.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0870",
+    "aid": "CEP-001",
+    "sys": "遗传",
+    "f": "没有经历两轮全基因组复制",
+    "d": "2008年佛罗里达文昌鱼基因组研究显示，文昌鱼基因组与人类基因组仍保留大量共线性，但没有经历脊椎动物早期发生的两轮全基因组复制，因此可以用来重建脊索动物共同祖先的基因组成；它还拥有一套基本的发育基因，包括第15个 Hox 基因。",
+    "h": "为“全基因组复制推动脊椎动物复杂化”的假说提供了关键对照。",
+    "m": "“越简单的动物基因越少越原始”——文昌鱼的基因种类并不贫乏，只是没有被成倍复制。",
+    "w": "脊椎动物祖先在基因组复制后获得大量冗余基因拷贝，其中一些被用于神经嵴、适应性免疫等新功能。",
+    "src": [
+      [
+        "Putnam et al. 2008：The amphioxus genome and the evolution of the chordate karyotype（Nature，PubMed）",
+        "https://pubmed.ncbi.nlm.nih.gov/18563158/",
+        "论文"
+      ],
+      [
+        "Holland et al. 2008（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2493399",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "上述基因组研究对象是佛罗里达文昌鱼；白氏文昌鱼与其分化约1亿年以上，基因组细节不完全相同。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0871",
+    "aid": "CEP-001",
+    "sys": "皮肤与体色",
+    "f": "身体里有十几个绿色荧光蛋白基因",
+    "d": "研究在白氏文昌鱼中鉴定出至少12个内源性绿色荧光蛋白（GFP）基因，不同发育阶段荧光出现的位置不同，成体个体之间差异也很大。",
+    "h": "GFP 是生命科学最重要的标记工具之一；文昌鱼的天然 GFP 为研究其起源与功能提供了新材料。",
+    "m": "“只有水母和珊瑚才有绿色荧光蛋白”——脊索动物文昌鱼也有。",
+    "w": "多个 GFP 同源基因在不同时期分别表达，可能各自承担不同功能，具体生理作用仍不清楚。",
+    "src": [
+      [
+        "文昌鱼 GFP 基因的鉴定及表达分析（动物学研究 2012，厦门大学）",
+        "https://core.ac.uk/download/41354711.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "荧光的生理功能尚无定论。",
+    "upd": "2026-12-07"
+  },
+  {
+    "tid": "T-0872",
+    "aid": "CEP-001",
+    "sys": "生存",
+    "f": "曾经的“文昌鱼渔场”与两个隐藏物种",
+    "d": "厦门同安刘五店海域的文昌鱼自1923年被科学报道后闻名，20世纪50年代渔场年产量曾超过100吨，70年代后因海岸工程、采砂等人为破坏急剧减少。后来研究还发现，过去所说的“厦门文昌鱼”其实包含白氏文昌鱼（2n=40）和日本文昌鱼（2n=36）两个独立物种。",
+    "h": "说明海岸开发对底栖生物的影响，以及准确分类对保护的重要性。",
+    "m": "“厦门文昌鱼是一个物种”——染色体和分子证据表明是两种。",
+    "w": "文昌鱼依赖洁净、颗粒合适的沙质海底，采砂和填海会直接摧毁栖息地。",
+    "src": [
+      [
+        "厦门海域文昌鱼资源现状（海洋通报 2015，厦门大学机构库）",
+        "https://core.ac.uk/download/41444253.pdf",
+        "论文"
+      ],
+      [
+        "厦门两种文昌鱼的染色体（厦门大学机构库）",
+        "https://core.ac.uk/download/41454724.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-07"
   }
 ]

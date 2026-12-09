@@ -159,6 +159,10 @@
         [
           "第25批：新增 8 种（平原斑马、白犀、家燕、平胸龟、黄鳝、东方铃蟾、撒哈拉银蚁、中华绒螯蟹），32 条特点",
           true
+        ],
+        [
+          "第26批：新增 8 种（中华小熊猫、麋鹿、丹顶鹤、蛇岛蝮、白鲟、峨眉髭蟾、中华蜜蜂、白氏文昌鱼），32 条特点",
+          true
         ]
       ]
     },
@@ -232,7 +236,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 42,
+      "target": 44,
       "batch": 1,
       "candidates": [
         [
@@ -402,6 +406,14 @@
         [
           "白犀",
           "Ceratotherium simum"
+        ],
+        [
+          "中华小熊猫",
+          "Ailurus styani"
+        ],
+        [
+          "麋鹿",
+          "Elaphurus davidianus"
         ]
       ]
     },
@@ -410,7 +422,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 26,
+      "target": 27,
       "batch": 2,
       "candidates": [
         [
@@ -512,6 +524,10 @@
         [
           "家燕",
           "Hirundo rustica"
+        ],
+        [
+          "丹顶鹤",
+          "Grus japonensis"
         ]
       ]
     },
@@ -520,7 +536,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 26,
+      "target": 27,
       "batch": 2,
       "candidates": [
         [
@@ -622,6 +638,10 @@
         [
           "平胸龟",
           "Platysternon megacephalum"
+        ],
+        [
+          "蛇岛蝮",
+          "Gloydius shedaoensis"
         ]
       ]
     },
@@ -634,7 +654,7 @@
         "肺鱼纲",
         "腔棘鱼纲"
       ],
-      "target": 24,
+      "target": 25,
       "batch": 3,
       "candidates": [
         [
@@ -732,6 +752,10 @@
         [
           "黄鳝",
           "Monopterus albus"
+        ],
+        [
+          "白鲟",
+          "Psephurus gladius"
         ]
       ]
     },
@@ -740,7 +764,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 24,
+      "target": 25,
       "batch": 3,
       "candidates": [
         [
@@ -838,6 +862,10 @@
         [
           "东方铃蟾",
           "Bombina orientalis"
+        ],
+        [
+          "峨眉髭蟾",
+          "Leptobrachium boringii"
         ]
       ]
     },
@@ -846,7 +874,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 26,
+      "target": 27,
       "batch": 4,
       "candidates": [
         [
@@ -952,6 +980,10 @@
         [
           "撒哈拉银蚁",
           "Cataglyphis bombycina"
+        ],
+        [
+          "中华蜜蜂",
+          "Apis cerana"
         ]
       ]
     },
@@ -1029,9 +1061,10 @@
         "色矛纲",
         "珊瑚纲",
         "海胆纲",
-        "鳃足纲"
+        "鳃足纲",
+        "头索纲"
       ],
-      "target": 25,
+      "target": 26,
       "batch": 5,
       "candidates": [
         [
@@ -1129,6 +1162,10 @@
         [
           "中华绒螯蟹",
           "Eriocheir sinensis"
+        ],
+        [
+          "白氏文昌鱼",
+          "Branchiostoma belcheri"
         ]
       ]
     }

@@ -6278,5 +6278,221 @@
       ]
     ],
     "upd": "2026-12-08"
+  },
+  {
+    "aid": "MAM-043",
+    "cn": "中华小熊猫",
+    "alias": "小熊猫、红熊猫",
+    "en": "Chinese red panda",
+    "sci": "Ailurus styani",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "小熊猫科",
+    "range": "中国西南（四川、云南、西藏东南部）及缅甸北部；以雅鲁藏布江为界与喜马拉雅小熊猫分隔",
+    "env": "温带山地森林与竹林",
+    "size": "头体长约50–65厘米，尾长约30–50厘米",
+    "life": "野外约8–10年，圈养可更长",
+    "diet": "以竹叶、竹笋为主，兼食果实、鸟卵等",
+    "iucn": "濒危（EN，IUCN按广义小熊猫 Ailurus fulgens 整体评估，尚未单独评估中华小熊猫）",
+    "cn_protect": "国家二级",
+    "src": [
+      [
+        "Genomic evidence for two phylogenetic species in red pandas (Science Advances 2020, PubMed)",
+        "https://pubmed.ncbi.nlm.nih.gov/32133395/"
+      ],
+      [
+        "中国科学院：小熊猫分为两个物种（EurekAlert 新闻稿）",
+        "https://www.eurekalert.org/news-releases/631070"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "MAM-044",
+    "cn": "麋鹿",
+    "alias": "四不像",
+    "en": "Père David's deer",
+    "sci": "Elaphurus davidianus",
+    "cls": "哺乳纲",
+    "ord": "鲸偶蹄目",
+    "fam": "鹿科",
+    "range": "中国特有，历史上分布于长江中下游及华北平原湿地；现有北京南海子、江苏大丰、湖北石首等重引入种群",
+    "env": "平原沼泽湿地、滩涂与草甸",
+    "size": "体长约1.7–2.2米，雄性有角",
+    "life": "约15–20年",
+    "diet": "草本植物、水生植物与嫩叶",
+    "iucn": "野外灭绝（EW）",
+    "cn_protect": "国家一级",
+    "src": [
+      [
+        "中国麋鹿重引入种群数量变化研究（野生动物学报 2020，DOAJ）",
+        "https://doaj.org/article/9247a96e907746f58578055f67b2882a"
+      ],
+      [
+        "中国麋鹿种群现状研究（生态学报）",
+        "https://www.ecologica.cn/stxb/article/pdf/stxb202105131250"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "AVE-027",
+    "cn": "丹顶鹤",
+    "alias": "仙鹤、红冠鹤",
+    "en": "Red-crowned crane",
+    "sci": "Grus japonensis",
+    "cls": "鸟纲",
+    "ord": "鹤形目",
+    "fam": "鹤科",
+    "range": "东亚：大陆种群在中国东北和俄罗斯远东繁殖，在江苏沿海、黄河三角洲及朝鲜半岛越冬；另有日本北海道留鸟种群",
+    "env": "开阔湿地、沼泽与沿海滩涂",
+    "size": "身高约1.5米，翼展可达约2.4米，体重约7–10千克",
+    "life": "野外约30年",
+    "diet": "杂食：鱼、两栖类、昆虫、水生无脊椎动物及芦苇根茎、谷物",
+    "iucn": "易危（VU）",
+    "cn_protect": "国家一级",
+    "src": [
+      [
+        "BirdLife International：Red-crowned Crane 物种档案",
+        "https://datazone.birdlife.org/species/factsheet/red-crowned-crane-grus-japonensis/text"
+      ],
+      [
+        "International Crane Foundation：Red-crowned Crane",
+        "https://savingcranes.org/species/red-crowned-crane/"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "REP-027",
+    "cn": "蛇岛蝮",
+    "alias": "蛇岛蝮蛇",
+    "en": "Shedao pit viper",
+    "sci": "Gloydius shedaoensis",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "蝰科",
+    "range": "中国特有，仅分布于辽宁大连旅顺西北渤海中的蛇岛（面积约0.6–0.7平方千米）",
+    "env": "岛屿灌丛、树木与岩石地面",
+    "size": "成体全长通常不足1米",
+    "life": "资料不详",
+    "diet": "成体主要捕食春秋迁徙经过的小型雀形目鸟类；幼体也捕食节肢动物等",
+    "iucn": "未核实（IUCN 于2012年做过评估，等级未能核对原文）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "Biotic and abiotic influences on activity patterns of insular pit-vipers (Biological Conservation 2001, Macquarie University)",
+        "https://researchers.mq.edu.au/en/publications/biotic-and-abiotic-influences-on-activity-patterns-of-insular-pit/"
+      ],
+      [
+        "Transcriptome comparison of the Shedao pit-viper and its mainland relative (PMC)",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7202027"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "FIS-025",
+    "cn": "白鲟",
+    "alias": "中华匙吻鲟、象鱼",
+    "en": "Chinese paddlefish",
+    "sci": "Psephurus gladius",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲟形目",
+    "fam": "匙吻鲟科",
+    "range": "中国特有，曾分布于长江干流及河口，偶见于黄海、东海近岸",
+    "env": "大型河流中下层",
+    "size": "据记载最大体长可达7米",
+    "life": "资料不详",
+    "diet": "肉食，主要捕食鱼类",
+    "iucn": "灭绝（EX，2022年）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "Zhang et al. 2020：The extinction of the Chinese paddlefish（Science of the Total Environment，AGRIS 记录）",
+        "https://agris.fao.org/search/en/records/65df3cb7b766d82b1800b093"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "AMP-025",
+    "cn": "峨眉髭蟾",
+    "alias": "胡子蛙",
+    "en": "Emei moustache toad",
+    "sci": "Leptobrachium boringii",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "角蟾科",
+    "range": "中国特有，分布于四川、贵州、湖南等地山区（模式产地峨眉山）",
+    "env": "山地森林中的溪流及其周边",
+    "size": "雄性大于雌性，体长约7–9厘米",
+    "life": "资料不详",
+    "diet": "昆虫等小型无脊椎动物",
+    "iucn": "未核实",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "Male-Biased Sexual Size Dimorphism, Resource Defense Polygyny, and Multiple Paternity in the Emei Moustache Toad (PLoS ONE 2013, PMC)",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3696078"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "INS-027",
+    "cn": "中华蜜蜂",
+    "alias": "中蜂、东方蜜蜂中华亚种",
+    "en": "Asian honey bee (Chinese subspecies)",
+    "sci": "Apis cerana",
+    "cls": "昆虫纲",
+    "ord": "膜翅目",
+    "fam": "蜜蜂科",
+    "range": "东方蜜蜂广布于南亚、东南亚和东亚；中华蜜蜂为中国境内主要亚种",
+    "env": "森林、山区与农田，营巢于树洞、岩洞或蜂箱",
+    "size": "工蜂体长约1–1.3厘米，略小于西方蜜蜂",
+    "life": "工蜂数周至数月，蜂王可达数年",
+    "diet": "花蜜与花粉",
+    "iucn": "未核实",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "Ono et al. 1995：Unusual thermal defence by a honeybee against mass attack by hornets (Nature)",
+        "https://www.nature.com/articles/377334a0"
+      ],
+      [
+        "Host–parasite coevolution: Varroa on its original host Apis cerana (PMC)",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5817142"
+      ]
+    ],
+    "upd": "2026-12-08"
+  },
+  {
+    "aid": "CEP-001",
+    "cn": "白氏文昌鱼",
+    "alias": "厦门文昌鱼（部分）、文昌鱼",
+    "en": "Belcher's lancelet",
+    "sci": "Branchiostoma belcheri",
+    "cls": "头索纲",
+    "ord": "文昌鱼目",
+    "fam": "文昌鱼科",
+    "range": "西太平洋沿岸；中国东南沿海（厦门等地）",
+    "env": "浅海沙质海底，身体埋入沙中、前端露出滤食",
+    "size": "体长约4–6厘米，半透明",
+    "life": "资料不详",
+    "diet": "滤食浮游植物和有机碎屑",
+    "iucn": "未核实",
+    "cn_protect": "国家二级（据文献，2021年名录原文未核对）",
+    "src": [
+      [
+        "文昌鱼分类学研究回顾（动物学研究 2005，厦门大学）",
+        "https://core.ac.uk/download/323939927.pdf"
+      ],
+      [
+        "厦门两种文昌鱼的染色体（厦门大学机构库）",
+        "https://core.ac.uk/download/41454724.pdf"
+      ]
+    ],
+    "upd": "2026-12-08"
   }
 ]
