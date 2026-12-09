@@ -179,6 +179,10 @@
         [
           "第30批：新增 8 种（家犬、白鲸、家鸡、密西西比鳄、墨西哥丽脂鲤、粗皮渍螈、海伦娜闪蝶、普通卷甲虫），32 条特点",
           true
+        ],
+        [
+          "第31批：新增 8 种（家猫、港海豹、白头海雕、中华鳖、泰国斗鱼、红背无肺螈、欧洲球螋、刺参），32 条特点",
+          true
         ]
       ]
     },
@@ -252,7 +256,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 52,
+      "target": 54,
       "batch": 1,
       "candidates": [
         [
@@ -462,6 +466,14 @@
         [
           "白鲸",
           "Delphinapterus leucas"
+        ],
+        [
+          "家猫",
+          "Felis catus"
+        ],
+        [
+          "港海豹",
+          "Phoca vitulina"
         ]
       ]
     },
@@ -470,7 +482,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 31,
+      "target": 32,
       "batch": 2,
       "candidates": [
         [
@@ -592,6 +604,10 @@
         [
           "家鸡",
           "Gallus gallus domesticus"
+        ],
+        [
+          "白头海雕",
+          "Haliaeetus leucocephalus"
         ]
       ]
     },
@@ -600,7 +616,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 31,
+      "target": 32,
       "batch": 2,
       "candidates": [
         [
@@ -722,6 +738,10 @@
         [
           "密西西比鳄",
           "Alligator mississippiensis"
+        ],
+        [
+          "中华鳖",
+          "Pelodiscus sinensis"
         ]
       ]
     },
@@ -735,7 +755,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 29,
+      "target": 30,
       "batch": 3,
       "candidates": [
         [
@@ -853,6 +873,10 @@
         [
           "墨西哥丽脂鲤",
           "Astyanax mexicanus"
+        ],
+        [
+          "泰国斗鱼",
+          "Betta splendens"
         ]
       ]
     },
@@ -861,7 +885,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 29,
+      "target": 30,
       "batch": 3,
       "candidates": [
         [
@@ -979,6 +1003,10 @@
         [
           "粗皮渍螈",
           "Taricha granulosa"
+        ],
+        [
+          "红背无肺螈",
+          "Plethodon cinereus"
         ]
       ]
     },
@@ -987,7 +1015,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 31,
+      "target": 32,
       "batch": 4,
       "candidates": [
         [
@@ -1113,6 +1141,10 @@
         [
           "海伦娜闪蝶",
           "Morpho helenor"
+        ],
+        [
+          "欧洲球螋",
+          "Forficula auricularia"
         ]
       ]
     },
@@ -1193,9 +1225,10 @@
         "鳃足纲",
         "头索纲",
         "有触手纲",
-        "六放海绵纲"
+        "六放海绵纲",
+        "海参纲"
       ],
-      "target": 30,
+      "target": 31,
       "batch": 5,
       "candidates": [
         [
@@ -1313,6 +1346,10 @@
         [
           "普通卷甲虫",
           "Armadillidium vulgare"
+        ],
+        [
+          "刺参",
+          "Apostichopus japonicus"
         ]
       ]
     }
