@@ -203,6 +203,10 @@
         [
           "第36批：新增 8 种（东部狐松鼠、埃及果蝠、白颊林莺、绿安乐蜥、大西洋蓝鳍金枪鱼、的的喀喀湖蛙、球象蜡蝉、罗氏栉蚕），32 条特点",
           true
+        ],
+        [
+          "第37批：新增 8 种（须卷尾猴、北极地松鼠、啄羊鹦鹉、玛丽河龟、伯氏妊丽鱼、尾蟾、北方马蜂、多室草苔虫），32 条特点",
+          true
         ]
       ]
     },
@@ -276,7 +280,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 64,
+      "target": 66,
       "batch": 1,
       "candidates": [
         [
@@ -534,6 +538,14 @@
         [
           "埃及果蝠",
           "Rousettus aegyptiacus"
+        ],
+        [
+          "须卷尾猴",
+          "Sapajus libidinosus"
+        ],
+        [
+          "北极地松鼠",
+          "Urocitellus parryii"
         ]
       ]
     },
@@ -542,7 +554,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 37,
+      "target": 38,
       "batch": 2,
       "candidates": [
         [
@@ -688,6 +700,10 @@
         [
           "白颊林莺",
           "Setophaga striata"
+        ],
+        [
+          "啄羊鹦鹉",
+          "Nestor notabilis"
         ]
       ]
     },
@@ -696,7 +712,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 37,
+      "target": 38,
       "batch": 2,
       "candidates": [
         [
@@ -842,6 +858,10 @@
         [
           "绿安乐蜥",
           "Anolis carolinensis"
+        ],
+        [
+          "玛丽河龟",
+          "Elusor macrurus"
         ]
       ]
     },
@@ -855,7 +875,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 35,
+      "target": 36,
       "batch": 3,
       "candidates": [
         [
@@ -997,6 +1017,10 @@
         [
           "大西洋蓝鳍金枪鱼",
           "Thunnus thynnus"
+        ],
+        [
+          "伯氏妊丽鱼",
+          "Astatotilapia burtoni"
         ]
       ]
     },
@@ -1005,7 +1029,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 35,
+      "target": 36,
       "batch": 3,
       "candidates": [
         [
@@ -1147,6 +1171,10 @@
         [
           "的的喀喀湖蛙",
           "Telmatobius culeus"
+        ],
+        [
+          "尾蟾",
+          "Ascaphus truei"
         ]
       ]
     },
@@ -1155,7 +1183,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 37,
+      "target": 38,
       "batch": 4,
       "candidates": [
         [
@@ -1305,6 +1333,10 @@
         [
           "球象蜡蝉",
           "Issus coleoptratus"
+        ],
+        [
+          "北方马蜂",
+          "Polistes fuscatus"
         ]
       ]
     },
@@ -1391,9 +1423,10 @@
         "蛭形轮虫纲",
         "蛇尾纲",
         "舌形贝纲",
-        "有爪纲"
+        "有爪纲",
+        "裸唇纲"
       ],
-      "target": 36,
+      "target": 37,
       "batch": 5,
       "candidates": [
         [
@@ -1535,6 +1568,10 @@
         [
           "罗氏栉蚕",
           "Euperipatoides rowelli"
+        ],
+        [
+          "多室草苔虫",
+          "Bugula neritina"
         ]
       ]
     }
