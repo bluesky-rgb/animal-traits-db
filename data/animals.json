@@ -10074,5 +10074,229 @@
       ]
     ],
     "upd": "2026-12-10"
+  },
+  {
+    "aid": "MAM-077",
+    "cn": "加利利盲鼹鼠（暂译）",
+    "alias": "盲鼹形鼠、Spalax",
+    "en": "Blind mole-rat",
+    "sci": "Nannospalax galili",
+    "cls": "哺乳纲",
+    "ord": "啮齿目",
+    "fam": "鼹形鼠科",
+    "range": "以色列北部（加利利地区）；盲鼹形鼠类分布于北非、中东至西南亚",
+    "env": "地下自挖的洞穴系统",
+    "size": "资料不详",
+    "life": "可超过20年",
+    "diet": "植食，以植物根和地下茎为主",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "盲鼹鼠显著的抗癌能力：体内与体外证据（BMC Biology 2013）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3750378"
+      ],
+      [
+        "盲鼹鼠的耐缺氧、长寿与抗癌：肝脏转录组研究（Scientific Reports 2017）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5662568"
+      ]
+    ],
+    "upd": "2026-12-10"
+  },
+  {
+    "aid": "MAM-078",
+    "cn": "西欧刺猬",
+    "alias": "欧洲刺猬",
+    "en": "European hedgehog",
+    "sci": "Erinaceus europaeus",
+    "cls": "哺乳纲",
+    "ord": "猬形目",
+    "fam": "猬科",
+    "range": "西欧、北欧，并被引入新西兰",
+    "env": "林缘、农田、花园和城市绿地",
+    "size": "资料不详",
+    "life": "野外通常数年，已记录最长16岁",
+    "diet": "以甲虫、毛虫、蚯蚓等无脊椎动物为主",
+    "iucn": "近危（NT，据2024年更新的通行资料，未复核）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "温带哺乳动物冬眠模式的个体差异（利物浦约翰摩尔斯大学）",
+        "https://researchonline.ljmu.ac.uk/id/eprint/27014/1/Variation%20in%20hibernation%20patterns%20of%20a%20temperate%20zone%20mammal.pdf"
+      ],
+      [
+        "Researchers uncover the secret life of hedgehogs（阿格德大学）",
+        "https://www.uia.no/english/research/research-news/engineering-and-science/secret-life-of-hedgehogs.html"
+      ]
+    ],
+    "upd": "2026-12-10"
+  },
+  {
+    "aid": "AVE-044",
+    "cn": "紫翅椋鸟",
+    "alias": "欧洲椋鸟、八哥（俗）",
+    "en": "Common starling",
+    "sci": "Sturnus vulgaris",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "椋鸟科",
+    "range": "原产欧亚大陆和北非，中国见于新疆、西藏等地及部分地区越冬；被引入北美、澳大利亚、新西兰、南非等地",
+    "env": "农田、草地、城镇",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "杂食，以昆虫和其他无脊椎动物为主，也吃果实和谷物",
+    "iucn": "无危（LC）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "动物集体行为取决于拓扑距离而非度量距离：野外研究证据（arXiv，PNAS 2008 预印本）",
+        "https://arxiv.org/abs/0709.1916"
+      ],
+      [
+        "Starling success traced to rapid adaptation（康奈尔大学）",
+        "https://news.cornell.edu/node/320915"
+      ]
+    ],
+    "upd": "2026-12-10"
+  },
+  {
+    "aid": "REP-044",
+    "cn": "杜氏飞蜥（暂译）",
+    "alias": "南印度飞蜥",
+    "en": "Dussumier's flying lizard",
+    "sci": "Draco dussumieri",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "鬣蜥科",
+    "range": "印度西南部（西高止山脉）",
+    "env": "热带森林和槟榔、椰子种植园的树上",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以蚂蚁、白蚁等昆虫为主",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "蜥蜴如何飞行：一种新型的动物翅膀（PLoS ONE 2017）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5728497"
+      ],
+      [
+        "飞蜥滑翔中姿态的影响（金山大学存档）",
+        "https://wiredspace.wits.ac.za/bitstreams/5d426407-801f-492a-8afd-5313c6fd81c2/download"
+      ]
+    ],
+    "upd": "2026-12-10"
+  },
+  {
+    "aid": "FIS-042",
+    "cn": "日本青鳉",
+    "alias": "稻田鱼、Medaka",
+    "en": "Japanese rice fish (medaka)",
+    "sci": "Oryzias latipes",
+    "cls": "辐鳍鱼纲",
+    "ord": "颌针鱼目",
+    "fam": "怪颌鳉科",
+    "range": "日本（广义的青鳉分布于东亚；中国种群现多归为中华青鳉）",
+    "env": "稻田、池塘、沟渠等淡水",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "杂食，以浮游动物、小型无脊椎动物和藻类为食",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "非中国原生物种（中国的近缘种为中华青鳉）",
+    "src": [
+      [
+        "Y染色体上的DM结构域基因是青鳉雄性发育所必需的（Nature 2002）",
+        "https://link.springer.com/article/10.1038/nature751"
+      ],
+      [
+        "太空受精卵的发育与青鳉胚胎原始生殖细胞的形成（Advances in Space Research 1998）",
+        "https://pubmed.ncbi.nlm.nih.gov/11541366/"
+      ]
+    ],
+    "upd": "2026-12-10"
+  },
+  {
+    "aid": "AMP-042",
+    "cn": "白氏树蛙",
+    "alias": "老爷树蛙、绿雨滨蛙",
+    "en": "Australian green tree frog (White's tree frog)",
+    "sci": "Litoria caerulea",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "雨蛙科",
+    "range": "澳大利亚北部和东部、新几内亚南部",
+    "env": "森林、湿地，也常见于住宅周围",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以昆虫等小动物为食",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "湿而不滑：树蛙黏性趾垫的边界摩擦（Journal of the Royal Society Interface 2006）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1664653"
+      ],
+      [
+        "树蛙黏性趾垫的弹性模量（Journal of Comparative Physiology A 2011）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3176399"
+      ]
+    ],
+    "upd": "2026-12-10"
+  },
+  {
+    "aid": "INS-044",
+    "cn": "大蜡螟",
+    "alias": "蜡虫（幼虫）",
+    "en": "Greater wax moth",
+    "sci": "Galleria mellonella",
+    "cls": "昆虫纲",
+    "ord": "鳞翅目",
+    "fam": "螟蛾科",
+    "range": "世界广布，凡有养蜂处几乎都有分布",
+    "env": "蜂巢",
+    "size": "翅展约2.8厘米（资料不详）",
+    "life": "资料不详",
+    "diet": "幼虫取食蜂巢中的蜂蜡和杂质",
+    "iucn": "未评估（NE）",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "“简单”耳朵中的极高频率敏感性（Biology Letters 2013）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3730633"
+      ],
+      [
+        "大蜡螟幼虫对聚乙烯的生物降解（Current Biology 2017，剑桥大学存档）",
+        "https://www.repository.cam.ac.uk/handle/1810/263795"
+      ]
+    ],
+    "upd": "2026-12-10"
+  },
+  {
+    "aid": "PLY-001",
+    "cn": "西印度毛肤石鳖（暂译）",
+    "alias": "石鳖",
+    "en": "West Indian fuzzy chiton",
+    "sci": "Acanthopleura granulata",
+    "cls": "多板纲",
+    "ord": "石鳖目",
+    "fam": "石鳖科",
+    "range": "加勒比海及西大西洋热带海岸",
+    "env": "潮间带岩石",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "用齿舌刮食岩石表面的藻类",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "一种石鳖用文石晶体透镜成像（Current Biology 2011）",
+        "https://ui.adsabs.harvard.edu/abs/2011CBio...21..665S"
+      ],
+      [
+        "整合视觉系统的石鳖生物矿化铠甲的多功能性（Science 2015，哈佛大学存档）",
+        "https://core.ac.uk/download/154873437.pdf"
+      ]
+    ],
+    "upd": "2026-12-10"
   }
 ]
