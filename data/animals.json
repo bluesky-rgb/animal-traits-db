@@ -9850,5 +9850,229 @@
       ]
     ],
     "upd": "2026-12-09"
+  },
+  {
+    "aid": "MAM-075",
+    "cn": "中华白海豚",
+    "alias": "印太驼背豚、粉红海豚",
+    "en": "Indo-Pacific humpback dolphin",
+    "sci": "Sousa chinensis",
+    "cls": "哺乳纲",
+    "ord": "鲸目",
+    "fam": "海豚科",
+    "range": "东印度洋和西太平洋近岸，中国东南沿海（珠江口种群最大）",
+    "env": "河口和近岸浅水",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以河口鱼类为主",
+    "iucn": "易危（VU，未复核最新评估）",
+    "cn_protect": "国家一级（据澳门特区政府资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "基于体色模式估算珠江口中华白海豚的年龄结构（Marine Biology 2020）",
+        "https://dx.doi.org/10.1007/s00227-020-3650-x"
+      ],
+      [
+        "Macao's Pink Dolphins are 'Our Friends and Neighbours'（澳门特区政府新闻局《澳门杂志》）",
+        "https://www.gcs.gov.mo/detail/en/M25BZAMAP1"
+      ]
+    ],
+    "upd": "2026-12-10"
+  },
+  {
+    "aid": "MAM-076",
+    "cn": "普通袋熊",
+    "alias": "裸鼻袋熊",
+    "en": "Bare-nosed wombat",
+    "sci": "Vombatus ursinus",
+    "cls": "哺乳纲",
+    "ord": "双门齿目",
+    "fam": "袋熊科",
+    "range": "澳大利亚东南部及塔斯马尼亚",
+    "env": "森林、草地和山地，挖洞穴居",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "植食，主要吃草",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "非均匀硬度的肠道塑造袋熊粪便的棱角（Soft Matter 2021）",
+        "https://pubs.rsc.org/en/content/articlepdf/2021/sm/d0sm01230k"
+      ],
+      [
+        "同上论文（佐治亚理工学院存档）",
+        "https://hu.gatech.edu/wp-content/uploads/2021/01/Hu21-wombat.pdf"
+      ]
+    ],
+    "upd": "2026-12-10"
+  },
+  {
+    "aid": "AVE-043",
+    "cn": "普通鸬鹚",
+    "alias": "鱼鹰、大鸬鹚",
+    "en": "Great cormorant",
+    "sci": "Phalacrocorax carbo",
+    "cls": "鸟纲",
+    "ord": "鲣鸟目",
+    "fam": "鸬鹚科",
+    "range": "欧亚大陆、非洲、澳大利亚和北美东部，中国广布",
+    "env": "海岸、湖泊、河流和水库",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "潜水捕鱼",
+    "iucn": "无危（LC）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "普通鸬鹚潜水时能察觉声音线索（The Science of Nature 2017，Tethys 数据库摘要）",
+        "https://tethys.pnnl.gov/publications/great-cormorants-phalacrocorax-carbo-can-detect-auditory-cues-while-diving"
+      ],
+      [
+        "潜水鸟类普通鸬鹚的两栖听觉（Journal of Experimental Biology 2020）",
+        "https://journals.biologists.com/jeb/article-pdf/1983188/jeb217265.pdf"
+      ]
+    ],
+    "upd": "2026-12-10"
+  },
+  {
+    "aid": "REP-043",
+    "cn": "钩盲蛇",
+    "alias": "花盆蛇、婆罗门盲蛇",
+    "en": "Brahminy blind snake",
+    "sci": "Indotyphlops braminus",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "盲蛇科",
+    "range": "原产南亚和东南亚，随盆栽植物贸易扩散到全球热带和亚热带；中国长江以南多省有分布",
+    "env": "土壤和落叶层",
+    "size": "体长约7–17厘米",
+    "life": "资料不详",
+    "diet": "以蚂蚁和白蚁的卵、幼虫和蛹为食",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "Researchers Uncover Unique Triploid Parthenogenetic Reproductive Mechanism of Flowerpot Snake（中国科学院）",
+        "https://english.cas.cn/newsroom/research_news/life/202504/t20250403_909291.shtml"
+      ],
+      [
+        "钩盲蛇线粒体基因组研究（BMC Genomic Data 2024）",
+        "https://link.springer.com/10.1186/s12863-024-01208-y"
+      ]
+    ],
+    "upd": "2026-12-10"
+  },
+  {
+    "aid": "FIS-041",
+    "cn": "彼氏锥颌象鼻鱼",
+    "alias": "象鼻鱼",
+    "en": "Peters's elephantnose fish",
+    "sci": "Gnathonemus petersii",
+    "cls": "辐鳍鱼纲",
+    "ord": "骨舌鱼目",
+    "fam": "长颌鱼科",
+    "range": "西非和中非的河流",
+    "env": "浑浊、缓流的河流和水塘",
+    "size": "资料不详",
+    "life": "约6—10年（资料不详）",
+    "diet": "用下颌延长部在泥底中搜寻小型无脊椎动物",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "大脑异常大的象鼻鱼的脑与身体需氧量（Journal of Experimental Biology 1996）",
+        "https://pubmed.ncbi.nlm.nih.gov/9318319/"
+      ],
+      [
+        "长颌鱼科脑大小的演化与需氧量（PMC5204165）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5204165/"
+      ]
+    ],
+    "upd": "2026-12-10"
+  },
+  {
+    "aid": "AMP-041",
+    "cn": "钟角蛙",
+    "alias": "克氏角蛙、南美角蛙",
+    "en": "Cranwell's horned frog",
+    "sci": "Ceratophrys cranwelli",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "角花蟾科",
+    "range": "南美洲查科地区（阿根廷、玻利维亚、巴拉圭、巴西）",
+    "env": "季节性湿地和草原，旱季埋入土中",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "伏击捕食昆虫、蛙类、蜥蜴和小型哺乳动物等",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "角蛙的咬合力及其对已灭绝巨蛙的启示（Scientific Reports 2017）",
+        "https://link.springer.com/10.1038/s41598-017-11968-6"
+      ],
+      [
+        "同上论文（伦敦大学学院存档）",
+        "https://discovery-pp.ucl.ac.uk/id/eprint/1575149"
+      ]
+    ],
+    "upd": "2026-12-10"
+  },
+  {
+    "aid": "INS-043",
+    "cn": "亚线豉甲（暂译）",
+    "alias": "豉豆虫",
+    "en": "Whirligig beetle",
+    "sci": "Dineutus sublineatus",
+    "cls": "昆虫纲",
+    "ord": "鞘翅目",
+    "fam": "豉甲科",
+    "range": "美洲（资料不详）",
+    "env": "池塘、溪流等静水或缓流水面",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "成虫取食落在水面上的昆虫",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "幼虫期提前形成的成虫视觉中枢决定了分裂眼豉甲的独特视叶（Frontiers in Zoology 2013）",
+        "https://link.springer.com/doi/10.1186/1742-9994-10-7"
+      ],
+      [
+        "同上论文（亚利桑那大学学者库）",
+        "https://experts.arizona.edu/en/publications/a-precocious-adult-visual-center-in-the-larva-defines-the-unique-/"
+      ]
+    ],
+    "upd": "2026-12-10"
+  },
+  {
+    "aid": "CHI-001",
+    "cn": "家蚰蜒（暂译）",
+    "alias": "蚰蜒",
+    "en": "House centipede",
+    "sci": "Scutigera coleoptrata",
+    "cls": "唇足纲",
+    "ord": "蚰蜒目",
+    "fam": "蚰蜒科",
+    "range": "原产地中海地区，现分布于欧洲、亚洲和北美洲",
+    "env": "潮湿的落叶层和石缝，也常见于住宅",
+    "size": "体长约1—6厘米（不含足）",
+    "life": "资料不详",
+    "diet": "捕食小型节肢动物",
+    "iucn": "未评估（NE）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "家蚰蜒足的“爆发式”再生与增节发育（Frontiers in Zoology 2024）",
+        "https://frontiersinzoology.biomedcentral.com/articles/10.1186/s12983-024-00544-0"
+      ],
+      [
+        "Scutigera coleoptrata（密歇根大学动物多样性网站）",
+        "https://animaldiversity.org/accounts/Scutigera_coleoptrata/"
+      ]
+    ],
+    "upd": "2026-12-10"
   }
 ]
