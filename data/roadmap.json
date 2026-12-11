@@ -259,6 +259,10 @@
         [
           "第50批：新增 8 种（貂熊、普氏野马、蓝脚鲣鸟、玳瑁、欧鲇、斑纹拟蟾、哈氏游蚁、黄殖翼柱头虫），32 条特点",
           true
+        ],
+        [
+          "第51批：新增 8 种（鬃毛吼猴、儒艮、黑喉响蜜䴕、绿树蟒、安邦雀鲷、斑腿泛树蛙、提萨长尾蜉、横贯灯贝），32 条特点",
+          true
         ]
       ]
     },
@@ -332,7 +336,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 92,
+      "target": 94,
       "batch": 1,
       "candidates": [
         [
@@ -702,6 +706,14 @@
         [
           "普氏野马",
           "Equus przewalskii"
+        ],
+        [
+          "鬃毛吼猴",
+          "Alouatta palliata"
+        ],
+        [
+          "儒艮",
+          "Dugong dugon"
         ]
       ]
     },
@@ -710,7 +722,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 51,
+      "target": 52,
       "batch": 2,
       "candidates": [
         [
@@ -912,6 +924,10 @@
         [
           "蓝脚鲣鸟",
           "Sula nebouxii"
+        ],
+        [
+          "黑喉响蜜䴕",
+          "Indicator indicator"
         ]
       ]
     },
@@ -920,7 +936,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 51,
+      "target": 52,
       "batch": 2,
       "candidates": [
         [
@@ -1122,6 +1138,10 @@
         [
           "玳瑁",
           "Eretmochelys imbricata"
+        ],
+        [
+          "绿树蟒",
+          "Morelia viridis"
         ]
       ]
     },
@@ -1135,7 +1155,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 49,
+      "target": 50,
       "batch": 3,
       "candidates": [
         [
@@ -1333,6 +1353,10 @@
         [
           "欧鲇",
           "Silurus glanis"
+        ],
+        [
+          "安邦雀鲷",
+          "Pomacentrus amboinensis"
         ]
       ]
     },
@@ -1341,7 +1365,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 49,
+      "target": 50,
       "batch": 3,
       "candidates": [
         [
@@ -1539,6 +1563,10 @@
         [
           "斑纹拟蟾（暂译）",
           "Pseudophryne semimarmorata"
+        ],
+        [
+          "斑腿泛树蛙",
+          "Polypedates leucomystax"
         ]
       ]
     },
@@ -1547,7 +1575,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 51,
+      "target": 52,
       "batch": 4,
       "candidates": [
         [
@@ -1753,6 +1781,10 @@
         [
           "哈氏游蚁（暂译）",
           "Eciton hamatum"
+        ],
+        [
+          "提萨长尾蜉（暂译）",
+          "Palingenia longicauda"
         ]
       ]
     },
@@ -1853,9 +1885,10 @@
         "介形纲",
         "星虫纲",
         "箭虫纲",
-        "肠鳃纲"
+        "肠鳃纲",
+        "小嘴贝纲"
       ],
-      "target": 50,
+      "target": 51,
       "batch": 5,
       "candidates": [
         [
@@ -2053,6 +2086,10 @@
         [
           "黄殖翼柱头虫",
           "Ptychodera flava"
+        ],
+        [
+          "横贯灯贝（暂译）",
+          "Terebratalia transversa"
         ]
       ]
     }

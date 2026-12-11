@@ -11866,5 +11866,229 @@
       ]
     ],
     "upd": "2026-12-11"
+  },
+  {
+    "aid": "MAM-093",
+    "cn": "鬃毛吼猴",
+    "alias": "披风吼猴",
+    "en": "Mantled howler monkey",
+    "sci": "Alouatta palliata",
+    "cls": "哺乳纲",
+    "ord": "灵长目",
+    "fam": "蛛猴科",
+    "range": "中美洲至南美洲西北部（墨西哥南部至哥伦比亚、厄瓜多尔）",
+    "env": "热带雨林和干旱林",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "植食，以树叶为主，也吃果实和花",
+    "iucn": "资料不详（未复核）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "吼猴声道与睾丸大小之间的演化权衡（Current Biology 2015）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4635310"
+      ],
+      [
+        "Calls vs. balls: An evolutionary trade-off（剑桥大学）",
+        "https://www.cam.ac.uk/research/news/calls-vs-balls-monkeys-with-more-impressive-roars-produce-less-sperm"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "MAM-094",
+    "cn": "儒艮",
+    "alias": "海牛（俗）、美人鱼",
+    "en": "Dugong",
+    "sci": "Dugong dugon",
+    "cls": "哺乳纲",
+    "ord": "海牛目",
+    "fam": "儒艮科",
+    "range": "印度洋—西太平洋热带和亚热带沿岸；中国南海沿岸历史上有分布，现已功能性灭绝",
+    "env": "浅海海草床",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "植食，几乎只吃海草",
+    "iucn": "易危（VU，未复核最新评估）",
+    "cn_protect": "国家一级（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "儒艮在中国的功能性灭绝（Royal Society Open Science 2022）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9399689"
+      ],
+      [
+        "Gentle giants of the sea now extinct in China（伦敦动物学会）",
+        "https://www.zsl.org/news-and-events/news/gentle-giants-sea-now-extinct-china"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "AVE-052",
+    "cn": "黑喉响蜜䴕",
+    "alias": "大响蜜䴕、导蜜鸟",
+    "en": "Greater honeyguide",
+    "sci": "Indicator indicator",
+    "cls": "鸟纲",
+    "ord": "䴕形目",
+    "fam": "响蜜䴕科",
+    "range": "撒哈拉以南非洲",
+    "env": "稀树草原和开阔林地",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以蜂蜡、蜂的幼虫和昆虫为食",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "响蜜䴕与人类互惠关系中的双向信号（Science 2016，Nature 研究亮点）",
+        "https://doi.org/10.1038/535468a"
+      ],
+      [
+        "How honeyguide birds talk to people（剑桥大学）",
+        "https://www.cam.ac.uk/research/news/how-humans-and-wild-birds-collaborate-to-get-precious-resources-of-honey-and-wax"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "REP-052",
+    "cn": "绿树蟒",
+    "alias": "绿树蚺（误称）",
+    "en": "Green tree python",
+    "sci": "Morelia viridis",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "蟒科",
+    "range": "新几内亚及周边岛屿、澳大利亚约克角半岛",
+    "env": "低地和低山热带雨林",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "幼体捕食小型蜥蜴、昆虫，成体以夜行小型哺乳动物为主",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "热带蟒蛇个体发育中颜色变化的适应意义（Biology Letters 2007）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2373822"
+      ],
+      [
+        "绿树蟒的生活史与颜色变化（澳大利亚国立大学）",
+        "https://researchportalplus.anu.edu.au/en/publications/life-history-traits-and-ontogenetic-colour-change-in-an-arboreal-/"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "FIS-050",
+    "cn": "安邦雀鲷",
+    "alias": "",
+    "en": "Ambon damselfish",
+    "sci": "Pomacentrus amboinensis",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲈形目",
+    "fam": "雀鲷科",
+    "range": "西太平洋珊瑚礁",
+    "env": "珊瑚礁",
+    "size": "约9厘米",
+    "life": "资料不详",
+    "diet": "杂食，吃藻类和浮游动物",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "一种用紫外图案进行隐秘“认脸”的珊瑚礁鱼（Current Biology 2010）",
+        "http://dx.doi.org/10.1016/j.cub.2009.12.047"
+      ],
+      [
+        "Fish can recognize a face based on UV pattern alone（ScienceDaily，细胞出版社新闻稿）",
+        "https://www.sciencedaily.com/releases/2010/02/100225122653.htm"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "AMP-050",
+    "cn": "斑腿泛树蛙",
+    "alias": "白颌大树蛙、四线树蛙",
+    "en": "Common tree frog (four-lined tree frog)",
+    "sci": "Polypedates leucomystax",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "树蛙科",
+    "range": "南亚和东南亚广布（中国南方的种群常被归为近缘的大头泛树蛙等，分类存在争议）；已入侵日本琉球群岛、关岛等地",
+    "env": "湿地、森林、农田和城市花园",
+    "size": "雄性约5厘米，雌性约8厘米",
+    "life": "资料不详",
+    "diet": "以昆虫等小型无脊椎动物为食",
+    "iucn": "无危（LC）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "Polypedates leucomystax（AmphibiaWeb，加州大学伯克利分校）",
+        "https://amphibiaweb.org/species/4479"
+      ],
+      [
+        "Polypedates leucomystax（IUCN 全球入侵物种数据库）",
+        "https://www.iucngisd.org/gisd/species.php?sc=2022"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "INS-052",
+    "cn": "提萨长尾蜉（暂译）",
+    "alias": "提萨河之花、巨型蜉蝣",
+    "en": "Tisza mayfly (long-tailed mayfly)",
+    "sci": "Palingenia longicauda",
+    "cls": "昆虫纲",
+    "ord": "蜉蝣目",
+    "fam": "Palingeniidae（中文科名资料不详）",
+    "range": "曾广布欧洲，现主要残存于匈牙利等地的提萨河和拉巴河流域",
+    "env": "大型清洁河流的河岸泥质底",
+    "size": "体长可达约10—12厘米（含尾须）",
+    "life": "资料不详",
+    "diet": "幼虫取食河底有机碎屑，成虫不进食",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "物种历史掩盖了人为分布丧失的影响：濒危巨型蜉蝣的意外遗传多样性（PLoS ONE 2012）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3297596"
+      ],
+      [
+        "桥梁作为提萨长尾蜉的光学屏障（Journal of Insect Conservation，罗兰大学存档）",
+        "https://arago.elte.hu/sites/default/files/MayflyBridgePol_JIC.pdf"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "RHY-001",
+    "cn": "横贯灯贝（暂译）",
+    "alias": "北太平洋灯贝",
+    "en": "North Pacific lampshell",
+    "sci": "Terebratalia transversa",
+    "cls": "小嘴贝纲",
+    "ord": "穿孔贝目",
+    "fam": "Terebrataliidae（中文科名资料不详）",
+    "range": "北太平洋东部沿岸（美国太平洋西北部等）",
+    "env": "潮间带至浅海岩石上固着",
+    "size": "壳长约5厘米",
+    "life": "资料不详",
+    "diet": "用触手冠滤食",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "有铰腕足动物横贯灯贝胚胎与幼虫发育中的中胚层基因表达（EvoDevo 2015）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4404124"
+      ],
+      [
+        "腕足动物横贯灯贝变态后幼体的Hox基因表达（EvoDevo 2019）",
+        "https://evodevojournal.biomedcentral.com/track/pdf/10.1186/s13227-018-0114-1"
+      ]
+    ],
+    "upd": "2026-12-11"
   }
 ]
