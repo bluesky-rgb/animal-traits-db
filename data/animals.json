@@ -10522,5 +10522,229 @@
       ]
     ],
     "upd": "2026-12-10"
+  },
+  {
+    "aid": "MAM-081",
+    "cn": "赤狐",
+    "alias": "红狐、火狐",
+    "en": "Red fox",
+    "sci": "Vulpes vulpes",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "犬科",
+    "range": "北半球广布（欧亚大陆、北美、北非），被引入澳大利亚；中国大部分地区有分布",
+    "env": "森林、草原、荒漠、农田乃至城市",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "杂食，以小型啮齿动物为主，也吃鸟、昆虫和果实",
+    "iucn": "无危（LC）",
+    "cn_protect": "国家二级（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "觅食狐狸的方向偏好可能提高捕猎准确性（Biology Letters 2011）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3097881"
+      ],
+      [
+        "同上论文（捷克科学院存档）",
+        "https://asep.lib.cas.cz/arl-cav/sk/detail-cav_un_epca-0354391-Directional-preference-may-enhance-hunting-accuracy-in-foraging-foxes/"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "MAM-082",
+    "cn": "肥尾鼠狐猴",
+    "alias": "肥尾倭狐猴",
+    "en": "Fat-tailed dwarf lemur",
+    "sci": "Cheirogaleus medius",
+    "cls": "哺乳纲",
+    "ord": "灵长目",
+    "fam": "鼠狐猴科",
+    "range": "马达加斯加西部和南部",
+    "env": "干燥落叶林，在树洞中休息和冬眠",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以果实、花蜜、花和昆虫为食",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "热带灵长类的冬眠（Nature 2004）",
+        "https://www.nature.com/nature/journal/v429/n6994/abs/429825a.html"
+      ],
+      [
+        "肥尾鼠狐猴冬眠期间的体温与代谢（Journal of Comparative Physiology B 2005）",
+        "https://link.springer.com/doi/10.1007/s00360-004-0470-0"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "AVE-046",
+    "cn": "蛇鹫",
+    "alias": "鹭鹰、秘书鸟",
+    "en": "Secretary bird",
+    "sci": "Sagittarius serpentarius",
+    "cls": "鸟纲",
+    "ord": "鹰形目",
+    "fam": "蛇鹫科",
+    "range": "撒哈拉以南非洲",
+    "env": "开阔草原和稀树草原",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以蛇、蜥蜴、小型哺乳动物和昆虫为食",
+    "iucn": "濒危（EN，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "蛇鹫快速有力的踢击（Current Biology 2016，皇家霍洛威学院存档）",
+        "https://pure.royalholloway.ac.uk/files/26253728/Portugal_et_al_Curr_Biol_Author_Accepted_Copy.pdf"
+      ],
+      [
+        "Secretary Birds can kick a snake to death in the blink of an eye（英国皇家兽医学院）",
+        "https://rvc.ac.uk/research/research-centres-and-facilities/structure-and-motion/news/secretary-birds-can-kick-a-snake-to-death-in-the-blink-of-an-eye"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "REP-046",
+    "cn": "褐林蛇",
+    "alias": "棕树蛇、褐树蛇",
+    "en": "Brown tree snake",
+    "sci": "Boiga irregularis",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "游蛇科",
+    "range": "原产澳大利亚北部和东部、新几内亚及所罗门群岛等；二战后被意外带到关岛",
+    "env": "森林和树上，夜行",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以鸟类、鸟蛋、蜥蜴和小型哺乳动物为食",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Scientists discover bizarre new mode of snake locomotion（科罗拉多州立大学）",
+        "https://newsmediarelations.colostate.edu/2021/01/11/scientists-discover-bizarre-new-mode-of-snake-locomotion/"
+      ],
+      [
+        "Biologists discover bizarre 'lasso' snake locomotion（辛辛那提大学）",
+        "https://www.uc.edu/news/articles/2021/01/biologists-discover-bizarre-lasso-snake-locomotion.html"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "FIS-044",
+    "cn": "小齿锯鳐",
+    "alias": "锯鳐、锯鱼",
+    "en": "Smalltooth sawfish",
+    "sci": "Pristis pectinata",
+    "cls": "软骨鱼纲",
+    "ord": "锯鳐目",
+    "fam": "锯鳐科",
+    "range": "大西洋热带和亚热带近岸，现主要残存于美国佛罗里达南部",
+    "env": "河口、红树林和浅海",
+    "size": "可长至约6米（资料不详）",
+    "life": "资料不详",
+    "diet": "以鱼类和甲壳类为食",
+    "iucn": "极危（CR）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "极危野生脊椎动物中的兼性孤雌生殖（Current Biology 2015）",
+        "https://ui.adsabs.harvard.edu/abs/2015CBio...25.R446F"
+      ],
+      [
+        "Sawfish Making Babies — Without the Sex（得克萨斯大学海洋科学研究所）",
+        "https://utmsi.utexas.edu/science-and-the-sea/print-article/sawfish-making-babies-without-the-sex/"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "AMP-044",
+    "cn": "日本雨蛙",
+    "alias": "无斑雨蛙（广义）",
+    "en": "Japanese tree frog",
+    "sci": "Dryophytes japonicus",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "雨蛙科",
+    "range": "日本、朝鲜半岛、中国东北及俄罗斯远东",
+    "env": "稻田、湿地及周边植被",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以昆虫等小型无脊椎动物为食",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "日本雨蛙合唱的时空动态（Scientific Reports 2014）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5384602"
+      ],
+      [
+        "从蛙类合唱动态特征量化相互作用机制（arXiv 2019）",
+        "https://arxiv.org/pdf/1907.11403"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "INS-046",
+    "cn": "三角贝氏灯蛾（暂译）",
+    "alias": "干扰蛾",
+    "en": "Bertholdia trigona (tiger moth)",
+    "sci": "Bertholdia trigona",
+    "cls": "昆虫纲",
+    "ord": "鳞翅目",
+    "fam": "目夜蛾科",
+    "range": "美国西南部（亚利桑那等）和墨西哥（资料不详）",
+    "env": "荒漠和山地",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "灯蛾干扰蝙蝠声呐（Science 2009，博伊西州立大学学者库）",
+        "https://experts.boisestate.edu/en/publications/tiger-moth-jams-bat-sonar/"
+      ],
+      [
+        "同上论文（南佛罗里达大学存档）",
+        "https://digitalcommons.usf.edu/kip_articles/9658"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "THE-001",
+    "cn": "北方小藤壶（暂译）",
+    "alias": "藤壶",
+    "en": "Northern acorn barnacle",
+    "sci": "Semibalanus balanoides",
+    "cls": "鞘甲纲",
+    "ord": "无柄目",
+    "fam": "小藤壶科",
+    "range": "北大西洋两岸及北极周边海岸",
+    "env": "潮间带岩石",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "用蔓足滤食浮游生物",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "同时雌雄同体动物阴茎的适应性可塑性（Evolution 2009）",
+        "https://bioone.org/journals/evolution/volume-63/issue-8/j.1558-5646.2009.00668.x/Adaptive-Plasticity-of-the-Penis-in-a-Simultaneous-Hermaphrodite/10.1111/j.1558-5646.2009.00668.x.full"
+      ],
+      [
+        "北方小藤壶的阴茎形态变异与交配能力（J Exp Mar Biol Ecol 2008，诺瓦东南大学存档）",
+        "https://nsuworks.nova.edu/occ_facarticles/718"
+      ]
+    ],
+    "upd": "2026-12-11"
   }
 ]
