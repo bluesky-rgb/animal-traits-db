@@ -36893,5 +36893,755 @@
     "st": "已核实",
     "note": "",
     "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1481",
+    "aid": "MAM-083",
+    "sys": "沟通",
+    "f": "老鼠会“唱歌”，只是人听不见",
+    "d": "雄性小鼠遇到雌鼠或闻到雌鼠的信息素时，会发出频率在30—110千赫兹的超声发声，人耳无法直接听到。2005年的研究首次证明，这些发声具备“歌声”的特征。",
+    "h": "小鼠与鸣禽、鲸和部分昆虫一同进入“会唱求偶歌”的动物名单。",
+    "m": "“老鼠只会吱吱叫”——它们还会唱人听不到的超声情歌。",
+    "w": "超声可能更适合近距离、隐蔽的交流。",
+    "src": [
+      [
+        "雄性小鼠的超声歌声（PLoS Biology 2005）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1275525",
+        "论文"
+      ],
+      [
+        "Researchers add mice to list of creatures that sing in the presence of mates（圣路易斯华盛顿大学）",
+        "https://source.washu.edu/2005/10/researchers-add-mice-to-list-of-creatures-that-sing-in-the-presence-of-mates",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1482",
+    "aid": "MAM-083",
+    "sys": "沟通",
+    "f": "有音节、乐句和主题",
+    "d": "定量分析显示，小鼠的超声发声包含多种不同类型的音节，并组织成乐句和反复出现的主题，具有一定的时间规律，研究者认为最接近幼鸟的“雏形歌”。",
+    "h": "为在遗传模式动物中研究歌声的产生和学习打开了大门。",
+    "m": "“动物叫声都是单调重复”——小鼠的发声有结构。",
+    "w": "多样的音节和规律的结构可能便于对方识别。",
+    "src": [
+      [
+        "雄性小鼠的超声歌声（PLoS Biology 2005）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1275525",
+        "论文"
+      ],
+      [
+        "Researchers add mice to list of creatures that sing in the presence of mates（圣路易斯华盛顿大学）",
+        "https://source.washu.edu/2005/10/researchers-add-mice-to-list-of-creatures-that-sing-in-the-presence-of-mates",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1483",
+    "aid": "MAM-083",
+    "sys": "沟通",
+    "f": "基因相同，歌却不一样",
+    "d": "即使是遗传上完全相同的实验小鼠，不同雄鼠在音节使用和时间结构上也存在小而显著的个体差异。",
+    "h": "说明歌声并非完全由基因决定。",
+    "m": "“同一品系的老鼠行为完全一样”——歌声存在个体差异。",
+    "w": "个体经验或发育中的随机差异可能造成不同。",
+    "src": [
+      [
+        "雄性小鼠的超声歌声（PLoS Biology 2005）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1275525",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1484",
+    "aid": "MAM-083",
+    "sys": "感官",
+    "f": "闻到气味就开唱",
+    "d": "雄鼠的超声歌声可以由雌鼠尿液中的信息素单独诱发，研究者正是在研究信息素引起的脑反应时注意到这些发声的。",
+    "h": "把嗅觉信号与发声行为联系起来。",
+    "m": "“求偶歌需要看到对象”——气味就足以触发。",
+    "w": "信息素激活大脑相关通路，启动发声。",
+    "src": [
+      [
+        "Music to Her Ears? Male Mice Sing an Ultrasonic Tune（PLoS Biology 简介）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1275530",
+        "论文"
+      ],
+      [
+        "Researchers add mice to list of creatures that sing in the presence of mates（圣路易斯华盛顿大学）",
+        "https://source.washu.edu/2005/10/researchers-add-mice-to-list-of-creatures-that-sing-in-the-presence-of-mates",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1485",
+    "aid": "MAM-084",
+    "sys": "生存",
+    "f": "用“水枪”挖贝壳，不用獠牙",
+    "d": "海底痕迹研究表明，海象用敏感的触须寻找猎物，再用嘴喷水把埋在沉积物中的双壳贝冲出来，獠牙并不用于挖掘。随后它用强大的吸力把贝肉从壳中吸出。",
+    "h": "海象的觅食会翻动大片海底，影响底栖群落。",
+    "m": "“海象用獠牙挖贝壳”——它靠喷水和吸力。",
+    "w": "舌头像活塞一样制造负压。",
+    "src": [
+      [
+        "海象在海底觅食的痕迹与方式（美国国家海洋渔业局《渔业公报》1983）",
+        "https://fisherybulletin.nmfs.noaa.gov/sites/default/files/pdf-content/1983/813/oliver.pdf",
+        "政府机构"
+      ],
+      [
+        "海象觅食时发出的声音（法国海洋开发研究院存档）",
+        "https://archimer.ifremer.fr/doc/00777/88935/97549.pdf",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1486",
+    "aid": "MAM-084",
+    "sys": "运动",
+    "f": "偏爱用右鳍肢",
+    "d": "潜水员首次在野外拍摄成年雄性大西洋海象的水下觅食过程，发现它们在扫开沉积物时更常用右侧前鳍肢；博物馆骨骼标本的测量也支持这种“右撇子”倾向。",
+    "h": "是海洋哺乳动物行为偏侧性的例子。",
+    "m": "“动物左右两侧用得一样多”——海象偏好右鳍。",
+    "w": "偏侧化可能提高动作效率。",
+    "src": [
+      [
+        "野生大西洋海象水下觅食行为（BMC Ecology 2003）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC270045",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1487",
+    "aid": "MAM-084",
+    "sys": "运动",
+    "f": "“用牙走路”的动物",
+    "d": "海象的獠牙是延长的犬齿。它们会用獠牙帮助把身体拉上冰面，也用于防御和争夺地位。属名Odobenus意为“用牙走路者”。",
+    "h": "獠牙兼具运动、社交和防御功能。",
+    "m": "“獠牙是挖掘工具”——主要用于攀爬、打斗和展示。",
+    "w": "把獠牙插入冰面作为支点。",
+    "src": [
+      [
+        "Odobenus rosmarus（密歇根大学动物多样性网站）",
+        "https://animaldiversity.org/accounts/Odobenus_rosmarus/",
+        "大学"
+      ],
+      [
+        "Walrus Fact Sheet（PBS Nature）",
+        "https://www.pbs.org/wnet/nature/blog/walrus-fact-sheet",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1488",
+    "aid": "MAM-084",
+    "sys": "生存",
+    "f": "海冰消失后被迫上岸",
+    "d": "海象在觅食间隙需要离开水面休息，雌海象和幼崽尤其如此。有海冰时它们在冰上休息，海域无冰时则改用陆地，大量个体会聚集在岸上。",
+    "h": "气候变化导致海冰减少，影响它们的休息和觅食。",
+    "m": "“海象在哪里休息都一样”——上岸会让它们离觅食区更远。",
+    "w": "需要在两次觅食之间恢复体力。",
+    "src": [
+      [
+        "Walrus Research（美国地质调查局阿拉斯加科学中心）",
+        "https://www.usgs.gov/centers/alaska-science-center/science/walrus-research?page=3",
+        "政府机构"
+      ],
+      [
+        "Odobenus rosmarus（密歇根大学动物多样性网站）",
+        "https://animaldiversity.org/accounts/Odobenus_rosmarus/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1489",
+    "aid": "AVE-047",
+    "sys": "生存",
+    "f": "因为垃圾场不再迁徙",
+    "d": "白鹳在欧洲原本全部是候鸟，冬季飞往撒哈拉以南非洲。如今垃圾填埋场全年稳定的食物，使伊比利亚半岛出现了留鸟种群。研究者给17只留居白鹳装上GPS追踪器，追踪约9个月。",
+    "h": "是人类活动改变鸟类迁徙行为的典型例子。",
+    "m": "“候鸟一定会迁徙”——食物充足时可能放弃迁徙。",
+    "w": "省去长途迁徙的风险和能量消耗。",
+    "src": [
+      [
+        "白鹳对垃圾食品“上瘾”了吗？（Movement Ecology 2016）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4791752",
+        "论文"
+      ],
+      [
+        "同上论文（图尔库大学存档）",
+        "https://research.utu.fi/converis/portal/detail/Publication/177744126?lang=en_GB",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1490",
+    "aid": "AVE-047",
+    "sys": "繁殖",
+    "f": "一年到头守着巢",
+    "d": "追踪数据首次证实，留居白鹳全年都会使用巢；非繁殖季白天约27%的定位点都在巢上。离填埋场越近的个体越依赖填埋场觅食。",
+    "h": "全年占巢可能让它们在繁殖季抢到更好的巢位。",
+    "m": "“鸟巢只在繁殖季使用”——留居白鹳全年守巢。",
+    "w": "占据巢位本身是一种资源竞争。",
+    "src": [
+      [
+        "白鹳对垃圾食品“上瘾”了吗？（Movement Ecology 2016）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4791752",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1491",
+    "aid": "AVE-047",
+    "sys": "运动",
+    "f": "专程飞去垃圾场",
+    "d": "研究发现，白鹳在非垃圾场的觅食大多发生在巢附近，而长距离飞行几乎都是专门为了去填埋场；非繁殖季它们对填埋场的依赖更强（约20%的觅食定位点在填埋场）。",
+    "h": "填埋场成为影响它们活动范围的关键因素。",
+    "m": "“鸟类觅食是随机游荡”——它们会有目的地前往固定食物点。",
+    "w": "可靠的食物来源值得长距离往返。",
+    "src": [
+      [
+        "同上论文（图尔库大学存档）",
+        "https://research.utu.fi/converis/portal/detail/Publication/177744126?lang=en_GB",
+        "大学"
+      ],
+      [
+        "白鹳对垃圾食品“上瘾”了吗？（Movement Ecology 2016）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4791752",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1492",
+    "aid": "AVE-047",
+    "sys": "生存",
+    "f": "填埋场关闭可能带来冲击",
+    "d": "按欧盟填埋指令，露天填埋场将逐步被替代。研究者指出，这可能对依赖填埋场的白鹳种群造成剧烈影响。",
+    "h": "保护决策需要考虑人造食物源消失后的后果。",
+    "m": "“关闭垃圾场对野生动物只有好处”——对已依赖它的物种可能有冲击。",
+    "w": "失去稳定食物后可能被迫恢复迁徙或种群下降。",
+    "src": [
+      [
+        "同上论文全文 PDF（Movement Ecology）",
+        "https://movementecologyjournal.biomedcentral.com/track/pdf/10.1186/s40462-016-0070-0",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "葡萄牙留鸟数量增长约10倍等数字见于媒体报道（National Geographic）。",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1493",
+    "aid": "REP-047",
+    "sys": "生存",
+    "f": "实测咬合力最强的现生动物",
+    "d": "2012年研究让全部23种现生鳄类咬测力传感器，一条体长4.59米的湾鳄咬出了16,414牛的咬合力，是实验室中实测到的最强动物咬合力，超过此前美洲鳄的13,300牛纪录。",
+    "h": "鳄类是名副其实的“产力机器”。",
+    "m": "“大白鲨咬合力最强”——鲨鱼的数值多为模型估算，湾鳄是实测最高。",
+    "w": "粗壮的颌肌和骨骼结构产生巨大力量。",
+    "src": [
+      [
+        "从咬合力与齿压实验看鳄类的生态与演化成功（PLoS ONE 2012，佛罗里达州立大学存档）",
+        "https://www.bio.fsu.edu/steppanlab/assets/files/Erickson et al croc bite force PLoSOne 2012.pdf",
+        "大学"
+      ],
+      [
+        "Strongest molariform bite force for a crocodile（吉尼斯世界纪录）",
+        "https://www.guinnessworldrecords.com/world-records/401566-strongest-molariform-bite-force-for-a-crocodile",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1494",
+    "aid": "REP-047",
+    "sys": "生存",
+    "f": "咬合力看体型，不看吻部形状",
+    "d": "研究发现，各种鳄类的咬合力主要与体型大小成正比，而与吻部宽窄关系不大。",
+    "h": "推翻了“宽吻鳄咬得更狠”的常见看法。",
+    "m": "“吻部越宽咬合越强”——体型才是主要因素。",
+    "w": "颌肌结构在各物种中基本一致。",
+    "src": [
+      [
+        "从咬合力与齿压实验看鳄类的生态与演化成功（PLoS ONE 2012，佛罗里达州立大学存档）",
+        "https://www.bio.fsu.edu/steppanlab/assets/files/Erickson et al croc bite force PLoSOne 2012.pdf",
+        "大学"
+      ],
+      [
+        "同上论文摘要（ADS）",
+        "https://ui.adsabs.harvard.edu/abs/2012PLoSO...731781E",
+        "论文"
+      ],
+      [
+        "Crocs' bite force depends on body size, not snout shape（Physics Today）",
+        "https://physicstoday.aip.org/news/crocs-bite-force-depends-on-body-size-not-snout-shape",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1495",
+    "aid": "REP-047",
+    "sys": "生存",
+    "f": "很早就定型的“咬合设计”",
+    "d": "研究者认为，鳄类长期成功的关键在于很早就演化出能产生强大咬合力的肌肉骨骼结构，此后这一系统的相对产力能力基本没有改变，后来的变化主要体现在吻部和牙齿上。",
+    "h": "解释了鳄类为何能在水边生态位长期占据优势。",
+    "m": "“鳄类一直在演化出更强的咬合”——咬合系统早已定型。",
+    "w": "一个高效设计一旦形成，就被长期保留。",
+    "src": [
+      [
+        "从咬合力与齿压实验看鳄类的生态与演化成功（PLoS ONE 2012，佛罗里达州立大学存档）",
+        "https://www.bio.fsu.edu/steppanlab/assets/files/Erickson et al croc bite force PLoSOne 2012.pdf",
+        "大学"
+      ],
+      [
+        "同上论文摘要（ADS）",
+        "https://ui.adsabs.harvard.edu/abs/2012PLoSO...731781E",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1496",
+    "aid": "REP-047",
+    "sys": "生存",
+    "f": "推算远古巨鳄咬力可超10万牛",
+    "d": "研究者据现生鳄类的体型—咬合力关系推算，已灭绝的“恐鳄”（Deinosuchus）咬合力可能高达约102,750牛。",
+    "h": "可用于推测已灭绝动物的捕食能力。",
+    "m": "“现生鳄类就是最强的”——远古巨鳄可能更强。",
+    "w": "基于体型的外推估算。",
+    "src": [
+      [
+        "Crocodiles Have Strongest Bite Ever Measured（National Geographic）",
+        "https://www.nationalgeographic.com/animals/article/120315-crocodiles-bite-force-erickson-science-plos-one-strongest",
+        "媒体"
+      ]
+    ],
+    "st": "待核实",
+    "note": "推算数字仅见于媒体报道，需与原论文核对。",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1497",
+    "aid": "FIS-045",
+    "sys": "防御",
+    "f": "睡觉前给自己织“黏液睡袋”",
+    "d": "许多鹦嘴鱼和隆头鱼每晚睡前会从口部分泌黏液，在身体周围形成一个包裹全身的“睡袋”，在里面睡到天亮。这是夜潜者常见的景象。",
+    "h": "在珊瑚礁鱼类中是很独特的睡眠行为。",
+    "m": "“鱼睡觉什么都不做”——有的鱼会先“铺床”。",
+    "w": "黏液茧在身体周围形成屏障。",
+    "src": [
+      [
+        "Fish sleep more soundly when they have a mosquito net（昆士兰大学）",
+        "https://news.uq.edu.au/2010-11-16-fish-sleep-more-soundly-when-they-have-mosquito-net",
+        "大学"
+      ],
+      [
+        "Parrotfish mucus cocoon（史密森尼学会海洋门户）",
+        "https://ocean.si.edu/ocean-life/fish/parrotfish-mucus-cocoon",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1498",
+    "aid": "FIS-045",
+    "sys": "防御",
+    "f": "黏液茧是防寄生虫的“蚊帐”",
+    "d": "昆士兰大学研究者把有茧和没有茧的鹦嘴鱼整夜暴露在吸血的鱼虱（一种小型甲壳类寄生虫）中，结果没有茧的鱼被叮咬得多得多。白天它们靠清洁鱼除虫，夜里清洁鱼也睡了，黏液茧就像蚊帐一样保护它们。",
+    "h": "这是首次实验验证黏液茧的功能。",
+    "m": "“黏液茧只是用来躲天敌”——它至少能防寄生虫。",
+    "w": "物理屏障阻挡小型寄生虫接近鱼体。",
+    "src": [
+      [
+        "Fish sleep more soundly when they have a mosquito net（昆士兰大学）",
+        "https://news.uq.edu.au/2010-11-16-fish-sleep-more-soundly-when-they-have-mosquito-net",
+        "大学"
+      ],
+      [
+        "Mucus Cocoons Protect Fish from Parasites（Live Science）",
+        "https://www.livescience.com/8979-mucus-cocoons-protect-fish-parasites.html",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1499",
+    "aid": "FIS-045",
+    "sys": "防御",
+    "f": "“防海鳝”的老说法从未被验证",
+    "d": "鱼类图鉴和教科书长期认为黏液茧是为了防御海鳝等夜间捕食者，这一说法可追溯到1959年的观察，但在此之前一直没有实验研究验证过黏液茧的功能。",
+    "h": "提醒人们不要把常见说法当成定论。",
+    "m": "“教科书上的解释一定被验证过”——这个就没有。",
+    "w": "防寄生虫与防捕食者两种功能可能同时存在。",
+    "src": [
+      [
+        "Fish sleep more soundly when they have a mosquito net（昆士兰大学）",
+        "https://news.uq.edu.au/2010-11-16-fish-sleep-more-soundly-when-they-have-mosquito-net",
+        "大学"
+      ],
+      [
+        "Parrotfish sleep in a mosquito net made of mucus（National Geographic）",
+        "https://www.nationalgeographic.com/science/article/parrotfish-sleep-in-a-mosquito-net-made-of-mucus",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1500",
+    "aid": "FIS-045",
+    "sys": "代谢",
+    "f": "造一个睡袋只花约2.5%的能量",
+    "d": "通过分析黏液成分估算，制造一个黏液茧大约只占鹦嘴鱼每日能量预算的2.5%。",
+    "h": "较低的代价换来一夜的保护。",
+    "m": "“分泌这么多黏液一定很耗能”——成本其实不高。",
+    "w": "黏液主要由水和少量糖蛋白组成。",
+    "src": [
+      [
+        "Parrotfish sleep in a mosquito net made of mucus（National Geographic）",
+        "https://www.nationalgeographic.com/science/article/parrotfish-sleep-in-a-mosquito-net-made-of-mucus",
+        "媒体"
+      ]
+    ],
+    "st": "待核实",
+    "note": "能量估算仅见于媒体报道，需与原论文核对。",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1501",
+    "aid": "AMP-045",
+    "sys": "生存",
+    "f": "幼体会长成“食人型”",
+    "d": "虎螈幼体有两种形态：小头的“普通型”主要吃水生无脊椎动物；大头、发育更快的“食人型”则常常捕食同类。",
+    "h": "是表型可塑性（同一套基因产生不同形态）的经典例子。",
+    "m": "“同一物种的幼体长得都一样”——虎螈幼体可以变成两种样子。",
+    "w": "大头和更宽的口能吞下同类幼体。",
+    "src": [
+      [
+        "东部虎螈幼体食人多型的诱导（Ecology 1999，中佛罗里达大学存档）",
+        "https://sciences.ucf.edu/biology/hoffman/wp-content/uploads/sites/7/2013/09/HoffmanPfennig1999.pdf",
+        "论文"
+      ],
+      [
+        "NSF 资助项目：亚利桑那虎螈的亲属识别（Grantome）",
+        "https://grantome.com/grant/NSF/IOS-9512110",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1502",
+    "aid": "AMP-045",
+    "sys": "生存",
+    "f": "拥挤会诱发食人型",
+    "d": "实验显示，幼体在高密度下与同类挤在一起时会产生食人型；和近缘的其他钝口螈幼体挤在一起也能诱发，而且食人型出现得更早。",
+    "h": "环境线索决定个体走向哪种形态。",
+    "m": "“食人型是天生的”——它是环境诱导的。",
+    "w": "密度高意味着食物竞争激烈，吃同类成为可行的出路。",
+    "src": [
+      [
+        "东部虎螈幼体食人多型的诱导（Ecology 1999，中佛罗里达大学存档）",
+        "https://sciences.ucf.edu/biology/hoffman/wp-content/uploads/sites/7/2013/09/HoffmanPfennig1999.pdf",
+        "论文"
+      ],
+      [
+        "NSF 资助项目：亚利桑那虎螈的亲属识别（Grantome）",
+        "https://grantome.com/grant/NSF/IOS-9512110",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1503",
+    "aid": "AMP-045",
+    "sys": "生存",
+    "f": "和陌生人一起时更容易变成食人型",
+    "d": "1993年《自然》论文报道，把亚利桑那虎螈幼体与不同家族的个体混养时，它们比只与亲兄弟姐妹一起饲养时更可能、也更早发育出食人型。",
+    "h": "说明亲缘关系会影响发育方向。",
+    "m": "“食人者不分亲疏”——它们会避免在亲属中变成食人型。",
+    "w": "避免吃掉亲属有利于整体遗传利益（亲缘选择）。",
+    "src": [
+      [
+        "亲缘关系影响虎螈食人型的发育（Nature 1993）",
+        "https://www.nature.com/articles/362836a0.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "研究对象为亚利桑那虎螈（现常作 Ambystoma mavortium nebulosum）。",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1504",
+    "aid": "AMP-045",
+    "sys": "感官",
+    "f": "靠嗅觉认亲",
+    "d": "研究发现，暂时堵住幼体的鼻孔会使其失去辨别亲属的能力，说明嗅觉在亲属识别中很重要；越容易发育成食人型的家族，越善于辨别亲属。",
+    "h": "揭示了亲属识别与食同类行为的协同演化。",
+    "m": "“蝾螈靠眼睛认亲”——主要靠气味。",
+    "w": "最可能吃掉亲属的个体最需要认亲能力。",
+    "src": [
+      [
+        "多型蝾螈的亲属识别与食同类行为（Behavioral Ecology 1994）",
+        "https://www.davidpfenniglab.com/wp-content/uploads/2019/10/1994_Behav_Ecol.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "研究对象为亚利桑那虎螈。",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1505",
+    "aid": "INS-047",
+    "sys": "运动",
+    "f": "一年往返1.2万公里，两次飞越撒哈拉",
+    "d": "研究证实，小红蛱蝶秋季从欧洲迁往热带非洲，春季再返回地中海地区，一年内两次飞越撒哈拉沙漠，年迁徙距离约12,000公里，通常由好几代接力完成。",
+    "h": "这种跨撒哈拉的迁徙循环过去主要见于鸟类。",
+    "m": "“蝴蝶飞不远”——小红蛱蝶的迁徙堪比候鸟。",
+    "w": "在沙漠两侧季节性地利用食物和适宜气候。",
+    "src": [
+      [
+        "Getting to know the migration of the painted lady（欧盟 CORDIS）",
+        "https://cordis.europa.eu/article/id/232831-getting-to-know-the-migration-of-the-painted-lady",
+        "政府机构"
+      ],
+      [
+        "Painted lady's roundtrip migratory flight is the longest recorded in butterflies（EurekAlert，西班牙国家研究委员会新闻稿）",
+        "https://www.eurekalert.org/news-releases/482742",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1506",
+    "aid": "INS-047",
+    "sys": "运动",
+    "f": "已知最长的昆虫迁徙",
+    "d": "2021年发表在《美国国家科学院院刊》上的研究显示，撒哈拉以南非洲的小红蛱蝶能完成12,000—14,000公里的往返迁徙，是目前已知最长的昆虫迁徙，在沙漠较湿润的年份会有更多个体成功穿越。",
+    "h": "迁徙规模与非洲的天气密切相关。",
+    "m": "“沙漠是昆虫无法逾越的屏障”——它们能大规模穿越。",
+    "w": "湿润年份沙漠中植被增加，提供了中途补给。",
+    "src": [
+      [
+        "Butterflies regularly cross the Sahara in longest-known insect migration（雷丁大学）",
+        "https://www.reading.ac.uk/news/2021/research-news/pr857585",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1507",
+    "aid": "INS-047",
+    "sys": "运动",
+    "f": "欧洲数量年差可达百倍",
+    "d": "欧洲每年的小红蛱蝶数量波动极大，有时一年比另一年多100倍。研究发现，冬季非洲稀树草原和春季北非的植被状况，加上有利的顺风，是决定迁入欧洲数量的三个最重要因素。",
+    "h": "可以用非洲的植被和风来预测欧洲的“蝴蝶大年”。",
+    "m": "“蝴蝶数量变化是随机的”——它受远方气候驱动。",
+    "w": "幼虫的食物越多，迁出的成虫就越多。",
+    "src": [
+      [
+        "Butterflies regularly cross the Sahara in longest-known insect migration（雷丁大学）",
+        "https://www.reading.ac.uk/news/2021/research-news/pr857585",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1508",
+    "aid": "INS-047",
+    "sys": "运动",
+    "f": "分布最广的蝴蝶",
+    "d": "小红蛱蝶几乎遍布全球，可能是分布范围最广的蝴蝶，被称为“世界性蝴蝶”。欧盟资助的项目利用全球范围的基因组数据研究它的迁徙策略，把它作为研究昆虫迁徙的模式物种。",
+    "h": "昆虫迁徙影响授粉、害虫暴发等，对农业有经济意义。",
+    "m": "“每种蝴蝶都有固定的家乡”——它的“家”是整个世界。",
+    "w": "强大的迁徙能力让它能利用各大洲的资源。",
+    "src": [
+      [
+        "Getting to know the migration of the painted lady（欧盟 CORDIS）",
+        "https://cordis.europa.eu/article/id/232831-getting-to-know-the-migration-of-the-painted-lady",
+        "政府机构"
+      ],
+      [
+        "The painted lady butterfly as a model for insect migration（欧盟 CORDIS）",
+        "https://cordis.europa.eu/project/rcn/185818/brief/en",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1509",
+    "aid": "COL-001",
+    "sys": "代谢",
+    "f": "冬天在雪上蹦跳，靠抗冻蛋白",
+    "d": "雪跳虫在冬季活跃于雪面上。加拿大女王大学研究者从中纯化出两种抗冻蛋白，它们能与微小的冰晶结合，阻止冰晶长大，使虫体在零下温度不被冻伤。",
+    "h": "让这种约1毫米的小动物能在寒冬活动。",
+    "m": "“冬天小虫子都冬眠了”——雪跳虫在雪上照样活跃。",
+    "w": "抗冻蛋白抑制体内冰晶生长。",
+    "src": [
+      [
+        "雪跳虫富含甘氨酸的抗冻蛋白（Science 2005）",
+        "https://scilit.com/publications/e09a566b5863465e7b63a2d99bd84f5c",
+        "论文"
+      ],
+      [
+        "雪跳虫抗冻蛋白的结构建模（Biophysical Journal 2006）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1796811/",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1510",
+    "aid": "COL-001",
+    "sys": "遗传",
+    "f": "几乎一半是甘氨酸",
+    "d": "这两种抗冻蛋白（6.5和15.7千道尔顿）中甘氨酸约占45%，短异构体由“甘氨酸-X-X”三肽重复构成，与已知的其他抗冻蛋白（包括两种昆虫抗冻蛋白）截然不同，说明是独立演化出的抗冻适应。",
+    "h": "是趋同演化的分子例证。",
+    "m": "“抗冻蛋白都长得差不多”——雪跳虫的结构完全不同。",
+    "w": "不同生物各自“发明”了抗冻方案。",
+    "src": [
+      [
+        "雪跳虫富含甘氨酸的抗冻蛋白（Science 2005）",
+        "https://scilit.com/publications/e09a566b5863465e7b63a2d99bd84f5c",
+        "论文"
+      ],
+      [
+        "同上论文摘要（MEDLINE）",
+        "https://searchworks.jioinstitute.edu.in/articles/cmedm__16239469",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1511",
+    "aid": "COL-001",
+    "sys": "代谢",
+    "f": "大的那个更厉害",
+    "d": "研究发现，较大的抗冻蛋白异构体活性比小的高好几倍，能与冰晶的多个晶面结合，尤其是基面，这解释了它的“超高活性”。",
+    "h": "为设计高效抗冻分子提供结构依据。",
+    "m": "“分子越小越灵活越好”——大的异构体更有效。",
+    "w": "结合更多冰晶面能更全面地抑制冰晶生长。",
+    "src": [
+      [
+        "雪跳虫抗冻蛋白大异构体高活性的结构基础（Biochemistry 2010，马歇尔大学存档）",
+        "https://core.ac.uk/download/232721015.pdf",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1512",
+    "aid": "COL-001",
+    "sys": "代谢",
+    "f": "遇热就散架，或可用于器官保存",
+    "d": "这种抗冻蛋白对热不稳定，温度升高后会失去结构。研究者认为这一特性使它可能用于延长移植器官的低温保存时间，并且进入人体后能被快速清除。",
+    "h": "仿生抗冻蛋白可能用于医学和食品保存。",
+    "m": "“耐热的蛋白才有用”——易降解反而是优点。",
+    "w": "体温下自动失活，减少引发免疫反应的风险。",
+    "src": [
+      [
+        "雪跳虫富含甘氨酸的抗冻蛋白（Science 2005）",
+        "https://scilit.com/publications/e09a566b5863465e7b63a2d99bd84f5c",
+        "论文"
+      ],
+      [
+        "New antifreeze protein found in fleas may allow longer storage of transplant organs（EurekAlert，女王大学新闻稿）",
+        "https://www.eurekalert.org/pub_releases/2005-10/qu-nap102105.php",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "医学应用为研究者设想，尚未实现。",
+    "upd": "2026-12-11"
   }
 ]

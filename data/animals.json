@@ -10746,5 +10746,229 @@
       ]
     ],
     "upd": "2026-12-11"
+  },
+  {
+    "aid": "MAM-083",
+    "cn": "小家鼠",
+    "alias": "家鼠、小鼠",
+    "en": "House mouse",
+    "sci": "Mus musculus",
+    "cls": "哺乳纲",
+    "ord": "啮齿目",
+    "fam": "鼠科",
+    "range": "随人类分布到全球，中国广布",
+    "env": "住宅、农田、仓库等人类环境",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "杂食，以种子、谷物为主",
+    "iucn": "无危（LC）",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "雄性小鼠的超声歌声（PLoS Biology 2005）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1275525"
+      ],
+      [
+        "Researchers add mice to list of creatures that sing in the presence of mates（圣路易斯华盛顿大学）",
+        "https://source.washu.edu/2005/10/researchers-add-mice-to-list-of-creatures-that-sing-in-the-presence-of-mates"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "MAM-084",
+    "cn": "海象",
+    "alias": "",
+    "en": "Walrus",
+    "sci": "Odobenus rosmarus",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "海象科",
+    "range": "北极及亚北极海域（太平洋和大西洋两个亚种）",
+    "env": "浅海大陆架，在海冰或海岸上休息",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "主要以海底的双壳贝类为食",
+    "iucn": "易危（VU，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "海象在海底觅食的痕迹与方式（美国国家海洋渔业局《渔业公报》1983）",
+        "https://fisherybulletin.nmfs.noaa.gov/sites/default/files/pdf-content/1983/813/oliver.pdf"
+      ],
+      [
+        "Odobenus rosmarus（密歇根大学动物多样性网站）",
+        "https://animaldiversity.org/accounts/Odobenus_rosmarus/"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "AVE-047",
+    "cn": "白鹳",
+    "alias": "欧洲白鹳",
+    "en": "White stork",
+    "sci": "Ciconia ciconia",
+    "cls": "鸟纲",
+    "ord": "鹳形目",
+    "fam": "鹳科",
+    "range": "在欧洲、北非和西亚繁殖，传统上在撒哈拉以南非洲越冬；部分伊比利亚种群已转为留鸟",
+    "env": "开阔农田、湿地，常在建筑物上筑巢",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以昆虫、两栖类、小型哺乳动物等为食，也在垃圾填埋场觅食",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "白鹳对垃圾食品“上瘾”了吗？（Movement Ecology 2016）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4791752"
+      ],
+      [
+        "同上论文（图尔库大学存档）",
+        "https://research.utu.fi/converis/portal/detail/Publication/177744126?lang=en_GB"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "REP-047",
+    "cn": "湾鳄",
+    "alias": "咸水鳄、河口鳄",
+    "en": "Saltwater crocodile",
+    "sci": "Crocodylus porosus",
+    "cls": "爬行纲",
+    "ord": "鳄目",
+    "fam": "鳄科",
+    "range": "印度东部、东南亚至澳大利亚北部及西太平洋岛屿",
+    "env": "河口、红树林、沿海和河流",
+    "size": "雄性可超过5米（资料不详）",
+    "life": "资料不详",
+    "diet": "肉食，捕食鱼类、鸟类和哺乳动物等",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "从咬合力与齿压实验看鳄类的生态与演化成功（PLoS ONE 2012，佛罗里达州立大学存档）",
+        "https://www.bio.fsu.edu/steppanlab/assets/files/Erickson et al croc bite force PLoSOne 2012.pdf"
+      ],
+      [
+        "同上论文摘要（ADS）",
+        "https://ui.adsabs.harvard.edu/abs/2012PLoSO...731781E"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "FIS-045",
+    "cn": "钝头鹦嘴鱼（暂译）",
+    "alias": "鹦哥鱼",
+    "en": "Bullethead parrotfish",
+    "sci": "Chlorurus sordidus",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲈形目",
+    "fam": "鹦嘴鱼科",
+    "range": "印度洋—太平洋珊瑚礁",
+    "env": "珊瑚礁和礁湖",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "用喙状齿刮食珊瑚礁上的藻类",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "Fish sleep more soundly when they have a mosquito net（昆士兰大学）",
+        "https://news.uq.edu.au/2010-11-16-fish-sleep-more-soundly-when-they-have-mosquito-net"
+      ],
+      [
+        "Parrotfish mucus cocoon（史密森尼学会海洋门户）",
+        "https://ocean.si.edu/ocean-life/fish/parrotfish-mucus-cocoon"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "AMP-045",
+    "cn": "虎纹钝口螈",
+    "alias": "虎螈",
+    "en": "Tiger salamander",
+    "sci": "Ambystoma tigrinum",
+    "cls": "两栖纲",
+    "ord": "有尾目",
+    "fam": "钝口螈科",
+    "range": "北美洲（广义虎螈复合体分布于加拿大南部至墨西哥）",
+    "env": "草原、林地附近的池塘和湿地",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "幼体捕食水生无脊椎动物，食人型幼体也吃同类",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "东部虎螈幼体食人多型的诱导（Ecology 1999，中佛罗里达大学存档）",
+        "https://sciences.ucf.edu/biology/hoffman/wp-content/uploads/sites/7/2013/09/HoffmanPfennig1999.pdf"
+      ],
+      [
+        "多型蝾螈的亲属识别与食同类行为（Behavioral Ecology 1994）",
+        "https://www.davidpfenniglab.com/wp-content/uploads/2019/10/1994_Behav_Ecol.pdf"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "INS-047",
+    "cn": "小红蛱蝶",
+    "alias": "赤蛱蝶、彩绘夫人蝶",
+    "en": "Painted lady",
+    "sci": "Vanessa cardui",
+    "cls": "昆虫纲",
+    "ord": "鳞翅目",
+    "fam": "蛱蝶科",
+    "range": "除南美洲和南极洲外几乎遍布全球，中国广布",
+    "env": "开阔草地、农田、荒漠边缘",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "幼虫取食蓟类等植物，成虫吸食花蜜",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "Butterflies regularly cross the Sahara in longest-known insect migration（雷丁大学）",
+        "https://www.reading.ac.uk/news/2021/research-news/pr857585"
+      ],
+      [
+        "Getting to know the migration of the painted lady（欧盟 CORDIS）",
+        "https://cordis.europa.eu/article/id/232831-getting-to-know-the-migration-of-the-painted-lady"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "COL-001",
+    "cn": "哈氏球角跳（暂译）",
+    "alias": "雪跳虫、雪蚤",
+    "en": "Snow flea (springtail)",
+    "sci": "Hypogastrura harveyi",
+    "cls": "弹尾纲",
+    "ord": "原跳目",
+    "fam": "球角跳科",
+    "range": "北美洲（资料不详）",
+    "env": "森林落叶层，冬季活跃于雪面",
+    "size": "约1毫米",
+    "life": "资料不详",
+    "diet": "以真菌、腐殖质等为食（资料不详）",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "雪跳虫富含甘氨酸的抗冻蛋白（Science 2005）",
+        "https://scilit.com/publications/e09a566b5863465e7b63a2d99bd84f5c"
+      ],
+      [
+        "雪跳虫抗冻蛋白大异构体高活性的结构基础（Biochemistry 2010，马歇尔大学存档）",
+        "https://core.ac.uk/download/232721015.pdf"
+      ]
+    ],
+    "upd": "2026-12-11"
   }
 ]
