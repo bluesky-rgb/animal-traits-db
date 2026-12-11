@@ -247,6 +247,10 @@
         [
           "第47批：新增 8 种（虎、斑海豹、蓝孔雀、东部猪鼻蛇、斑点月鱼、模仿箭毒蛙、红斑覆葬甲、海萤），32 条特点",
           true
+        ],
+        [
+          "第48批：新增 8 种（白头叶猴、獐、黑颈鹤、斑鳖、犀角金线鲃、版纳鱼螈、飞蝗、方格星虫），32 条特点",
+          true
         ]
       ]
     },
@@ -320,7 +324,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 86,
+      "target": 88,
       "batch": 1,
       "candidates": [
         [
@@ -666,6 +670,14 @@
         [
           "斑海豹",
           "Phoca largha"
+        ],
+        [
+          "白头叶猴",
+          "Trachypithecus leucocephalus"
+        ],
+        [
+          "獐",
+          "Hydropotes inermis"
         ]
       ]
     },
@@ -674,7 +686,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 48,
+      "target": 49,
       "batch": 2,
       "candidates": [
         [
@@ -864,6 +876,10 @@
         [
           "蓝孔雀",
           "Pavo cristatus"
+        ],
+        [
+          "黑颈鹤",
+          "Grus nigricollis"
         ]
       ]
     },
@@ -872,7 +888,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 48,
+      "target": 49,
       "batch": 2,
       "candidates": [
         [
@@ -1062,6 +1078,10 @@
         [
           "东部猪鼻蛇",
           "Heterodon platirhinos"
+        ],
+        [
+          "斑鳖",
+          "Rafetus swinhoei"
         ]
       ]
     },
@@ -1075,7 +1095,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 46,
+      "target": 47,
       "batch": 3,
       "candidates": [
         [
@@ -1261,6 +1281,10 @@
         [
           "斑点月鱼",
           "Lampris guttatus"
+        ],
+        [
+          "犀角金线鲃",
+          "Sinocyclocheilus rhinocerous"
         ]
       ]
     },
@@ -1269,7 +1293,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 46,
+      "target": 47,
       "batch": 3,
       "candidates": [
         [
@@ -1455,6 +1479,10 @@
         [
           "模仿箭毒蛙",
           "Ranitomeya imitator"
+        ],
+        [
+          "版纳鱼螈",
+          "Ichthyophis bannanicus"
         ]
       ]
     },
@@ -1463,7 +1491,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 48,
+      "target": 49,
       "batch": 4,
       "candidates": [
         [
@@ -1657,6 +1685,10 @@
         [
           "红斑覆葬甲（暂译）",
           "Nicrophorus vespilloides"
+        ],
+        [
+          "飞蝗",
+          "Locusta migratoria"
         ]
       ]
     },
@@ -1754,9 +1786,10 @@
         "尾海鞘纲",
         "鞘甲纲",
         "弹尾纲",
-        "介形纲"
+        "介形纲",
+        "星虫纲"
       ],
-      "target": 47,
+      "target": 48,
       "batch": 5,
       "candidates": [
         [
@@ -1942,6 +1975,10 @@
         [
           "海萤",
           "Vargula hilgendorfii"
+        ],
+        [
+          "方格星虫",
+          "Sipunculus nudus"
         ]
       ]
     }
