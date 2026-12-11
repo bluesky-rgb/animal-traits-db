@@ -10970,5 +10970,229 @@
       ]
     ],
     "upd": "2026-12-11"
+  },
+  {
+    "aid": "MAM-085",
+    "cn": "虎",
+    "alias": "老虎、东北虎（亚种）",
+    "en": "Tiger",
+    "sci": "Panthera tigris",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "猫科",
+    "range": "南亚、东南亚、俄罗斯远东和中国东北等地的零散区域",
+    "env": "热带雨林、红树林、草原至温带针阔混交林",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "肉食，以鹿、野猪等大中型有蹄类为主",
+    "iucn": "濒危（EN）",
+    "cn_protect": "国家一级（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "虎基因组及与狮、雪豹基因组的比较分析（Nature Communications 2013）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3778509"
+      ],
+      [
+        "New IUCN Tiger Assessment estimates as many as 5,500 tigers worldwide（国际野生生物保护学会）",
+        "https://newsroom.wcs.org/News-Releases/articleType/ArticleView/articleId/17839/WCS-Statement-on-40-Percent-Increase-of-Tiger-Numbers.aspx"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "MAM-086",
+    "cn": "斑海豹",
+    "alias": "大齿斑海豹、西太平洋斑海豹",
+    "en": "Spotted seal",
+    "sci": "Phoca largha",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "海豹科",
+    "range": "北太平洋北部和西部，包括白令海、鄂霍次克海、日本海及中国黄海、渤海",
+    "env": "繁殖期依赖海冰，其余时间在近岸和河口活动",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以鱼类和头足类为食",
+    "iucn": "无危（LC）",
+    "cn_protect": "国家一级（据2025年综述论文）",
+    "src": [
+      [
+        "中国斑海豹种群研究进展综述（PMC12865862）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12865862"
+      ],
+      [
+        "辽东湾野生斑海豹水下发声对光照和噪声的响应（Frontiers in Marine Science 2024）",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2023.1342134/full"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "AVE-048",
+    "cn": "蓝孔雀",
+    "alias": "印度孔雀",
+    "en": "Indian peafowl",
+    "sci": "Pavo cristatus",
+    "cls": "鸟纲",
+    "ord": "鸡形目",
+    "fam": "雉科",
+    "range": "南亚（印度、斯里兰卡等），被广泛引入世界各地",
+    "env": "林地、农田边缘",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "杂食，吃种子、昆虫、小型爬行动物等",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "孔雀展示的生物力学：羽毛结构与共振如何影响多模态信号（PLoS ONE 2016）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4847759"
+      ],
+      [
+        "New research provides further insight into the sexual rituals of peacocks（曼尼托巴大学）",
+        "https://news.umanitoba.ca/?p=42552"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "REP-048",
+    "cn": "东部猪鼻蛇",
+    "alias": "东部猪鼻蛇、扁头蛇",
+    "en": "Eastern hog-nosed snake",
+    "sci": "Heterodon platirhinos",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "游蛇科",
+    "range": "美国东半部及加拿大安大略南部",
+    "env": "沙质松林、草地和林缘",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "几乎专吃蟾蜍等两栖动物",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Eastern Hog-nosed Snake（美国国家公园管理局·科德角国家海岸）",
+        "https://www.nps.gov/caco/learn/nature/eastern-hog-nosed-snake.htm"
+      ],
+      [
+        "Eastern Hog-Nosed Snake（密苏里州自然保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/eastern-hog-nosed-snake"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "FIS-046",
+    "cn": "斑点月鱼",
+    "alias": "月鱼、Opah",
+    "en": "Opah (moonfish)",
+    "sci": "Lampris guttatus",
+    "cls": "辐鳍鱼纲",
+    "ord": "月鱼目",
+    "fam": "月鱼科",
+    "range": "世界温带和热带海洋",
+    "env": "中层水域（约50—500米）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "捕食鱿鱼和小型鱼类",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "中层鱼类斑点月鱼的全身恒温性（Science 2015，NOAA存档）",
+        "https://repository.library.noaa.gov/view/noaa/29052/noaa_29052_DS1.pdf"
+      ],
+      [
+        "Warm blood makes opah an agile predator（美国国家海洋渔业局）",
+        "https://www.fisheries.noaa.gov/feature-story/warm-blood-makes-opah-agile-predator"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "AMP-046",
+    "cn": "模仿箭毒蛙",
+    "alias": "拟态箭毒蛙",
+    "en": "Mimic poison frog",
+    "sci": "Ranitomeya imitator",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "箭毒蛙科",
+    "range": "秘鲁中北部东部",
+    "env": "热带雨林，在凤梨科等植物的小水坑中育幼",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以小型节肢动物为食",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "一个关键生态特征驱动了两栖动物双亲抚育和一夫一妻制的演化（American Naturalist 2010，东卡罗来纳大学存档）",
+        "https://people.ecu.edu/summersk/wp-content/pv-uploads/sites/1093/2018/07/Dimi-Monogamy-AmNat2.pdf"
+      ],
+      [
+        "模仿箭毒蛙雄性移除实验（Behavioral Ecology 2014，东卡罗来纳大学存档）",
+        "https://people.ecu.edu/summersk/wp-content/pv-uploads/sites/1093/2018/07/Rimitator-maleremove-BE2014b.pdf"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "INS-048",
+    "cn": "红斑覆葬甲（暂译）",
+    "alias": "埋葬虫",
+    "en": "Burying beetle",
+    "sci": "Nicrophorus vespilloides",
+    "cls": "昆虫纲",
+    "ord": "鞘翅目",
+    "fam": "埋葬甲科",
+    "range": "古北界及北美北部（资料不详）",
+    "env": "森林地表",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以小型脊椎动物尸体为繁殖和育幼资源",
+    "iucn": "未评估（NE）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "亲代照料与回避作为抗微生物策略（埋葬甲研究，PMC2584725）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2584725"
+      ],
+      [
+        "三种埋葬甲后代对亲代照料依赖程度的差异（Scientific Reports 2016）",
+        "https://link.springer.com/article/10.1038/srep29323"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "OST-001",
+    "cn": "海萤",
+    "alias": "海萤火虫",
+    "en": "Sea firefly",
+    "sci": "Vargula hilgendorfii",
+    "cls": "介形纲",
+    "ord": "Myodocopida（中文目名资料不详）",
+    "fam": "海萤科",
+    "range": "日本沿海（资料不详）",
+    "env": "沿海浅水沙底，夜间活动",
+    "size": "约3毫米",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "未评估（NE）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "海萤荧光素酶cDNA的克隆与表达（PNAS 1989）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC297885/"
+      ],
+      [
+        "“窃取蛋白”的生物发光：鱼类从介形类猎物获取荧光素酶（Science Advances 2020）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6949039"
+      ]
+    ],
+    "upd": "2026-12-11"
   }
 ]

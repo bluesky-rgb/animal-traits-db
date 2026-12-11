@@ -243,6 +243,10 @@
         [
           "第46批：新增 8 种（小家鼠、海象、白鹳、湾鳄、钝头鹦嘴鱼、虎纹钝口螈、小红蛱蝶、哈氏球角跳），32 条特点",
           true
+        ],
+        [
+          "第47批：新增 8 种（虎、斑海豹、蓝孔雀、东部猪鼻蛇、斑点月鱼、模仿箭毒蛙、红斑覆葬甲、海萤），32 条特点",
+          true
         ]
       ]
     },
@@ -316,7 +320,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 84,
+      "target": 86,
       "batch": 1,
       "candidates": [
         [
@@ -615,16 +619,54 @@
           "九带犰狳",
           "Dasypus novemcinctus"
         ],
-        "中华白海豚",
-        "普通袋熊",
-        "加利利盲鼹鼠（暂译）",
-        "西欧刺猬",
-        "北美豪猪",
-        "美洲兔",
-        "赤狐",
-        "肥尾鼠狐猴",
-        "小家鼠",
-        "海象"
+        [
+          "中华白海豚",
+          "Sousa chinensis"
+        ],
+        [
+          "普通袋熊",
+          "Vombatus ursinus"
+        ],
+        [
+          "加利利盲鼹鼠（暂译）",
+          "Nannospalax galili"
+        ],
+        [
+          "西欧刺猬",
+          "Erinaceus europaeus"
+        ],
+        [
+          "北美豪猪",
+          "Erethizon dorsatum"
+        ],
+        [
+          "美洲兔",
+          "Lepus americanus"
+        ],
+        [
+          "赤狐",
+          "Vulpes vulpes"
+        ],
+        [
+          "肥尾鼠狐猴",
+          "Cheirogaleus medius"
+        ],
+        [
+          "小家鼠",
+          "Mus musculus"
+        ],
+        [
+          "海象",
+          "Odobenus rosmarus"
+        ],
+        [
+          "虎",
+          "Panthera tigris"
+        ],
+        [
+          "斑海豹",
+          "Phoca largha"
+        ]
       ]
     },
     {
@@ -632,7 +674,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 47,
+      "target": 48,
       "batch": 2,
       "candidates": [
         [
@@ -799,11 +841,30 @@
           "南部面罩织雀",
           "Ploceus velatus"
         ],
-        "普通鸬鹚",
-        "紫翅椋鸟",
-        "灰鹱",
-        "蛇鹫",
-        "白鹳"
+        [
+          "普通鸬鹚",
+          "Phalacrocorax carbo"
+        ],
+        [
+          "紫翅椋鸟",
+          "Sturnus vulgaris"
+        ],
+        [
+          "灰鹱",
+          "Ardenna grisea"
+        ],
+        [
+          "蛇鹫",
+          "Sagittarius serpentarius"
+        ],
+        [
+          "白鹳",
+          "Ciconia ciconia"
+        ],
+        [
+          "蓝孔雀",
+          "Pavo cristatus"
+        ]
       ]
     },
     {
@@ -811,7 +872,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 47,
+      "target": 48,
       "batch": 2,
       "candidates": [
         [
@@ -978,11 +1039,30 @@
           "伞蜥",
           "Chlamydosaurus kingii"
         ],
-        "钩盲蛇",
-        "杜氏飞蜥（暂译）",
-        "阿根廷黑白泰加蜥",
-        "褐林蛇",
-        "湾鳄"
+        [
+          "钩盲蛇",
+          "Indotyphlops braminus"
+        ],
+        [
+          "杜氏飞蜥（暂译）",
+          "Draco dussumieri"
+        ],
+        [
+          "阿根廷黑白泰加蜥",
+          "Salvator merianae"
+        ],
+        [
+          "褐林蛇",
+          "Boiga irregularis"
+        ],
+        [
+          "湾鳄",
+          "Crocodylus porosus"
+        ],
+        [
+          "东部猪鼻蛇",
+          "Heterodon platirhinos"
+        ]
       ]
     },
     {
@@ -995,7 +1075,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 45,
+      "target": 46,
       "batch": 3,
       "candidates": [
         [
@@ -1158,11 +1238,30 @@
           "孔雀鱼",
           "Poecilia reticulata"
         ],
-        "彼氏锥颌象鼻鱼",
-        "日本青鳉",
-        "大西洋鲱",
-        "小齿锯鳐",
-        "钝头鹦嘴鱼（暂译）"
+        [
+          "彼氏锥颌象鼻鱼",
+          "Gnathonemus petersii"
+        ],
+        [
+          "日本青鳉",
+          "Oryzias latipes"
+        ],
+        [
+          "大西洋鲱",
+          "Clupea harengus"
+        ],
+        [
+          "小齿锯鳐",
+          "Pristis pectinata"
+        ],
+        [
+          "钝头鹦嘴鱼（暂译）",
+          "Chlorurus sordidus"
+        ],
+        [
+          "斑点月鱼",
+          "Lampris guttatus"
+        ]
       ]
     },
     {
@@ -1170,7 +1269,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 45,
+      "target": 46,
       "batch": 3,
       "candidates": [
         [
@@ -1333,11 +1432,30 @@
           "基汉西喷雾蟾",
           "Nectophrynoides asperginis"
         ],
-        "钟角蛙",
-        "白氏树蛙",
-        "蜡白猴树蛙",
-        "日本雨蛙",
-        "虎纹钝口螈"
+        [
+          "钟角蛙",
+          "Ceratophrys cranwelli"
+        ],
+        [
+          "白氏树蛙",
+          "Litoria caerulea"
+        ],
+        [
+          "蜡白猴树蛙",
+          "Phyllomedusa sauvagii"
+        ],
+        [
+          "日本雨蛙",
+          "Dryophytes japonicus"
+        ],
+        [
+          "虎纹钝口螈",
+          "Ambystoma tigrinum"
+        ],
+        [
+          "模仿箭毒蛙",
+          "Ranitomeya imitator"
+        ]
       ]
     },
     {
@@ -1345,7 +1463,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 47,
+      "target": 48,
       "batch": 4,
       "candidates": [
         [
@@ -1516,11 +1634,30 @@
           "东方眼斑叩甲",
           "Alaus oculatus"
         ],
-        "亚线豉甲（暂译）",
-        "大蜡螟",
-        "红天蛾",
-        "三角贝氏灯蛾（暂译）",
-        "小红蛱蝶"
+        [
+          "亚线豉甲（暂译）",
+          "Dineutus sublineatus"
+        ],
+        [
+          "大蜡螟",
+          "Galleria mellonella"
+        ],
+        [
+          "红天蛾",
+          "Deilephila elpenor"
+        ],
+        [
+          "三角贝氏灯蛾（暂译）",
+          "Bertholdia trigona"
+        ],
+        [
+          "小红蛱蝶",
+          "Vanessa cardui"
+        ],
+        [
+          "红斑覆葬甲（暂译）",
+          "Nicrophorus vespilloides"
+        ]
       ]
     },
     {
@@ -1616,9 +1753,10 @@
         "多板纲",
         "尾海鞘纲",
         "鞘甲纲",
-        "弹尾纲"
+        "弹尾纲",
+        "介形纲"
       ],
-      "target": 46,
+      "target": 47,
       "batch": 5,
       "candidates": [
         [
@@ -1781,11 +1919,30 @@
           "飞马哲水蚤",
           "Calanus finmarchicus"
         ],
-        "家蚰蜒（暂译）",
-        "西印度毛肤石鳖（暂译）",
-        "异体住囊虫",
-        "北方小藤壶（暂译）",
-        "哈氏球角跳（暂译）"
+        [
+          "家蚰蜒（暂译）",
+          "Scutigera coleoptrata"
+        ],
+        [
+          "西印度毛肤石鳖（暂译）",
+          "Acanthopleura granulata"
+        ],
+        [
+          "异体住囊虫",
+          "Oikopleura dioica"
+        ],
+        [
+          "北方小藤壶（暂译）",
+          "Semibalanus balanoides"
+        ],
+        [
+          "哈氏球角跳（暂译）",
+          "Hypogastrura harveyi"
+        ],
+        [
+          "海萤",
+          "Vargula hilgendorfii"
+        ]
       ]
     }
   ],
