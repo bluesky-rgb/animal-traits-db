@@ -11418,5 +11418,229 @@
       ]
     ],
     "upd": "2026-12-11"
+  },
+  {
+    "aid": "MAM-089",
+    "cn": "长鼻猴",
+    "alias": "天狗猴",
+    "en": "Proboscis monkey",
+    "sci": "Nasalis larvatus",
+    "cls": "哺乳纲",
+    "ord": "灵长目",
+    "fam": "猴科",
+    "range": "婆罗洲特有",
+    "env": "红树林、沼泽森林和河岸林",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "植食，以树叶为主，也吃未成熟果实和种子",
+    "iucn": "濒危（EN，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "长鼻猴的大鼻子在视觉和声音上向同类“广告”自己（Science Advances 2018）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5833997"
+      ],
+      [
+        "What a handsome schnoz!（京都大学）",
+        "https://www.kyoto-u.ac.jp/en/research-news/2018-02-22-1"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "MAM-090",
+    "cn": "座头鲸",
+    "alias": "大翅鲸、驼背鲸",
+    "en": "Humpback whale",
+    "sci": "Megaptera novaeangliae",
+    "cls": "哺乳纲",
+    "ord": "鲸目",
+    "fam": "须鲸科",
+    "range": "世界各大洋，在高纬度海域觅食、低纬度海域繁殖",
+    "env": "远洋与近岸",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "滤食磷虾和小型群游鱼类",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "座头鲸歌声在大洋尺度上的动态横向文化传播（Current Biology 2011）",
+        "https://pubmed.ncbi.nlm.nih.gov/21497089/"
+      ],
+      [
+        "Humpback whales spread songs across the Pacific（昆士兰大学）",
+        "https://www.uq.edu.au/news/node/61599"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "AVE-050",
+    "cn": "远东山雀",
+    "alias": "日本山雀、白脸山雀",
+    "en": "Japanese tit",
+    "sci": "Parus minor",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "山雀科",
+    "range": "东亚（中国东部、朝鲜半岛、日本、俄罗斯远东等）",
+    "env": "森林、林缘、公园和庭院",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以昆虫为主，也吃种子",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "鸟类叫声中合成句法的实验证据（Nature Communications 2016）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4786783"
+      ],
+      [
+        "鸟类叫声组合中的合成句法：远东山雀研究综述（PLoS Biology 2018）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6093598"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "REP-050",
+    "cn": "印度食鱼鳄",
+    "alias": "恒河鳄、长吻鳄",
+    "en": "Gharial",
+    "sci": "Gavialis gangeticus",
+    "cls": "爬行纲",
+    "ord": "鳄目",
+    "fam": "长吻鳄科",
+    "range": "印度北部和尼泊尔的河流（以昌巴尔河为主要种群地）",
+    "env": "水流较深的大河",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以鱼类为主",
+    "iucn": "极危（CR）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Gharial（史密森尼国家动物园）",
+        "https://nationalzoo.si.edu/node/6845"
+      ],
+      [
+        "恒河鳄的水下“砰”声信号（Journal of Anatomy 2025）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11828749"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "FIS-048",
+    "cn": "白点窄额鲀（暂译）",
+    "alias": "白斑河鲀、神秘圆圈鲀",
+    "en": "White-spotted pufferfish",
+    "sci": "Torquigener albomaculosus",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲀形目",
+    "fam": "鲀科",
+    "range": "日本琉球群岛（奄美大岛一带）",
+    "env": "水深约10—30米的沙质海底",
+    "size": "全长约10—12厘米",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "巨大几何圆形结构在一种海洋河鲀繁殖中的作用（Scientific Reports 2013）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3696902"
+      ],
+      [
+        "Mystery of circles on the sea bed uncovered（大阪大学）",
+        "https://resou.osaka-u.ac.jp/en/research/2018/20180830_1"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "AMP-048",
+    "cn": "高山倭蛙",
+    "alias": "西藏蛙",
+    "en": "Tibetan frog (High Himalaya frog)",
+    "sci": "Nanorana parkeri",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "叉舌蛙科",
+    "range": "中国西藏南部和东部、尼泊尔",
+    "env": "海拔约2850—5000米的高原草地、湖泊、沼泽和溪流",
+    "size": "雄性头体长约44毫米，雌性约48毫米",
+    "life": "资料不详",
+    "diet": "以昆虫等小型无脊椎动物为食",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "高山倭蛙全基因组与四足动物基因组的比较演化（PNAS 2015）",
+        "https://ui.adsabs.harvard.edu/abs/2015PNAS..112E1257S"
+      ],
+      [
+        "海拔最高的蛙揭示抵御强紫外线的机制与演化（PNAS 2022）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9674958"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "INS-050",
+    "cn": "刺角蝉（暂译）",
+    "alias": "荆棘角蝉",
+    "en": "Thornbug treehopper",
+    "sci": "Umbonia crassicornis",
+    "cls": "昆虫纲",
+    "ord": "半翅目",
+    "fam": "角蝉科",
+    "range": "中美洲、南美洲北部及美国佛罗里达南部（资料不详）",
+    "env": "豆科等木本植物枝条上群居",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "吸食植物汁液",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "角蝉亲子振动通讯的功能与代价（密苏里大学博士论文）",
+        "https://mospace.umsystem.edu/xmlui/handle/10355/14405?show=full"
+      ],
+      [
+        "振动通讯与群居植食昆虫的生态（American Zoologist 2001，史密森尼存档）",
+        "https://repository.si.edu/server/api/core/bitstreams/10d8a6b8-2b28-4544-9ad9-f9a475122c5b/content"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "CHA-001",
+    "cn": "头翼锄虫（暂译）",
+    "alias": "箭虫",
+    "en": "Arrow worm",
+    "sci": "Spadella cephaloptera",
+    "cls": "箭虫纲",
+    "ord": "Phragmophora（中文目名资料不详）",
+    "fam": "Spadellidae（中文科名资料不详）",
+    "range": "欧洲沿海（地中海和东北大西洋，资料不详）",
+    "env": "浅海海草和底质表面（底栖型箭虫）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "捕食桡足类等小型甲壳动物",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "箭虫 Spadella 发育阶段的眼、感光细胞与视蛋白（J Exp Zool B 2023）",
+        "https://www.vliz.be/imisdocs/publications/ocrd/397185.pdf"
+      ],
+      [
+        "箭虫独特身体结构的基因组起源（Nature 2025，Naturalis 存档）",
+        "https://repository.naturalis.nl/pub/801419/Piovani-2025-The-genomic-origin-of-the-unique-chaetognath-A.pdf"
+      ]
+    ],
+    "upd": "2026-12-11"
   }
 ]

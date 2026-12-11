@@ -251,6 +251,10 @@
         [
           "第48批：新增 8 种（白头叶猴、獐、黑颈鹤、斑鳖、犀角金线鲃、版纳鱼螈、飞蝗、方格星虫），32 条特点",
           true
+        ],
+        [
+          "第49批：新增 8 种（长鼻猴、座头鲸、远东山雀、印度食鱼鳄、白点窄额鲀、高山倭蛙、刺角蝉、头翼锄虫），32 条特点",
+          true
         ]
       ]
     },
@@ -324,7 +328,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 88,
+      "target": 90,
       "batch": 1,
       "candidates": [
         [
@@ -678,6 +682,14 @@
         [
           "獐",
           "Hydropotes inermis"
+        ],
+        [
+          "长鼻猴",
+          "Nasalis larvatus"
+        ],
+        [
+          "座头鲸",
+          "Megaptera novaeangliae"
         ]
       ]
     },
@@ -686,7 +698,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 49,
+      "target": 50,
       "batch": 2,
       "candidates": [
         [
@@ -880,6 +892,10 @@
         [
           "黑颈鹤",
           "Grus nigricollis"
+        ],
+        [
+          "远东山雀",
+          "Parus minor"
         ]
       ]
     },
@@ -888,7 +904,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 49,
+      "target": 50,
       "batch": 2,
       "candidates": [
         [
@@ -1082,6 +1098,10 @@
         [
           "斑鳖",
           "Rafetus swinhoei"
+        ],
+        [
+          "印度食鱼鳄",
+          "Gavialis gangeticus"
         ]
       ]
     },
@@ -1095,7 +1115,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 47,
+      "target": 48,
       "batch": 3,
       "candidates": [
         [
@@ -1285,6 +1305,10 @@
         [
           "犀角金线鲃",
           "Sinocyclocheilus rhinocerous"
+        ],
+        [
+          "白点窄额鲀（暂译）",
+          "Torquigener albomaculosus"
         ]
       ]
     },
@@ -1293,7 +1317,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 47,
+      "target": 48,
       "batch": 3,
       "candidates": [
         [
@@ -1483,6 +1507,10 @@
         [
           "版纳鱼螈",
           "Ichthyophis bannanicus"
+        ],
+        [
+          "高山倭蛙",
+          "Nanorana parkeri"
         ]
       ]
     },
@@ -1491,7 +1519,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 49,
+      "target": 50,
       "batch": 4,
       "candidates": [
         [
@@ -1689,6 +1717,10 @@
         [
           "飞蝗",
           "Locusta migratoria"
+        ],
+        [
+          "刺角蝉（暂译）",
+          "Umbonia crassicornis"
         ]
       ]
     },
@@ -1787,9 +1819,10 @@
         "鞘甲纲",
         "弹尾纲",
         "介形纲",
-        "星虫纲"
+        "星虫纲",
+        "箭虫纲"
       ],
-      "target": 48,
+      "target": 49,
       "batch": 5,
       "candidates": [
         [
@@ -1979,6 +2012,10 @@
         [
           "方格星虫",
           "Sipunculus nudus"
+        ],
+        [
+          "头翼锄虫（暂译）",
+          "Spadella cephaloptera"
         ]
       ]
     }
