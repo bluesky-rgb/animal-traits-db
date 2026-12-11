@@ -41403,5 +41403,755 @@
     "st": "已核实",
     "note": "",
     "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1673",
+    "aid": "MAM-095",
+    "sys": "沟通",
+    "f": "尿液闻起来像黄油爆米花",
+    "d": "研究者分析了33只熊狸的尿液，在每一份样本中都检测到2-乙酰-1-吡咯啉（2-AP），这正是爆米花、烤面包和米饭香气的主要来源，解释了熊狸身上标志性的“爆米花味”。",
+    "h": "许多动物园的饲养员会给熊狸起名“爆米花”。",
+    "m": "“爆米花味来自尾巴下的腺体”——此前在腺体分泌物中并未找到，来源是尿液。",
+    "w": "2-AP可能作为物种识别信号。",
+    "src": [
+      [
+        "熊狸的生殖内分泌模式与尿液挥发物：为什么熊狸闻起来像爆米花（The Science of Nature 2016）",
+        "https://ui.adsabs.harvard.edu/abs/2016SciNa.103...37G",
+        "论文"
+      ],
+      [
+        "Why Bearcats Smell Like Buttered Popcorn（杜克大学）",
+        "https://today.duke.edu/2016/04/popcornscentedbinturong",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1674",
+    "aid": "MAM-095",
+    "sys": "沟通",
+    "f": "用气味说“我来过这里”",
+    "d": "熊狸是独居动物，很少面对面接触。研究者认为，它们用尿液中的爆米花气味标记领地、寻找配偶；雄性分泌的2-AP比雌性多，因此气味还可能透露性别。熊狸撒尿时会蹲下，脚和尾巴都会沾上尿液，走到哪里留到哪里。",
+    "h": "嗅觉信号对独居动物尤其重要。",
+    "m": "“尿液只是排泄物”——它是重要的“名片”。",
+    "w": "气味能长时间留存，即使对方不在场也能传递信息。",
+    "src": [
+      [
+        "Why Bearcats Smell Like Buttered Popcorn（杜克大学）",
+        "https://today.duke.edu/2016/04/popcornscentedbinturong",
+        "大学"
+      ],
+      [
+        "Chemical behind popcorn's aroma gives a bearcat its signature scent（Science News）",
+        "https://www.sciencenews.org/blog/wild-things/chemical-popcorn-aroma-gives-bearcat-signature-scent",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "尿液沾染足部和尾部的行为描述来自媒体。",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1675",
+    "aid": "MAM-095",
+    "sys": "繁殖",
+    "f": "雌性比雄性更大更强势",
+    "d": "熊狸的雌性体型比雄性大，并在社交中占优势。研究还发现，雄性体内雄激素浓度如预期般较高，但雌激素浓度却与雌性相当，这可能与雄性的顺从地位有关。",
+    "h": "在食肉动物中，雌性占主导的情况并不常见。",
+    "m": "“雄性总是更大更强势”——熊狸正好相反。",
+    "w": "激素模式可能影响雄性的社会行为。",
+    "src": [
+      [
+        "熊狸的生殖内分泌模式与尿液挥发物：为什么熊狸闻起来像爆米花（The Science of Nature 2016）",
+        "https://ui.adsabs.harvard.edu/abs/2016SciNa.103...37G",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1676",
+    "aid": "MAM-095",
+    "sys": "代谢",
+    "f": "“不用烹饪的烹饪香气”",
+    "d": "爆米花中的2-AP是在加热时由糖和氨基酸反应生成的。研究者在熊狸唯一吃的熟食（饲料）中没有检测到2-AP，因此它在体内如何产生仍是个谜，可能与体内的微生物有关。",
+    "h": "有待进一步研究。",
+    "m": "“它的味道来自吃的爆米花”——饲料中没有这种化合物。",
+    "w": "可能是体内细菌产生的。",
+    "src": [
+      [
+        "Why Bearcats Smell Like Buttered Popcorn（杜克大学）",
+        "https://today.duke.edu/2016/04/popcornscentedbinturong",
+        "大学"
+      ],
+      [
+        "Why bearcats smell like buttered popcorn（EurekAlert，杜克大学新闻稿）",
+        "https://www.eurekalert.org/news-releases/880152",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "细菌来源为推测。",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1677",
+    "aid": "MAM-096",
+    "sys": "生存",
+    "f": "世界上最稀有的海洋哺乳动物",
+    "d": "加湾鼠海豚只生活在墨西哥加利福尼亚湾北部的一小片海域。2024年5月的调查中，经验丰富的观察团队在核心保护区及周边海域看到约6—8头，这被视为现存数量的最低估计，比2023年的8—13头更少。",
+    "h": "是地球上最濒危的海洋哺乳动物。",
+    "m": "“海洋很大，鲸豚不会灭绝”——加湾鼠海豚只剩个位数。",
+    "w": "分布范围极小，任何威胁都可能是致命的。",
+    "src": [
+      [
+        "2024年加湾鼠海豚调查报告（IUCN 鲸类专家组）",
+        "https://iucn-csg.org/wp-content/uploads/2024/12/Reporte-Crucero-Vaquita-2024-Ingles-Final.pdf",
+        "科研机构"
+      ],
+      [
+        "Vaquita Survey 2024 – Executive Summary（海洋守护者协会）",
+        "https://seashepherd.org/2024/06/11/executive_summary/",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1678",
+    "aid": "MAM-096",
+    "sys": "生存",
+    "f": "唯一的威胁：刺网",
+    "d": "加湾鼠海豚的主要威胁是被刺网缠住溺亡。非法捕捞石首鱼（totoaba，其鱼鳔在某些市场被视为珍贵药材）使用的刺网是其数量锐减的关键原因。保护区内投放了带钩的混凝土块以阻止拖网和刺网作业。",
+    "h": "打击非法捕捞是拯救它的关键。",
+    "m": "“误捕只是小问题”——对极小种群来说可能致命。",
+    "w": "它们体型小，容易被细密的刺网缠住。",
+    "src": [
+      [
+        "Vaquita Survey 2024 – Executive Summary（海洋守护者协会）",
+        "https://seashepherd.org/2024/06/11/executive_summary/",
+        "科研机构"
+      ],
+      [
+        "May vaquita porpoise survey finds fewer specimens than in 2023（Mexico News Daily）",
+        "https://mexiconewsdaily.com/?p=352212",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "石首鱼非法捕捞的背景来自媒体报道。",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1679",
+    "aid": "MAM-096",
+    "sys": "沟通",
+    "f": "用“咔哒声”找到它们",
+    "d": "加湾鼠海豚会发出高频回声定位咔哒声。研究者在核心保护区部署了声学探测器，用声学探测率作为种群趋势指标：2021—2023年的年下降率约为14.4%，比此前的约45%大幅放缓。",
+    "h": "声学监测是评估这种极难看到的动物的重要手段。",
+    "m": "“看不到就是不存在”——声学监测能发现它们的踪迹。",
+    "w": "动物发出的声音能被水下设备自动记录。",
+    "src": [
+      [
+        "加湾鼠海豚当前分布的声学研究（墨西哥国家自然保护区委员会，2024）",
+        "https://iucn-csg.org/wp-content/uploads/2024/12/Reporte-monitoreo-acustico-fuera-ZTC-Ingles-Final.pdf",
+        "政府机构"
+      ],
+      [
+        "2024年加湾鼠海豚调查报告（IUCN 鲸类专家组）",
+        "https://iucn-csg.org/wp-content/uploads/2024/12/Reporte-Crucero-Vaquita-2024-Ingles-Final.pdf",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1680",
+    "aid": "MAM-096",
+    "sys": "繁殖",
+    "f": "新生幼崽带来一线希望",
+    "d": "据报道，2025年9月的调查估计有7—10头加湾鼠海豚，并观察到至少1—2头新生幼崽；所有个体看起来都很健康。1997年时它们的数量估计约为567头。",
+    "h": "说明只要消除威胁，种群仍有恢复的可能。",
+    "m": "“只剩几头就没救了”——它们仍在繁殖。",
+    "w": "健康的个体和幼崽是恢复的基础。",
+    "src": [
+      [
+        "Two Vaquita Calves Offer Flicker of Hope（Scientific American）",
+        "https://www.scientificamerican.com/article/two-vaquita-calves-offer-flicker-of-hope-for-most-endangered-porpoises-on/",
+        "媒体"
+      ]
+    ],
+    "st": "待核实",
+    "note": "2025年调查结果目前只见于媒体报道。",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1681",
+    "aid": "AVE-053",
+    "sys": "代谢",
+    "f": "像牛一样“反刍”的鸟",
+    "d": "麝雉是已知唯一拥有发达前肠发酵系统的鸟。它膨大的嗉囊和食道下部占消化道容量的77%，里面的微生物分解树叶，pH值和挥发性脂肪酸水平都与前肠发酵的哺乳动物（如牛）相当。",
+    "h": "这是在哺乳动物以外首次发现类似反刍的消化系统。",
+    "m": "“鸟吃不了粗糙的树叶”——麝雉专吃树叶。",
+    "w": "微生物分解植物细胞壁，鸟再吸收发酵产物。",
+    "src": [
+      [
+        "麝雉消化道的结构与功能：一种前肠发酵的食叶鸟（The Auk 1995）",
+        "https://sora-dev.unm.edu/sites/default/files/journals/auk/v112n01/p0020-p0028.pdf",
+        "论文"
+      ],
+      [
+        "麝雉的消化效率（宾夕法尼亚州立大学学者库）",
+        "https://pure.psu.edu/en/publications/digestive-efficiency-of-the-hoatzin-opisthocomus-hoazin-a-folivor/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1682",
+    "aid": "AVE-053",
+    "sys": "运动",
+    "f": "为了大胃口牺牲了飞行",
+    "d": "为容纳巨大的嗉囊，麝雉的胸骨前部大幅缩小，用来附着飞行肌的空间减少，所以它飞行能力很差。麝雉体重约700克，是已知最小的前肠发酵动物，而前肠发酵的哺乳动物最小也约3千克。",
+    "h": "小体型能飞的前肠发酵者是一个悖论。",
+    "m": "“鸟都擅长飞”——麝雉为消化牺牲了飞行能力。",
+    "w": "嗉囊挤占了胸骨上的空间。",
+    "src": [
+      [
+        "麝雉嗉囊中的细菌群落（PMC2565963）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2565963",
+        "论文"
+      ],
+      [
+        "美国能源部联合基因组研究所：麝雉嗉囊微生物测序项目",
+        "https://jgi.doe.gov/?p=2393",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1683",
+    "aid": "AVE-053",
+    "sys": "防御",
+    "f": "雏鸟翅膀上长着爪子",
+    "d": "麝雉雏鸟的翅膀上长有功能性的爪子，还不会飞时，它们能用翅爪攀爬树枝躲避天敌。",
+    "h": "这一特征曾让人联想到始祖鸟，但现代研究认为它与始祖鸟没有直接关系。",
+    "m": "“只有恐龙时代的鸟才有翅爪”——现生的麝雉雏鸟也有。",
+    "w": "爪子帮助尚不会飞的雏鸟攀爬逃生。",
+    "src": [
+      [
+        "美国能源部联合基因组研究所：麝雉嗉囊微生物测序项目",
+        "https://jgi.doe.gov/?p=2393",
+        "政府机构"
+      ],
+      [
+        "麝雉消化道的结构与功能：一种前肠发酵的食叶鸟（The Auk 1995）",
+        "https://sora-dev.unm.edu/sites/default/files/journals/auk/v112n01/p0020-p0028.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1684",
+    "aid": "AVE-053",
+    "sys": "代谢",
+    "f": "闻起来像牛粪",
+    "d": "由于嗉囊中持续进行微生物发酵，麝雉带有浓重的气味，常被形容为牛粪味，人在看到它之前往往就能先闻到它。研究者还发现，亲鸟喂食会把嗉囊中的微生物传给雏鸟。",
+    "h": "这种气味也被认为可能降低了它被人类捕食的概率。",
+    "m": "“鸟都没什么气味”——麝雉的味道很重。",
+    "w": "发酵产生的挥发性物质散发出气味。",
+    "src": [
+      [
+        "美国能源部联合基因组研究所：麝雉嗉囊微生物测序项目",
+        "https://jgi.doe.gov/?p=2393",
+        "政府机构"
+      ],
+      [
+        "麝雉雏鸟嗉囊微生物群落的发育（ISME Journal 2010）",
+        "https://www.nature.com/articles/ismej2009147",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“降低被捕食”为常见说法，尚缺直接证据。",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1685",
+    "aid": "REP-053",
+    "sys": "代谢",
+    "f": "唯一已知成年后能耐冻的龟",
+    "d": "卡罗来纳箱龟是唯一已知成年个体能耐受冰冻的龟类，实验室中它能承受体内多达58%的水分结冰后复苏。",
+    "h": "大多数龟类靠在不结冰的水中或冻土线以下的洞里越冬来避免冰冻。",
+    "m": "“冻住就意味着死亡”——箱龟可以部分结冰后复活。",
+    "w": "身体组织能够承受细胞外结冰。",
+    "src": [
+      [
+        "越冬成年卡罗来纳箱龟的体内温度（Northeastern Naturalist 2016）",
+        "https://eaglehill.us/NENAonline/articles/NENA-23-3/12-Burke.shtml",
+        "论文"
+      ],
+      [
+        "同上论文摘要（国际野生生物保护学会出版物库）",
+        "https://programs.wcs.org/Resources/Publications/Publications-Search-II/ctl/view/mid/13340/pubid/PUB19204.aspx",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1686",
+    "aid": "REP-053",
+    "sys": "代谢",
+    "f": "野外更多靠“过冷”而非结冰",
+    "d": "研究者首次系统测量了一只越冬成年箱龟的体内温度：尽管附近气温低至−21.8°C，它很可能处于过冷状态（低于冰点但未结冰），而没有真的冻结。积雪覆盖、身体的热惯性和隐蔽处基质的保温都起了作用。",
+    "h": "野外条件下的越冬策略可能与实验室表现不同。",
+    "m": "“能耐冻就一定会冻住”——野外它可能根本没结冰。",
+    "w": "环境保温让体温不至于降到危险水平。",
+    "src": [
+      [
+        "同上论文摘要（国际野生生物保护学会出版物库）",
+        "https://programs.wcs.org/Resources/Publications/Publications-Search-II/ctl/view/mid/13340/pubid/PUB19204.aspx",
+        "科研机构"
+      ],
+      [
+        "越冬成年卡罗来纳箱龟的体内温度（Northeastern Naturalist 2016）",
+        "https://eaglehill.us/NENAonline/articles/NENA-23-3/12-Burke.shtml",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1687",
+    "aid": "REP-053",
+    "sys": "繁殖",
+    "f": "北美纬度最高的陆龟之一",
+    "d": "卡罗来纳箱龟和装饰箱龟是北美分布纬度最高的陆生龟。研究者在纽约长岛研究了11个巢及其幼体，观察幼体是在巢中越冬还是离巢后在地面越冬，发现两种方式的利弊仍需进一步研究。",
+    "h": "高纬度的幼体必须熬过寒冷的冬天。",
+    "m": "“小龟一出生就会爬向远方”——有的会留在巢中越冬。",
+    "w": "巢中越冬可能更安全，但也面临严寒考验。",
+    "src": [
+      [
+        "长岛卡罗来纳箱龟幼体的越冬生态（Chelonian Conservation and Biology 2011）",
+        "https://ccb.kglmeridian.com/view/journals/ccab/10/2/article-p256.xml",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1688",
+    "aid": "REP-053",
+    "sys": "生存",
+    "f": "冬天偶尔也会出来走走",
+    "d": "在弗吉尼亚州，有观察记录到卡罗来纳箱龟在冬季气温回升时出现活动，例如2月气温约10°C时在草坪上活动，说明它在南部地区越冬期间并非一直处于静止状态。",
+    "h": "越冬行为因地区气候而异。",
+    "m": "“冬眠的动物整个冬天都不动”——箱龟会在暖和时短暂活动。",
+    "w": "气温升高时代谢加快，个体可能暂时苏醒。",
+    "src": [
+      [
+        "弗吉尼亚州卡罗来纳箱龟的冬季活动（Virginia Natural History Society 2005）",
+        "https://archive.org/download/biostor-255879/biostor-255879.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1689",
+    "aid": "FIS-051",
+    "sys": "代谢",
+    "f": "必须浮上水面呼吸空气",
+    "d": "巨骨舌鱼是专性空气呼吸的鱼，每隔10—20分钟就必须浮上水面换气。这让它在食人鱼密集的水域中暴露的机会更多，坚固的鳞片因此显得格外重要。",
+    "h": "适应了亚马孙低氧的水体。",
+    "m": "“鱼都靠鳃呼吸”——巨骨舌鱼必须呼吸空气。",
+    "w": "改造过的鳔起到类似肺的作用。",
+    "src": [
+      [
+        "巨骨舌鱼鳞片的韧性与防护（Matter 2020，劳伦斯伯克利国家实验室存档）",
+        "https://www2.lbl.gov/ritchie/Library/PDF/2020%20Meyers%20Offering%20Toughness%20and%20Protection,%20Arapaima%20Scales.pdf",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1690",
+    "aid": "FIS-051",
+    "sys": "防御",
+    "f": "食人鱼咬不穿的“盔甲”",
+    "d": "研究者把食人鱼的牙齿装在类似冲压机的设备上压向巨骨舌鱼的鳞片，发现牙齿在刺穿鳞片之前就已碎裂。鳞片外层高度矿化，内层由胶原纤维按“胶合板”方式层层交错堆叠。",
+    "h": "这使它能在食人鱼出没的湖泊中生存。",
+    "m": "“食人鱼什么都能咬穿”——巨骨舌鱼的鳞片能挡住。",
+    "w": "硬外层抗穿刺，韧内层吸收能量。",
+    "src": [
+      [
+        "Engineers Find Inspiration for New Materials in Piranha-proof Armor（加州大学圣地亚哥分校）",
+        "https://today.ucsd.edu/story/engineers_find_inspiration_for_new_materials_in_piranha_proof_armor",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1691",
+    "aid": "FIS-051",
+    "sys": "防御",
+    "f": "鳞片会“实时”变形抗压",
+    "d": "同步辐射X射线研究发现，巨骨舌鱼鳞片内层的胶原层在受力时能够扭转和压缩，实时重新排列以抵抗外力；外层的褶皱表面则保证鱼在游动弯曲时矿化层不会破裂。",
+    "h": "兼具坚硬与柔韧。",
+    "m": "“越硬的盔甲越好”——灵活变形同样关键。",
+    "w": "纤维层重新取向，分散了咬合力。",
+    "src": [
+      [
+        "Energetic Science and Piranha-Proof Armor（美国能源部科学办公室）",
+        "https://science.osti.gov/Science-Features/News-Archive/Featured-Articles/2013/12-12-13",
+        "政府机构"
+      ],
+      [
+        "Engineers Find Inspiration for New Materials in Piranha-proof Armor（加州大学圣地亚哥分校）",
+        "https://today.ucsd.edu/story/engineers_find_inspiration_for_new_materials_in_piranha_proof_armor",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1692",
+    "aid": "FIS-051",
+    "sys": "防御",
+    "f": "启发新型防弹材料",
+    "d": "研究者指出，巨骨舌鱼鳞片的胶原层比其他任何鱼类都厚，其“硬外层＋柔韧内层”的结构与防弹衣类似，可为柔性陶瓷和新型防护装甲的设计提供灵感。",
+    "h": "是仿生材料研究的经典对象。",
+    "m": "“鱼鳞只是装饰”——它是高性能复合材料。",
+    "w": "多层复合结构兼顾强度与韧性。",
+    "src": [
+      [
+        "Piranha-proof fish scales offer inspiration for better armor（加州大学圣地亚哥分校）",
+        "https://jacobsschool.ucsd.edu/news/release/2876",
+        "大学"
+      ],
+      [
+        "Engineers Find Inspiration for New Materials in Piranha-proof Armor（加州大学圣地亚哥分校）",
+        "https://today.ucsd.edu/story/engineers_find_inspiration_for_new_materials_in_piranha_proof_armor",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1693",
+    "aid": "AMP-051",
+    "sys": "沟通",
+    "f": "会“跳舞”的蛙",
+    "d": "雄性科蒂格哈拉舞蛙在与其他雄性竞争配偶时，会把后腿伸出并“挥动”，展示张开的蹼，这种行为叫“挥脚”（foot-flagging）。比较研究发现，挥脚动作在不同个体之间的时间节奏差异较大，可能反映个体的状况或动机。",
+    "h": "是视觉信号在蛙类中的典型例子。",
+    "m": "“蛙只靠叫声交流”——舞蛙还会“跳舞”。",
+    "w": "挥脚展示能直接传递给附近的竞争者。",
+    "src": [
+      [
+        "蛙类“挥脚”展示的演化：颜色与运动学的比较研究（NSF 公共存档）",
+        "https://par.nsf.gov/servlets/purl/10321275",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1694",
+    "aid": "AMP-051",
+    "sys": "沟通",
+    "f": "在溪流噪声中用动作代替叫声",
+    "d": "舞蛙生活在水流湍急的溪流旁。研究者认为，挥脚行为可能在这一类群中多次独立演化，以克服流水噪声对叫声交流的干扰。",
+    "h": "环境噪声塑造了动物的交流方式。",
+    "m": "“叫得越响越好”——在吵闹环境中，视觉信号更有效。",
+    "w": "流水声掩盖了叫声，视觉信号不受影响。",
+    "src": [
+      [
+        "Dancing frogs: scientists discover 14 new species in India（Mongabay）",
+        "https://news.mongabay.com/2014/05/dancing-frogs-scientists-discover-14-new-species-in-india-photos-video/",
+        "媒体"
+      ],
+      [
+        "Indian frogs kick up their heels（Science News）",
+        "https://www.sciencenews.org/article/indian-frogs-kick-their-heels",
+        "媒体"
+      ]
+    ],
+    "st": "待核实",
+    "note": "演化解释来自研究者接受媒体采访时的说法。",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1695",
+    "aid": "AMP-051",
+    "sys": "生存",
+    "f": "印度西高止山脉的古老类群",
+    "d": "舞蛙科只有一个属，约在8500万年前就与其他蛙类分开演化，只分布于印度西高止山脉。2014年的研究一次描述了14个新种，使该属物种数增加到24种。",
+    "h": "西高止山脉是全球生物多样性热点之一。",
+    "m": "“新物种都在偏远雨林中被发现”——印度也在不断发现新蛙。",
+    "w": "长期隔离使该类群独立演化。",
+    "src": [
+      [
+        "14 new 'dancing frog' species found in India（CBS News）",
+        "https://www.cbsnews.com/news/14-new-dancing-frog-species-found-in-india-but-how-long-can-they-survive/",
+        "媒体"
+      ],
+      [
+        "Indian frogs kick up their heels（Science News）",
+        "https://www.sciencenews.org/article/indian-frogs-kick-their-heels",
+        "媒体"
+      ]
+    ],
+    "st": "待核实",
+    "note": "分化时间和物种数来自媒体对原论文的报道。",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1696",
+    "aid": "AMP-051",
+    "sys": "生存",
+    "f": "对栖息地变化极为敏感",
+    "d": "研究者在野外观察到舞蛙繁殖季的数量明显减少，认为它们对栖息地的任何变化都非常敏感；有多个舞蛙物种只分布在保护区之外。",
+    "h": "需要加强对溪流栖息地的保护。",
+    "m": "“常见的小蛙不需要保护”——舞蛙非常脆弱。",
+    "w": "依赖特定的清洁、湍急溪流。",
+    "src": [
+      [
+        "14 new 'dancing frog' species found in India（CBS News）",
+        "https://www.cbsnews.com/news/14-new-dancing-frog-species-found-in-india-but-how-long-can-they-survive/",
+        "媒体"
+      ]
+    ],
+    "st": "待核实",
+    "note": "种群下降情况来自媒体报道。",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1697",
+    "aid": "INS-053",
+    "sys": "皮肤与体色",
+    "f": "身上涂着纳米“小足球”",
+    "d": "叶蝉体表覆盖着一层独特的涂层——网粒体：直径约0.2—0.6微米、中空、蜂窝状的小球。它们在马氏管中合成，经后肠分泌，在蜕皮后被涂抹到新的体表上。",
+    "h": "这种涂层只见于叶蝉。",
+    "m": "“昆虫体表只有蜡层”——叶蝉还会给自己“涂”纳米颗粒。",
+    "w": "叶蝉用腿把网粒体刷到身体各处。",
+    "src": [
+      [
+        "网粒体作为叶蝉的抗反射伪装涂层（eLife 2025）",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12119089/",
+        "论文"
+      ],
+      [
+        "同上（eLife 图表页）",
+        "https://elifesciences.org/articles/99639/figures",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1698",
+    "aid": "INS-053",
+    "sys": "防御",
+    "f": "纳米涂层是“隐身衣”",
+    "d": "研究发现，网粒体能大幅降低体表的光反射，尤其是紫外光反射，使黑尾叶蝉更难被依靠视觉的捕食者（如跳蛛）发现。体表网粒体越少，被跳蛛捕食的风险越高。",
+    "h": "首次证明网粒体具有抗反射伪装功能。",
+    "m": "“隐身只靠体色”——表面纳米结构同样重要。",
+    "w": "粗糙的球形结构散射光线，减少镜面反射。",
+    "src": [
+      [
+        "同上（eLife 评审预印本）",
+        "https://elifesciences.org/reviewed-preprints/99639v2",
+        "论文"
+      ],
+      [
+        "网粒体作为叶蝉的抗反射伪装涂层（eLife 2025）",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12119089/",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1699",
+    "aid": "INS-053",
+    "sys": "遗传",
+    "f": "关掉相关基因，涂层就变形",
+    "d": "研究者用RNA干扰抑制网粒体结构蛋白的合成后，网粒体出现明显的形态异常，叶蝉体表的光学特性也随之改变。",
+    "h": "揭示了纳米结构自组装的基因基础。",
+    "m": "“纳米结构只能人工制造”——昆虫能用基因“编程”制造。",
+    "w": "特定蛋白质决定了网粒体的组装形态。",
+    "src": [
+      [
+        "同上（eLife 评审预印本）",
+        "https://elifesciences.org/reviewed-preprints/99639v2",
+        "论文"
+      ],
+      [
+        "同上（eLife 同行评审意见）",
+        "https://elifesciences.org/articles/99639/peer-reviews",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1700",
+    "aid": "INS-053",
+    "sys": "遗传",
+    "f": "新功能来自基因复制",
+    "d": "演化分析显示，网粒体相关蛋白很可能通过基因复制后分化的过程起源，为叶蝉带来了一种全新的防御系统。",
+    "h": "是新性状演化的分子案例。",
+    "m": "“新结构需要全新的基因”——复制后改造旧基因就能实现。",
+    "w": "复制的基因拷贝可以自由演化出新功能。",
+    "src": [
+      [
+        "网粒体作为叶蝉的抗反射伪装涂层（eLife 2025）",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12119089/",
+        "论文"
+      ],
+      [
+        "同上（eLife 评审预印本）",
+        "https://elifesciences.org/reviewed-preprints/99639v2",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1701",
+    "aid": "MON-001",
+    "sys": "生存",
+    "f": "“灭绝”3.75亿年后被捞了上来",
+    "d": "单板类软体动物曾被认为在约3.75亿年前的泥盆纪就已灭绝。1952年，丹麦“加拉蒂亚号”深海考察船在哥斯达黎加外海约3570米深处一网捞上了10个活体，被认为是20世纪最重要的动物学发现之一。",
+    "h": "它因此被称为“活化石”。",
+    "m": "“只在化石里见过的动物都已灭绝”——单板类还活着。",
+    "w": "深海环境使它们长期未被人类发现。",
+    "src": [
+      [
+        "首个被发现的单板类软体动物的原位观察与分布扩展（bioRxiv 2023）",
+        "https://www.biorxiv.org/content/10.1101/2023.11.08.566290.full.pdf",
+        "论文"
+      ],
+      [
+        "Monoplacophora（新西兰蒂帕帕国家博物馆）",
+        "https://collections.tepapa.govt.nz/topic/966",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1702",
+    "aid": "MON-001",
+    "sys": "遗传",
+    "f": "曾被当作环节动物与软体动物的“缺环”",
+    "d": "单板类的器官（如肾、鳃和肌肉）呈系列重复排列，这曾被认为支持软体动物与环节动物等分节动物有亲缘关系的假说；但后来的研究认为，它更可能是软体动物中一个高度特化的分支。",
+    "h": "提醒人们谨慎使用“活化石”和“缺环”的概念。",
+    "m": "“活化石就是祖先的样子”——它也经历了自己的演化。",
+    "w": "重复排列的器官可能是独立演化的特征。",
+    "src": [
+      [
+        "单板类与“活化石”概念（Evolution: Education and Outreach 2009，加州大学存档）",
+        "https://escholarship.org/content/qt342063m8/qt342063m8.pdf",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1703",
+    "aid": "MON-001",
+    "sys": "生存",
+    "f": "六十多年后再次被找到",
+    "d": "1952年的发现之后，加拉蒂亚新蝶贝在六十多年中再没有确切的新标本记录。2023年10月，研究者在加拉帕戈斯扩张中心的熔岩塔上原位观察并采集到一只个体，扩展了它的已知分布。",
+    "h": "深海探测技术让人们重新见到这种“传说中的活化石”。",
+    "m": "“一次发现就能了解一个物种”——深海物种很难再次找到。",
+    "w": "深海生境偏远，调查难度极大。",
+    "src": [
+      [
+        "首个被发现的单板类软体动物的原位观察与分布扩展（bioRxiv 2023）",
+        "https://www.biorxiv.org/content/10.1101/2023.11.08.566290.full.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-11"
+  },
+  {
+    "tid": "T-1704",
+    "aid": "MON-001",
+    "sys": "生存",
+    "f": "活化石其实还有很多亲戚",
+    "d": "自1952年发现新蝶贝以来，已描述了约30种现生单板类，分布于从200米到超深渊的海底。单板类是最早的无疑软体动物，化石最早见于寒武纪最早期。",
+    "h": "大部分对单板类的认识仍来自化石。",
+    "m": "“活化石只剩一种”——单板类有几十个现生种。",
+    "w": "多数生活在深海，难以采集。",
+    "src": [
+      [
+        "Monoplacophora（新西兰蒂帕帕国家博物馆）",
+        "https://collections.tepapa.govt.nz/topic/966",
+        "博物馆"
+      ],
+      [
+        "Monoplacophora（加州大学伯克利分校古生物博物馆）",
+        "https://ucmp.berkeley.edu/taxa/inverts/mollusca/monoplacophora.php",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-11"
   }
 ]

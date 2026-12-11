@@ -12090,5 +12090,229 @@
       ]
     ],
     "upd": "2026-12-11"
+  },
+  {
+    "aid": "MAM-095",
+    "cn": "熊狸",
+    "alias": "熊灵猫、熊猫狸",
+    "en": "Binturong (bearcat)",
+    "sci": "Arctictis binturong",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "灵猫科",
+    "range": "南亚和东南亚，中国见于云南、广西南部",
+    "env": "热带雨林树冠层",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "杂食，以果实（尤其是榕果）为主",
+    "iucn": "易危（VU，未复核最新评估）",
+    "cn_protect": "国家一级（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "熊狸的生殖内分泌模式与尿液挥发物：为什么熊狸闻起来像爆米花（The Science of Nature 2016）",
+        "https://ui.adsabs.harvard.edu/abs/2016SciNa.103...37G"
+      ],
+      [
+        "Why Bearcats Smell Like Buttered Popcorn（杜克大学）",
+        "https://today.duke.edu/2016/04/popcornscentedbinturong"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "MAM-096",
+    "cn": "加湾鼠海豚",
+    "alias": "小头鼠海豚、Vaquita",
+    "en": "Vaquita",
+    "sci": "Phocoena sinus",
+    "cls": "哺乳纲",
+    "ord": "鲸目",
+    "fam": "鼠海豚科",
+    "range": "仅分布于墨西哥加利福尼亚湾北部",
+    "env": "浑浊的浅海",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以小型鱼类和鱿鱼为食",
+    "iucn": "极危（CR）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "2024年加湾鼠海豚调查报告（IUCN 鲸类专家组）",
+        "https://iucn-csg.org/wp-content/uploads/2024/12/Reporte-Crucero-Vaquita-2024-Ingles-Final.pdf"
+      ],
+      [
+        "加湾鼠海豚当前分布的声学研究（墨西哥国家自然保护区委员会，2024）",
+        "https://iucn-csg.org/wp-content/uploads/2024/12/Reporte-monitoreo-acustico-fuera-ZTC-Ingles-Final.pdf"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "AVE-053",
+    "cn": "麝雉",
+    "alias": "",
+    "en": "Hoatzin",
+    "sci": "Opisthocomus hoazin",
+    "cls": "鸟纲",
+    "ord": "麝雉目",
+    "fam": "麝雉科",
+    "range": "南美洲亚马孙河和奥里诺科河流域",
+    "env": "河流和湖泊沿岸的沼泽林",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "几乎专食树叶",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "麝雉消化道的结构与功能：一种前肠发酵的食叶鸟（The Auk 1995）",
+        "https://sora-dev.unm.edu/sites/default/files/journals/auk/v112n01/p0020-p0028.pdf"
+      ],
+      [
+        "麝雉嗉囊中的细菌群落（PMC2565963）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2565963"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "REP-053",
+    "cn": "卡罗来纳箱龟",
+    "alias": "东部箱龟",
+    "en": "Eastern box turtle",
+    "sci": "Terrapene carolina",
+    "cls": "爬行纲",
+    "ord": "龟鳖目",
+    "fam": "泽龟科",
+    "range": "美国东部和中部",
+    "env": "落叶林、草地和林缘，陆栖",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "杂食，吃蘑菇、浆果、昆虫和蚯蚓等",
+    "iucn": "易危（VU，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "越冬成年卡罗来纳箱龟的体内温度（Northeastern Naturalist 2016）",
+        "https://eaglehill.us/NENAonline/articles/NENA-23-3/12-Burke.shtml"
+      ],
+      [
+        "长岛卡罗来纳箱龟幼体的越冬生态（Chelonian Conservation and Biology 2011）",
+        "https://bioone.org/journals/chelonian-conservation-and-biology/volume-10/issue-2/CCB-0855.1/Eastern-Box-Turtle-Terrapene-carolina-Neonate-Overwintering-Ecology-on-Long/10.2744/CCB-0855.1.full"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "FIS-051",
+    "cn": "巨骨舌鱼",
+    "alias": "海象鱼、Pirarucu",
+    "en": "Arapaima",
+    "sci": "Arapaima gigas",
+    "cls": "辐鳍鱼纲",
+    "ord": "骨舌鱼目",
+    "fam": "骨舌鱼科",
+    "range": "南美洲亚马孙河流域",
+    "env": "河流、湖泊和泛滥平原",
+    "size": "可长至2米以上（资料不详）",
+    "life": "资料不详",
+    "diet": "肉食，以鱼类为主",
+    "iucn": "数据缺乏（DD，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Engineers Find Inspiration for New Materials in Piranha-proof Armor（加州大学圣地亚哥分校）",
+        "https://today.ucsd.edu/story/engineers_find_inspiration_for_new_materials_in_piranha_proof_armor"
+      ],
+      [
+        "巨骨舌鱼鳞片的韧性与防护（Matter 2020，劳伦斯伯克利国家实验室存档）",
+        "https://www2.lbl.gov/ritchie/Library/PDF/2020%20Meyers%20Offering%20Toughness%20and%20Protection,%20Arapaima%20Scales.pdf"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "AMP-051",
+    "cn": "科蒂格哈拉舞蛙（暂译）",
+    "alias": "印度舞蛙",
+    "en": "Kottigehara dancing frog",
+    "sci": "Micrixalus kottigeharensis",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "舞蛙科",
+    "range": "印度西高止山脉",
+    "env": "森林中水流湍急的溪流",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以小型无脊椎动物为食",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "蛙类“挥脚”展示的演化：颜色与运动学的比较研究（NSF 公共存档）",
+        "https://par.nsf.gov/servlets/purl/10321275"
+      ],
+      [
+        "Indian frogs kick up their heels（Science News）",
+        "https://www.sciencenews.org/article/indian-frogs-kick-their-heels"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "INS-053",
+    "cn": "黑尾叶蝉",
+    "alias": "稻叶蝉",
+    "en": "Green rice leafhopper",
+    "sci": "Nephotettix cincticeps",
+    "cls": "昆虫纲",
+    "ord": "半翅目",
+    "fam": "叶蝉科",
+    "range": "东亚（中国、日本、朝鲜半岛等）稻区",
+    "env": "稻田",
+    "size": "约5毫米（资料不详）",
+    "life": "资料不详",
+    "diet": "吸食水稻等禾本科植物汁液",
+    "iucn": "未评估（NE）",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "网粒体作为叶蝉的抗反射伪装涂层（eLife 2025）",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12119089/"
+      ],
+      [
+        "同上（eLife 评审预印本）",
+        "https://elifesciences.org/reviewed-preprints/99639v2"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "MON-001",
+    "cn": "加拉蒂亚新蝶贝（暂译）",
+    "alias": "新蝶贝",
+    "en": "Neopilina (monoplacophoran)",
+    "sci": "Neopilina galatheae",
+    "cls": "单板纲",
+    "ord": "Neopilinida（中文目名资料不详）",
+    "fam": "Neopilinidae（中文科名资料不详）",
+    "range": "东太平洋深海（哥斯达黎加、墨西哥、智利外海及加拉帕戈斯扩张中心）",
+    "env": "约3500—5000米深的海底",
+    "size": "壳长约3厘米",
+    "life": "资料不详",
+    "diet": "以沉积物中的有机碎屑为食（资料不详）",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "首个被发现的单板类软体动物的原位观察与分布扩展（bioRxiv 2023）",
+        "https://www.biorxiv.org/content/10.1101/2023.11.08.566290.full.pdf"
+      ],
+      [
+        "Monoplacophora（新西兰蒂帕帕国家博物馆）",
+        "https://collections.tepapa.govt.nz/topic/966"
+      ]
+    ],
+    "upd": "2026-12-11"
   }
 ]

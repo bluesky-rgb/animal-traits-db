@@ -263,6 +263,10 @@
         [
           "第51批：新增 8 种（鬃毛吼猴、儒艮、黑喉响蜜䴕、绿树蟒、安邦雀鲷、斑腿泛树蛙、提萨长尾蜉、横贯灯贝），32 条特点",
           true
+        ],
+        [
+          "第52批：新增 8 种（熊狸、加湾鼠海豚、麝雉、卡罗来纳箱龟、巨骨舌鱼、科蒂格哈拉舞蛙、黑尾叶蝉、加拉蒂亚新蝶贝），32 条特点",
+          true
         ]
       ]
     },
@@ -336,7 +340,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 94,
+      "target": 96,
       "batch": 1,
       "candidates": [
         [
@@ -714,6 +718,14 @@
         [
           "儒艮",
           "Dugong dugon"
+        ],
+        [
+          "熊狸",
+          "Arctictis binturong"
+        ],
+        [
+          "加湾鼠海豚",
+          "Phocoena sinus"
         ]
       ]
     },
@@ -722,7 +734,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 52,
+      "target": 53,
       "batch": 2,
       "candidates": [
         [
@@ -928,6 +940,10 @@
         [
           "黑喉响蜜䴕",
           "Indicator indicator"
+        ],
+        [
+          "麝雉",
+          "Opisthocomus hoazin"
         ]
       ]
     },
@@ -936,7 +952,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 52,
+      "target": 53,
       "batch": 2,
       "candidates": [
         [
@@ -1142,6 +1158,10 @@
         [
           "绿树蟒",
           "Morelia viridis"
+        ],
+        [
+          "卡罗来纳箱龟",
+          "Terrapene carolina"
         ]
       ]
     },
@@ -1155,7 +1175,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 50,
+      "target": 51,
       "batch": 3,
       "candidates": [
         [
@@ -1357,6 +1377,10 @@
         [
           "安邦雀鲷",
           "Pomacentrus amboinensis"
+        ],
+        [
+          "巨骨舌鱼",
+          "Arapaima gigas"
         ]
       ]
     },
@@ -1365,7 +1389,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 50,
+      "target": 51,
       "batch": 3,
       "candidates": [
         [
@@ -1567,6 +1591,10 @@
         [
           "斑腿泛树蛙",
           "Polypedates leucomystax"
+        ],
+        [
+          "科蒂格哈拉舞蛙（暂译）",
+          "Micrixalus kottigeharensis"
         ]
       ]
     },
@@ -1575,7 +1603,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 52,
+      "target": 53,
       "batch": 4,
       "candidates": [
         [
@@ -1785,6 +1813,10 @@
         [
           "提萨长尾蜉（暂译）",
           "Palingenia longicauda"
+        ],
+        [
+          "黑尾叶蝉",
+          "Nephotettix cincticeps"
         ]
       ]
     },
@@ -1886,9 +1918,10 @@
         "星虫纲",
         "箭虫纲",
         "肠鳃纲",
-        "小嘴贝纲"
+        "小嘴贝纲",
+        "单板纲"
       ],
-      "target": 51,
+      "target": 52,
       "batch": 5,
       "candidates": [
         [
@@ -2090,6 +2123,10 @@
         [
           "横贯灯贝（暂译）",
           "Terebratalia transversa"
+        ],
+        [
+          "加拉蒂亚新蝶贝（暂译）",
+          "Neopilina galatheae"
         ]
       ]
     }
