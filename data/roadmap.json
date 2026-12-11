@@ -255,6 +255,10 @@
         [
           "第49批：新增 8 种（长鼻猴、座头鲸、远东山雀、印度食鱼鳄、白点窄额鲀、高山倭蛙、刺角蝉、头翼锄虫），32 条特点",
           true
+        ],
+        [
+          "第50批：新增 8 种（貂熊、普氏野马、蓝脚鲣鸟、玳瑁、欧鲇、斑纹拟蟾、哈氏游蚁、黄殖翼柱头虫），32 条特点",
+          true
         ]
       ]
     },
@@ -328,7 +332,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 90,
+      "target": 92,
       "batch": 1,
       "candidates": [
         [
@@ -690,6 +694,14 @@
         [
           "座头鲸",
           "Megaptera novaeangliae"
+        ],
+        [
+          "貂熊",
+          "Gulo gulo"
+        ],
+        [
+          "普氏野马",
+          "Equus przewalskii"
         ]
       ]
     },
@@ -698,7 +710,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 50,
+      "target": 51,
       "batch": 2,
       "candidates": [
         [
@@ -896,6 +908,10 @@
         [
           "远东山雀",
           "Parus minor"
+        ],
+        [
+          "蓝脚鲣鸟",
+          "Sula nebouxii"
         ]
       ]
     },
@@ -904,7 +920,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 50,
+      "target": 51,
       "batch": 2,
       "candidates": [
         [
@@ -1102,6 +1118,10 @@
         [
           "印度食鱼鳄",
           "Gavialis gangeticus"
+        ],
+        [
+          "玳瑁",
+          "Eretmochelys imbricata"
         ]
       ]
     },
@@ -1115,7 +1135,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 48,
+      "target": 49,
       "batch": 3,
       "candidates": [
         [
@@ -1309,6 +1329,10 @@
         [
           "白点窄额鲀（暂译）",
           "Torquigener albomaculosus"
+        ],
+        [
+          "欧鲇",
+          "Silurus glanis"
         ]
       ]
     },
@@ -1317,7 +1341,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 48,
+      "target": 49,
       "batch": 3,
       "candidates": [
         [
@@ -1511,6 +1535,10 @@
         [
           "高山倭蛙",
           "Nanorana parkeri"
+        ],
+        [
+          "斑纹拟蟾（暂译）",
+          "Pseudophryne semimarmorata"
         ]
       ]
     },
@@ -1519,7 +1547,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 50,
+      "target": 51,
       "batch": 4,
       "candidates": [
         [
@@ -1721,6 +1749,10 @@
         [
           "刺角蝉（暂译）",
           "Umbonia crassicornis"
+        ],
+        [
+          "哈氏游蚁（暂译）",
+          "Eciton hamatum"
         ]
       ]
     },
@@ -1820,9 +1852,10 @@
         "弹尾纲",
         "介形纲",
         "星虫纲",
-        "箭虫纲"
+        "箭虫纲",
+        "肠鳃纲"
       ],
-      "target": 49,
+      "target": 50,
       "batch": 5,
       "candidates": [
         [
@@ -2016,6 +2049,10 @@
         [
           "头翼锄虫（暂译）",
           "Spadella cephaloptera"
+        ],
+        [
+          "黄殖翼柱头虫",
+          "Ptychodera flava"
         ]
       ]
     }

@@ -11642,5 +11642,229 @@
       ]
     ],
     "upd": "2026-12-11"
+  },
+  {
+    "aid": "MAM-091",
+    "cn": "貂熊",
+    "alias": "狼獾、飞熊",
+    "en": "Wolverine",
+    "sci": "Gulo gulo",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "鼬科",
+    "range": "环北极分布（北美、北欧、俄罗斯），中国见于东北大兴安岭和新疆阿尔泰山",
+    "env": "北方针叶林、苔原和高山",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "杂食偏肉食，捕食和食腐兼有",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "国家一级（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "貂熊的生物气候包络：气候是否限制其分布？（Canadian Journal of Zoology 2010，美国林务局）",
+        "https://research.fs.usda.gov/treesearch/34712"
+      ],
+      [
+        "同上论文（爱达荷州渔猎局题录）",
+        "https://idfg.idaho.gov/species/node/1492078"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "MAM-092",
+    "cn": "普氏野马",
+    "alias": "蒙古野马、准噶尔野马",
+    "en": "Przewalski's horse",
+    "sci": "Equus przewalskii",
+    "cls": "哺乳纲",
+    "ord": "奇蹄目",
+    "fam": "马科",
+    "range": "历史上分布于中亚草原；曾在野外灭绝，现已在中国新疆、甘肃和蒙古等地重引入",
+    "env": "荒漠草原和半荒漠",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "植食，以草为主",
+    "iucn": "濒危（EN，未复核最新评估）",
+    "cn_protect": "国家一级（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "古代基因组重新审视家马与普氏野马的祖先（Science 2018）",
+        "https://ui.adsabs.harvard.edu/abs/2018Sci...360..111G"
+      ],
+      [
+        "Unsaddling old theory on origin of horses（法国国家科学研究中心）",
+        "https://www.cnrs.fr/en/unsaddling-old-theory-origin-horses"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "AVE-051",
+    "cn": "蓝脚鲣鸟",
+    "alias": "",
+    "en": "Blue-footed booby",
+    "sci": "Sula nebouxii",
+    "cls": "鸟纲",
+    "ord": "鲣鸟目",
+    "fam": "鲣鸟科",
+    "range": "东太平洋热带和亚热带沿岸及岛屿（加利福尼亚湾至秘鲁，加拉帕戈斯群岛）",
+    "env": "干旱海岛和沿海",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "俯冲入水捕鱼",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "蓝脚鲣鸟的色素性皮肤颜色：雌鸟用以调整繁殖投入的当前状况诚实信号（Oecologia 2006）",
+        "https://link.springer.com/doi/10.1007/s00442-006-0457-5"
+      ],
+      [
+        "年龄与繁殖投入对雄性蓝脚鲣鸟脚色的影响（PMC2865038）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2865038"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "REP-051",
+    "cn": "玳瑁",
+    "alias": "鹰嘴海龟",
+    "en": "Hawksbill sea turtle",
+    "sci": "Eretmochelys imbricata",
+    "cls": "爬行纲",
+    "ord": "龟鳖目",
+    "fam": "海龟科",
+    "range": "全球热带海洋，中国南海有分布",
+    "env": "珊瑚礁和岩礁",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以海绵为主，也吃珊瑚、海葵等无脊椎动物",
+    "iucn": "极危（CR）",
+    "cn_protect": "国家一级（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "海龟荧光的首次观察（American Museum Novitates 2015）",
+        "https://bioone.org/journals/American-Museum-Novitates/volume-2015/issue-3845/3845.1/First-Observation-of-Fluorescence-in-Marine-Turtles/10.1206/3845.1.full"
+      ],
+      [
+        "The Glowing Hawksbill Sea Turtle（美国自然历史博物馆）",
+        "https://www.amnh.org/explore/news-blogs/glowing-hawksbill-sea-turtle"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "FIS-049",
+    "cn": "欧鲇",
+    "alias": "六须鲇、欧洲鲶鱼",
+    "en": "Wels catfish",
+    "sci": "Silurus glanis",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲇形目",
+    "fam": "鲇科",
+    "range": "原产欧洲中东部至中亚，中国新疆额尔齐斯河、伊犁河有分布；被引入西欧多国",
+    "env": "大型河流和湖泊",
+    "size": "可达1—1.5米以上",
+    "life": "资料不详",
+    "diet": "肉食，吃鱼、甲壳类，也捕食鸟类",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "“淡水虎鲸”：一种外来鱼类冲上岸捕食陆地鸟类（PLoS ONE 2012）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3515492"
+      ],
+      [
+        "同上论文（图卢兹大学存档）",
+        "https://core.ac.uk/download/18540304.pdf"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "AMP-049",
+    "cn": "斑纹拟蟾（暂译）",
+    "alias": "南方小蟾",
+    "en": "Southern toadlet",
+    "sci": "Pseudophryne semimarmorata",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "澳蟾科",
+    "range": "澳大利亚东南部（维多利亚州、塔斯马尼亚等）",
+    "env": "湿润的草地和林地落叶层",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以小型节肢动物为食",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "澳大利亚拟蟾合成拟蟾胺类生物碱并富集食源性生物碱的证据（Journal of Natural Products 2002）",
+        "https://eres.library.adelaide.edu.au/dspace/handle/2440/12215"
+      ],
+      [
+        "六种澳大利亚拟蟾的生物碱防御与食性（Evolutionary Ecology 2023，西悉尼大学）",
+        "https://researchers.westernsydney.edu.au/en/publications/alkaloid-based-chemical-defenses-and-diet-in-six-species-of-austr/"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "INS-051",
+    "cn": "哈氏游蚁（暂译）",
+    "alias": "行军蚁",
+    "en": "Army ant",
+    "sci": "Eciton hamatum",
+    "cls": "昆虫纲",
+    "ord": "膜翅目",
+    "fam": "蚁科",
+    "range": "中美洲和南美洲热带森林",
+    "env": "雨林地表，无固定巢穴，游猎生活",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "成群袭击其他昆虫和节肢动物",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "行军蚁根据成本—收益权衡动态调整“活体桥”（PNAS 2015，新泽西理工学院存档）",
+        "https://digitalcommons.njit.edu/fac_pubs/6629"
+      ],
+      [
+        "Ants build 'living' bridges with their bodies（普林斯顿大学）",
+        "https://www.princeton.edu/news/2015/11/30/ants-build-living-bridges-their-bodies-speak-volumes-about-group-intelligence"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "ENT-001",
+    "cn": "黄殖翼柱头虫",
+    "alias": "柱头虫、橡子虫",
+    "en": "Acorn worm",
+    "sci": "Ptychodera flava",
+    "cls": "肠鳃纲",
+    "ord": "资料不详",
+    "fam": "殖翼柱头虫科",
+    "range": "印度—太平洋热带和亚热带浅海（包括夏威夷）",
+    "env": "潮间带和浅海的沙质底",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "摄食沉积物中的有机物",
+    "iucn": "未评估（NE）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "半索动物黄殖翼柱头虫的再生（Zoological Science 2010）",
+        "https://bioone.org/journals/Zoological-Science/volume-27/issue-2/zsj.27.91/Regeneration-in-the-Hemichordate-iPtychodera-flavai/10.2108/zsj.27.91.full"
+      ],
+      [
+        "半索动物的头部再生并非严格重演发育（Developmental Dynamics 2016）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5129524"
+      ]
+    ],
+    "upd": "2026-12-11"
   }
 ]
