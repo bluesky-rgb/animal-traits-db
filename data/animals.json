@@ -12986,5 +12986,229 @@
       ]
     ],
     "upd": "2026-12-12"
+  },
+  {
+    "aid": "MAM-103",
+    "cn": "鬃狼",
+    "alias": "",
+    "en": "Maned wolf",
+    "sci": "Chrysocyon brachyurus",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "犬科",
+    "range": "南美洲：巴西、阿根廷、玻利维亚、秘鲁和巴拉圭",
+    "env": "塞拉多稀树草原等开阔草原",
+    "size": "南美洲最大的犬科动物",
+    "life": "资料不详",
+    "diet": "杂食：小型哺乳动物、鸟类和大量果实，尤其是“狼果”",
+    "iucn": "近危（NT，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "鬃狼的食性及其在巴西牧场中的种子传播作用（Journal of Zoology 2003）",
+        "https://repositorioslatinoamericanos.uchile.cl/handle/2250/866123"
+      ],
+      [
+        "鬃狼所食果实的种子萌发（Biota Neotropica 2023）",
+        "https://www.scielo.br/j/bn/a/MPsv5zXk4mxCLSqBLVvmd5z/?lang=pt"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "MAM-104",
+    "cn": "笔尾树鼩",
+    "alias": "",
+    "en": "Pen-tailed treeshrew",
+    "sci": "Ptilocercus lowii",
+    "cls": "哺乳纲",
+    "ord": "树鼩目",
+    "fam": "笔尾树鼩科",
+    "range": "泰国南部、马来半岛、苏门答腊和婆罗洲等",
+    "env": "热带雨林",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "昆虫和花蜜，常舔食发酵的棕榈花蜜",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "野生树鼩长期摄入发酵花蜜（PNAS 2008，PMC2492458）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2492458"
+      ],
+      [
+        "拜罗伊特大学新闻稿（德国科学信息服务）",
+        "https://idw-online.de/en/news271824"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "AVE-057",
+    "cn": "红腹滨鹬",
+    "alias": "",
+    "en": "Red knot",
+    "sci": "Calidris canutus",
+    "cls": "鸟纲",
+    "ord": "鸻形目",
+    "fam": "鹬科",
+    "range": "在北极高纬度地区繁殖，越冬于温带和热带海岸；迁徙经过中国沿海",
+    "env": "潮间带滩涂",
+    "size": "中型鸻鹬",
+    "life": "资料不详",
+    "diet": "以贝类等底栖无脊椎动物为主，常整只吞下",
+    "iucn": "近危（NT，未复核最新评估）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "红腹滨鹬的砂囊灵活性（Biology Letters，PMC1559986）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1559986"
+      ],
+      [
+        "红腹滨鹬迁徙补给期间器官和肌肉的快速变化（Physiological and Biochemical Zoology 1999，格罗宁根大学存档）",
+        "https://core.ac.uk/download/518616386.pdf"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "REP-057",
+    "cn": "库氏飞蹼壁虎",
+    "alias": "库氏伞壁虎",
+    "en": "Kuhl's flying gecko",
+    "sci": "Ptychozoon kuhli",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "壁虎科",
+    "range": "东南亚",
+    "env": "森林中的树干上",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "昆虫",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Ptychozoon kuhli（新加坡国家公园局动植物数据库）",
+        "https://www.nparks.gov.sg/florafaunaweb/fauna/2/5/255"
+      ],
+      [
+        "飞蹼壁虎属滑翔行为分析（史密森学会机构库）",
+        "https://repository.si.edu/server/api/core/bitstreams/c34ba1eb-ec5d-472b-a1a2-9531183e2d3d/content"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "FIS-055",
+    "cn": "塞内加尔多鳍鱼",
+    "alias": "恐龙鳗",
+    "en": "Senegal bichir",
+    "sci": "Polypterus senegalus",
+    "cls": "辐鳍鱼纲",
+    "ord": "多鳍鱼目",
+    "fam": "多鳍鱼科",
+    "range": "非洲河流",
+    "env": "淡水河流和湿地",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "肉食（资料不详）",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Walking fish reveal how our ancestors evolved onto land（麦吉尔大学）",
+        "https://mcgill.ca/newsroom/node/21059"
+      ],
+      [
+        "发育可塑性与四足动物的起源（Nature 2014）",
+        "https://www.nature.com/articles/nature13708"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "AMP-055",
+    "cn": "巴杰特蛙（暂译）",
+    "alias": "小丑蛙",
+    "en": "Budgett's frog",
+    "sci": "Lepidobatrachus laevis",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "角花蟾科",
+    "range": "南美洲查科地区（巴拉圭和阿根廷）",
+    "env": "季节性干旱地区的临时水塘",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "肉食；蝌蚪期就捕食其他蝌蚪",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "巴杰特蛙肉食性蝌蚪的头骨与肌肉形态（Acta Zoologica 2013，哈佛大学汉肯实验室）",
+        "https://hankenlab.oeb.harvard.edu/publications/morphology-cranial-skeleton-and-musculature-obligate-carnivorous-tadpole"
+      ],
+      [
+        "巴杰特蛙：发育生物学的新型两栖动物胚胎（PMC4670266）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4670266"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "INS-057",
+    "cn": "黄粉虫",
+    "alias": "面包虫",
+    "en": "Yellow mealworm",
+    "sci": "Tenebrio molitor",
+    "cls": "昆虫纲",
+    "ord": "鞘翅目",
+    "fam": "拟步甲科",
+    "range": "世界广布",
+    "env": "仓库、谷物和饲料中",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "谷物、麸皮等",
+    "iucn": "未评估（NE）",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "Plastic-eating worms may offer solution to mounting waste（斯坦福大学）",
+        "https://news.stanford.edu/?p=1182"
+      ],
+      [
+        "黄粉虫肠道菌群对聚苯乙烯和玉米秸秆的相似响应（Microbiome 2023）",
+        "https://doaj.org/article/9de14a30c0584719b72afceb813ec522"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "DEM-001",
+    "cn": "威廉荔枝海绵（暂译）",
+    "alias": "",
+    "en": "Tethya wilhelma",
+    "sci": "Tethya wilhelma",
+    "cls": "寻常海绵纲",
+    "ord": "Tethyida（中文目名资料不详）",
+    "fam": "Tethyidae（中文科名资料不详）",
+    "range": "资料不详（研究多基于水族培养个体）",
+    "env": "海洋",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "滤食",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "神经活性物质调节无神经动物威廉荔枝海绵的节律性收缩（Frontiers in Zoology 2006，PMC1502136）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1502136"
+      ],
+      [
+        "威廉荔枝海绵的收缩-舒张行为受光控制并呈昼夜节律（Journal of Experimental Biology 2023，哥本哈根大学）",
+        "https://researchprofiles.ku.dk/da/publications/the-contraction-expansion-behaviour-in-the-demosponge-itethya-wil/"
+      ]
+    ],
+    "upd": "2026-12-12"
   }
 ]

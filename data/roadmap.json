@@ -279,6 +279,10 @@
         [
           "第55批：新增 8 种（蜜熊、巽他鼯猴、黑剪嘴鸥、欧洲玻璃蜥、北极鳕、美洲隐鳃鲵、异色瓢虫、锯齿海羊齿），32 条特点",
           true
+        ],
+        [
+          "第56批：新增 8 种（鬃狼、笔尾树鼩、红腹滨鹬、库氏飞蹼壁虎、塞内加尔多鳍鱼、巴杰特蛙、黄粉虫、威廉荔枝海绵），32 条特点",
+          true
         ]
       ]
     },
@@ -352,7 +356,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 102,
+      "target": 104,
       "batch": 1,
       "candidates": [
         [
@@ -762,6 +766,14 @@
         [
           "巽他鼯猴",
           "Galeopterus variegatus"
+        ],
+        [
+          "鬃狼",
+          "Chrysocyon brachyurus"
+        ],
+        [
+          "笔尾树鼩",
+          "Ptilocercus lowii"
         ]
       ]
     },
@@ -770,7 +782,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 56,
+      "target": 57,
       "batch": 2,
       "candidates": [
         [
@@ -992,6 +1004,10 @@
         [
           "黑剪嘴鸥",
           "Rynchops niger"
+        ],
+        [
+          "红腹滨鹬",
+          "Calidris canutus"
         ]
       ]
     },
@@ -1000,7 +1016,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 56,
+      "target": 57,
       "batch": 2,
       "candidates": [
         [
@@ -1222,6 +1238,10 @@
         [
           "欧洲玻璃蜥",
           "Pseudopus apodus"
+        ],
+        [
+          "库氏飞蹼壁虎",
+          "Ptychozoon kuhli"
         ]
       ]
     },
@@ -1235,7 +1255,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 54,
+      "target": 55,
       "batch": 3,
       "candidates": [
         [
@@ -1453,6 +1473,10 @@
         [
           "北极鳕",
           "Boreogadus saida"
+        ],
+        [
+          "塞内加尔多鳍鱼",
+          "Polypterus senegalus"
         ]
       ]
     },
@@ -1461,7 +1485,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 54,
+      "target": 55,
       "batch": 3,
       "candidates": [
         [
@@ -1679,6 +1703,10 @@
         [
           "美洲隐鳃鲵",
           "Cryptobranchus alleganiensis"
+        ],
+        [
+          "巴杰特蛙（暂译）",
+          "Lepidobatrachus laevis"
         ]
       ]
     },
@@ -1687,7 +1715,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 56,
+      "target": 57,
       "batch": 4,
       "candidates": [
         [
@@ -1913,6 +1941,10 @@
         [
           "异色瓢虫",
           "Harmonia axyridis"
+        ],
+        [
+          "黄粉虫",
+          "Tenebrio molitor"
         ]
       ]
     },
@@ -2018,9 +2050,10 @@
         "单板纲",
         "曳鳃纲",
         "无针纲",
-        "海百合纲"
+        "海百合纲",
+        "寻常海绵纲"
       ],
-      "target": 55,
+      "target": 56,
       "batch": 5,
       "candidates": [
         [
@@ -2238,6 +2271,10 @@
         [
           "锯齿海羊齿（暂译）",
           "Florometra serratissima"
+        ],
+        [
+          "威廉荔枝海绵（暂译）",
+          "Tethya wilhelma"
         ]
       ]
     }
