@@ -283,6 +283,10 @@
         [
           "第56批：新增 8 种（鬃狼、笔尾树鼩、红腹滨鹬、库氏飞蹼壁虎、塞内加尔多鳍鱼、巴杰特蛙、黄粉虫、威廉荔枝海绵），32 条特点",
           true
+        ],
+        [
+          "第57批：新增 8 种（高鼻羚羊、水豚、鲸头鹳、埃斯帕诺拉象龟、红大麻哈鱼、日本大鲵、葡萄园蝼蛄、三尖副铁线虫），32 条特点",
+          true
         ]
       ]
     },
@@ -356,7 +360,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 104,
+      "target": 106,
       "batch": 1,
       "candidates": [
         [
@@ -774,6 +778,14 @@
         [
           "笔尾树鼩",
           "Ptilocercus lowii"
+        ],
+        [
+          "高鼻羚羊",
+          "Saiga tatarica"
+        ],
+        [
+          "水豚",
+          "Hydrochoerus hydrochaeris"
         ]
       ]
     },
@@ -782,7 +794,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 57,
+      "target": 58,
       "batch": 2,
       "candidates": [
         [
@@ -1008,6 +1020,10 @@
         [
           "红腹滨鹬",
           "Calidris canutus"
+        ],
+        [
+          "鲸头鹳",
+          "Balaeniceps rex"
         ]
       ]
     },
@@ -1016,7 +1032,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 57,
+      "target": 58,
       "batch": 2,
       "candidates": [
         [
@@ -1242,6 +1258,10 @@
         [
           "库氏飞蹼壁虎",
           "Ptychozoon kuhli"
+        ],
+        [
+          "埃斯帕诺拉象龟",
+          "Chelonoidis hoodensis"
         ]
       ]
     },
@@ -1255,7 +1275,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 55,
+      "target": 56,
       "batch": 3,
       "candidates": [
         [
@@ -1477,6 +1497,10 @@
         [
           "塞内加尔多鳍鱼",
           "Polypterus senegalus"
+        ],
+        [
+          "红大麻哈鱼",
+          "Oncorhynchus nerka"
         ]
       ]
     },
@@ -1485,7 +1509,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 55,
+      "target": 56,
       "batch": 3,
       "candidates": [
         [
@@ -1707,6 +1731,10 @@
         [
           "巴杰特蛙（暂译）",
           "Lepidobatrachus laevis"
+        ],
+        [
+          "日本大鲵",
+          "Andrias japonicus"
         ]
       ]
     },
@@ -1715,7 +1743,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 57,
+      "target": 58,
       "batch": 4,
       "candidates": [
         [
@@ -1945,6 +1973,10 @@
         [
           "黄粉虫",
           "Tenebrio molitor"
+        ],
+        [
+          "葡萄园蝼蛄（暂译）",
+          "Gryllotalpa vineae"
         ]
       ]
     },
@@ -2051,9 +2083,10 @@
         "曳鳃纲",
         "无针纲",
         "海百合纲",
-        "寻常海绵纲"
+        "寻常海绵纲",
+        "铁线虫纲"
       ],
-      "target": 56,
+      "target": 57,
       "batch": 5,
       "candidates": [
         [
@@ -2275,6 +2308,10 @@
         [
           "威廉荔枝海绵（暂译）",
           "Tethya wilhelma"
+        ],
+        [
+          "三尖副铁线虫（暂译）",
+          "Paragordius tricuspidatus"
         ]
       ]
     }

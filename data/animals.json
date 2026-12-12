@@ -13210,5 +13210,229 @@
       ]
     ],
     "upd": "2026-12-12"
+  },
+  {
+    "aid": "MAM-105",
+    "cn": "高鼻羚羊",
+    "alias": "赛加羚羊",
+    "en": "Saiga antelope",
+    "sci": "Saiga tatarica",
+    "cls": "哺乳纲",
+    "ord": "偶蹄目",
+    "fam": "牛科",
+    "range": "中亚草原：哈萨克斯坦、俄罗斯卡尔梅克、乌兹别克斯坦和蒙古等；历史上曾分布于中国新疆",
+    "env": "干旱草原和半荒漠",
+    "size": "体型与绵羊相近",
+    "life": "资料不详",
+    "diet": "草、地衣、草本植物和灌木",
+    "iucn": "资料不详（未复核）",
+    "cn_protect": "国家一级（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "高鼻羚羊鼻子的功能形态与演化（Journal of Anatomy 2007，PMC2375844）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2375844"
+      ],
+      [
+        "Saiga（圣地亚哥动物园）",
+        "https://animals.sandiegozoo.org/node/490"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "MAM-106",
+    "cn": "水豚",
+    "alias": "卡皮巴拉",
+    "en": "Capybara",
+    "sci": "Hydrochoerus hydrochaeris",
+    "cls": "哺乳纲",
+    "ord": "啮齿目",
+    "fam": "豚鼠科",
+    "range": "南美洲除智利以外的各国",
+    "env": "季节性泛滥的稀树草原、森林和水域附近",
+    "size": "平均体重约50—60千克，现存最大的啮齿动物",
+    "life": "资料不详",
+    "diet": "植食，以草为主",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "水豚的社会结构与扩散模式（Journal of Mammalogy 2011）",
+        "https://bioone.org/journals/journal-of-mammalogy/volume-92/issue-1/09-MAMM-S-420.1/Capybara-social-structure-and-dispersal-patterns--variations-on-a/10.1644/09-MAMM-S-420.1.full"
+      ],
+      [
+        "野生水豚的消化生理（罗格斯大学学者库）",
+        "https://www.researchwithrutgers.com/en/publications/digestive-physiology-of-wild-capybara/"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "AVE-058",
+    "cn": "鲸头鹳",
+    "alias": "鞋嘴鹳",
+    "en": "Shoebill",
+    "sci": "Balaeniceps rex",
+    "cls": "鸟纲",
+    "ord": "鹈形目",
+    "fam": "鲸头鹳科",
+    "range": "东非和中非沼泽：从南苏丹的苏德沼泽到赞比亚的班韦乌卢沼泽",
+    "env": "淡水沼泽、纸莎草丛和芦苇地",
+    "size": "站高约110—140厘米",
+    "life": "资料不详",
+    "diet": "主要吃肺鱼，也吃鲶鱼、罗非鱼、水蛇、蛙和巨蜥等",
+    "iucn": "易危（VU，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Shoebill（圣地亚哥动物园）",
+        "https://animals.sandiegozoo.org/animals/shoebill"
+      ],
+      [
+        "Balaeniceps rex（密歇根大学动物多样性网站）",
+        "https://animaldiversity.org/accounts/Balaeniceps_rex/"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "REP-058",
+    "cn": "埃斯帕诺拉象龟",
+    "alias": "胡德岛象龟",
+    "en": "Española giant tortoise",
+    "sci": "Chelonoidis hoodensis",
+    "cls": "爬行纲",
+    "ord": "龟鳖目",
+    "fam": "陆龟科",
+    "range": "加拉帕戈斯群岛埃斯帕诺拉岛特有",
+    "env": "干旱岛屿",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "植食",
+    "iucn": "极危（CR，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "近乎灭绝的加拉帕戈斯象龟在遗传变异极低的情况下恢复（Evolutionary Applications 2012，PMC3586625）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3586625"
+      ],
+      [
+        "埃斯帕诺拉岛象龟重引入的种群和生态系统结果（PLOS ONE 2014，PMC4211691）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4211691"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "FIS-056",
+    "cn": "红大麻哈鱼",
+    "alias": "红鲑",
+    "en": "Sockeye salmon",
+    "sci": "Oncorhynchus nerka",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲑形目",
+    "fam": "鲑科",
+    "range": "北太平洋及沿岸河流",
+    "env": "海洋生活，回到出生河流产卵",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "浮游动物等（资料不详）",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "太平洋鲑鱼以地磁印记作为归巢机制的证据（Current Biology 2013，美国西北太平洋国家实验室 Tethys 收录）",
+        "https://tethys.pnnl.gov/publications/evidence-geomagnetic-imprinting-homing-mechanism-pacific-salmon"
+      ],
+      [
+        "地磁印记与嗅觉印记假说的检验（PMC4233730）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4233730"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "AMP-056",
+    "cn": "日本大鲵",
+    "alias": "大山椒鱼",
+    "en": "Japanese giant salamander",
+    "sci": "Andrias japonicus",
+    "cls": "两栖纲",
+    "ord": "有尾目",
+    "fam": "隐鳃鲵科",
+    "range": "日本本州中西部、四国和九州东北部",
+    "env": "山区溪流",
+    "size": "与中国大鲵并列现存最大的两种蝾螈",
+    "life": "资料不详",
+    "diet": "夜间捕食鱼类和甲壳类（资料不详）",
+    "iucn": "资料不详（未复核）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Andrias japonicus（AmphibiaWeb）",
+        "https://amphibiaweb.org/species/3859"
+      ],
+      [
+        "野生日本大鲵的父亲照料行为（Journal of Ethology 2015）",
+        "https://link.springer.com/10.1007/s10164-014-0413-5"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "INS-058",
+    "cn": "葡萄园蝼蛄（暂译）",
+    "alias": "",
+    "en": "Gryllotalpa vineae",
+    "sci": "Gryllotalpa vineae",
+    "cls": "昆虫纲",
+    "ord": "直翅目",
+    "fam": "蝼蛄科",
+    "range": "欧洲西南部",
+    "env": "土壤中",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "蝼蛄发声的机制与效率（Journal of Experimental Biology 1970）",
+        "https://cob.silverchair.com/jeb/article-split/52/3/619/21554/The-Mechanism-and-Efficiency-of-Sound-Production"
+      ],
+      [
+        "蝼蛄的调谐鸣唱洞穴（英国声学学会会议论文）",
+        "https://www.ioa.org.uk/system/files/publications/HC%20BENNET-CLARK%20THE%20TUNED%20SINGING%20BURROW%20OF%20MOLE%20CRICKETS.pdf"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "GOR-001",
+    "cn": "三尖副铁线虫（暂译）",
+    "alias": "铁线虫",
+    "en": "Hairworm",
+    "sci": "Paragordius tricuspidatus",
+    "cls": "铁线虫纲",
+    "ord": "铁线虫目",
+    "fam": "Chordodidae（中文科名资料不详）",
+    "range": "法国南部等（资料不详）",
+    "env": "幼虫寄生于陆生蟋蟀体内，成虫在池塘和溪流中自由生活",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "幼虫期从寄主体内获取营养；成虫不详",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "铁线虫操控寄主自杀的两个步骤（Animal Behaviour 2008，宾夕法尼亚州立大学存档）",
+        "https://ento.psu.edu/files/dh10/@@download/file/10_Sanchez_et_al_2008_Animal_Behavior_2_steps_to_suicide.pdf"
+      ],
+      [
+        "被铁线虫感染蟋蟀的趋水行为及操控的可逆性（Behavioral Ecology 2011，PMC3071748）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3071748"
+      ]
+    ],
+    "upd": "2026-12-12"
   }
 ]
