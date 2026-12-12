@@ -12314,5 +12314,229 @@
       ]
     ],
     "upd": "2026-12-11"
+  },
+  {
+    "aid": "MAM-097",
+    "cn": "马来貘",
+    "alias": "亚洲貘、黑白貘",
+    "en": "Malayan tapir",
+    "sci": "Tapirus indicus",
+    "cls": "哺乳纲",
+    "ord": "奇蹄目",
+    "fam": "貘科",
+    "range": "东南亚：缅甸、泰国、马来半岛和苏门答腊；美洲以外唯一的现生貘",
+    "env": "热带低地雨林、沼泽林和山地森林，偏好茂密的原始林",
+    "size": "体长约1.8—2.4米",
+    "life": "资料不详",
+    "diet": "植食，吃嫩叶、嫩枝和果实",
+    "iucn": "濒危（EN，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Malayan Tapir（丹佛动物园）",
+        "https://denverzoo.org/animals/malayan-tapir/"
+      ],
+      [
+        "Tapirus indicus（密歇根大学动物多样性网站）",
+        "https://animaldiversity.org/accounts/Tapirus_indicus/"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "MAM-098",
+    "cn": "小鼷鹿",
+    "alias": "小鼠鹿",
+    "en": "Lesser mouse-deer",
+    "sci": "Tragulus kanchil",
+    "cls": "哺乳纲",
+    "ord": "偶蹄目",
+    "fam": "鼷鹿科",
+    "range": "东南亚",
+    "env": "热带和亚热带森林的林下灌丛",
+    "size": "体重约2千克",
+    "life": "资料不详",
+    "diet": "植食，吃嫩芽、落果和种子",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "小鼷鹿的睡眠（Sleep 2021，PMC8825868）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8825868"
+      ],
+      [
+        "Mouse Deer（美国国家科学院出版社）",
+        "https://nap.nationalacademies.org/read/1831/chapter/33"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "AVE-054",
+    "cn": "群织雀",
+    "alias": "社会织巢鸟",
+    "en": "Sociable weaver",
+    "sci": "Philetairus socius",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "织雀科",
+    "range": "非洲南部（喀拉哈里地区等）",
+    "env": "干旱稀树草原",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以种子和昆虫为食",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "群织雀的大型公共巢全年为织雀和侏隼提供隔热庇护所（Frontiers in Ecology and Evolution 2020）",
+        "https://www.frontiersin.org/articles/10.3389/fevo.2020.570006"
+      ],
+      [
+        "织雀复合巢的演化（The Auk 1977）",
+        "https://sora.unm.edu/sites/default/files/journals/auk/v094n01/p0050-p0064.pdf"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "REP-054",
+    "cn": "枯叶龟",
+    "alias": "玛塔玛塔龟",
+    "en": "Mata mata",
+    "sci": "Chelus fimbriata",
+    "cls": "爬行纲",
+    "ord": "龟鳖目",
+    "fam": "蛇颈龟科",
+    "range": "南美洲亚马孙河流域及圭亚那东部",
+    "env": "缓流的溪流、静水池塘和沼泽",
+    "size": "背甲可达约45—50厘米，体重可达约18千克",
+    "life": "资料不详",
+    "diet": "肉食，几乎只吃鱼类和水生无脊椎动物",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Chelus fimbriata（巴西亚马孙国家研究所生物多样性项目）",
+        "https://ppbio.inpa.gov.br/en/node/1136"
+      ],
+      [
+        "枯叶龟的取食运动学（Journal of Experimental Biology 2002）",
+        "https://cob.silverchair.com/jeb/article-pdf/205/10/1495/1240694/1495.pdf"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "FIS-052",
+    "cn": "桶眼鱼",
+    "alias": "大鳍后肛鱼",
+    "en": "Barreleye",
+    "sci": "Macropinna microstoma",
+    "cls": "辐鳍鱼纲",
+    "ord": "水珍鱼目",
+    "fam": "后肛鱼科",
+    "range": "北太平洋：白令海至日本和下加利福尼亚",
+    "env": "中层海域（暮光带），约460—800米深",
+    "size": "最大约15厘米",
+    "life": "资料不详",
+    "diet": "浮游动物，包括小型甲壳类和管水母",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Barreleye fish（蒙特雷湾水族馆研究所）",
+        "https://www.mbari.org/animal/barreleye-fish"
+      ],
+      [
+        "Researchers solve mystery of deep-sea fish with tubular eyes and transparent head（蒙特雷湾水族馆研究所，2009）",
+        "https://www.mbari.org/news/news_releases/2009/barreleye/barreleye.html"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "AMP-052",
+    "cn": "阿氏滑跖蟾（暂译）",
+    "alias": "阿奇氏蛙",
+    "en": "Archey's frog",
+    "sci": "Leiopelma archeyi",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "滑跖蟾科",
+    "range": "新西兰北岛（科罗曼德尔半岛等少数地点）特有",
+    "env": "海拔约200—1000米的潮湿原生林、林间草地和亚高山灌丛，常在远离溪流、云雾笼罩的山脊上",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以小型无脊椎动物为食（资料不详）",
+    "iucn": "资料不详（未复核）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Archey's frog（新西兰保护部爬行动物与蛙类分布图集）",
+        "https://www.doc.govt.nz/our-work/reptiles-and-frogs-distribution/atlas/atlas-details/?SpeciesID=13188"
+      ],
+      [
+        "Frogs/pepeketua（新西兰保护部）",
+        "https://www.doc.govt.nz/nature/native-animals/reptiles-and-frogs/frogs-pepeketua/"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "INS-054",
+    "cn": "澳洲巨刺竹节虫",
+    "alias": "巨刺竹节虫",
+    "en": "Spiny leaf insect",
+    "sci": "Extatosoma tiaratum",
+    "cls": "昆虫纲",
+    "ord": "竹节虫目",
+    "fam": "竹节虫科",
+    "range": "澳大利亚东部",
+    "env": "森林树冠",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "吃桉树等植物的叶片",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "蚂蚁对巨刺竹节虫卵和长叶相思种子的搬运因蚁种而异（Australian Journal of Zoology 2023）",
+        "https://bioone.org/journals/australian-journal-of-zoology/volume-70/issue-4/ZO22036/Ant-mediated-dispersal-of-spiny-stick-insect-Extatosoma-tiaratum-eggs/10.1071/ZO22036.full"
+      ],
+      [
+        "同上（CSIRO 出版社全文）",
+        "https://www.publish.csiro.au/zo/Fulltext/ZO22036"
+      ]
+    ],
+    "upd": "2026-12-11"
+  },
+  {
+    "aid": "PRI-001",
+    "cn": "尾曳鳃虫",
+    "alias": "",
+    "en": "Priapulid worm",
+    "sci": "Priapulus caudatus",
+    "cls": "曳鳃纲",
+    "ord": "Priapulimorpha（中文目名资料不详）",
+    "fam": "曳鳃虫科",
+    "range": "北半球寒冷海域",
+    "env": "海底泥质沉积物",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "捕食小型、行动缓慢的无脊椎动物（资料不详）",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "尾曳鳃虫揭示蜕皮动物肠道发育的保守分子模式（BMC Biology 2015）",
+        "https://link.springer.com/10.1186/s12915-015-0139-z"
+      ],
+      [
+        "Priapulid worms model early embryonic development（欧盟 CORDIS）",
+        "https://cordis.europa.eu/article/id/191046-priapulid-worms-model-early-embryonic-development"
+      ]
+    ],
+    "upd": "2026-12-11"
   }
 ]

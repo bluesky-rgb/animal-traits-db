@@ -267,6 +267,10 @@
         [
           "第52批：新增 8 种（熊狸、加湾鼠海豚、麝雉、卡罗来纳箱龟、巨骨舌鱼、科蒂格哈拉舞蛙、黑尾叶蝉、加拉蒂亚新蝶贝），32 条特点",
           true
+        ],
+        [
+          "第53批：新增 8 种（马来貘、小鼷鹿、群织雀、枯叶龟、桶眼鱼、阿氏滑跖蟾、澳洲巨刺竹节虫、尾曳鳃虫），32 条特点",
+          true
         ]
       ]
     },
@@ -340,7 +344,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 96,
+      "target": 98,
       "batch": 1,
       "candidates": [
         [
@@ -726,6 +730,14 @@
         [
           "加湾鼠海豚",
           "Phocoena sinus"
+        ],
+        [
+          "马来貘",
+          "Tapirus indicus"
+        ],
+        [
+          "小鼷鹿",
+          "Tragulus kanchil"
         ]
       ]
     },
@@ -734,7 +746,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 53,
+      "target": 54,
       "batch": 2,
       "candidates": [
         [
@@ -944,6 +956,10 @@
         [
           "麝雉",
           "Opisthocomus hoazin"
+        ],
+        [
+          "群织雀",
+          "Philetairus socius"
         ]
       ]
     },
@@ -952,7 +968,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 53,
+      "target": 54,
       "batch": 2,
       "candidates": [
         [
@@ -1162,6 +1178,10 @@
         [
           "卡罗来纳箱龟",
           "Terrapene carolina"
+        ],
+        [
+          "枯叶龟",
+          "Chelus fimbriata"
         ]
       ]
     },
@@ -1175,7 +1195,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 51,
+      "target": 52,
       "batch": 3,
       "candidates": [
         [
@@ -1381,6 +1401,10 @@
         [
           "巨骨舌鱼",
           "Arapaima gigas"
+        ],
+        [
+          "桶眼鱼",
+          "Macropinna microstoma"
         ]
       ]
     },
@@ -1389,7 +1413,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 51,
+      "target": 52,
       "batch": 3,
       "candidates": [
         [
@@ -1595,6 +1619,10 @@
         [
           "科蒂格哈拉舞蛙（暂译）",
           "Micrixalus kottigeharensis"
+        ],
+        [
+          "阿氏滑跖蟾（暂译）",
+          "Leiopelma archeyi"
         ]
       ]
     },
@@ -1603,7 +1631,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 53,
+      "target": 54,
       "batch": 4,
       "candidates": [
         [
@@ -1817,6 +1845,10 @@
         [
           "黑尾叶蝉",
           "Nephotettix cincticeps"
+        ],
+        [
+          "澳洲巨刺竹节虫",
+          "Extatosoma tiaratum"
         ]
       ]
     },
@@ -1919,9 +1951,10 @@
         "箭虫纲",
         "肠鳃纲",
         "小嘴贝纲",
-        "单板纲"
+        "单板纲",
+        "曳鳃纲"
       ],
-      "target": 52,
+      "target": 53,
       "batch": 5,
       "candidates": [
         [
@@ -2127,6 +2160,10 @@
         [
           "加拉蒂亚新蝶贝（暂译）",
           "Neopilina galatheae"
+        ],
+        [
+          "尾曳鳃虫",
+          "Priapulus caudatus"
         ]
       ]
     }
