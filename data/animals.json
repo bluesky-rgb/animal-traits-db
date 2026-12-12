@@ -12762,5 +12762,229 @@
       ]
     ],
     "upd": "2026-12-12"
+  },
+  {
+    "aid": "MAM-101",
+    "cn": "蜜熊",
+    "alias": "金卡熊",
+    "en": "Kinkajou",
+    "sci": "Potos flavus",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "浣熊科",
+    "range": "中美洲和南美洲",
+    "env": "低地热带雨林树冠层",
+    "size": "体重约1.4—4.6千克",
+    "life": "资料不详",
+    "diet": "以果实为主（约占90%），也吃花、叶、蜂蜜、花蜜和昆虫",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Kinkajou Fact Sheet（圣地亚哥动物园野生动物联盟图书馆）",
+        "https://ielc.libguides.com/sdzg/factsheets/kinkajou"
+      ],
+      [
+        "Potos flavus（密歇根大学动物多样性网站）",
+        "https://animaldiversity.org/accounts/Potos_flavus"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "MAM-102",
+    "cn": "巽他鼯猴",
+    "alias": "马来鼯猴",
+    "en": "Sunda colugo",
+    "sci": "Galeopterus variegatus",
+    "cls": "哺乳纲",
+    "ord": "皮翼目",
+    "fam": "鼯猴科",
+    "range": "东南亚：缅甸南部、泰国、越南南部、马来西亚、印度尼西亚等",
+    "env": "热带雨林",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以树叶、嫩芽和花为食（资料不详）",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Galeopterus variegatus（密歇根大学动物多样性网站）",
+        "https://animaldiversity.org/site/accounts/information/Galeopterus_variegates.html"
+      ],
+      [
+        "马来西亚巽他鼯猴的分布与俗名（PMC3819077）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3819077"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "AVE-056",
+    "cn": "黑剪嘴鸥",
+    "alias": "",
+    "en": "Black skimmer",
+    "sci": "Rynchops niger",
+    "cls": "鸟纲",
+    "ord": "鸻形目",
+    "fam": "鸥科",
+    "range": "美洲：北美东西海岸至南美洲",
+    "env": "海岸、沙洲、湖泊和河流",
+    "size": "体长约46厘米",
+    "life": "野外通常5—15年，最长约20年",
+    "diet": "小鱼",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Rynchops niger（密歇根大学动物多样性网站）",
+        "https://animaldiversity.org/site/accounts/information/Rynchops_niger.html"
+      ],
+      [
+        "剪嘴鸥的视觉与觅食方式（Ibis 2007，联合国粮农组织 AGRIS）",
+        "https://agris.fao.org/search/ru/records/65dfcb6e63b8185d9caf06a4"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "REP-056",
+    "cn": "欧洲玻璃蜥",
+    "alias": "鳞脚蜥、无足蜥",
+    "en": "Sheltopusik / European glass lizard",
+    "sci": "Pseudopus apodus",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "蛇蜥科",
+    "range": "欧洲南部至中亚",
+    "env": "干燥草地、灌丛和多石山坡",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以蜗牛、昆虫等为食（资料不详）",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "European Legless Lizard（凤凰城动物园）",
+        "https://www.phoenixzoo.org/?p=32639"
+      ],
+      [
+        "南哈萨克斯坦欧洲玻璃蜥的尾部分叉（哈萨克斯坦动物研究所学报 2021）",
+        "https://trudy.zool.kz/en/magazines/2021-en/doi-10-54944-sg435at32-eng/"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "FIS-054",
+    "cn": "北极鳕",
+    "alias": "极地鳕",
+    "en": "Polar cod / Arctic cod",
+    "sci": "Boreogadus saida",
+    "cls": "辐鳍鱼纲",
+    "ord": "鳕形目",
+    "fam": "鳕科",
+    "range": "北冰洋及其边缘海，包括海冰之下",
+    "env": "冰冷海水，常与海冰相伴",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以浮游动物为主（资料不详）",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "南极鱼与北极鳕抗冻糖蛋白的趋同演化（PNAS 1997，PMC20524）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC20524/"
+      ],
+      [
+        "北极鳕抗冻糖蛋白基因（美国整合与比较生物学会年会摘要）",
+        "https://sicb.org/?p=37151"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "AMP-054",
+    "cn": "美洲隐鳃鲵",
+    "alias": "地狱鳗、泥魔",
+    "en": "Hellbender",
+    "sci": "Cryptobranchus alleganiensis",
+    "cls": "两栖纲",
+    "ord": "有尾目",
+    "fam": "隐鳃鲵科",
+    "range": "美国东部和中部（阿巴拉契亚地区、奥扎克地区等）",
+    "env": "寒冷、湍急、溶氧高的溪流",
+    "size": "北美最大的蝾螈",
+    "life": "资料不详",
+    "diet": "以小龙虾等为食（资料不详）",
+    "iucn": "资料不详（未复核）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "温度波动与气候变暖对美洲隐鳃鲵的生理影响（PMC8445510）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8445510"
+      ],
+      [
+        "拯救一种巨型蝾螈（IRCF Reptiles & Amphibians 2009）",
+        "https://journals.ku.edu/reptilesandamphibians/article/download/15937/14218/37826"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "INS-056",
+    "cn": "异色瓢虫",
+    "alias": "多异瓢虫、亚洲瓢虫",
+    "en": "Harlequin ladybird",
+    "sci": "Harmonia axyridis",
+    "cls": "昆虫纲",
+    "ord": "鞘翅目",
+    "fam": "瓢虫科",
+    "range": "原产东亚（包括中国），已扩散到世界多地",
+    "env": "农田、林地和城市绿地",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "捕食蚜虫等小型昆虫",
+    "iucn": "未评估（NE）",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "异色瓢虫色斑多态的基因组基础（Current Biology 2018，PMC6203698）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6203698"
+      ],
+      [
+        "pannier 内含子的反复倒位推动瓢虫种内色斑多样化（Nature Communications 2018，PMC6155092）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6155092"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "CRI-001",
+    "cn": "锯齿海羊齿（暂译）",
+    "alias": "羽星",
+    "en": "Feather star",
+    "sci": "Florometra serratissima",
+    "cls": "海百合纲",
+    "ord": "栉羽枝目",
+    "fam": "海羊齿科",
+    "range": "北美洲太平洋沿岸",
+    "env": "通常在较深的海底，选择水流强的位置",
+    "size": "腕长约10厘米",
+    "life": "资料不详",
+    "diet": "滤食浮游生物",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "游泳能力解释海百合腕再生速度的种间差异（Frontiers in Marine Science 2022）",
+        "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2021.783759/full"
+      ],
+      [
+        "Florometra serratissima（瓦拉瓦拉大学无脊椎动物图鉴）",
+        "https://inverts.wallawalla.edu/Echinodermata/Class_Crinoidea/Florometra_serratissima.html"
+      ]
+    ],
+    "upd": "2026-12-12"
   }
 ]

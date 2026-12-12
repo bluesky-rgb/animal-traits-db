@@ -275,6 +275,10 @@
         [
           "第54批：新增 8 种（土豚、霍加狓、盔犀鸟、沙漠鬣蜥、暗边燕鳐、埃氏剑螈、珂色蟌、巨纵沟纽虫），32 条特点",
           true
+        ],
+        [
+          "第55批：新增 8 种（蜜熊、巽他鼯猴、黑剪嘴鸥、欧洲玻璃蜥、北极鳕、美洲隐鳃鲵、异色瓢虫、锯齿海羊齿），32 条特点",
+          true
         ]
       ]
     },
@@ -348,7 +352,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 100,
+      "target": 102,
       "batch": 1,
       "candidates": [
         [
@@ -750,6 +754,14 @@
         [
           "霍加狓",
           "Okapia johnstoni"
+        ],
+        [
+          "蜜熊",
+          "Potos flavus"
+        ],
+        [
+          "巽他鼯猴",
+          "Galeopterus variegatus"
         ]
       ]
     },
@@ -758,7 +770,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 55,
+      "target": 56,
       "batch": 2,
       "candidates": [
         [
@@ -976,6 +988,10 @@
         [
           "盔犀鸟",
           "Rhinoplax vigil"
+        ],
+        [
+          "黑剪嘴鸥",
+          "Rynchops niger"
         ]
       ]
     },
@@ -984,7 +1000,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 55,
+      "target": 56,
       "batch": 2,
       "candidates": [
         [
@@ -1202,6 +1218,10 @@
         [
           "沙漠鬣蜥",
           "Dipsosaurus dorsalis"
+        ],
+        [
+          "欧洲玻璃蜥",
+          "Pseudopus apodus"
         ]
       ]
     },
@@ -1215,7 +1235,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 53,
+      "target": 54,
       "batch": 3,
       "candidates": [
         [
@@ -1429,6 +1449,10 @@
         [
           "暗边燕鳐（暂译）",
           "Cypselurus hiraii"
+        ],
+        [
+          "北极鳕",
+          "Boreogadus saida"
         ]
       ]
     },
@@ -1437,7 +1461,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 53,
+      "target": 54,
       "batch": 3,
       "candidates": [
         [
@@ -1651,6 +1675,10 @@
         [
           "埃氏剑螈（暂译）",
           "Ensatina eschscholtzii"
+        ],
+        [
+          "美洲隐鳃鲵",
+          "Cryptobranchus alleganiensis"
         ]
       ]
     },
@@ -1659,7 +1687,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 55,
+      "target": 56,
       "batch": 4,
       "candidates": [
         [
@@ -1881,6 +1909,10 @@
         [
           "珂色蟌（暂译）",
           "Calopteryx cornelia"
+        ],
+        [
+          "异色瓢虫",
+          "Harmonia axyridis"
         ]
       ]
     },
@@ -1985,9 +2017,10 @@
         "小嘴贝纲",
         "单板纲",
         "曳鳃纲",
-        "无针纲"
+        "无针纲",
+        "海百合纲"
       ],
-      "target": 54,
+      "target": 55,
       "batch": 5,
       "candidates": [
         [
@@ -2201,6 +2234,10 @@
         [
           "巨纵沟纽虫（暂译）",
           "Lineus longissimus"
+        ],
+        [
+          "锯齿海羊齿（暂译）",
+          "Florometra serratissima"
         ]
       ]
     }
