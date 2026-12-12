@@ -12538,5 +12538,229 @@
       ]
     ],
     "upd": "2026-12-11"
+  },
+  {
+    "aid": "MAM-099",
+    "cn": "土豚",
+    "alias": "非洲食蚁兽",
+    "en": "Aardvark",
+    "sci": "Orycteropus afer",
+    "cls": "哺乳纲",
+    "ord": "管齿目",
+    "fam": "土豚科",
+    "range": "撒哈拉以南非洲（干旱沙漠除外）",
+    "env": "稀树草原、林地和半干旱地区，穴居",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "专吃蚂蚁和白蚁",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "干旱导致喀拉哈里土豚饿死：气候变化的间接影响（Biology Letters 2017，PMC5543026）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5543026"
+      ],
+      [
+        "白天活动增加是夜行性土豚能量不足的信号（Frontiers in Physiology 2020）",
+        "https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2020.00637/pdf"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "MAM-100",
+    "cn": "霍加狓",
+    "alias": "欧卡皮鹿、森林长颈鹿",
+    "en": "Okapi",
+    "sci": "Okapia johnstoni",
+    "cls": "哺乳纲",
+    "ord": "偶蹄目",
+    "fam": "长颈鹿科",
+    "range": "刚果民主共和国东北部",
+    "env": "茂密的热带雨林",
+    "size": "肩高约1.4—1.6米；雌性体重约240—356千克，雄性约180—260千克",
+    "life": "资料不详",
+    "diet": "植食，吃林下植物的叶片和嫩枝",
+    "iucn": "濒危（EN，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Okapi Fact Sheet（圣地亚哥动物园野生动物联盟图书馆）",
+        "https://ielc.libguides.com/sdzg/factsheets/okapi/taxonomy"
+      ],
+      [
+        "Okapi Fact Sheet：Physical Characteristics（同上）",
+        "https://ielc.libguides.com/sdzg/factsheets/okapi/characteristics"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "AVE-055",
+    "cn": "盔犀鸟",
+    "alias": "",
+    "en": "Helmeted hornbill",
+    "sci": "Rhinoplax vigil",
+    "cls": "鸟纲",
+    "ord": "犀鸟目",
+    "fam": "犀鸟科",
+    "range": "东南亚：马来半岛、苏门答腊、婆罗洲、泰国和缅甸",
+    "env": "原始热带雨林",
+    "size": "体重约3千克（资料不详）",
+    "life": "资料不详",
+    "diet": "以果实（尤其是榕果）为主（资料不详）",
+    "iucn": "极危（CR）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "盔犀鸟的盔突由一束极粗的杆状骨小梁加固（PMC11829324）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11829324"
+      ],
+      [
+        "马来西亚婆罗洲盔犀鸟巢的观察（Forktail 2018，东方鸟类俱乐部）",
+        "https://orientalbirdclub.org/s/Helmeted-Hornbill.pdf"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "REP-055",
+    "cn": "沙漠鬣蜥",
+    "alias": "",
+    "en": "Desert iguana",
+    "sci": "Dipsosaurus dorsalis",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "美洲鬣蜥科",
+    "range": "美国西南部和墨西哥西北部的沙漠",
+    "env": "炎热干旱的沙漠，多在灌丛附近",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "主要吃植物（资料不详）",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "沙漠鬣蜥的发热（Nature 1974）",
+        "https://www.nature.com/articles/252473a0"
+      ],
+      [
+        "沙漠鬣蜥的皮质酮、运动耐力与家域大小的个体差异（加州大学河滨分校博士论文）",
+        "https://www.escholarship.org/content/qt39g924q3/qt39g924q3.pdf"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "FIS-053",
+    "cn": "暗边燕鳐（暂译）",
+    "alias": "飞鱼",
+    "en": "Darkedged-wing flying fish",
+    "sci": "Cypselurus hiraii",
+    "cls": "辐鳍鱼纲",
+    "ord": "颌针鱼目",
+    "fam": "飞鱼科",
+    "range": "西北太平洋，包括日本海",
+    "env": "近海表层水域",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "飞鱼滑翔飞行的空气动力学特性（Journal of Experimental Biology 2010，ScienceDaily 转载首尔大学研究）",
+        "https://sciencedaily.com/releases/2010/09/100910082308.htm"
+      ],
+      [
+        "滑翔飞鱼的翅形与性能研究（韩国科学技术信息研究院，2008）",
+        "https://koreascience.or.kr/article/CFKO200832356634549.page?lang=en"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "AMP-053",
+    "cn": "埃氏剑螈（暂译）",
+    "alias": "环形种蝾螈",
+    "en": "Ensatina",
+    "sci": "Ensatina eschscholtzii",
+    "cls": "两栖纲",
+    "ord": "有尾目",
+    "fam": "无肺螈科",
+    "range": "北美洲西部：不列颠哥伦比亚至加利福尼亚和下加利福尼亚",
+    "env": "针叶林、橡树林和灌丛",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以小型无脊椎动物为食（资料不详）",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Ensatina eschscholtzii（AmphibiaWeb）",
+        "https://amphibiaweb.org/species/4046"
+      ],
+      [
+        "环形种埃氏剑螈与物种形成（PNAS 2000，PMC33701）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC33701"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "INS-055",
+    "cn": "珂色蟌（暂译）",
+    "alias": "",
+    "en": "Calopteryx cornelia",
+    "sci": "Calopteryx cornelia",
+    "cls": "昆虫纲",
+    "ord": "蜻蜓目",
+    "fam": "色蟌科",
+    "range": "日本",
+    "env": "溪流",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "捕食小型昆虫",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "雄性色蟌用“左手”移除精子（SpringerPlus 2014，PMC3976488）",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3976488/"
+      ],
+      [
+        "两种色蟌交配各阶段的精子活力（PMC2845633）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2845633"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "NMT-001",
+    "cn": "巨纵沟纽虫（暂译）",
+    "alias": "鞋带虫",
+    "en": "Bootlace worm",
+    "sci": "Lineus longissimus",
+    "cls": "无针纲",
+    "ord": "异纽目",
+    "fam": "纵沟纽虫科",
+    "range": "东北大西洋沿岸（英国、挪威、瑞典西海岸等）",
+    "env": "浅海海底和潮池",
+    "size": "身体可伸展到数十米",
+    "life": "资料不详",
+    "diet": "肉食（资料不详）",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "来自鞋带虫的多肽离子通道毒素（Scientific Reports 2018，PMC5864730）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5864730"
+      ],
+      [
+        "Insect toxin detected in world's longest animal（乌普萨拉大学）",
+        "https://www.uu.se/en/news/2018/2018-03-22-insect-toxin-detected-in-worlds-longest-animal"
+      ]
+    ],
+    "upd": "2026-12-12"
   }
 ]

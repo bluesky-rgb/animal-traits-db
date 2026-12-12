@@ -271,6 +271,10 @@
         [
           "第53批：新增 8 种（马来貘、小鼷鹿、群织雀、枯叶龟、桶眼鱼、阿氏滑跖蟾、澳洲巨刺竹节虫、尾曳鳃虫），32 条特点",
           true
+        ],
+        [
+          "第54批：新增 8 种（土豚、霍加狓、盔犀鸟、沙漠鬣蜥、暗边燕鳐、埃氏剑螈、珂色蟌、巨纵沟纽虫），32 条特点",
+          true
         ]
       ]
     },
@@ -344,7 +348,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 98,
+      "target": 100,
       "batch": 1,
       "candidates": [
         [
@@ -738,6 +742,14 @@
         [
           "小鼷鹿",
           "Tragulus kanchil"
+        ],
+        [
+          "土豚",
+          "Orycteropus afer"
+        ],
+        [
+          "霍加狓",
+          "Okapia johnstoni"
         ]
       ]
     },
@@ -746,7 +758,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 54,
+      "target": 55,
       "batch": 2,
       "candidates": [
         [
@@ -960,6 +972,10 @@
         [
           "群织雀",
           "Philetairus socius"
+        ],
+        [
+          "盔犀鸟",
+          "Rhinoplax vigil"
         ]
       ]
     },
@@ -968,7 +984,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 54,
+      "target": 55,
       "batch": 2,
       "candidates": [
         [
@@ -1182,6 +1198,10 @@
         [
           "枯叶龟",
           "Chelus fimbriata"
+        ],
+        [
+          "沙漠鬣蜥",
+          "Dipsosaurus dorsalis"
         ]
       ]
     },
@@ -1195,7 +1215,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 52,
+      "target": 53,
       "batch": 3,
       "candidates": [
         [
@@ -1405,6 +1425,10 @@
         [
           "桶眼鱼",
           "Macropinna microstoma"
+        ],
+        [
+          "暗边燕鳐（暂译）",
+          "Cypselurus hiraii"
         ]
       ]
     },
@@ -1413,7 +1437,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 52,
+      "target": 53,
       "batch": 3,
       "candidates": [
         [
@@ -1623,6 +1647,10 @@
         [
           "阿氏滑跖蟾（暂译）",
           "Leiopelma archeyi"
+        ],
+        [
+          "埃氏剑螈（暂译）",
+          "Ensatina eschscholtzii"
         ]
       ]
     },
@@ -1631,7 +1659,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 54,
+      "target": 55,
       "batch": 4,
       "candidates": [
         [
@@ -1849,6 +1877,10 @@
         [
           "澳洲巨刺竹节虫",
           "Extatosoma tiaratum"
+        ],
+        [
+          "珂色蟌（暂译）",
+          "Calopteryx cornelia"
         ]
       ]
     },
@@ -1952,9 +1984,10 @@
         "肠鳃纲",
         "小嘴贝纲",
         "单板纲",
-        "曳鳃纲"
+        "曳鳃纲",
+        "无针纲"
       ],
-      "target": 53,
+      "target": 54,
       "batch": 5,
       "candidates": [
         [
@@ -2164,6 +2197,10 @@
         [
           "尾曳鳃虫",
           "Priapulus caudatus"
+        ],
+        [
+          "巨纵沟纽虫（暂译）",
+          "Lineus longissimus"
         ]
       ]
     }
