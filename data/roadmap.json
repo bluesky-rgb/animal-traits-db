@@ -287,6 +287,10 @@
         [
           "第57批：新增 8 种（高鼻羚羊、水豚、鲸头鹳、埃斯帕诺拉象龟、红大麻哈鱼、日本大鲵、葡萄园蝼蛄、三尖副铁线虫），32 条特点",
           true
+        ],
+        [
+          "第58批：新增 8 种（南非剑羚、灰头狐蝠、鹗、斯氏石龙子、剑尾鱼、灰树蛙、艺神袖蝶、丝盘虫），32 条特点",
+          true
         ]
       ]
     },
@@ -360,7 +364,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 106,
+      "target": 108,
       "batch": 1,
       "candidates": [
         [
@@ -786,6 +790,14 @@
         [
           "水豚",
           "Hydrochoerus hydrochaeris"
+        ],
+        [
+          "南非剑羚",
+          "Oryx gazella"
+        ],
+        [
+          "灰头狐蝠",
+          "Pteropus poliocephalus"
         ]
       ]
     },
@@ -794,7 +806,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 58,
+      "target": 59,
       "batch": 2,
       "candidates": [
         [
@@ -1024,6 +1036,10 @@
         [
           "鲸头鹳",
           "Balaeniceps rex"
+        ],
+        [
+          "鹗",
+          "Pandion haliaetus"
         ]
       ]
     },
@@ -1032,7 +1048,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 58,
+      "target": 59,
       "batch": 2,
       "candidates": [
         [
@@ -1262,6 +1278,10 @@
         [
           "埃斯帕诺拉象龟",
           "Chelonoidis hoodensis"
+        ],
+        [
+          "斯氏石龙子（暂译）",
+          "Egernia stokesii"
         ]
       ]
     },
@@ -1275,7 +1295,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 56,
+      "target": 57,
       "batch": 3,
       "candidates": [
         [
@@ -1501,6 +1521,10 @@
         [
           "红大麻哈鱼",
           "Oncorhynchus nerka"
+        ],
+        [
+          "剑尾鱼",
+          "Xiphophorus hellerii"
         ]
       ]
     },
@@ -1509,7 +1533,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 56,
+      "target": 57,
       "batch": 3,
       "candidates": [
         [
@@ -1735,6 +1759,10 @@
         [
           "日本大鲵",
           "Andrias japonicus"
+        ],
+        [
+          "灰树蛙",
+          "Hyla versicolor"
         ]
       ]
     },
@@ -1743,7 +1771,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 58,
+      "target": 59,
       "batch": 4,
       "candidates": [
         [
@@ -1977,6 +2005,10 @@
         [
           "葡萄园蝼蛄（暂译）",
           "Gryllotalpa vineae"
+        ],
+        [
+          "艺神袖蝶",
+          "Heliconius melpomene"
         ]
       ]
     },
@@ -2084,9 +2116,10 @@
         "无针纲",
         "海百合纲",
         "寻常海绵纲",
-        "铁线虫纲"
+        "铁线虫纲",
+        "扁盘动物纲（暂译）"
       ],
-      "target": 57,
+      "target": 58,
       "batch": 5,
       "candidates": [
         [
@@ -2312,6 +2345,10 @@
         [
           "三尖副铁线虫（暂译）",
           "Paragordius tricuspidatus"
+        ],
+        [
+          "丝盘虫",
+          "Trichoplax adhaerens"
         ]
       ]
     }

@@ -13434,5 +13434,229 @@
       ]
     ],
     "upd": "2026-12-12"
+  },
+  {
+    "aid": "MAM-107",
+    "cn": "南非剑羚",
+    "alias": "南非长角羚",
+    "en": "Gemsbok",
+    "sci": "Oryx gazella",
+    "cls": "哺乳纲",
+    "ord": "偶蹄目",
+    "fam": "牛科",
+    "range": "非洲南部（喀拉哈里等干旱地区）",
+    "env": "沙漠、半荒漠和干旱稀树草原",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "草、灌木叶和多汁植物",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "通过颈动脉网选择性脑冷却保存体内水分（Conservation Physiology，PMC5778374）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5778374"
+      ],
+      [
+        "喀拉哈里南非剑羚与蓝角马的季节性活动与体温（PMC6839429）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6839429"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "MAM-108",
+    "cn": "灰头狐蝠",
+    "alias": "",
+    "en": "Grey-headed flying-fox",
+    "sci": "Pteropus poliocephalus",
+    "cls": "哺乳纲",
+    "ord": "翼手目",
+    "fam": "狐蝠科",
+    "range": "澳大利亚东部沿海",
+    "env": "森林、城市绿地中的集群栖息地",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "花蜜、花粉和果实",
+    "iucn": "易危（VU，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "2019—20年夏季狐蝠幼崽遗弃和极端高温造成的死亡估计（Pacific Conservation Biology）",
+        "https://publish.csiro.au/pc/PC21003"
+      ],
+      [
+        "Australian summer – too hot to handle for flying-foxes?（澳大利亚博物馆）",
+        "https://australian.museum/blogpost/science/too-hot-for-flying-foxes"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "AVE-059",
+    "cn": "鹗",
+    "alias": "鱼鹰",
+    "en": "Osprey",
+    "sci": "Pandion haliaetus",
+    "cls": "鸟纲",
+    "ord": "鹰形目",
+    "fam": "鹗科",
+    "range": "除南极洲外各大洲均有分布，包括中国",
+    "env": "湖泊、河流、海岸等水域附近",
+    "size": "体长约53—58厘米",
+    "life": "资料不详",
+    "diet": "几乎只吃活鱼",
+    "iucn": "无危（LC）",
+    "cn_protect": "国家二级（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "Osprey（鹰山保护区）",
+        "https://www.hawkmountain.org/raptors/osprey"
+      ],
+      [
+        "North American osprey populations and contaminants（美国地质调查局）",
+        "https://www.usgs.gov/publications/north-american-osprey-populations-and-contaminants-historic-and-contemporary"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "REP-059",
+    "cn": "斯氏石龙子（暂译）",
+    "alias": "吉吉石龙子",
+    "en": "Gidgee skink",
+    "sci": "Egernia stokesii",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "石龙子科",
+    "range": "澳大利亚",
+    "env": "岩石露头的石缝中",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "澳大利亚蜥蜴斯氏石龙子的稳定社会群体（Naturwissenschaften 2002）",
+        "https://link.springer.com/article/10.1007/s00114-002-0346-7"
+      ],
+      [
+        "斯氏石龙子稳定群体中家庭结构的遗传证据（Molecular Ecology 2001，阿德莱德大学）",
+        "https://digital.library.adelaide.edu.au/items/eed68ff6-581e-4f4b-bd82-8743ea1c02c5"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "FIS-057",
+    "cn": "剑尾鱼",
+    "alias": "青剑",
+    "en": "Green swordtail",
+    "sci": "Xiphophorus hellerii",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲤齿目",
+    "fam": "花鳉科",
+    "range": "中美洲淡水水域",
+    "env": "缓流溪流和水塘",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "杂食（资料不详）",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "剑尾鱼雌性对剑尾的偏好反映了对“看起来更大”的偏好（PNAS 1998，PMC22506）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC22506"
+      ],
+      [
+        "接收者偏好的演化变化：雌性偏好函数的比较（Proc. R. Soc. B 1998，PMC1689508）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1689508"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "AMP-057",
+    "cn": "灰树蛙",
+    "alias": "东部灰树蛙",
+    "en": "Gray treefrog",
+    "sci": "Hyla versicolor",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "雨蛙科",
+    "range": "北美洲东部",
+    "env": "林地",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "昆虫等小型无脊椎动物",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "灰树蛙能量储存与冰冻生理反应的地理差异（Journal of Experimental Biology 2003）",
+        "https://cob.silverchair.com/jeb/article/206/16/2859/13723/Geographic-variation-in-energy-storage-and"
+      ],
+      [
+        "科氏灰树蛙的抗冻保护物质系统（Journal of Comparative Physiology B 2018）",
+        "https://link.springer.com/article/10.1007/s00360-018-1153-6"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "INS-059",
+    "cn": "艺神袖蝶",
+    "alias": "邮差蝶",
+    "en": "Postman butterfly",
+    "sci": "Heliconius melpomene",
+    "cls": "昆虫纲",
+    "ord": "鳞翅目",
+    "fam": "蛱蝶科",
+    "range": "中美洲和南美洲",
+    "env": "热带森林",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "成虫吸食花蜜并取食花粉；幼虫取食西番莲",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "袖蝶翅斑的功能基础：拟态背后的分子（Genetics 2015，PMC4423356）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4423356"
+      ],
+      [
+        "Genetics of wing color pattern（史密森热带研究所）",
+        "https://striresearch.si.edu/gamboa-heliconius/research/our-research/"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "PLC-001",
+    "cn": "丝盘虫",
+    "alias": "毛板虫",
+    "en": "Trichoplax",
+    "sci": "Trichoplax adhaerens",
+    "cls": "扁盘动物纲（暂译）",
+    "ord": "资料不详",
+    "fam": "Trichoplacidae（中文科名资料不详）",
+    "range": "世界各地的温暖海域（资料不详）",
+    "env": "海洋，最早在海水水族箱壁上发现",
+    "size": "宽约1毫米",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "丝盘虫基因组与扁盘动物的本质（Nature 2008）",
+        "https://www.nature.com/articles/nature07191"
+      ],
+      [
+        "UC Berkeley News：丝盘虫基因组（加州大学伯克利分校）",
+        "https://newsarchive.berkeley.edu/news/media/releases/2008/08/26_trichoplax.shtml"
+      ]
+    ],
+    "upd": "2026-12-12"
   }
 ]
