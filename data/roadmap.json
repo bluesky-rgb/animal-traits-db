@@ -299,6 +299,10 @@
         [
           "第60批：新增 8 种（兔狲、欧亚獾、戴胜、青海沙蜥、白斑狗鱼、中国林蛙、菜粉蝶、珍贵角贝），32 条特点",
           true
+        ],
+        [
+          "第61批：新增 8 种（豹猫、欧亚水獭、河乌、圆鼻巨蜥、鳜、大蹼铃蟾、中华大刀螳、纤毛樽海绵），32 条特点",
+          true
         ]
       ]
     },
@@ -372,7 +376,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 112,
+      "target": 114,
       "batch": 1,
       "candidates": [
         [
@@ -822,6 +826,14 @@
         [
           "欧亚獾",
           "Meles meles"
+        ],
+        [
+          "豹猫",
+          "Prionailurus bengalensis"
+        ],
+        [
+          "欧亚水獭",
+          "Lutra lutra"
         ]
       ]
     },
@@ -830,7 +842,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 61,
+      "target": 62,
       "batch": 2,
       "candidates": [
         [
@@ -1072,6 +1084,10 @@
         [
           "戴胜",
           "Upupa epops"
+        ],
+        [
+          "河乌",
+          "Cinclus cinclus"
         ]
       ]
     },
@@ -1080,7 +1096,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 61,
+      "target": 62,
       "batch": 2,
       "candidates": [
         [
@@ -1322,6 +1338,10 @@
         [
           "青海沙蜥",
           "Phrynocephalus vlangalii"
+        ],
+        [
+          "圆鼻巨蜥",
+          "Varanus salvator"
         ]
       ]
     },
@@ -1335,7 +1355,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 59,
+      "target": 60,
       "batch": 3,
       "candidates": [
         [
@@ -1573,6 +1593,10 @@
         [
           "白斑狗鱼",
           "Esox lucius"
+        ],
+        [
+          "鳜",
+          "Siniperca chuatsi"
         ]
       ]
     },
@@ -1581,7 +1605,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 59,
+      "target": 60,
       "batch": 3,
       "candidates": [
         [
@@ -1819,6 +1843,10 @@
         [
           "中国林蛙",
           "Rana chensinensis"
+        ],
+        [
+          "大蹼铃蟾",
+          "Bombina maxima"
         ]
       ]
     },
@@ -1827,7 +1855,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 61,
+      "target": 62,
       "batch": 4,
       "candidates": [
         [
@@ -2073,6 +2101,10 @@
         [
           "菜粉蝶",
           "Pieris rapae"
+        ],
+        [
+          "中华大刀螳",
+          "Tenodera sinensis"
         ]
       ]
     },
@@ -2183,9 +2215,10 @@
         "铁线虫纲",
         "扁盘动物纲（暂译）",
         "单巢纲",
-        "掘足纲"
+        "掘足纲",
+        "钙质海绵纲"
       ],
-      "target": 60,
+      "target": 61,
       "batch": 5,
       "candidates": [
         [
@@ -2423,6 +2456,10 @@
         [
           "珍贵角贝（暂译）",
           "Antalis pretiosa"
+        ],
+        [
+          "纤毛樽海绵（暂译）",
+          "Sycon ciliatum"
         ]
       ]
     }

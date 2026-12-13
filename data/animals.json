@@ -14106,5 +14106,229 @@
       ]
     ],
     "upd": "2026-12-12"
+  },
+  {
+    "aid": "MAM-113",
+    "cn": "豹猫",
+    "alias": "钱猫、山狸",
+    "en": "Leopard cat",
+    "sci": "Prionailurus bengalensis",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "猫科",
+    "range": "南亚、东南亚和东亚，中国广布",
+    "env": "森林、灌丛、农田等多种生境",
+    "size": "中国亚种体重约1.5—3.8千克",
+    "life": "资料不详",
+    "diet": "以鼠类等小型动物为主（资料不详）",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "国家二级（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "中国最早的“家猫”实为豹猫（PLOS ONE 2016，PMC4723238）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4723238"
+      ],
+      [
+        "家猫经丝绸之路晚到中国：人与豹猫3500年共栖之后（牛津大学动物考古研究组）",
+        "https://palaeobarn.web.ox.ac.uk/node/4715956"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "MAM-114",
+    "cn": "欧亚水獭",
+    "alias": "水獭",
+    "en": "Eurasian otter",
+    "sci": "Lutra lutra",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "鼬科",
+    "range": "欧亚大陆和北非，中国有分布",
+    "env": "河流、湖泊和海岸",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以鱼类为主",
+    "iucn": "近危（NT，未复核最新评估）",
+    "cn_protect": "国家二级（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "持久性污染物在禁用数十年后仍超过淡水顶级捕食者的毒性阈值（Environmental Pollution 2021，英国生态与水文中心）",
+        "https://nora.nerc.ac.uk/id/eprint/529388/1/N529388PP.pdf"
+      ],
+      [
+        "Uncovering the genetic history of British otters（卡迪夫大学）",
+        "https://www.cardiff.ac.uk/news/view/2782493-uncovering-the-genetic-history-of-british-otters"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "AVE-062",
+    "cn": "河乌",
+    "alias": "白喉河乌",
+    "en": "White-throated dipper",
+    "sci": "Cinclus cinclus",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "河乌科",
+    "range": "欧洲、北非、中亚至中国西部",
+    "env": "清澈湍急的山间溪流",
+    "size": "体长约18—20厘米",
+    "life": "通常约3年，环志记录最长约8年9个月",
+    "diet": "水生昆虫幼虫等水生无脊椎动物",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "Cinclus cinclus（密歇根大学动物多样性网站）",
+        "https://animaldiversity.org/accounts/Cinclus_cinclus/"
+      ],
+      [
+        "河乌的时间—活动分配与能量学受河流流量支配（Comparative Biochemistry and Physiology A 2007）",
+        "https://crbpo.mnhn.fr/IMG/pdf/ciclus_damico_2007.pdf"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "REP-062",
+    "cn": "圆鼻巨蜥",
+    "alias": "水巨蜥",
+    "en": "Asian water monitor",
+    "sci": "Varanus salvator",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "巨蜥科",
+    "range": "南亚和东南亚，中国南部有分布",
+    "env": "湖泊、河流、沼泽等水域周边，也见于城市公园和水道",
+    "size": "仅次于科莫多巨蜥的第二大巨蜥",
+    "life": "资料不详",
+    "diet": "肉食性，食性广",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "国家一级（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "曼谷城市湿地中圆鼻巨蜥的日常活动（Herpetozoa 2023）",
+        "https://www.zobodat.at/pdf/HER_36_0189-0201.pdf"
+      ],
+      [
+        "用公民科学揭示圆鼻巨蜥的城市定殖（PeerJ 2024，PMC11344998）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11344998/"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "FIS-060",
+    "cn": "鳜",
+    "alias": "鳜鱼、桂鱼",
+    "en": "Mandarin fish",
+    "sci": "Siniperca chuatsi",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲈形目",
+    "fam": "鳜科",
+    "range": "中国及东亚淡水水系",
+    "env": "江河湖泊",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "只吃活鱼",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "鳜类基因组揭示天生的捕食习性（Communications Biology 2020，PMC7347838）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7347838"
+      ],
+      [
+        "鳜的染色体水平基因组（Frontiers in Genetics 2021，PMC8262678）",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8262678/"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "AMP-060",
+    "cn": "大蹼铃蟾",
+    "alias": "中国红腹铃蟾",
+    "en": "Large-webbed bell toad",
+    "sci": "Bombina maxima",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "铃蟾科",
+    "range": "中国西南（云南、四川、贵州），可能也见于缅甸",
+    "env": "沼泽、泉水、耕地、水渠和沟渠",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详（未复核）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "Bombina maxima（世界两栖动物物种数据库，美国自然历史博物馆）",
+        "https://amphibiansoftheworld.amnh.org/Amphibia/Anura/Bombinatoridae/Bombina/Bombina-maxima"
+      ],
+      [
+        "Scientists Reveal Secrets Behind Frog's Immune System（中国科学院）",
+        "https://english.cas.cn/newsroom/archive/research_archive/rp2013/201502/t20150217_142991.shtml"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "INS-062",
+    "cn": "中华大刀螳",
+    "alias": "中华螳螂",
+    "en": "Chinese mantis",
+    "sci": "Tenodera sinensis",
+    "cls": "昆虫纲",
+    "ord": "螳螂目",
+    "fam": "螳科",
+    "range": "东亚（包括中国），已被引入北美",
+    "env": "草地、灌丛和农田",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "捕食其他昆虫",
+    "iucn": "未评估（NE）",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "性食同类增加雄性对后代的物质投入（Proc. R. Soc. B 2016，PMC4936037）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4936037"
+      ],
+      [
+        "中华大刀螳雄性冒险行为与性食同类频率（PLoS ONE，PMC3338837）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3338837"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "CAL-001",
+    "cn": "纤毛樽海绵（暂译）",
+    "alias": "",
+    "en": "Sycon ciliatum",
+    "sci": "Sycon ciliatum",
+    "cls": "钙质海绵纲",
+    "ord": "Leucosolenida（中文目名资料不详）",
+    "fam": "Sycettidae（中文科名资料不详）",
+    "range": "北大西洋沿岸（资料不详）",
+    "env": "浅海，常附着在海带柄上",
+    "size": "小型管状海绵",
+    "life": "资料不详",
+    "diet": "滤食",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "钙质海绵纤毛樽海绵的生物矿化基因（eLife 评审预印本）",
+        "https://elifesciences.org/reviewed-preprints/106239"
+      ],
+      [
+        "纤毛樽海绵 Sox 基因家族的全基因组分析（EvoDevo 2012，PMC3495037）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3495037"
+      ]
+    ],
+    "upd": "2026-12-12"
   }
 ]
