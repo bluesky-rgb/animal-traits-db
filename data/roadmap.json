@@ -307,6 +307,10 @@
         [
           "第62批：新增 8 种（林麝、亚洲黑熊、红嘴相思鸟、中国石龙子、胭脂鱼、凹耳臭蛙、柑橘凤蝶、圣胡安十字水母），32 条特点",
           true
+        ],
+        [
+          "第63批：新增 8 种（黄喉貂、毛冠鹿、白头鹎、北草蜥、大黄鱼、黑斑侧褶蛙、褐飞虱、哈氏拟帚虫），32 条特点",
+          true
         ]
       ]
     },
@@ -380,7 +384,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 116,
+      "target": 118,
       "batch": 1,
       "candidates": [
         [
@@ -846,6 +850,14 @@
         [
           "亚洲黑熊",
           "Ursus thibetanus"
+        ],
+        [
+          "黄喉貂",
+          "Martes flavigula"
+        ],
+        [
+          "毛冠鹿",
+          "Elaphodus cephalophus"
         ]
       ]
     },
@@ -854,7 +866,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 63,
+      "target": 64,
       "batch": 2,
       "candidates": [
         [
@@ -1104,6 +1116,10 @@
         [
           "红嘴相思鸟",
           "Leiothrix lutea"
+        ],
+        [
+          "白头鹎",
+          "Pycnonotus sinensis"
         ]
       ]
     },
@@ -1112,7 +1128,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 63,
+      "target": 64,
       "batch": 2,
       "candidates": [
         [
@@ -1362,6 +1378,10 @@
         [
           "中国石龙子",
           "Plestiodon chinensis"
+        ],
+        [
+          "北草蜥",
+          "Takydromus septentrionalis"
         ]
       ]
     },
@@ -1375,7 +1395,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 61,
+      "target": 62,
       "batch": 3,
       "candidates": [
         [
@@ -1621,6 +1641,10 @@
         [
           "胭脂鱼",
           "Myxocyprinus asiaticus"
+        ],
+        [
+          "大黄鱼",
+          "Larimichthys crocea"
         ]
       ]
     },
@@ -1629,7 +1653,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 61,
+      "target": 62,
       "batch": 3,
       "candidates": [
         [
@@ -1875,6 +1899,10 @@
         [
           "凹耳臭蛙",
           "Odorrana tormota"
+        ],
+        [
+          "黑斑侧褶蛙",
+          "Pelophylax nigromaculatus"
         ]
       ]
     },
@@ -1883,7 +1911,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 63,
+      "target": 64,
       "batch": 4,
       "candidates": [
         [
@@ -2137,6 +2165,10 @@
         [
           "柑橘凤蝶",
           "Papilio xuthus"
+        ],
+        [
+          "褐飞虱",
+          "Nilaparvata lugens"
         ]
       ]
     },
@@ -2249,9 +2281,10 @@
         "单巢纲",
         "掘足纲",
         "钙质海绵纲",
-        "十字水母纲"
+        "十字水母纲",
+        "帚虫纲（暂译）"
       ],
-      "target": 62,
+      "target": 63,
       "batch": 5,
       "candidates": [
         [
@@ -2497,6 +2530,10 @@
         [
           "圣胡安十字水母（暂译）",
           "Haliclystus sanjuanensis"
+        ],
+        [
+          "哈氏拟帚虫（暂译）",
+          "Phoronopsis harmeri"
         ]
       ]
     }
