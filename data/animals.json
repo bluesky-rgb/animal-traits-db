@@ -13882,5 +13882,229 @@
       ]
     ],
     "upd": "2026-12-12"
+  },
+  {
+    "aid": "MAM-111",
+    "cn": "兔狲",
+    "alias": "洋猞猁",
+    "en": "Pallas's cat / manul",
+    "sci": "Otocolobus manul",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "猫科",
+    "range": "中亚：高加索、伊朗高原、兴都库什、喜马拉雅部分地区、青藏高原至阿尔泰—萨彦岭；中国有分布",
+    "env": "高山草原、荒漠草原和岩石坡",
+    "size": "与家猫相近",
+    "life": "资料不详",
+    "diet": "以鼠兔为主，也吃其他小型哺乳动物",
+    "iucn": "资料不详（未复核）",
+    "cn_protect": "国家二级（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "蒙古中部兔狲的食性组成、可塑性与猎物选择（Journal of Mammalogy 2010）",
+        "https://bioone.org/journals/journal-of-mammalogy/volume-91/issue-4/09-MAMM-A-342.1/Dietary-composition-plasticity-and-prey-selection-of-Pallass-cats/10.1644/09-MAMM-A-342.1.full"
+      ],
+      [
+        "印度喀喇昆仑野生动物保护区首次记录兔狲（Oryx）",
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/96B2D5D02F0B392F865239BF1E090836"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "MAM-112",
+    "cn": "欧亚獾",
+    "alias": "欧洲獾",
+    "en": "European badger",
+    "sci": "Meles meles",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "鼬科",
+    "range": "欧洲及西亚（东亚的獾现多被视为独立物种）",
+    "env": "林地、农田和草地，在地下挖掘巢穴群",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "杂食，以蚯蚓等为主（资料不详）",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "Meles meles（密歇根大学动物多样性网站）",
+        "https://animaldiversity.org/accounts/meles_meles"
+      ],
+      [
+        "欧洲獾的生殖生物学及同期复孕的证据（PLOS ONE 2015，PMC4605486）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4605486"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "AVE-061",
+    "cn": "戴胜",
+    "alias": "鸡冠鸟",
+    "en": "Eurasian hoopoe",
+    "sci": "Upupa epops",
+    "cls": "鸟纲",
+    "ord": "犀鸟目",
+    "fam": "戴胜科",
+    "range": "欧亚大陆和非洲，中国广布",
+    "env": "开阔地、农田和林缘，在树洞等洞穴中营巢",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "昆虫等无脊椎动物",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "戴胜卵壳的特殊结构增强携带共生菌的尾脂腺分泌物附着以防胚胎感染（Journal of Animal Ecology 2014，格拉纳达大学）",
+        "https://digibug.ugr.es/handle/10481/33399"
+      ],
+      [
+        "戴胜与其尾脂腺中产抗生素细菌的共生关系（Functional Ecology 2008，格拉纳达大学）",
+        "https://digibug.ugr.es/bitstream/handle/10481/88066/Soler08FunctEcol.pdf?sequence=1"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "REP-061",
+    "cn": "青海沙蜥",
+    "alias": "",
+    "en": "Qinghai toad-headed agama",
+    "sci": "Phrynocephalus vlangalii",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "鬣蜥科",
+    "range": "中国青藏高原",
+    "env": "海拔约2000—4600米的半干旱稀疏植被地带，穴居",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "社会情境影响青海沙蜥的尾部展示（Scientific Reports 2016，PMC4985696）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4985696"
+      ],
+      [
+        "解读一种亚洲鬣蜥尾部展示的信息内容（Behavioral Ecology and Sociobiology 2021）",
+        "https://link.springer.com/article/10.1007/s00265-021-03062-9"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "FIS-059",
+    "cn": "白斑狗鱼",
+    "alias": "北方狗鱼",
+    "en": "Northern pike",
+    "sci": "Esox lucius",
+    "cls": "辐鳍鱼纲",
+    "ord": "狗鱼目",
+    "fam": "狗鱼科",
+    "range": "北半球环极地区的淡水和半咸水；中国见于新疆北部",
+    "env": "湖泊和河流",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "肉食，以鱼类为主",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "白斑狗鱼基因组与连锁图谱（PLoS ONE 2014，PMC4113312）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4113312"
+      ],
+      [
+        "白斑狗鱼基因组测序项目（美国国家生物技术信息中心）",
+        "https://ncbi.nlm.nih.gov/sra/SRX514240"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "AMP-059",
+    "cn": "中国林蛙",
+    "alias": "哈士蟆",
+    "en": "Chinese brown frog",
+    "sci": "Rana chensinensis",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "蛙科",
+    "range": "中国北方等地（不同种群的分类仍有争议）",
+    "env": "山地森林、溪流和人类活动区附近",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "昆虫等小型无脊椎动物",
+    "iucn": "资料不详（未复核）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "Rana chensinensis（AmphibiaWeb）",
+        "https://amphibiaweb.org/species/5005"
+      ],
+      [
+        "中国林蛙沿海拔梯度的冬眠前能量储备（Herpetological Journal 2008，美国地质调查局）",
+        "https://www.usgs.gov/publications/pre-hibernation-energy-reserves-a-temperate-anuran-rana-chensinensis-along-a"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "INS-061",
+    "cn": "菜粉蝶",
+    "alias": "菜白蝶",
+    "en": "Cabbage white / small white",
+    "sci": "Pieris rapae",
+    "cls": "昆虫纲",
+    "ord": "鳞翅目",
+    "fam": "粉蝶科",
+    "range": "世界广布，包括中国",
+    "env": "农田、菜园和草地",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "幼虫取食十字花科等含硫代葡萄糖苷的植物",
+    "iucn": "未评估（NE）",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "专食性昆虫幼虫成功破解植物“芥子油炸弹”（PNAS 2004，PMC387339）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC387339"
+      ],
+      [
+        "菜粉蝶的硫氰酸酶（Scientific Reports 2018，PMC6050342）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6050342"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "SCA-001",
+    "cn": "珍贵角贝（暂译）",
+    "alias": "印第安钱币角贝",
+    "en": "Wampum tuskshell",
+    "sci": "Antalis pretiosa",
+    "cls": "掘足纲",
+    "ord": "角贝目",
+    "fam": "角贝科",
+    "range": "东北太平洋，从阿拉斯加到下加利福尼亚",
+    "env": "较深的海底沉积物中",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Wampum Tuskshell（加拿大皇家不列颠哥伦比亚博物馆）",
+        "https://royalbcmuseum.bc.ca/100/object/wampum-tuskshell"
+      ],
+      [
+        "Dentalia Shell & Bead Necklace（俄勒冈历史学会）",
+        "https://oregonhistoryproject.org/articles/historical-records/dentalia-shell-amp-bead-necklace"
+      ]
+    ],
+    "upd": "2026-12-12"
   }
 ]

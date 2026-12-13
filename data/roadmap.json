@@ -295,6 +295,10 @@
         [
           "第59批：新增 8 种（冠海豹、小臭鼩、雪鸮、赫尔曼陆龟、底鳉、东方蝾螈、牛角嗡蜣螂、褶皱臂尾轮虫），32 条特点",
           true
+        ],
+        [
+          "第60批：新增 8 种（兔狲、欧亚獾、戴胜、青海沙蜥、白斑狗鱼、中国林蛙、菜粉蝶、珍贵角贝），32 条特点",
+          true
         ]
       ]
     },
@@ -368,7 +372,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 110,
+      "target": 112,
       "batch": 1,
       "candidates": [
         [
@@ -810,6 +814,14 @@
         [
           "小臭鼩",
           "Suncus etruscus"
+        ],
+        [
+          "兔狲",
+          "Otocolobus manul"
+        ],
+        [
+          "欧亚獾",
+          "Meles meles"
         ]
       ]
     },
@@ -818,7 +830,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 60,
+      "target": 61,
       "batch": 2,
       "candidates": [
         [
@@ -1056,6 +1068,10 @@
         [
           "雪鸮",
           "Bubo scandiacus"
+        ],
+        [
+          "戴胜",
+          "Upupa epops"
         ]
       ]
     },
@@ -1064,7 +1080,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 60,
+      "target": 61,
       "batch": 2,
       "candidates": [
         [
@@ -1302,6 +1318,10 @@
         [
           "赫尔曼陆龟",
           "Testudo hermanni"
+        ],
+        [
+          "青海沙蜥",
+          "Phrynocephalus vlangalii"
         ]
       ]
     },
@@ -1315,7 +1335,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 58,
+      "target": 59,
       "batch": 3,
       "candidates": [
         [
@@ -1549,6 +1569,10 @@
         [
           "底鳉",
           "Fundulus heteroclitus"
+        ],
+        [
+          "白斑狗鱼",
+          "Esox lucius"
         ]
       ]
     },
@@ -1557,7 +1581,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 58,
+      "target": 59,
       "batch": 3,
       "candidates": [
         [
@@ -1791,6 +1815,10 @@
         [
           "东方蝾螈",
           "Cynops orientalis"
+        ],
+        [
+          "中国林蛙",
+          "Rana chensinensis"
         ]
       ]
     },
@@ -1799,7 +1827,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 60,
+      "target": 61,
       "batch": 4,
       "candidates": [
         [
@@ -2041,6 +2069,10 @@
         [
           "牛角嗡蜣螂（暂译）",
           "Onthophagus taurus"
+        ],
+        [
+          "菜粉蝶",
+          "Pieris rapae"
         ]
       ]
     },
@@ -2150,9 +2182,10 @@
         "寻常海绵纲",
         "铁线虫纲",
         "扁盘动物纲（暂译）",
-        "单巢纲"
+        "单巢纲",
+        "掘足纲"
       ],
-      "target": 59,
+      "target": 60,
       "batch": 5,
       "candidates": [
         [
@@ -2386,6 +2419,10 @@
         [
           "褶皱臂尾轮虫",
           "Brachionus plicatilis"
+        ],
+        [
+          "珍贵角贝（暂译）",
+          "Antalis pretiosa"
         ]
       ]
     }
