@@ -13658,5 +13658,229 @@
       ]
     ],
     "upd": "2026-12-12"
+  },
+  {
+    "aid": "MAM-109",
+    "cn": "冠海豹",
+    "alias": "",
+    "en": "Hooded seal",
+    "sci": "Cystophora cristata",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "海豹科",
+    "range": "北大西洋和北冰洋边缘的浮冰区",
+    "env": "浮冰和深海",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "鱼类和头足类（资料不详）",
+    "iucn": "资料不详（未复核）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "冠海豹乳汁的成分：一种出生后快速增肥的适应（Canadian Journal of Zoology 1988，史密森学会机构库）",
+        "https://repository.si.edu/items/b1190894-9245-4352-80af-b83c9acb07d6"
+      ],
+      [
+        "极端哺乳期中冠海豹幼崽的身体组成变化（特罗姆瑟大学，联合国粮农组织 AGRIS）",
+        "https://agris.fao.org/search/fr/records/6748e1dc7625988a37217497"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "MAM-110",
+    "cn": "小臭鼩",
+    "alias": "伊特鲁里亚鼩鼱",
+    "en": "Etruscan shrew",
+    "sci": "Suncus etruscus",
+    "cls": "哺乳纲",
+    "ord": "鼩形目",
+    "fam": "鼩鼱科",
+    "range": "地中海地区至南亚、东南亚",
+    "env": "温暖干燥的灌丛、石墙和农田",
+    "size": "平均体重约1.8克，按体重计是已知最小的现存哺乳动物",
+    "life": "资料不详",
+    "diet": "昆虫等小型无脊椎动物",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "最小的蛰伏哺乳动物小臭鼩下丘脑内侧视前核的相对增大（Scientific Reports 2022，PMC9633763）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9633763/"
+      ],
+      [
+        "最小哺乳动物小臭鼩从蛰伏中复温的速率与心率、呼吸率（Journal of Experimental Biology 1997）",
+        "https://cob.silverchair.com/jeb/article/200/10/1451/7178/Rates-of-rewarming-heart-and-respiratory-rates-and"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "AVE-060",
+    "cn": "雪鸮",
+    "alias": "白鸮",
+    "en": "Snowy owl",
+    "sci": "Bubo scandiacus",
+    "cls": "鸟纲",
+    "ord": "鸮形目",
+    "fam": "鸱鸮科",
+    "range": "环北极苔原繁殖；冬季南迁，包括中国北方",
+    "env": "无树的北极苔原",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "繁殖期几乎只吃旅鼠",
+    "iucn": "易危（VU，2017年上调）",
+    "cn_protect": "国家二级（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "雪鸮的现状评估与保护优先事项（Bird Conservation International 2024）",
+        "https://www.cambridge.org/core/journals/bird-conservation-international/article/status-assessment-and-conservation-priorities-for-a-circumpolar-raptor-the-snowy-owl-bubo-scandiacus/8F3760C7DFF40ACE97989236F7CA03F9"
+      ],
+      [
+        "阿拉斯加乌特恰维克繁殖期雪鸮是专性旅鼠捕食者：30年研究（Animals 2025，联合国粮农组织 AGRIS）",
+        "https://agris.fao.org/search/ru/records/687a95d9464818917f33b3ba"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "REP-060",
+    "cn": "赫尔曼陆龟",
+    "alias": "欧洲陆龟",
+    "en": "Hermann's tortoise",
+    "sci": "Testudo hermanni",
+    "cls": "爬行纲",
+    "ord": "龟鳖目",
+    "fam": "陆龟科",
+    "range": "地中海北岸的欧洲，从西班牙南部到罗马尼亚和希腊",
+    "env": "地中海灌丛、林地和草地",
+    "size": "资料不详",
+    "life": "可活80年以上",
+    "diet": "植食",
+    "iucn": "资料不详（未复核）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Testudo hermanni（密歇根大学动物多样性网站）",
+        "https://animaldiversity.org/accounts/Testudo_hermanni"
+      ],
+      [
+        "Hermann's Tortoise（奥克兰动物园）",
+        "https://www.oaklandzoo.org/animals/hermanns-tortoise/"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "FIS-058",
+    "cn": "底鳉",
+    "alias": "大西洋鳉、木乃伊鱼",
+    "en": "Atlantic killifish / mummichog",
+    "sci": "Fundulus heteroclitus",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲤齿目",
+    "fam": "底鳉科",
+    "range": "美国大西洋沿岸",
+    "env": "盐沼河口，不洄游",
+    "size": "小型鱼类",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "野生鱼类快速反复适应有毒污染的基因组图景（Science 2016，NSF 公共存档）",
+        "https://par.nsf.gov/servlets/purl/10217782"
+      ],
+      [
+        "Against the tide: Fish quickly adapt to lethal levels of pollution（美国国家科学基金会）",
+        "https://www.nsf.gov/news/against-tide-fish-quickly-adapt-lethal-levels"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "AMP-058",
+    "cn": "东方蝾螈",
+    "alias": "中国火龙",
+    "en": "Chinese fire-bellied newt",
+    "sci": "Cynops orientalis",
+    "cls": "两栖纲",
+    "ord": "有尾目",
+    "fam": "蝾螈科",
+    "range": "中国特有：长江下游及邻近地区，包括河南、湖北、安徽、江苏、浙江、江西和福建",
+    "env": "浅水的废弃稻田、池塘等植被茂密的半水生环境",
+    "size": "小型蝾螈，成年雄性吻肛长约40毫米",
+    "life": "资料不详",
+    "diet": "蠕虫等小型水生动物",
+    "iucn": "近危（NT，据2021年资料）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "Hypselotriton orientalis（AmphibiaWeb）",
+        "https://amphibiaweb.org/species/4244"
+      ],
+      [
+        "气候变化下东方蝾螈适宜栖息地的物种分布模型（Ecology and Evolution 2021）",
+        "https://doaj.org/article/90f7e78de18e423b8264a59b3ec226f7"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "INS-060",
+    "cn": "牛角嗡蜣螂（暂译）",
+    "alias": "",
+    "en": "Bull-headed dung beetle",
+    "sci": "Onthophagus taurus",
+    "cls": "昆虫纲",
+    "ord": "鞘翅目",
+    "fam": "金龟科",
+    "range": "资料不详",
+    "env": "有动物粪便的草地和牧场",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以动物粪便为食",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "牛角嗡蜣螂发育中的资源分配（PMC4173689）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4173689"
+      ],
+      [
+        "甲虫角的代价与形态权衡（Science 2001，蒙大拿大学）",
+        "https://www.umt.edu/emlen-lab/documents/emlen-publications/emlen2001.pdf"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "MNG-001",
+    "cn": "褶皱臂尾轮虫",
+    "alias": "",
+    "en": "Brachionus plicatilis",
+    "sci": "Brachionus plicatilis",
+    "cls": "单巢纲",
+    "ord": "Ploima（中文目名资料不详）",
+    "fam": "臂尾轮虫科",
+    "range": "世界各地的咸水和半咸水水体",
+    "env": "咸水池塘、湖泊和养殖池",
+    "size": "微型",
+    "life": "资料不详",
+    "diet": "滤食微藻等",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "一种蛋白质信号触发褶皱臂尾轮虫的有性生殖（Marine Biology 2006，因斯布鲁克大学存档）",
+        "https://www.uibk.ac.at/limno/personnel/stelzer/snell_etal_2006.pdf"
+      ],
+      [
+        "轮虫（联合国粮农组织《水产养殖活饵料生产与使用手册》）",
+        "https://www.fao.org/4/W3732E/w3732e0f.htm"
+      ]
+    ],
+    "upd": "2026-12-12"
   }
 ]

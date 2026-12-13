@@ -291,6 +291,10 @@
         [
           "第58批：新增 8 种（南非剑羚、灰头狐蝠、鹗、斯氏石龙子、剑尾鱼、灰树蛙、艺神袖蝶、丝盘虫），32 条特点",
           true
+        ],
+        [
+          "第59批：新增 8 种（冠海豹、小臭鼩、雪鸮、赫尔曼陆龟、底鳉、东方蝾螈、牛角嗡蜣螂、褶皱臂尾轮虫），32 条特点",
+          true
         ]
       ]
     },
@@ -364,7 +368,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 108,
+      "target": 110,
       "batch": 1,
       "candidates": [
         [
@@ -798,6 +802,14 @@
         [
           "灰头狐蝠",
           "Pteropus poliocephalus"
+        ],
+        [
+          "冠海豹",
+          "Cystophora cristata"
+        ],
+        [
+          "小臭鼩",
+          "Suncus etruscus"
         ]
       ]
     },
@@ -806,7 +818,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 59,
+      "target": 60,
       "batch": 2,
       "candidates": [
         [
@@ -1040,6 +1052,10 @@
         [
           "鹗",
           "Pandion haliaetus"
+        ],
+        [
+          "雪鸮",
+          "Bubo scandiacus"
         ]
       ]
     },
@@ -1048,7 +1064,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 59,
+      "target": 60,
       "batch": 2,
       "candidates": [
         [
@@ -1282,6 +1298,10 @@
         [
           "斯氏石龙子（暂译）",
           "Egernia stokesii"
+        ],
+        [
+          "赫尔曼陆龟",
+          "Testudo hermanni"
         ]
       ]
     },
@@ -1295,7 +1315,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 57,
+      "target": 58,
       "batch": 3,
       "candidates": [
         [
@@ -1525,6 +1545,10 @@
         [
           "剑尾鱼",
           "Xiphophorus hellerii"
+        ],
+        [
+          "底鳉",
+          "Fundulus heteroclitus"
         ]
       ]
     },
@@ -1533,7 +1557,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 57,
+      "target": 58,
       "batch": 3,
       "candidates": [
         [
@@ -1763,6 +1787,10 @@
         [
           "灰树蛙",
           "Hyla versicolor"
+        ],
+        [
+          "东方蝾螈",
+          "Cynops orientalis"
         ]
       ]
     },
@@ -1771,7 +1799,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 59,
+      "target": 60,
       "batch": 4,
       "candidates": [
         [
@@ -2009,6 +2037,10 @@
         [
           "艺神袖蝶",
           "Heliconius melpomene"
+        ],
+        [
+          "牛角嗡蜣螂（暂译）",
+          "Onthophagus taurus"
         ]
       ]
     },
@@ -2117,9 +2149,10 @@
         "海百合纲",
         "寻常海绵纲",
         "铁线虫纲",
-        "扁盘动物纲（暂译）"
+        "扁盘动物纲（暂译）",
+        "单巢纲"
       ],
-      "target": 58,
+      "target": 59,
       "batch": 5,
       "candidates": [
         [
@@ -2349,6 +2382,10 @@
         [
           "丝盘虫",
           "Trichoplax adhaerens"
+        ],
+        [
+          "褶皱臂尾轮虫",
+          "Brachionus plicatilis"
         ]
       ]
     }
