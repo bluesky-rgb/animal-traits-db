@@ -303,6 +303,10 @@
         [
           "第61批：新增 8 种（豹猫、欧亚水獭、河乌、圆鼻巨蜥、鳜、大蹼铃蟾、中华大刀螳、纤毛樽海绵），32 条特点",
           true
+        ],
+        [
+          "第62批：新增 8 种（林麝、亚洲黑熊、红嘴相思鸟、中国石龙子、胭脂鱼、凹耳臭蛙、柑橘凤蝶、圣胡安十字水母），32 条特点",
+          true
         ]
       ]
     },
@@ -376,7 +380,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 114,
+      "target": 116,
       "batch": 1,
       "candidates": [
         [
@@ -834,6 +838,14 @@
         [
           "欧亚水獭",
           "Lutra lutra"
+        ],
+        [
+          "林麝",
+          "Moschus berezovskii"
+        ],
+        [
+          "亚洲黑熊",
+          "Ursus thibetanus"
         ]
       ]
     },
@@ -842,7 +854,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 62,
+      "target": 63,
       "batch": 2,
       "candidates": [
         [
@@ -1088,6 +1100,10 @@
         [
           "河乌",
           "Cinclus cinclus"
+        ],
+        [
+          "红嘴相思鸟",
+          "Leiothrix lutea"
         ]
       ]
     },
@@ -1096,7 +1112,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 62,
+      "target": 63,
       "batch": 2,
       "candidates": [
         [
@@ -1342,6 +1358,10 @@
         [
           "圆鼻巨蜥",
           "Varanus salvator"
+        ],
+        [
+          "中国石龙子",
+          "Plestiodon chinensis"
         ]
       ]
     },
@@ -1355,7 +1375,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 60,
+      "target": 61,
       "batch": 3,
       "candidates": [
         [
@@ -1597,6 +1617,10 @@
         [
           "鳜",
           "Siniperca chuatsi"
+        ],
+        [
+          "胭脂鱼",
+          "Myxocyprinus asiaticus"
         ]
       ]
     },
@@ -1605,7 +1629,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 60,
+      "target": 61,
       "batch": 3,
       "candidates": [
         [
@@ -1847,6 +1871,10 @@
         [
           "大蹼铃蟾",
           "Bombina maxima"
+        ],
+        [
+          "凹耳臭蛙",
+          "Odorrana tormota"
         ]
       ]
     },
@@ -1855,7 +1883,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 62,
+      "target": 63,
       "batch": 4,
       "candidates": [
         [
@@ -2105,6 +2133,10 @@
         [
           "中华大刀螳",
           "Tenodera sinensis"
+        ],
+        [
+          "柑橘凤蝶",
+          "Papilio xuthus"
         ]
       ]
     },
@@ -2216,9 +2248,10 @@
         "扁盘动物纲（暂译）",
         "单巢纲",
         "掘足纲",
-        "钙质海绵纲"
+        "钙质海绵纲",
+        "十字水母纲"
       ],
-      "target": 61,
+      "target": 62,
       "batch": 5,
       "candidates": [
         [
@@ -2460,6 +2493,10 @@
         [
           "纤毛樽海绵（暂译）",
           "Sycon ciliatum"
+        ],
+        [
+          "圣胡安十字水母（暂译）",
+          "Haliclystus sanjuanensis"
         ]
       ]
     }

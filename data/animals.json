@@ -14330,5 +14330,229 @@
       ]
     ],
     "upd": "2026-12-12"
+  },
+  {
+    "aid": "MAM-115",
+    "cn": "林麝",
+    "alias": "森林麝",
+    "en": "Forest musk deer",
+    "sci": "Moschus berezovskii",
+    "cls": "哺乳纲",
+    "ord": "偶蹄目",
+    "fam": "麝科",
+    "range": "中国南部和中部，以及越南最北部",
+    "env": "山地森林",
+    "size": "麝属中体型最小的种类",
+    "life": "资料不详",
+    "diet": "植食（资料不详）",
+    "iucn": "濒危（EN，未复核最新评估）",
+    "cn_protect": "国家一级（2002年起，据 Journal of Vertebrate Biology 2023）",
+    "src": [
+      [
+        "中国的林麝：研究与保护（Journal of Vertebrate Biology 2023）",
+        "https://bioone.org/journals/journal-of-vertebrate-biology/volume-72/issue-22067/jvb.22067/Forest-musk-deer-Moschus-berezovskii-in-China--research-and/10.25225/jvb.22067.full"
+      ],
+      [
+        "已交配与未交配雄性林麝的麝香成分与微生物（Scientific Reports 2016）",
+        "https://www.nature.com/articles/srep18975"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "MAM-116",
+    "cn": "亚洲黑熊",
+    "alias": "黑熊、狗熊",
+    "en": "Asiatic black bear",
+    "sci": "Ursus thibetanus",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "熊科",
+    "range": "亚洲：从伊朗东南部经南亚、中国到俄罗斯远东、朝鲜半岛和日本",
+    "env": "山地森林",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "杂食，秋季大量取食坚果",
+    "iucn": "易危（VU，未复核最新评估）",
+    "cn_protect": "国家二级（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "亚洲黑熊冬眠行为的生物与非生物影响因素（Journal of Mammalogy 2015）",
+        "https://bioone.org/journals/journal-of-mammalogy/volume-97/issue-1/gyv162/Abiotic-and-biotic-factors-affecting-the-denning-behaviors-in-Asiatic/10.1093/jmammal/gyv162.full"
+      ],
+      [
+        "秦岭亚洲黑熊的活动模式（联合国粮农组织 AGRIS）",
+        "https://agris.fao.org/search/en/records/65df922763b8185d9cad5d4c"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "AVE-063",
+    "cn": "红嘴相思鸟",
+    "alias": "相思鸟",
+    "en": "Red-billed leiothrix",
+    "sci": "Leiothrix lutea",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "噪鹛科",
+    "range": "原产东南亚、中国南部和喜马拉雅地区；已被引入夏威夷、日本和欧洲",
+    "env": "林下植被茂密的林地和灌丛",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "昆虫和果实",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "Red-billed Leiothrix（美国地质调查局）",
+        "https://www.usgs.gov/publications/red-billed-leiothrix-leiothrix-lutea"
+      ],
+      [
+        "红嘴相思鸟：英国的新入侵物种？（Ibis 2022，英国生态与水文中心）",
+        "https://nora.nerc.ac.uk/id/eprint/533030/1/N533030JA.pdf"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "REP-063",
+    "cn": "中国石龙子",
+    "alias": "蓝尾石龙子",
+    "en": "Chinese blue-tailed skink",
+    "sci": "Plestiodon chinensis",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "石龙子科",
+    "range": "中国南部和越南",
+    "env": "资料不详",
+    "size": "中型石龙子，成体吻肛长超过88毫米",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "无危（LC）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "母体护卵提高一种卵生石龙子的孵化成功率和后代质量（Integrative Zoology 2022）",
+        "https://bohrium.dp.tech/paper/arxiv/613b36f45244ab9dcba2650c"
+      ],
+      [
+        "Plestiodon chinensis（爬行动物数据库）",
+        "https://reptile-database.reptarium.cz/Plestiodon/chinensis"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "FIS-061",
+    "cn": "胭脂鱼",
+    "alias": "中华亚口鱼",
+    "en": "Chinese sucker",
+    "sci": "Myxocyprinus asiaticus",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲤形目",
+    "fam": "亚口鱼科",
+    "range": "中国长江流域特有",
+    "env": "江河底层",
+    "size": "最大全长约68厘米",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "国家二级（据PMC6497699）",
+    "src": [
+      [
+        "Myxocyprinus asiaticus（FishBase）",
+        "https://www.fishbase.org/summary/12304"
+      ],
+      [
+        "总溶解气体过饱和对长江上游胭脂鱼和齐口裂腹鱼游泳能力的影响（PMC6030173）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6030173"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "AMP-061",
+    "cn": "凹耳臭蛙",
+    "alias": "凹耳蛙",
+    "en": "Concave-eared torrent frog",
+    "sci": "Odorrana tormota",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "蛙科",
+    "range": "中国（安徽黄山等地）",
+    "env": "山间湍急的溪流",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "蛙类的超声通讯（Nature 2006）",
+        "https://www.nature.com/articles/nature04416"
+      ],
+      [
+        "雌性凹耳臭蛙的超声求偶鸣叫（Nature 2008）",
+        "https://www.nature.com/articles/nature06719"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "INS-063",
+    "cn": "柑橘凤蝶",
+    "alias": "花椒凤蝶",
+    "en": "Asian swallowtail",
+    "sci": "Papilio xuthus",
+    "cls": "昆虫纲",
+    "ord": "鳞翅目",
+    "fam": "凤蝶科",
+    "range": "东亚，包括中国",
+    "env": "林地、农田和城市绿地",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "幼虫取食芸香科植物",
+    "iucn": "未评估（NE）",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "凤蝶的色觉研究进展（Journal of Physiology 2017，PMC5556174）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5556174"
+      ],
+      [
+        "柑橘凤蝶视叶第一级神经节的颜色信息处理（Journal of Comparative Physiology A 2020）",
+        "https://link.springer.com/article/10.1007/s00359-019-01390-w"
+      ]
+    ],
+    "upd": "2026-12-12"
+  },
+  {
+    "aid": "STA-001",
+    "cn": "圣胡安十字水母（暂译）",
+    "alias": "有柄水母",
+    "en": "Stalked jellyfish",
+    "sci": "Haliclystus sanjuanensis",
+    "cls": "十字水母纲",
+    "ord": "十字水母目",
+    "fam": "Haliclystidae（中文科名资料不详）",
+    "range": "美国和加拿大的太平洋沿岸",
+    "env": "附着在浅海的海藻和海草上",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "美加太平洋沿岸常见十字水母新种 Haliclystus sanjuanensis 的描述（PeerJ 2023）",
+        "https://peerj.com/articles/15944.pdf"
+      ],
+      [
+        "十字水母纲的系统学（PeerJ 2016，美国国家海洋和大气管理局存档）",
+        "https://repository.library.noaa.gov/view/noaa/54110/noaa_54110_DS1.pdf"
+      ]
+    ],
+    "upd": "2026-12-12"
   }
 ]
