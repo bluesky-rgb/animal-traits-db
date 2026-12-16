@@ -14778,5 +14778,229 @@
       ]
     ],
     "upd": "2026-12-12"
+  },
+  {
+    "aid": "MAM-119",
+    "cn": "猪獾",
+    "alias": "沙獾",
+    "en": "Hog badger",
+    "sci": "Arctonyx collaris",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "鼬科",
+    "range": "东亚和东南亚，包括中国大部、印度次大陆东部、中南半岛和苏门答腊（分类修订后中国种群可能属北猪獾 A. albogularis）",
+    "env": "草地、丘陵、山地和热带森林",
+    "size": "现存最大的獾（按修订后的狭义 A. collaris）",
+    "life": "资料不详",
+    "diet": "杂食，以蚯蚓和果实为主",
+    "iucn": "易危（VU，未复核最新评估）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "猪獾属的分类修订（PMC7107037）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7107037"
+      ],
+      [
+        "Arctonyx collaris（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Arctonyx_collaris"
+      ]
+    ],
+    "upd": "2026-12-16"
+  },
+  {
+    "aid": "MAM-120",
+    "cn": "中华鬣羚",
+    "alias": "鬣羚、四不像",
+    "en": "Chinese serow",
+    "sci": "Capricornis milneedwardsii",
+    "cls": "哺乳纲",
+    "ord": "偶蹄目",
+    "fam": "牛科",
+    "range": "中国南部（黄河以南），以及东南亚北部",
+    "env": "山地森林",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "植食，以嫩枝叶为主",
+    "iucn": "易危（VU，据2024年文献）",
+    "cn_protect": "国家二级（据 Ecology and Evolution 2024）",
+    "src": [
+      [
+        "中华鬣羚染色体水平基因组组装（Ecology and Evolution 2024）",
+        "https://doaj.org/article/3b184102f9c84ac590375d469c94ab6c"
+      ],
+      [
+        "气候变化对中华鬣羚分布的潜在影响（Ecology and Evolution 2024）",
+        "https://doaj.org/article/0383bf51919f4302b0f9f4404bf7db12"
+      ]
+    ],
+    "upd": "2026-12-16"
+  },
+  {
+    "aid": "AVE-065",
+    "cn": "红嘴蓝鹊",
+    "alias": "长尾山鹊",
+    "en": "Red-billed blue magpie",
+    "sci": "Urocissa erythroryncha",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "鸦科",
+    "range": "中国和东南亚",
+    "env": "林缘、大型园林、灌丛和城市边缘",
+    "size": "体长53—68厘米，尾极长",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "无危（LC）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "红嘴蓝鹊物种档案（国际鸟盟）",
+        "https://datazone.birdlife.org/species/factsheet/red-billed-blue-magpie-urocissa-erythroryncha/details"
+      ],
+      [
+        "Red-billed Blue Magpie（香港观鸟会《香港鸟类志》）",
+        "https://avifauna.hkbws.org.hk/species/0260/033400"
+      ]
+    ],
+    "upd": "2026-12-16"
+  },
+  {
+    "aid": "REP-065",
+    "cn": "多疣壁虎",
+    "alias": "壁虎、守宫",
+    "en": "Schlegel's Japanese gecko",
+    "sci": "Gekko japonicus",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "壁虎科",
+    "range": "东亚（中国、日本等）",
+    "env": "资料不详",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "多疣壁虎基因组揭示黏附趾垫与尾再生的演化（Nature Communications 2015）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4673495"
+      ],
+      [
+        "壁虎 CD59 参与尾再生中的近远端位置识别（PLoS ONE 2011）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3065455"
+      ]
+    ],
+    "upd": "2026-12-16"
+  },
+  {
+    "aid": "FIS-063",
+    "cn": "泥鳅",
+    "alias": "鳅鱼",
+    "en": "Pond loach",
+    "sci": "Misgurnus anguillicaudatus",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲤形目",
+    "fam": "鳅科",
+    "range": "东亚，是鳅科分布最广的物种",
+    "env": "湖泊、池塘、稻田等富含腐殖质的泥底",
+    "size": "小型鱼类",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "泥鳅染色体水平基因组及与钻泥、耐低氧和有害环境相关的关键基因（BMC Biology 2023）",
+        "https://bmcbiol.biomedcentral.com/articles/10.1186/s12915-023-01517-1"
+      ],
+      [
+        "泥鳅消化道兼顾消化与呼吸的结构（Biology 2024）",
+        "https://mdpi.com/2079-7737/13/6/381"
+      ]
+    ],
+    "upd": "2026-12-16"
+  },
+  {
+    "aid": "AMP-063",
+    "cn": "中华蟾蜍",
+    "alias": "癞蛤蟆、中华大蟾蜍",
+    "en": "Asiatic toad",
+    "sci": "Bufo gargarizans",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "蟾蜍科",
+    "range": "中国、俄罗斯远东、朝鲜半岛和日本部分岛屿",
+    "env": "分布海拔从海平面到4300米以上",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "冬眠中华蟾蜍肝脏的基因表达调节（Genes 2018）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6121651"
+      ],
+      [
+        "中华蟾蜍沿海拔梯度的生理适应（PMC12355875）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12355875"
+      ]
+    ],
+    "upd": "2026-12-16"
+  },
+  {
+    "aid": "INS-065",
+    "cn": "黑翅土白蚁",
+    "alias": "黑翅大白蚁",
+    "en": "Fungus-growing termite",
+    "sci": "Odontotermes formosanus",
+    "cls": "昆虫纲",
+    "ord": "蜚蠊目",
+    "fam": "白蚁科",
+    "range": "东南亚和东亚，包括日本、台湾、中国、越南、泰国、缅甸和印度",
+    "env": "地下巢穴",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "培养共生的蚁巢伞属真菌并取食菌圃",
+    "iucn": "未评估（NE）",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "黑翅土白蚁消化系统中的三方共生木质纤维素消化（Microbiology Spectrum 2022）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9769757"
+      ],
+      [
+        "黑翅土白蚁菌圃中由白蚁调控的真菌单一栽培（Zoological Science 2005）",
+        "https://complete.bioone.org/journals/zoological-science/volume-22/issue-8/zsj.22.917/Termite-Regulated-Fungal-Monoculture-in-Fungus-Combs-of-a-Macrotermitine/10.2108/zsj.22.917.full"
+      ]
+    ],
+    "upd": "2026-12-16"
+  },
+  {
+    "aid": "GTR-001",
+    "cn": "鳞皮腹毛虫（暂译）",
+    "alias": "腹毛虫",
+    "en": "Freshwater gastrotrich",
+    "sci": "Lepidodermella squamata",
+    "cls": "腹毛动物纲（暂译）",
+    "ord": "Chaetonotida（中文目名资料不详）",
+    "fam": "Chaetonotidae（中文科名资料不详）",
+    "range": "北美、南美、日本和欧洲大部",
+    "env": "湖泊、池塘、溪流和沼泽中的水草表面和底泥颗粒间",
+    "size": "体长约190微米",
+    "life": "资料不详",
+    "diet": "藻类、细菌和碎屑",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "“孤雌生殖”淡水腹毛动物中的精子（Science 1979）",
+        "https://scilit.com/publications/14f0780df546315f41293d4cead14157"
+      ],
+      [
+        "Lepidodermella squamata 的 microRNA 与 piRNA（Non-Coding RNA 2019）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6468455"
+      ]
+    ],
+    "upd": "2026-12-16"
   }
 ]

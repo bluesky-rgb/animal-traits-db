@@ -311,6 +311,10 @@
         [
           "第63批：新增 8 种（黄喉貂、毛冠鹿、白头鹎、北草蜥、大黄鱼、黑斑侧褶蛙、褐飞虱、哈氏拟帚虫），32 条特点",
           true
+        ],
+        [
+          "第64批：新增 8 种（猪獾、中华鬣羚、红嘴蓝鹊、多疣壁虎、泥鳅、中华蟾蜍、黑翅土白蚁、鳞皮腹毛虫），32 条特点",
+          true
         ]
       ]
     },
@@ -384,7 +388,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 118,
+      "target": 120,
       "batch": 1,
       "candidates": [
         [
@@ -858,6 +862,14 @@
         [
           "毛冠鹿",
           "Elaphodus cephalophus"
+        ],
+        [
+          "猪獾",
+          "Arctonyx collaris"
+        ],
+        [
+          "中华鬣羚",
+          "Capricornis milneedwardsii"
         ]
       ]
     },
@@ -866,7 +878,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 64,
+      "target": 65,
       "batch": 2,
       "candidates": [
         [
@@ -1120,6 +1132,10 @@
         [
           "白头鹎",
           "Pycnonotus sinensis"
+        ],
+        [
+          "红嘴蓝鹊",
+          "Urocissa erythroryncha"
         ]
       ]
     },
@@ -1128,7 +1144,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 64,
+      "target": 65,
       "batch": 2,
       "candidates": [
         [
@@ -1382,6 +1398,10 @@
         [
           "北草蜥",
           "Takydromus septentrionalis"
+        ],
+        [
+          "多疣壁虎",
+          "Gekko japonicus"
         ]
       ]
     },
@@ -1395,7 +1415,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 62,
+      "target": 63,
       "batch": 3,
       "candidates": [
         [
@@ -1645,6 +1665,10 @@
         [
           "大黄鱼",
           "Larimichthys crocea"
+        ],
+        [
+          "泥鳅",
+          "Misgurnus anguillicaudatus"
         ]
       ]
     },
@@ -1653,7 +1677,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 62,
+      "target": 63,
       "batch": 3,
       "candidates": [
         [
@@ -1903,6 +1927,10 @@
         [
           "黑斑侧褶蛙",
           "Pelophylax nigromaculatus"
+        ],
+        [
+          "中华蟾蜍",
+          "Bufo gargarizans"
         ]
       ]
     },
@@ -1911,7 +1939,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 64,
+      "target": 65,
       "batch": 4,
       "candidates": [
         [
@@ -2169,6 +2197,10 @@
         [
           "褐飞虱",
           "Nilaparvata lugens"
+        ],
+        [
+          "黑翅土白蚁",
+          "Odontotermes formosanus"
         ]
       ]
     },
@@ -2282,9 +2314,10 @@
         "掘足纲",
         "钙质海绵纲",
         "十字水母纲",
-        "帚虫纲（暂译）"
+        "帚虫纲（暂译）",
+        "腹毛动物纲（暂译）"
       ],
-      "target": 63,
+      "target": 64,
       "batch": 5,
       "candidates": [
         [
@@ -2534,6 +2567,10 @@
         [
           "哈氏拟帚虫（暂译）",
           "Phoronopsis harmeri"
+        ],
+        [
+          "鳞皮腹毛虫（暂译）",
+          "Lepidodermella squamata"
         ]
       ]
     }
