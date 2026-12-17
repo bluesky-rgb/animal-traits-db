@@ -15450,5 +15450,229 @@
       ]
     ],
     "upd": "2026-12-16"
+  },
+  {
+    "aid": "MAM-125",
+    "cn": "黄鼬",
+    "alias": "黄鼠狼",
+    "en": "Siberian weasel",
+    "sci": "Mustela sibirica",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "鼬科",
+    "range": "乌拉尔山西侧经西伯利亚、蒙古到中国大陆、朝鲜半岛、台湾和日本对马；已被引入日本其他地区",
+    "env": "从山地到低地，包括人类居住地周围",
+    "size": "资料不详",
+    "life": "日本野生种群平均约2.1年，圈养最长约8年10个月",
+    "diet": "小型脊椎动物等",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "Mustela sibirica（日本国立环境研究所入侵物种数据库）",
+        "https://web2.nies.go.jp/biodiversity/invasive/DB/detail/10180e.html"
+      ],
+      [
+        "Mustela sibirica（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Mustela_sibirica/"
+      ]
+    ],
+    "upd": "2026-12-16"
+  },
+  {
+    "aid": "MAM-126",
+    "cn": "中华竹鼠",
+    "alias": "竹鼠、竹狸",
+    "en": "Chinese bamboo rat",
+    "sci": "Rhizomys sinensis",
+    "cls": "哺乳纲",
+    "ord": "啮齿目",
+    "fam": "鼹形鼠科",
+    "range": "中国中部和南部、缅甸北部和越南北部",
+    "env": "竹林、松林和种植园，营地下生活",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "主要吃竹笋和竹根",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "不同性别中华竹鼠的肠道菌群（PMC10757957）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10757957"
+      ],
+      [
+        "中华竹鼠线粒体全基因组（Mitochondrial DNA 2014）",
+        "https://informahealthcare.com/doi/full/10.3109/19401736.2014.963806"
+      ]
+    ],
+    "upd": "2026-12-16"
+  },
+  {
+    "aid": "AVE-068",
+    "cn": "黑卷尾",
+    "alias": "卷尾",
+    "en": "Black drongo",
+    "sci": "Dicrurus macrocercus",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "卷尾科",
+    "range": "亚洲，从印度到中国",
+    "env": "开阔田野和农田",
+    "size": "体长约30厘米",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "黑卷尾激烈驱赶猛禽的记录（Journal of the Bombay Natural History Society，生物多样性遗产图书馆存档）",
+        "https://archive.org/download/biostor-152941/biostor-152941.pdf"
+      ],
+      [
+        "印度平原上与牛群伴随的鸟类（Journal of the Bombay Natural History Society，生物多样性遗产图书馆存档）",
+        "https://archive.org/download/biostor-152286/biostor-152286.pdf"
+      ]
+    ],
+    "upd": "2026-12-16"
+  },
+  {
+    "aid": "REP-068",
+    "cn": "丽斑麻蜥",
+    "alias": "麻蜥",
+    "en": "Mongolian racerunner",
+    "sci": "Eremias argus",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "蜥蜴科",
+    "range": "东北亚：中国北部、蒙古、朝鲜半岛和俄罗斯",
+    "env": "沙地、海岸沙丘等；分布海拔约80—2600米",
+    "size": "小型蜥蜴",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "丽斑麻蜥染色体水平基因组与高海拔适应（BMC Biology 2023）",
+        "https://doaj.org/article/956132a4df034bb683b9897c09d61f86"
+      ],
+      [
+        "丽斑麻蜥全分布区谱系地理与生态位模拟（Animals 2024，美国国家科学基金会存档）",
+        "https://par.nsf.gov/servlets/purl/10632852"
+      ]
+    ],
+    "upd": "2026-12-16"
+  },
+  {
+    "aid": "FIS-066",
+    "cn": "鲢",
+    "alias": "白鲢、鲢鱼",
+    "en": "Silver carp",
+    "sci": "Hypophthalmichthys molitrix",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲤形目",
+    "fam": "鲤科",
+    "range": "原产中国和西伯利亚东部；已入侵北美密西西比河流域等地",
+    "env": "江河湖泊，适应富营养水体",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "滤食浮游植物，也吃浮游动物和碎屑",
+    "iucn": "资料不详",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "引导涡量：用μCT和三维PIV模拟鲢的滤食机制（Journal of Experimental Biology 2018，新泽西理工学院存档）",
+        "https://web.njit.edu/~flammang/publications/Cohen-etal_2018_3DPIVcarp.pdf"
+      ],
+      [
+        "鲢对机动船只的跳跃行为及其管理意义（明尼苏达大学）",
+        "https://experts.umn.edu/en/publications/characterization-and-management-implications-of-silver-carp-hypop/"
+      ]
+    ],
+    "upd": "2026-12-16"
+  },
+  {
+    "aid": "AMP-066",
+    "cn": "饰纹姬蛙",
+    "alias": "小雨蛙",
+    "en": "Ornamented pygmy frog",
+    "sci": "Microhyla fissipes",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "姬蛙科",
+    "range": "中国中南部和台湾到马来半岛北部",
+    "env": "低地灌丛、草地、农田、牧场和城市",
+    "size": "雄性平均吻肛长约22.5毫米，雌性约25毫米",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "Microhyla fissipes（AmphibiaWeb，加州大学伯克利分校）",
+        "https://amphibiaweb.org/species/6459"
+      ],
+      [
+        "小型快速变态蛙类饰纹姬蛙的骨骼发育（Journal of Anatomy 2021）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8602016"
+      ]
+    ],
+    "upd": "2026-12-16"
+  },
+  {
+    "aid": "INS-068",
+    "cn": "中华稻蝗",
+    "alias": "稻蝗",
+    "en": "Chinese rice grasshopper",
+    "sci": "Oxya chinensis",
+    "cls": "昆虫纲",
+    "ord": "直翅目",
+    "fam": "斑腿蝗科",
+    "range": "中国及东亚等地",
+    "env": "稻田和禾本科植物生境",
+    "size": "资料不详",
+    "life": "在浙江一年一代",
+    "diet": "寡食性，主要吃禾本科植物",
+    "iucn": "未评估（NE）",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "中华稻蝗触角转录组中的嗅觉基因家族（Frontiers in Physiology 2019）",
+        "https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2019.01223/full"
+      ],
+      [
+        "稻田中华稻蝗的发生、危害与防治指标（2007，联合国粮农组织 AGRIS）",
+        "https://agris.fao.org/search/fr/records/6472479d53aa8c896304b365"
+      ]
+    ],
+    "upd": "2026-12-16"
+  },
+  {
+    "aid": "DPL-001",
+    "cn": "长须康虯（暂译）",
+    "alias": "双尾虫",
+    "en": "Two-pronged bristletail",
+    "sci": "Campodea augens",
+    "cls": "双尾纲",
+    "ord": "双尾目",
+    "fam": "Campodeidae（中文科名资料不详）",
+    "range": "资料不详",
+    "env": "土壤中",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "盲眼土栖原始无翅双尾虫 Campodea augens 的基因组（Genome Biology and Evolution 2019）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6938034"
+      ],
+      [
+        "Campodea augens 基因组论文摘要（伊利诺伊大学）",
+        "https://experts.illinois.edu/en/publications/the-genome-of-the-blind-soil-dwelling-and-ancestrally-wingless-di/"
+      ]
+    ],
+    "upd": "2026-12-16"
   }
 ]

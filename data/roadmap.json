@@ -323,6 +323,10 @@
         [
           "第66批：新增 8 种（鼬獾、小麂、灰喜鹊、王锦蛇、黄颡鱼、东北林蛙、中华虎凤蝶、温室幺蚣），32 条特点",
           true
+        ],
+        [
+          "第67批：新增 8 种（黄鼬、中华竹鼠、黑卷尾、丽斑麻蜥、鲢、饰纹姬蛙、中华稻蝗、长须康虯），32 条特点",
+          true
         ]
       ]
     },
@@ -396,7 +400,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 124,
+      "target": 126,
       "batch": 1,
       "candidates": [
         [
@@ -894,6 +898,14 @@
         [
           "小麂",
           "Muntiacus reevesi"
+        ],
+        [
+          "黄鼬",
+          "Mustela sibirica"
+        ],
+        [
+          "中华竹鼠",
+          "Rhizomys sinensis"
         ]
       ]
     },
@@ -902,7 +914,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 67,
+      "target": 68,
       "batch": 2,
       "candidates": [
         [
@@ -1168,6 +1180,10 @@
         [
           "灰喜鹊",
           "Cyanopica cyanus"
+        ],
+        [
+          "黑卷尾",
+          "Dicrurus macrocercus"
         ]
       ]
     },
@@ -1176,7 +1192,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 67,
+      "target": 68,
       "batch": 2,
       "candidates": [
         [
@@ -1442,6 +1458,10 @@
         [
           "王锦蛇",
           "Elaphe carinata"
+        ],
+        [
+          "丽斑麻蜥",
+          "Eremias argus"
         ]
       ]
     },
@@ -1455,7 +1475,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 65,
+      "target": 66,
       "batch": 3,
       "candidates": [
         [
@@ -1717,6 +1737,10 @@
         [
           "黄颡鱼",
           "Pelteobagrus fulvidraco"
+        ],
+        [
+          "鲢",
+          "Hypophthalmichthys molitrix"
         ]
       ]
     },
@@ -1725,7 +1749,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 65,
+      "target": 66,
       "batch": 3,
       "candidates": [
         [
@@ -1987,6 +2011,10 @@
         [
           "东北林蛙",
           "Rana dybowskii"
+        ],
+        [
+          "饰纹姬蛙",
+          "Microhyla fissipes"
         ]
       ]
     },
@@ -1995,7 +2023,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 67,
+      "target": 68,
       "batch": 4,
       "candidates": [
         [
@@ -2265,6 +2293,10 @@
         [
           "中华虎凤蝶",
           "Luehdorfia chinensis"
+        ],
+        [
+          "中华稻蝗",
+          "Oxya chinensis"
         ]
       ]
     },
@@ -2381,9 +2413,10 @@
         "帚虫纲（暂译）",
         "腹毛动物纲（暂译）",
         "动吻动物纲（暂译）",
-        "综合纲"
+        "综合纲",
+        "双尾纲"
       ],
-      "target": 66,
+      "target": 67,
       "batch": 5,
       "candidates": [
         [
@@ -2645,6 +2678,10 @@
         [
           "温室幺蚣（暂译）",
           "Scutigerella immaculata"
+        ],
+        [
+          "长须康虯（暂译）",
+          "Campodea augens"
         ]
       ]
     }
