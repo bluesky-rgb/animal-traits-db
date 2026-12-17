@@ -335,6 +335,10 @@
         [
           "第69批：新增 8 种（东亚伏翼、普氏原羚、鹊鸲、赤链蛇、乌鳢、黑眶蟾蜍、蚱蝉、淡水尾内肛虫），32 条特点",
           true
+        ],
+        [
+          "第70批：新增 8 种（野牦牛、藏野驴、地山雀、西藏温泉蛇、青海湖裸鲤、西藏齿突蟾、阿波罗绢蝶、亮尾腔虫），32 条特点",
+          true
         ]
       ]
     },
@@ -408,7 +412,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 130,
+      "target": 132,
       "batch": 1,
       "candidates": [
         [
@@ -930,6 +934,14 @@
         [
           "普氏原羚",
           "Procapra przewalskii"
+        ],
+        [
+          "野牦牛",
+          "Bos mutus"
+        ],
+        [
+          "藏野驴",
+          "Equus kiang"
         ]
       ]
     },
@@ -938,7 +950,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 70,
+      "target": 71,
       "batch": 2,
       "candidates": [
         [
@@ -1216,6 +1228,10 @@
         [
           "鹊鸲",
           "Copsychus saularis"
+        ],
+        [
+          "地山雀",
+          "Pseudopodoces humilis"
         ]
       ]
     },
@@ -1224,7 +1240,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 70,
+      "target": 71,
       "batch": 2,
       "candidates": [
         [
@@ -1502,6 +1518,10 @@
         [
           "赤链蛇",
           "Lycodon rufozonatus"
+        ],
+        [
+          "西藏温泉蛇",
+          "Thermophis baileyi"
         ]
       ]
     },
@@ -1515,7 +1535,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 68,
+      "target": 69,
       "batch": 3,
       "candidates": [
         [
@@ -1789,6 +1809,10 @@
         [
           "乌鳢",
           "Channa argus"
+        ],
+        [
+          "青海湖裸鲤",
+          "Gymnocypris przewalskii"
         ]
       ]
     },
@@ -1797,7 +1821,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 68,
+      "target": 69,
       "batch": 3,
       "candidates": [
         [
@@ -2071,6 +2095,10 @@
         [
           "黑眶蟾蜍",
           "Duttaphrynus melanostictus"
+        ],
+        [
+          "西藏齿突蟾",
+          "Scutiger boulengeri"
         ]
       ]
     },
@@ -2079,7 +2107,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 70,
+      "target": 71,
       "batch": 4,
       "candidates": [
         [
@@ -2361,6 +2389,10 @@
         [
           "蚱蝉",
           "Cryptotympana atrata"
+        ],
+        [
+          "阿波罗绢蝶",
+          "Parnassius apollo"
         ]
       ]
     },
@@ -2480,9 +2512,10 @@
         "综合纲",
         "双尾纲",
         "铠甲动物纲（暂译）",
-        "内肛动物纲（暂译）"
+        "内肛动物纲（暂译）",
+        "尾腔纲"
       ],
-      "target": 69,
+      "target": 70,
       "batch": 5,
       "candidates": [
         [
@@ -2756,6 +2789,10 @@
         [
           "淡水尾内肛虫（暂译）",
           "Urnatella gracilis"
+        ],
+        [
+          "亮尾腔虫（暂译）",
+          "Chaetoderma nitidulum"
         ]
       ]
     }

@@ -16122,5 +16122,229 @@
       ]
     ],
     "upd": "2026-12-16"
+  },
+  {
+    "aid": "MAM-131",
+    "cn": "野牦牛",
+    "alias": "",
+    "en": "Wild yak",
+    "sci": "Bos mutus",
+    "cls": "哺乳纲",
+    "ord": "偶蹄目",
+    "fam": "牛科",
+    "range": "青藏高原及邻近高海拔地区",
+    "env": "海拔4000—6000米的寒冷低氧高原",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "植食",
+    "iucn": "易危（VU，未复核最新评估）",
+    "cn_protect": "国家一级（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "野牦牛基因组测序与从头组装（Scientific Data 2020）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7039982"
+      ],
+      [
+        "野牦牛与家牦牛的泛基因组分析（Nature Communications 2023）",
+        "https://link.springer.com/10.1038/s41467-023-41220-x"
+      ]
+    ],
+    "upd": "2026-12-16"
+  },
+  {
+    "aid": "MAM-132",
+    "cn": "藏野驴",
+    "alias": "西藏野驴",
+    "en": "Kiang",
+    "sci": "Equus kiang",
+    "cls": "哺乳纲",
+    "ord": "奇蹄目",
+    "fam": "马科",
+    "range": "青藏高原与拉达克高原，北至昆仑山、南至喜马拉雅",
+    "env": "高原草地和灌丛",
+    "size": "最大的野驴，平均肩高约140厘米",
+    "life": "野外可活约20年",
+    "diet": "植食",
+    "iucn": "无危（LC）",
+    "cn_protect": "国家一级（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "Equus kiang（Mammalian Species 2009）",
+        "https://bioone.org/journals/mammalian-species/volume-2009/issue-835/835.1./Equus-kiang-Perissodactyla-Equidae/10.1644/835.1..full"
+      ],
+      [
+        "文献中的藏野驴：综合综述（Journal of Equine Science 2025）",
+        "https://www.jstage.jst.go.jp/article/jes/36/4/36_2512/_article/-char/en"
+      ]
+    ],
+    "upd": "2026-12-16"
+  },
+  {
+    "aid": "AVE-071",
+    "cn": "地山雀",
+    "alias": "褐背拟地鸦",
+    "en": "Ground tit",
+    "sci": "Pseudopodoces humilis",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "山雀科",
+    "range": "喜马拉雅以北的青藏高原（中国、印度、尼泊尔和不丹）",
+    "env": "高原草地",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "无危（LC）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "地山雀基因组序列与高海拔适应（Genome Biology 2013）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4053790"
+      ],
+      [
+        "地山雀的基因组分析揭示与合作繁殖相关的分子适应（乌克兰科学引文索引）",
+        "https://ouci.dntb.gov.ua/works/4NrQ2qV4"
+      ]
+    ],
+    "upd": "2026-12-16"
+  },
+  {
+    "aid": "REP-071",
+    "cn": "西藏温泉蛇",
+    "alias": "温泉蛇",
+    "en": "Tibetan hot-spring snake",
+    "sci": "Thermophis baileyi",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "游蛇科",
+    "range": "中国西藏特有，仅知于少数地点",
+    "env": "海拔约3500—4400米的温泉附近、乱石堆、水边和沼泽草甸",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "近危（NT）",
+    "cn_protect": "资料不详（据报道受中国保护，未核对2021年名录原文）",
+    "src": [
+      [
+        "温泉蛇比较基因组揭示外温动物的高海拔适应（PNAS 2018，PMC6099860）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6099860"
+      ],
+      [
+        "温泉蛇温度感知的演化（The Innovation 2022，PMC9405097）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9405097"
+      ]
+    ],
+    "upd": "2026-12-16"
+  },
+  {
+    "aid": "FIS-069",
+    "cn": "青海湖裸鲤",
+    "alias": "湟鱼",
+    "en": "Przewalski's naked carp",
+    "sci": "Gymnocypris przewalskii",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲤形目",
+    "fam": "鲤科",
+    "range": "青海湖及其入湖河流特有",
+    "env": "海拔约3200米、咸水碱性的青海湖（盐度约9—14‰，pH约9.2—9.3）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "青海湖裸鲤染色体水平基因组与高原适应（DNA Research 2022）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9326183"
+      ],
+      [
+        "青海湖渔业资源管理报告（联合国粮农组织）",
+        "https://www.fao.org/4/ag186e/AG186E05.htm"
+      ]
+    ],
+    "upd": "2026-12-16"
+  },
+  {
+    "aid": "AMP-069",
+    "cn": "西藏齿突蟾",
+    "alias": "",
+    "en": "Xizang alpine toad",
+    "sci": "Scutiger boulengeri",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "角蟾科",
+    "range": "喜马拉雅高海拔地区：尼泊尔西部向东经锡金到中国西藏等地",
+    "env": "海拔约3300—5270米草地中的溪流和湖泊附近",
+    "size": "雄性吻肛长约45—55毫米，雌性约50—62毫米",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "西藏齿突蟾在锡金喜马拉雅高海拔湖泊的首次记录（Journal of Threatened Taxa 2015）",
+        "https://threatenedtaxa.org/index.php/JoTT/article/download/2226/3332?inline=1"
+      ],
+      [
+        "Scutiger boulengeri（美国自然历史博物馆《世界两栖动物物种》）",
+        "https://amphibiansoftheworld.amnh.org/Amphibia/Anura/Megophryidae/Leptobrachiinae/Scutiger/Scutiger-boulengeri"
+      ]
+    ],
+    "upd": "2026-12-16"
+  },
+  {
+    "aid": "INS-071",
+    "cn": "阿波罗绢蝶",
+    "alias": "",
+    "en": "Apollo butterfly",
+    "sci": "Parnassius apollo",
+    "cls": "昆虫纲",
+    "ord": "鳞翅目",
+    "fam": "凤蝶科",
+    "range": "欧亚大陆山地广布",
+    "env": "山地草甸和牧场",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "阿波罗绢蝶的谱系地理（Biological Journal of the Linnean Society 2010，马普所存档）",
+        "https://www.eva.mpg.de/documents/Wiley-Blackwell/Todisco_Phylogeography_BiolJLinnSoc_2010_2407633.pdf"
+      ],
+      [
+        "奥地利北部阿尔卑斯山阿波罗绢蝶的种群生态（Journal of Insect Conservation 2025）",
+        "https://link.springer.com/article/10.1007/s10841-025-00675-7"
+      ]
+    ],
+    "upd": "2026-12-16"
+  },
+  {
+    "aid": "CHT-001",
+    "cn": "亮尾腔虫（暂译）",
+    "alias": "尾腔动物",
+    "en": "Glistenworm",
+    "sci": "Chaetoderma nitidulum",
+    "cls": "尾腔纲",
+    "ord": "Chaetodermatida（中文目名资料不详）",
+    "fam": "Chaetodermatidae（中文科名资料不详）",
+    "range": "北极、东北大西洋和东太平洋",
+    "env": "海底软泥中穴居，水深约8—910米",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "泥中生活：Chaetoderma nitidulum 的水族箱观察与静水骨骼功能形态（Invertebrate Biology 2021）",
+        "https://openpolar.no/Record/crwiley:10.1111%2Fivb.12350/Details"
+      ],
+      [
+        "Chaetoderma nitidulum（SeaLifeBase）",
+        "https://sealifebase.se/summary/speciessummary.php?id=87654"
+      ]
+    ],
+    "upd": "2026-12-16"
   }
 ]
