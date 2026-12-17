@@ -16346,5 +16346,229 @@
       ]
     ],
     "upd": "2026-12-16"
+  },
+  {
+    "aid": "MAM-133",
+    "cn": "北海狮",
+    "alias": "斯氏海狮",
+    "en": "Steller sea lion",
+    "sci": "Eumetopias jubatus",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "海狮科",
+    "range": "北太平洋，包括阿拉斯加湾、阿留申群岛和白令海等",
+    "env": "近海和海岛",
+    "size": "海狮科（耳海豹）中体型最大",
+    "life": "资料不详",
+    "diet": "鱼类：如狭鳕、太平洋鳕和远东多线鱼等",
+    "iucn": "资料不详（西部种群在美国被列为濒危）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "阿拉斯加北海狮的衰退：解开食物网与渔网（美国国家科学院 2003）",
+        "https://www.nationalacademies.org/read/10576/chapter/2"
+      ],
+      [
+        "北海狮幼体高死亡率与捕食（PLoS ONE 2012，PMC3260237）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3260237"
+      ]
+    ],
+    "upd": "2026-12-17"
+  },
+  {
+    "aid": "MAM-134",
+    "cn": "伪虎鲸",
+    "alias": "拟虎鲸",
+    "en": "False killer whale",
+    "sci": "Pseudorca crassidens",
+    "cls": "哺乳纲",
+    "ord": "偶蹄目",
+    "fam": "海豚科",
+    "range": "全球海洋，主要在热带",
+    "env": "大洋开阔水域",
+    "size": "最长约6米",
+    "life": "资料不详",
+    "diet": "大型鱼类和鱿鱼",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "False Killer Whale（《海洋哺乳动物百科全书》，Cascadia Research Collective）",
+        "https://cascadiaresearch.org/wp-content/uploads/2021/03/PseudorcaEMM2008.pdf"
+      ],
+      [
+        "新西兰东北部伪虎鲸的出现及其与宽吻海豚的关联（Marine Mammal Science 2013，Phys.org 报道）",
+        "https://phys.org/news/2013-10-rare-false-killer-whales-reveals.pdf"
+      ]
+    ],
+    "upd": "2026-12-17"
+  },
+  {
+    "aid": "AVE-072",
+    "cn": "黑脸琵鹭",
+    "alias": "黑面琵鹭",
+    "en": "Black-faced spoonbill",
+    "sci": "Platalea minor",
+    "cls": "鸟纲",
+    "ord": "鹈形目",
+    "fam": "鹮科",
+    "range": "东亚沿海和岛屿特有；主要繁殖地在朝鲜半岛非军事区一带，台湾是最大越冬地",
+    "env": "沿海湿地、河口和盐田",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "濒危（EN，2000年由极危下调）",
+    "cn_protect": "国家一级（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "扭转受威胁物种的衰退：黑脸琵鹭（Diversity 2023，牛津大学）",
+        "https://www.biology.ox.ac.uk/node/3008891"
+      ],
+      [
+        "黑脸琵鹭物种档案（国际鸟盟）",
+        "https://datazone.birdlife.org/species/factsheet/black-faced-spoonbill-platalea-minor/details"
+      ]
+    ],
+    "upd": "2026-12-17"
+  },
+  {
+    "aid": "REP-072",
+    "cn": "太平洋丽龟",
+    "alias": "橄榄绿鳞龟、丽龟",
+    "en": "Olive ridley sea turtle",
+    "sci": "Lepidochelys olivacea",
+    "cls": "爬行纲",
+    "ord": "龟鳖目",
+    "fam": "海龟科",
+    "range": "太平洋、印度洋和大西洋的热带海域",
+    "env": "热带海洋，在少数海滩集群产卵",
+    "size": "海龟中体型最小的种类之一",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "易危（VU）",
+    "cn_protect": "国家一级（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "Olive Ridley Turtle（美国国家海洋渔业局）",
+        "https://www.fisheries.noaa.gov/species/olive-Ridley-turtle"
+      ],
+      [
+        "哥斯达黎加 Ostional 海滩的太平洋丽龟集群产卵生态与采卵（Chelonian Conservation and Biology 2012）",
+        "https://complete.bioone.org/journals/chelonian-conservation-and-biology/volume-11/issue-1/CCB-0959.1/Olive-Ridley-Mass-Nesting-Ecology-and-Egg-Harvest-at-Ostional/10.2744/CCB-0959.1.full"
+      ]
+    ],
+    "upd": "2026-12-17"
+  },
+  {
+    "aid": "FIS-070",
+    "cn": "黄唇鱼",
+    "alias": "金钱鳘",
+    "en": "Chinese bahaba",
+    "sci": "Bahaba taipingensis",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲈形目",
+    "fam": "石首鱼科",
+    "range": "中国东海和南海沿岸特有",
+    "env": "海水和半咸水，近底层",
+    "size": "最大的石首鱼之一",
+    "life": "资料不详",
+    "diet": "主要以虾、蟹等甲壳类为食",
+    "iucn": "极危（CR）",
+    "cn_protect": "国家一级（据2022年文献，2021年起）",
+    "src": [
+      [
+        "黄唇鱼的早期生长与发育特征（Fishes 2024）",
+        "https://mdpi.com/2410-3888/9/8/329"
+      ],
+      [
+        "黄唇鱼耳石的吸声结构研究（2022，联合国粮农组织 AGRIS）",
+        "https://agris.fao.org/search/en/records/65df45730f3e94b9e5d6dc81"
+      ]
+    ],
+    "upd": "2026-12-17"
+  },
+  {
+    "aid": "AMP-070",
+    "cn": "海蛙",
+    "alias": "食蟹蛙",
+    "en": "Crab-eating frog",
+    "sci": "Fejervarya cancrivora",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "叉舌蛙科",
+    "range": "东南亚",
+    "env": "沿海、红树林和受干扰的生境，能耐受半咸水",
+    "size": "中大型蛙",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "转录组揭示海蛙适应盐分的离子调节机制（Scientific Reports 2015）",
+        "https://www.nature.com/articles/srep17551"
+      ],
+      [
+        "Crab-eating Frog（新加坡国家公园局）",
+        "https://biodiversitysg.nparks.gov.sg/our-biodiversity/amphibians/crab-eating-frog/"
+      ]
+    ],
+    "upd": "2026-12-17"
+  },
+  {
+    "aid": "INS-072",
+    "cn": "大洋海黾（暂译）",
+    "alias": "海黾",
+    "en": "Ocean skater",
+    "sci": "Halobates germanus",
+    "cls": "昆虫纲",
+    "ord": "半翅目",
+    "fam": "黾蝽科",
+    "range": "热带和亚热带大洋",
+    "env": "远离陆地的开阔大洋水面",
+    "size": "约胡椒粒大小",
+    "life": "资料不详",
+    "diet": "捕食水面或水面下的微小猎物",
+    "iucn": "未评估（NE）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "超疏水与体型缩小使海黾得以定殖开阔大洋（Scientific Reports 2020）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7210887"
+      ],
+      [
+        "海黾综述（PMC9007337）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9007337"
+      ]
+    ],
+    "upd": "2026-12-17"
+  },
+  {
+    "aid": "PAU-001",
+    "cn": "赫氏少足虫（暂译）",
+    "alias": "少足类",
+    "en": "Pauropod",
+    "sci": "Pauropus huxleyi",
+    "cls": "少足纲",
+    "ord": "资料不详",
+    "fam": "Pauropodidae（中文科名资料不详）",
+    "range": "1866年首次发现于英国伦敦",
+    "env": "土壤和落叶层中",
+    "size": "少足类体长约0.3—1.7毫米",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "未评估（NE）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "少足纲：荷兰动物区系的新纲及新种描述（瓦赫宁根大学）",
+        "https://edepot.wur.nl/51624"
+      ],
+      [
+        "Pauropoda（梅西大学土壤动物资料）",
+        "https://soilbugs.massey.ac.nz/pauropoda.php"
+      ]
+    ],
+    "upd": "2026-12-17"
   }
 ]

@@ -339,6 +339,10 @@
         [
           "第70批：新增 8 种（野牦牛、藏野驴、地山雀、西藏温泉蛇、青海湖裸鲤、西藏齿突蟾、阿波罗绢蝶、亮尾腔虫），32 条特点",
           true
+        ],
+        [
+          "第71批：新增 8 种（北海狮、伪虎鲸、黑脸琵鹭、太平洋丽龟、黄唇鱼、海蛙、大洋海黾、赫氏少足虫），32 条特点",
+          true
         ]
       ]
     },
@@ -412,7 +416,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 132,
+      "target": 134,
       "batch": 1,
       "candidates": [
         [
@@ -942,6 +946,14 @@
         [
           "藏野驴",
           "Equus kiang"
+        ],
+        [
+          "北海狮",
+          "Eumetopias jubatus"
+        ],
+        [
+          "伪虎鲸",
+          "Pseudorca crassidens"
         ]
       ]
     },
@@ -950,7 +962,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 71,
+      "target": 72,
       "batch": 2,
       "candidates": [
         [
@@ -1232,6 +1244,10 @@
         [
           "地山雀",
           "Pseudopodoces humilis"
+        ],
+        [
+          "黑脸琵鹭",
+          "Platalea minor"
         ]
       ]
     },
@@ -1240,7 +1256,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 71,
+      "target": 72,
       "batch": 2,
       "candidates": [
         [
@@ -1522,6 +1538,10 @@
         [
           "西藏温泉蛇",
           "Thermophis baileyi"
+        ],
+        [
+          "太平洋丽龟",
+          "Lepidochelys olivacea"
         ]
       ]
     },
@@ -1535,7 +1555,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 69,
+      "target": 70,
       "batch": 3,
       "candidates": [
         [
@@ -1813,6 +1833,10 @@
         [
           "青海湖裸鲤",
           "Gymnocypris przewalskii"
+        ],
+        [
+          "黄唇鱼",
+          "Bahaba taipingensis"
         ]
       ]
     },
@@ -1821,7 +1845,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 69,
+      "target": 70,
       "batch": 3,
       "candidates": [
         [
@@ -2099,6 +2123,10 @@
         [
           "西藏齿突蟾",
           "Scutiger boulengeri"
+        ],
+        [
+          "海蛙",
+          "Fejervarya cancrivora"
         ]
       ]
     },
@@ -2107,7 +2135,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 71,
+      "target": 72,
       "batch": 4,
       "candidates": [
         [
@@ -2393,6 +2421,10 @@
         [
           "阿波罗绢蝶",
           "Parnassius apollo"
+        ],
+        [
+          "大洋海黾（暂译）",
+          "Halobates germanus"
         ]
       ]
     },
@@ -2513,9 +2545,10 @@
         "双尾纲",
         "铠甲动物纲（暂译）",
         "内肛动物纲（暂译）",
-        "尾腔纲"
+        "尾腔纲",
+        "少足纲"
       ],
-      "target": 70,
+      "target": 71,
       "batch": 5,
       "candidates": [
         [
@@ -2793,6 +2826,10 @@
         [
           "亮尾腔虫（暂译）",
           "Chaetoderma nitidulum"
+        ],
+        [
+          "赫氏少足虫（暂译）",
+          "Pauropus huxleyi"
         ]
       ]
     }
