@@ -319,6 +319,10 @@
         [
           "第65批：新增 8 种（赤腹松鼠、豪猪、白鹭、乌龟、草鱼、泽蛙、斑衣蜡蝉、叉刺动吻虫），32 条特点",
           true
+        ],
+        [
+          "第66批：新增 8 种（鼬獾、小麂、灰喜鹊、王锦蛇、黄颡鱼、东北林蛙、中华虎凤蝶、温室幺蚣），32 条特点",
+          true
         ]
       ]
     },
@@ -392,7 +396,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 122,
+      "target": 124,
       "batch": 1,
       "candidates": [
         [
@@ -882,6 +886,14 @@
         [
           "豪猪",
           "Hystrix brachyura"
+        ],
+        [
+          "鼬獾",
+          "Melogale moschata"
+        ],
+        [
+          "小麂",
+          "Muntiacus reevesi"
         ]
       ]
     },
@@ -890,7 +902,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 66,
+      "target": 67,
       "batch": 2,
       "candidates": [
         [
@@ -1152,6 +1164,10 @@
         [
           "白鹭",
           "Egretta garzetta"
+        ],
+        [
+          "灰喜鹊",
+          "Cyanopica cyanus"
         ]
       ]
     },
@@ -1160,7 +1176,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 66,
+      "target": 67,
       "batch": 2,
       "candidates": [
         [
@@ -1422,6 +1438,10 @@
         [
           "乌龟",
           "Mauremys reevesii"
+        ],
+        [
+          "王锦蛇",
+          "Elaphe carinata"
         ]
       ]
     },
@@ -1435,7 +1455,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 64,
+      "target": 65,
       "batch": 3,
       "candidates": [
         [
@@ -1693,6 +1713,10 @@
         [
           "草鱼",
           "Ctenopharyngodon idella"
+        ],
+        [
+          "黄颡鱼",
+          "Pelteobagrus fulvidraco"
         ]
       ]
     },
@@ -1701,7 +1725,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 64,
+      "target": 65,
       "batch": 3,
       "candidates": [
         [
@@ -1959,6 +1983,10 @@
         [
           "泽蛙",
           "Fejervarya limnocharis"
+        ],
+        [
+          "东北林蛙",
+          "Rana dybowskii"
         ]
       ]
     },
@@ -1967,7 +1995,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 66,
+      "target": 67,
       "batch": 4,
       "candidates": [
         [
@@ -2233,6 +2261,10 @@
         [
           "斑衣蜡蝉",
           "Lycorma delicatula"
+        ],
+        [
+          "中华虎凤蝶",
+          "Luehdorfia chinensis"
         ]
       ]
     },
@@ -2348,9 +2380,10 @@
         "十字水母纲",
         "帚虫纲（暂译）",
         "腹毛动物纲（暂译）",
-        "动吻动物纲（暂译）"
+        "动吻动物纲（暂译）",
+        "综合纲"
       ],
-      "target": 65,
+      "target": 66,
       "batch": 5,
       "candidates": [
         [
@@ -2608,6 +2641,10 @@
         [
           "叉刺动吻虫（暂译）",
           "Echinoderes spinifurca"
+        ],
+        [
+          "温室幺蚣（暂译）",
+          "Scutigerella immaculata"
         ]
       ]
     }

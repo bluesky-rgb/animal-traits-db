@@ -15226,5 +15226,229 @@
       ]
     ],
     "upd": "2026-12-16"
+  },
+  {
+    "aid": "MAM-123",
+    "cn": "鼬獾",
+    "alias": "小齿鼬獾",
+    "en": "Chinese ferret-badger",
+    "sci": "Melogale moschata",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "鼬科",
+    "range": "从印度阿萨姆经中国中南部到中南半岛北部，以及海南",
+    "env": "热带和亚热带森林、草地、次生和农耕生境",
+    "size": "最小的獾，体重约1千克",
+    "life": "圈养可活10年以上，曾有17年的记录",
+    "diet": "杂食：小型啮齿类、昆虫、两栖类、无脊椎动物和果实",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "华中群居鼬獾的活动范围与活动模式（Journal of Mammalogy 2010）",
+        "https://bioone.org/journals/Journal-of-Mammalogy/volume-91/issue-1/09-MAMM-A-049R.1./Ranging-and-activity-patterns-of-the-group-living-ferret-badger/10.1644/09-MAMM-A-049R.1..full"
+      ],
+      [
+        "Melogale moschata（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Melogale_moschata"
+      ]
+    ],
+    "upd": "2026-12-16"
+  },
+  {
+    "aid": "MAM-124",
+    "cn": "小麂",
+    "alias": "黄麂",
+    "en": "Reeves's muntjac",
+    "sci": "Muntiacus reevesi",
+    "cls": "哺乳纲",
+    "ord": "偶蹄目",
+    "fam": "鹿科",
+    "range": "中国东南部（甘肃至云南）和台湾；已被引入英国、爱尔兰和日本",
+    "env": "亚热带森林",
+    "size": "肩高43—45厘米",
+    "life": "资料不详",
+    "diet": "草本植物、花、嫩芽、真菌、浆果和坚果等",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "Muntiacus reevesi（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Muntiacus_reevesi/"
+      ],
+      [
+        "小麂鹿角脱落时间的不同步（European Journal of Wildlife Research 2014）",
+        "https://link.springer.com/article/10.1007/s10344-014-0815-2"
+      ]
+    ],
+    "upd": "2026-12-16"
+  },
+  {
+    "aid": "AVE-067",
+    "cn": "灰喜鹊",
+    "alias": "蓝鹊、山喜鹊",
+    "en": "Azure-winged magpie",
+    "sci": "Cyanopica cyanus",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "鸦科",
+    "range": "东亚（包括中国、日本、蒙古等）；伊比利亚半岛的种群现常被视为另一个种",
+    "env": "林地、公园",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "高降雪地区灰喜鹊的合作繁殖（The Condor 1987）",
+        "https://sora.unm.edu/sites/default/files/journals/condor/v089n04/p0835-p0841.pdf"
+      ],
+      [
+        "合作繁殖的鸦科鸟类灰喜鹊的主动亲社会行为（Biology Letters 2016）",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5095199/"
+      ]
+    ],
+    "upd": "2026-12-16"
+  },
+  {
+    "aid": "REP-067",
+    "cn": "王锦蛇",
+    "alias": "菜花蛇",
+    "en": "King ratsnake",
+    "sci": "Elaphe carinata",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "游蛇科",
+    "range": "中国东南部多省、台湾和日本部分岛屿",
+    "env": "山地丘陵、森林和农田",
+    "size": "全长可达约240厘米",
+    "life": "野外15年以上，动物园中可达20—25年",
+    "diet": "鼠类、鸟、鸟蛋、蜥蜴、蛙和其他蛇",
+    "iucn": "未评估（NE）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "Elaphe carinata（台湾自然科学博物馆）",
+        "https://www.nmns.edu.tw/en/our-research/featured/Collection-E00544/"
+      ],
+      [
+        "King ratsnake（都柏林动物园）",
+        "https://dublinzoo.ie/animal/king-ratsnake"
+      ]
+    ],
+    "upd": "2026-12-16"
+  },
+  {
+    "aid": "FIS-065",
+    "cn": "黄颡鱼",
+    "alias": "黄辣丁、黄骨鱼",
+    "en": "Yellow catfish",
+    "sci": "Pelteobagrus fulvidraco",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲇形目",
+    "fam": "鲿科",
+    "range": "东亚淡水水域，包括长江流域",
+    "env": "江河湖泊",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "黄颡鱼脑转录组中性别二态表达的新基因（Marine Biotechnology 2015）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4540775"
+      ],
+      [
+        "黄颡鱼的新性别特异标记与全雄养殖（PMC3831117）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3831117"
+      ]
+    ],
+    "upd": "2026-12-16"
+  },
+  {
+    "aid": "AMP-065",
+    "cn": "东北林蛙",
+    "alias": "林蛙",
+    "en": "Dybowski's frog",
+    "sci": "Rana dybowskii",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "蛙科",
+    "range": "中国东北、朝鲜半岛、日本和俄罗斯远东",
+    "env": "繁殖需要优质水域和陆地生境；在湍急溪流中越冬",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "Rana dybowskii（AmphibiaWeb，加州大学伯克利分校）",
+        "https://amphibiaweb.org/species/5024"
+      ],
+      [
+        "东北林蛙出蛰时雌蛙跨组织代谢通路的变化（Fishes 2023）",
+        "https://doaj.org/article/d7292f21df7849f48ee40158d6a549db"
+      ]
+    ],
+    "upd": "2026-12-16"
+  },
+  {
+    "aid": "INS-067",
+    "cn": "中华虎凤蝶",
+    "alias": "虎凤蝶",
+    "en": "Chinese luehdorfia",
+    "sci": "Luehdorfia chinensis",
+    "cls": "昆虫纲",
+    "ord": "鳞翅目",
+    "fam": "凤蝶科",
+    "range": "中国特有，分布于长江中下游和秦岭",
+    "env": "低山丘陵和平原",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "幼虫只吃细辛属植物",
+    "iucn": "数据缺乏（DD，未复核最新评估）",
+    "cn_protect": "国家二级（据 IUCN 物种生存委员会中国物种专家组 2025）",
+    "src": [
+      [
+        "通过公众参与和生境保护恢复中华虎凤蝶（IUCN 物种生存委员会 2025）",
+        "https://iucn.org/sites/default/files/2026-01/2025-iucn-ssc-success-story_id-2_china-species-sg_publication.pdf"
+      ],
+      [
+        "中华虎凤蝶的生境、生物学与保护现状（《生物多样性》）",
+        "https://www.biodiversity-science.net/EN/volumn/volumn_515.shtml"
+      ]
+    ],
+    "upd": "2026-12-16"
+  },
+  {
+    "aid": "SYM-001",
+    "cn": "温室幺蚣（暂译）",
+    "alias": "幺蚣",
+    "en": "Garden symphylan",
+    "sci": "Scutigerella immaculata",
+    "cls": "综合纲",
+    "ord": "资料不详",
+    "fam": "Scutigerellidae（中文科名资料不详）",
+    "range": "可能起源于欧洲，随植物运输几乎遍布全球",
+    "env": "富含有机质、结构良好的土壤中",
+    "size": "成体体长不超过约8毫米",
+    "life": "每年1—2代",
+    "diet": "取食植物的根毛和细根",
+    "iucn": "未评估（NE）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "园圃综合虫的研究（The Canadian Entomologist）",
+        "https://www.cambridge.org/core/journals/canadian-entomologist/article/studies-on-the-garden-symphylan-scutigerella-immaculata-symphyla-scutigerellidae/6BA7FFB3B65FF99A4E949830748A3DDB"
+      ],
+      [
+        "Garden symphylan（太平洋西北虫害管理手册，俄勒冈州立大学等）",
+        "https://pnwhandbooks.org/insect/vegetable/vegetable-pests/common-vegetable/vegetable-crop-garden-symphylan"
+      ]
+    ],
+    "upd": "2026-12-16"
   }
 ]
