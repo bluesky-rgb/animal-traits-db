@@ -327,6 +327,10 @@
         [
           "第67批：新增 8 种（黄鼬、中华竹鼠、黑卷尾、丽斑麻蜥、鲢、饰纹姬蛙、中华稻蝗、长须康虯），32 条特点",
           true
+        ],
+        [
+          "第68批：新增 8 种（岩松鼠、藏狐、红头长尾山雀、黄喉拟水龟、麦穗鱼、中国小鲵、黏虫、辛齐亚刺铠虫），32 条特点",
+          true
         ]
       ]
     },
@@ -400,7 +404,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 126,
+      "target": 128,
       "batch": 1,
       "candidates": [
         [
@@ -906,6 +910,14 @@
         [
           "中华竹鼠",
           "Rhizomys sinensis"
+        ],
+        [
+          "岩松鼠",
+          "Sciurotamias davidianus"
+        ],
+        [
+          "藏狐",
+          "Vulpes ferrilata"
         ]
       ]
     },
@@ -914,7 +926,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 68,
+      "target": 69,
       "batch": 2,
       "candidates": [
         [
@@ -1184,6 +1196,10 @@
         [
           "黑卷尾",
           "Dicrurus macrocercus"
+        ],
+        [
+          "红头长尾山雀",
+          "Aegithalos concinnus"
         ]
       ]
     },
@@ -1192,7 +1208,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 68,
+      "target": 69,
       "batch": 2,
       "candidates": [
         [
@@ -1462,6 +1478,10 @@
         [
           "丽斑麻蜥",
           "Eremias argus"
+        ],
+        [
+          "黄喉拟水龟",
+          "Mauremys mutica"
         ]
       ]
     },
@@ -1475,7 +1495,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 66,
+      "target": 67,
       "batch": 3,
       "candidates": [
         [
@@ -1741,6 +1761,10 @@
         [
           "鲢",
           "Hypophthalmichthys molitrix"
+        ],
+        [
+          "麦穗鱼",
+          "Pseudorasbora parva"
         ]
       ]
     },
@@ -1749,7 +1773,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 66,
+      "target": 67,
       "batch": 3,
       "candidates": [
         [
@@ -2015,6 +2039,10 @@
         [
           "饰纹姬蛙",
           "Microhyla fissipes"
+        ],
+        [
+          "中国小鲵",
+          "Hynobius chinensis"
         ]
       ]
     },
@@ -2023,7 +2051,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 68,
+      "target": 69,
       "batch": 4,
       "candidates": [
         [
@@ -2297,6 +2325,10 @@
         [
           "中华稻蝗",
           "Oxya chinensis"
+        ],
+        [
+          "黏虫",
+          "Mythimna separata"
         ]
       ]
     },
@@ -2414,9 +2446,10 @@
         "腹毛动物纲（暂译）",
         "动吻动物纲（暂译）",
         "综合纲",
-        "双尾纲"
+        "双尾纲",
+        "铠甲动物纲（暂译）"
       ],
-      "target": 67,
+      "target": 68,
       "batch": 5,
       "candidates": [
         [
@@ -2682,6 +2715,10 @@
         [
           "长须康虯（暂译）",
           "Campodea augens"
+        ],
+        [
+          "辛齐亚刺铠虫（暂译）",
+          "Spinoloricus cinziae"
         ]
       ]
     }

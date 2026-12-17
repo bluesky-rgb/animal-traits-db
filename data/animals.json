@@ -15674,5 +15674,229 @@
       ]
     ],
     "upd": "2026-12-16"
+  },
+  {
+    "aid": "MAM-127",
+    "cn": "岩松鼠",
+    "alias": "",
+    "en": "Père David's rock squirrel",
+    "sci": "Sciurotamias davidianus",
+    "cls": "哺乳纲",
+    "ord": "啮齿目",
+    "fam": "松鼠科",
+    "range": "中国特有，主要分布于华北、华中、西南各省",
+    "env": "岩石、悬崖和峡谷等多岩生境",
+    "size": "头体长约20—21厘米，平均体重约260克",
+    "life": "资料不详",
+    "diet": "多种种子和坚果",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "分散贮食啮齿动物岩松鼠的快速贮藏与再贮藏（Journal of Mammalogy 2014）",
+        "https://bioone.org/journals/journal-of-mammalogy/volume-95/issue-3/13-MAMM-A-178/Rapid-sequestration-and-recaching-by-a-scatter-hoarding-rodent-Sciurotamias/10.1644/13-MAMM-A-178.full"
+      ],
+      [
+        "Sciurotamias davidianus（《世界哺乳动物手册》第6卷，Plazi 存档）",
+        "https://treatment.plazi.org/GgServer/html/064D0660FF86ED7BFAC3FBB4F913FB6C"
+      ]
+    ],
+    "upd": "2026-12-16"
+  },
+  {
+    "aid": "MAM-128",
+    "cn": "藏狐",
+    "alias": "藏沙狐",
+    "en": "Tibetan fox",
+    "sci": "Vulpes ferrilata",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "犬科",
+    "range": "青藏高原和拉达克高原",
+    "env": "高原草原，海拔可达约5300米",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以高原鼠兔为主，也吃啮齿类、鸟类等",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "藏狐是高原鼠兔的专性捕食者（Journal of Mammalogy 2014，东英吉利大学存档）",
+        "https://ueaeprints.uea.ac.uk/51898/"
+      ],
+      [
+        "Vulpes ferilata（《世界哺乳动物手册》第1卷，Plazi 存档）",
+        "https://tb.plazi.org/GgServer/html/03ACCF40BF28FFE97BA5F990FB57DF83"
+      ]
+    ],
+    "upd": "2026-12-16"
+  },
+  {
+    "aid": "AVE-069",
+    "cn": "红头长尾山雀",
+    "alias": "红头山雀",
+    "en": "Black-throated bushtit",
+    "sci": "Aegithalos concinnus",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "长尾山雀科",
+    "range": "南亚和东亚，主要分布于中国中部和南部",
+    "env": "森林",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "红头长尾山雀和银喉长尾山雀的婚外父权（Journal of Ornithology 2013）",
+        "https://link.springer.com/doi/10.1007/s10336-013-0989-5"
+      ],
+      [
+        "红头长尾山雀的多位点谱系地理与雄性长距离扩散（Heredity 2013，PMC3630811）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3630811"
+      ]
+    ],
+    "upd": "2026-12-16"
+  },
+  {
+    "aid": "REP-069",
+    "cn": "黄喉拟水龟",
+    "alias": "",
+    "en": "Yellow pond turtle",
+    "sci": "Mauremys mutica",
+    "cls": "爬行纲",
+    "ord": "龟鳖目",
+    "fam": "地龟科",
+    "range": "中国大陆、海南、越南及琉球群岛等地",
+    "env": "安静的淡水：河流、缓流溪涧和沼泽",
+    "size": "背甲长可达约19.5厘米",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "濒危（EN，据 Zoological Studies）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "黄喉拟水龟染色体水平基因组（Scientific Reports 2022）",
+        "https://doaj.org/article/21f0e1c65db847bc9aa95bfc07916ef3"
+      ],
+      [
+        "Mauremys mutica（香港大学香港爬行动物资料库）",
+        "https://biosch.hku.hk/ecology/hkreptiles/turtle/Mauremys_mutica.html"
+      ]
+    ],
+    "upd": "2026-12-16"
+  },
+  {
+    "aid": "FIS-067",
+    "cn": "麦穗鱼",
+    "alias": "罗汉鱼",
+    "en": "Topmouth gudgeon",
+    "sci": "Pseudorasbora parva",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲤形目",
+    "fam": "鲤科",
+    "range": "原产东亚（包括中国、日本、朝鲜半岛）；已入侵欧洲多国",
+    "env": "静水和缓流水体",
+    "size": "小型鱼类",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "英国一个麦穗鱼种群的种群生态学及其对本地鱼类的影响（Aquatic Conservation 2007，CORE 存档）",
+        "https://core.ac.uk/download/76878.pdf"
+      ],
+      [
+        "Pseudorasbora parva 英国非本地物种风险评估（欧盟委员会存档）",
+        "https://circabc.europa.eu/d/a/workspace/SpacesStore/08f76fba-6e85-4206-9453-32e454ceb032/Pseudorasbora%20parva%20-%20GBNNRA.pdf"
+      ]
+    ],
+    "upd": "2026-12-16"
+  },
+  {
+    "aid": "AMP-067",
+    "cn": "中国小鲵",
+    "alias": "",
+    "en": "Chinese salamander",
+    "sci": "Hynobius chinensis",
+    "cls": "两栖纲",
+    "ord": "有尾目",
+    "fam": "小鲵科",
+    "range": "中国特有（模式产地湖北宜昌）",
+    "env": "山区溪流附近的石下、倒木下或松土中；繁殖期入水",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "濒危（EN，未复核最新评估）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "Hynobius chinensis（AmphibiaWeb，加州大学伯克利分校）",
+        "https://amphibiaweb.org/species/3881"
+      ],
+      [
+        "濒危中国小鲵的种群大小、遗传多样性与近期瓶颈（Asian Herpetological Research，CORE 存档）",
+        "https://core.ac.uk/download/199410526.pdf"
+      ]
+    ],
+    "upd": "2026-12-16"
+  },
+  {
+    "aid": "INS-069",
+    "cn": "黏虫",
+    "alias": "东方黏虫、行军虫",
+    "en": "Oriental armyworm",
+    "sci": "Mythimna separata",
+    "cls": "昆虫纲",
+    "ord": "鳞翅目",
+    "fam": "夜蛾科",
+    "range": "亚洲和澳大拉西亚广布",
+    "env": "农田",
+    "size": "资料不详",
+    "life": "一年多代，在中国南北之间季节性往返迁飞",
+    "diet": "幼虫危害玉米、小麦、水稻等约104种作物",
+    "iucn": "未评估（NE）",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "中国黏虫迁飞的调控：环境、生理、激素、遗传与分子因素综述（美国农业部农业研究局）",
+        "https://www.ars.usda.gov/research/publications/publication/?seqNo115=256332"
+      ],
+      [
+        "华北冷高压阻碍黏虫秋季南迁（Movement Ecology 2022）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9716675/"
+      ]
+    ],
+    "upd": "2026-12-16"
+  },
+  {
+    "aid": "LOR-001",
+    "cn": "辛齐亚刺铠虫（暂译）",
+    "alias": "铠甲动物",
+    "en": "Loriciferan",
+    "sci": "Spinoloricus cinziae",
+    "cls": "铠甲动物纲（暂译）",
+    "ord": "Nanaloricida（中文目名资料不详）",
+    "fam": "Nanaloricidae（中文科名资料不详）",
+    "range": "地中海深海 L'Atalante 高盐缺氧盆地",
+    "env": "深海高盐缺氧沉积物",
+    "size": "微小，需借助显微镜观察",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Spinoloricus cinziae：地中海高盐缺氧深海盆地的铠甲动物新种（Systematics and Biodiversity 2014，哥本哈根大学）",
+        "https://test01.ku.dk/:obvius/pureproxy/3974268/en/publications/ispinoloricus-cinziaei-phylum-loricifera-a-new-species-from-a-hyp"
+      ],
+      [
+        "首批生活在永久缺氧条件下的后生动物（BMC Biology 2010）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2907586"
+      ]
+    ],
+    "upd": "2026-12-16"
   }
 ]
