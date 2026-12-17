@@ -331,6 +331,10 @@
         [
           "第68批：新增 8 种（岩松鼠、藏狐、红头长尾山雀、黄喉拟水龟、麦穗鱼、中国小鲵、黏虫、辛齐亚刺铠虫），32 条特点",
           true
+        ],
+        [
+          "第69批：新增 8 种（东亚伏翼、普氏原羚、鹊鸲、赤链蛇、乌鳢、黑眶蟾蜍、蚱蝉、淡水尾内肛虫），32 条特点",
+          true
         ]
       ]
     },
@@ -404,7 +408,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 128,
+      "target": 130,
       "batch": 1,
       "candidates": [
         [
@@ -918,6 +922,14 @@
         [
           "藏狐",
           "Vulpes ferrilata"
+        ],
+        [
+          "东亚伏翼",
+          "Pipistrellus abramus"
+        ],
+        [
+          "普氏原羚",
+          "Procapra przewalskii"
         ]
       ]
     },
@@ -926,7 +938,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 69,
+      "target": 70,
       "batch": 2,
       "candidates": [
         [
@@ -1200,6 +1212,10 @@
         [
           "红头长尾山雀",
           "Aegithalos concinnus"
+        ],
+        [
+          "鹊鸲",
+          "Copsychus saularis"
         ]
       ]
     },
@@ -1208,7 +1224,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 69,
+      "target": 70,
       "batch": 2,
       "candidates": [
         [
@@ -1482,6 +1498,10 @@
         [
           "黄喉拟水龟",
           "Mauremys mutica"
+        ],
+        [
+          "赤链蛇",
+          "Lycodon rufozonatus"
         ]
       ]
     },
@@ -1495,7 +1515,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 67,
+      "target": 68,
       "batch": 3,
       "candidates": [
         [
@@ -1765,6 +1785,10 @@
         [
           "麦穗鱼",
           "Pseudorasbora parva"
+        ],
+        [
+          "乌鳢",
+          "Channa argus"
         ]
       ]
     },
@@ -1773,7 +1797,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 67,
+      "target": 68,
       "batch": 3,
       "candidates": [
         [
@@ -2043,6 +2067,10 @@
         [
           "中国小鲵",
           "Hynobius chinensis"
+        ],
+        [
+          "黑眶蟾蜍",
+          "Duttaphrynus melanostictus"
         ]
       ]
     },
@@ -2051,7 +2079,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 69,
+      "target": 70,
       "batch": 4,
       "candidates": [
         [
@@ -2329,6 +2357,10 @@
         [
           "黏虫",
           "Mythimna separata"
+        ],
+        [
+          "蚱蝉",
+          "Cryptotympana atrata"
         ]
       ]
     },
@@ -2447,9 +2479,10 @@
         "动吻动物纲（暂译）",
         "综合纲",
         "双尾纲",
-        "铠甲动物纲（暂译）"
+        "铠甲动物纲（暂译）",
+        "内肛动物纲（暂译）"
       ],
-      "target": 68,
+      "target": 69,
       "batch": 5,
       "candidates": [
         [
@@ -2719,6 +2752,10 @@
         [
           "辛齐亚刺铠虫（暂译）",
           "Spinoloricus cinziae"
+        ],
+        [
+          "淡水尾内肛虫（暂译）",
+          "Urnatella gracilis"
         ]
       ]
     }

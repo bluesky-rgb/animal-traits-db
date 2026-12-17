@@ -15898,5 +15898,229 @@
       ]
     ],
     "upd": "2026-12-16"
+  },
+  {
+    "aid": "MAM-129",
+    "cn": "东亚伏翼",
+    "alias": "家蝠、日本伏翼",
+    "en": "Japanese pipistrelle",
+    "sci": "Pipistrellus abramus",
+    "cls": "哺乳纲",
+    "ord": "翼手目",
+    "fam": "蝙蝠科",
+    "range": "东亚：中国、台湾、乌苏里地区、朝鲜半岛和日本",
+    "env": "城镇和村庄，栖息在建筑物中",
+    "size": "前臂长29.4—33.7毫米，体重3.9—6.5克",
+    "life": "资料不详",
+    "diet": "昆虫",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "Pipistrellus abramus（布里斯托大学中国蝙蝠资料）",
+        "https://www.bio.bris.ac.uk/research/bats/China%20bats/pipistrellusabramus.htm"
+      ],
+      [
+        "机场噪声干扰东亚伏翼的觅食行为（Ecology and Evolution 2022，Dryad 数据集）",
+        "https://datadryad.org/dataset/doi:10.5061/dryad.3ffbg79mb"
+      ]
+    ],
+    "upd": "2026-12-16"
+  },
+  {
+    "aid": "MAM-130",
+    "cn": "普氏原羚",
+    "alias": "",
+    "en": "Przewalski's gazelle",
+    "sci": "Procapra przewalskii",
+    "cls": "哺乳纲",
+    "ord": "偶蹄目",
+    "fam": "牛科",
+    "range": "中国特有，现仅分布于青海湖周边",
+    "env": "高原草原",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "植食",
+    "iucn": "濒危（EN，2008年由极危下调）",
+    "cn_protect": "国家一级（据 Oryx 等文献）",
+    "src": [
+      [
+        "青藏高原特有濒危物种普氏原羚的现状与保护（Oryx 2012）",
+        "https://www.cambridge.org/core/product/DDB9D48D71EE70166E12D81BE0A68436"
+      ],
+      [
+        "草场围栏对普氏原羚行为和栖息地面积的影响（Chinese Science Bulletin 2013）",
+        "https://link.springer.com/article/10.1007/s11434-013-5844-9"
+      ]
+    ],
+    "upd": "2026-12-16"
+  },
+  {
+    "aid": "AVE-070",
+    "cn": "鹊鸲",
+    "alias": "四喜儿",
+    "en": "Oriental magpie-robin",
+    "sci": "Copsychus saularis",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "鹟科",
+    "range": "南亚、东南亚和中国南部等热带亚洲地区",
+    "env": "园林、村庄和城市郊区",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "雌性鹊鸲鸣唱的特征与意义（Journal of the Bombay Natural History Society，生物多样性遗产图书馆存档）",
+        "https://archive.org/download/biostor-152185/biostor-152185.pdf"
+      ],
+      [
+        "鹊鸲的鸣唱表现规则（Our Nature 2007，柏林自由大学）",
+        "https://www.bcp.fu-berlin.de/en/biologie/arbeitsgruppen/Archiv/ag_todt/res/Magpie-Robin-07.pdf"
+      ]
+    ],
+    "upd": "2026-12-16"
+  },
+  {
+    "aid": "REP-070",
+    "cn": "赤链蛇",
+    "alias": "火赤链、红斑蛇",
+    "en": "Red-banded snake",
+    "sci": "Lycodon rufozonatus",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "游蛇科",
+    "range": "东亚：朝鲜半岛、俄罗斯远东南部、中国东部大部、台湾、日本对马和琉球、老挝和越南北部",
+    "env": "分布海拔可达2000米",
+    "size": "全长通常约70厘米，最长约160厘米",
+    "life": "资料不详",
+    "diet": "鱼、蛙、蟾蜍、蜥蜴、蛇、鸟和鼠类等",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "赤链蛇的整合分类研究（PMC12455217）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12455217"
+      ],
+      [
+        "Lycodon rufozonatus（台湾蛇类网站）",
+        "https://snakesoftaiwan.com/lycodon-rufozonatus.html"
+      ]
+    ],
+    "upd": "2026-12-16"
+  },
+  {
+    "aid": "FIS-068",
+    "cn": "乌鳢",
+    "alias": "黑鱼、财鱼",
+    "en": "Northern snakehead",
+    "sci": "Channa argus",
+    "cls": "辐鳍鱼纲",
+    "ord": "攀鲈目",
+    "fam": "鳢科",
+    "range": "原产东亚温带地区：中国、俄罗斯和朝鲜半岛；已入侵美国等地",
+    "env": "水草茂密的淡水水体",
+    "size": "可长到85厘米以上",
+    "life": "2—3岁性成熟",
+    "diet": "肉食性鱼类",
+    "iucn": "资料不详",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "Snakehead Channa argus（美国鱼类及野生动物管理局）",
+        "https://www.fws.gov/species/snakehead-channa-argus"
+      ],
+      [
+        "乌鳢在多种基质上的出水与陆地运动（Integrative Organismal Biology，马里兰州自然资源部存档）",
+        "https://dnr.maryland.gov:443/fisheries/Documents/obz026.pdf"
+      ]
+    ],
+    "upd": "2026-12-16"
+  },
+  {
+    "aid": "AMP-068",
+    "cn": "黑眶蟾蜍",
+    "alias": "癞蛤蟆",
+    "en": "Asian common toad",
+    "sci": "Duttaphrynus melanostictus",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "蟾蜍科",
+    "range": "原产南亚、东南亚和中国南部；约2010年被引入马达加斯加",
+    "env": "多种生境，分布海拔可达1800米",
+    "size": "资料不详",
+    "life": "马达加斯加种群雄性最长约3岁、雌性约6岁",
+    "diet": "多种无脊椎动物",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "马达加斯加入侵黑眶蟾蜍的生活史与寿命（Animals 2023）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10339954"
+      ],
+      [
+        "呼吁阻止黑眶蟾蜍入侵马达加斯加（Nature 2014）",
+        "https://www.nature.com/articles/509563a"
+      ]
+    ],
+    "upd": "2026-12-16"
+  },
+  {
+    "aid": "INS-070",
+    "cn": "蚱蝉",
+    "alias": "黑蚱蝉、知了",
+    "en": "Black cicada",
+    "sci": "Cryptotympana atrata",
+    "cls": "昆虫纲",
+    "ord": "半翅目",
+    "fam": "蝉科",
+    "range": "中国、朝鲜半岛和日本",
+    "env": "树木",
+    "size": "资料不详",
+    "life": "若虫在地下生活",
+    "diet": "吸食树木汁液",
+    "iucn": "未评估（NE）",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "关中平原三种蝉末龄若虫的形态与鉴定（ZooKeys 2014，Plazi 存档）",
+        "https://tb.plazi.org/GgServer/html/91C84BF3E25C57164D31A243E2D80488"
+      ],
+      [
+        "蚱蝉前翅表面纳米结构与疏水性随降水的变化（OmicsDI 项目 PRJDB15539）",
+        "https://omicsdi.org/dataset/project/PRJDB15539"
+      ]
+    ],
+    "upd": "2026-12-16"
+  },
+  {
+    "aid": "URN-001",
+    "cn": "淡水尾内肛虫（暂译）",
+    "alias": "内肛动物",
+    "en": "Freshwater entoproct",
+    "sci": "Urnatella gracilis",
+    "cls": "内肛动物纲（暂译）",
+    "ord": "资料不详",
+    "fam": "Urnatellidae（中文科名资料不详；亦有文献归入 Barentsiidae）",
+    "range": "除南极洲外各大洲的河流；1851年首次描述于美国费城附近",
+    "env": "淡水和微咸水中的石头、树枝和软体动物壳上",
+    "size": "柄长可达约500微米",
+    "life": "资料不详",
+    "diet": "滤食",
+    "iucn": "未评估（NE）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "Urnatella gracilis 入侵史（史密森环境研究中心 NEMESIS 数据库）",
+        "https://invasions.si.edu/nemesis/species_summary/156754"
+      ],
+      [
+        "Entoprocta（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Entoprocta/"
+      ]
+    ],
+    "upd": "2026-12-16"
   }
 ]
