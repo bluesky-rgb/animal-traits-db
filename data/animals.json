@@ -15002,5 +15002,229 @@
       ]
     ],
     "upd": "2026-12-16"
+  },
+  {
+    "aid": "MAM-121",
+    "cn": "赤腹松鼠",
+    "alias": "红腹松鼠",
+    "en": "Pallas's squirrel",
+    "sci": "Callosciurus erythraeus",
+    "cls": "哺乳纲",
+    "ord": "啮齿目",
+    "fam": "松鼠科",
+    "range": "原产中国中南部、台湾、印度东北部和东南亚；已被引入日本、意大利、法国等地",
+    "env": "树栖，林地和园林",
+    "size": "中型树松鼠",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "外来赤腹松鼠与本地欧亚红松鼠的种间竞争（Biological Invasions 2016）",
+        "https://link.springer.com/content/pdf/10.1007%2Fs10530-016-1310-3.pdf"
+      ],
+      [
+        "从宠物到入侵物种：丽松鼠属的案例综述（PMC8533491）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8533491"
+      ]
+    ],
+    "upd": "2026-12-16"
+  },
+  {
+    "aid": "MAM-122",
+    "cn": "豪猪",
+    "alias": "马来豪猪、喜马拉雅豪猪",
+    "en": "Malayan porcupine",
+    "sci": "Hystrix brachyura",
+    "cls": "哺乳纲",
+    "ord": "啮齿目",
+    "fam": "豪猪科",
+    "range": "从尼泊尔、印度东北部经中国中南部到东南亚",
+    "env": "原生林、次生林、农田和种植园",
+    "size": "体重约10—18千克",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "印度次大陆两种旧大陆豪猪棘刺的超微结构（Acta Zoologica）",
+        "https://katalog.lib.cas.cz/KNAV/EdsRecord/edsair,edsair.doi...........7a31a1f34ce87a2e392d3e0244b57abe"
+      ],
+      [
+        "Hystrix brachyura（《世界哺乳动物手册》，Plazi 存档）",
+        "https://treatment.plazi.org/GgServer/html/03A91B1CC1554A64CC72FEF59F20629E"
+      ]
+    ],
+    "upd": "2026-12-16"
+  },
+  {
+    "aid": "AVE-066",
+    "cn": "白鹭",
+    "alias": "小白鹭",
+    "en": "Little egret",
+    "sci": "Egretta garzetta",
+    "cls": "鸟纲",
+    "ord": "鹈形目",
+    "fam": "鹭科",
+    "range": "旧大陆广布，近年还在加勒比海巴巴多斯等地繁殖",
+    "env": "各类淡水和咸水湿地",
+    "size": "体长55—65厘米",
+    "life": "资料不详",
+    "diet": "鱼类和水生无脊椎动物等",
+    "iucn": "无危（LC，未复核最新评估）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "Little Egret（香港观鸟会《香港鸟类志》）",
+        "https://avifauna.hkbws.org.hk/species/0170/023500"
+      ],
+      [
+        "突尼斯伊什克尔国家公园影响鹭类觅食行为的环境因素（Waterbirds 2016）",
+        "https://complete.bioone.org/journals/waterbirds/volume-39/issue-1/063.039.0112/Environmental-Factors-Affecting-the-Foraging-Behavior-of-Herons-in-Ichkeul/10.1675/063.039.0112.full"
+      ]
+    ],
+    "upd": "2026-12-16"
+  },
+  {
+    "aid": "REP-066",
+    "cn": "乌龟",
+    "alias": "中华草龟、金龟",
+    "en": "Reeves' turtle",
+    "sci": "Mauremys reevesii",
+    "cls": "爬行纲",
+    "ord": "龟鳖目",
+    "fam": "地龟科",
+    "range": "东亚：中国、朝鲜半岛和日本",
+    "env": "半水栖，淡水生境",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "濒危（EN，自2011年）",
+    "cn_protect": "国家二级（仅野外种群，据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "乌龟胚胎与性腺发育的时间进程（Scientific Reports 2022）",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9270433/"
+      ],
+      [
+        "湖北蕲春乌龟的巢址选择与筑巢行为（PMC12207484）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12207484"
+      ]
+    ],
+    "upd": "2026-12-16"
+  },
+  {
+    "aid": "FIS-064",
+    "cn": "草鱼",
+    "alias": "鲩",
+    "en": "Grass carp",
+    "sci": "Ctenopharyngodon idella",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲤形目",
+    "fam": "鲤科",
+    "range": "原产东亚，现已广泛引入世界各地",
+    "env": "江河、湖泊",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "幼鱼肉食，成鱼以水草为主",
+    "iucn": "资料不详",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "草鱼基因组揭示其演化与素食适应（Nature Genetics 2015，中国科学院西双版纳热带植物园存档）",
+        "https://ir.xtbg.ac.cn/bitstream/353005/9088/2/The%20draft%20genome%20of%20the%20grass%20carp%20%28Ctenopharyngodon%20idellus%29%20provides%20insights%20into%20its%20evolution%20and%20vegetarian%20adaptation.pdf"
+      ],
+      [
+        "草鱼由肉食向草食转变的转录组分析（BMC Genomics 2015）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4307112"
+      ]
+    ],
+    "upd": "2026-12-16"
+  },
+  {
+    "aid": "AMP-064",
+    "cn": "泽蛙",
+    "alias": "稻田蛙",
+    "en": "Indian rice frog",
+    "sci": "Fejervarya limnocharis",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "叉舌蛙科",
+    "range": "亚洲广布（含中国台湾等地；中国大陆种群常被归为泽陆蛙 F. multistriata）",
+    "env": "稻田、沼泽，也能在沿海半咸水中繁殖",
+    "size": "中型蛙类",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "Fejervarya limnocharis（AmphibiaWeb，加州大学伯克利分校）",
+        "https://amphibiaweb.org/species/4770"
+      ],
+      [
+        "盐度对半咸水泽蛙蝌蚪存活、生长、发育和变态的影响（Zoological Science 2009）",
+        "https://complete.bioone.org/journals/zoological-science/volume-26/issue-7/zsj.26.476/Effects-of-Salinity-on-the-Survival-Growth-Development-and-Metamorphosis/10.2108/zsj.26.476.full"
+      ]
+    ],
+    "upd": "2026-12-16"
+  },
+  {
+    "aid": "INS-066",
+    "cn": "斑衣蜡蝉",
+    "alias": "花姑娘、椿皮蜡蝉",
+    "en": "Spotted lanternfly",
+    "sci": "Lycorma delicatula",
+    "cls": "昆虫纲",
+    "ord": "半翅目",
+    "fam": "蜡蝉科",
+    "range": "原产中国、印度和越南；2014年起入侵美国",
+    "env": "林地、果园和葡萄园",
+    "size": "资料不详",
+    "life": "一年一代，以卵越冬",
+    "diet": "吸食植物韧皮部汁液，偏好臭椿",
+    "iucn": "未评估（NE）",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "Spotted Lanternfly（佛罗里达大学食品与农业科学研究所）",
+        "https://ask.ifas.ufl.edu/publication/IN1220"
+      ],
+      [
+        "寄主植物对斑衣蜡蝉若虫龄期和体重的影响（Frontiers in Insect Science 2023）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10926472"
+      ]
+    ],
+    "upd": "2026-12-16"
+  },
+  {
+    "aid": "KIN-001",
+    "cn": "叉刺动吻虫（暂译）",
+    "alias": "泥龙",
+    "en": "Mud dragon",
+    "sci": "Echinoderes spinifurca",
+    "cls": "动吻动物纲（暂译）",
+    "ord": "Cyclorhagida（中文目名资料不详）",
+    "fam": "Echinoderidae（中文科名资料不详）",
+    "range": "资料不详",
+    "env": "海底泥沙中的小型底栖动物",
+    "size": "动吻动物现生种体长约1毫米或更小",
+    "life": "资料不详",
+    "diet": "动吻动物以硅藻或泥中有机物为食",
+    "iucn": "未评估（NE）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "泥龙的神经解剖：刺动吻虫属神经系统的激光共聚焦研究（BMC Evolutionary Biology 2019）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6454755"
+      ],
+      [
+        "刺动吻虫属的比较肌肉解剖（Frontiers in Zoology 2014）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4021568"
+      ]
+    ],
+    "upd": "2026-12-16"
   }
 ]

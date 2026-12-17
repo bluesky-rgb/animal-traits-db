@@ -315,6 +315,10 @@
         [
           "第64批：新增 8 种（猪獾、中华鬣羚、红嘴蓝鹊、多疣壁虎、泥鳅、中华蟾蜍、黑翅土白蚁、鳞皮腹毛虫），32 条特点",
           true
+        ],
+        [
+          "第65批：新增 8 种（赤腹松鼠、豪猪、白鹭、乌龟、草鱼、泽蛙、斑衣蜡蝉、叉刺动吻虫），32 条特点",
+          true
         ]
       ]
     },
@@ -388,7 +392,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 120,
+      "target": 122,
       "batch": 1,
       "candidates": [
         [
@@ -870,6 +874,14 @@
         [
           "中华鬣羚",
           "Capricornis milneedwardsii"
+        ],
+        [
+          "赤腹松鼠",
+          "Callosciurus erythraeus"
+        ],
+        [
+          "豪猪",
+          "Hystrix brachyura"
         ]
       ]
     },
@@ -878,7 +890,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 65,
+      "target": 66,
       "batch": 2,
       "candidates": [
         [
@@ -1136,6 +1148,10 @@
         [
           "红嘴蓝鹊",
           "Urocissa erythroryncha"
+        ],
+        [
+          "白鹭",
+          "Egretta garzetta"
         ]
       ]
     },
@@ -1144,7 +1160,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 65,
+      "target": 66,
       "batch": 2,
       "candidates": [
         [
@@ -1402,6 +1418,10 @@
         [
           "多疣壁虎",
           "Gekko japonicus"
+        ],
+        [
+          "乌龟",
+          "Mauremys reevesii"
         ]
       ]
     },
@@ -1415,7 +1435,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 63,
+      "target": 64,
       "batch": 3,
       "candidates": [
         [
@@ -1669,6 +1689,10 @@
         [
           "泥鳅",
           "Misgurnus anguillicaudatus"
+        ],
+        [
+          "草鱼",
+          "Ctenopharyngodon idella"
         ]
       ]
     },
@@ -1677,7 +1701,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 63,
+      "target": 64,
       "batch": 3,
       "candidates": [
         [
@@ -1931,6 +1955,10 @@
         [
           "中华蟾蜍",
           "Bufo gargarizans"
+        ],
+        [
+          "泽蛙",
+          "Fejervarya limnocharis"
         ]
       ]
     },
@@ -1939,7 +1967,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 65,
+      "target": 66,
       "batch": 4,
       "candidates": [
         [
@@ -2201,6 +2229,10 @@
         [
           "黑翅土白蚁",
           "Odontotermes formosanus"
+        ],
+        [
+          "斑衣蜡蝉",
+          "Lycorma delicatula"
         ]
       ]
     },
@@ -2315,9 +2347,10 @@
         "钙质海绵纲",
         "十字水母纲",
         "帚虫纲（暂译）",
-        "腹毛动物纲（暂译）"
+        "腹毛动物纲（暂译）",
+        "动吻动物纲（暂译）"
       ],
-      "target": 64,
+      "target": 65,
       "batch": 5,
       "candidates": [
         [
@@ -2571,6 +2604,10 @@
         [
           "鳞皮腹毛虫（暂译）",
           "Lepidodermella squamata"
+        ],
+        [
+          "叉刺动吻虫（暂译）",
+          "Echinoderes spinifurca"
         ]
       ]
     }
