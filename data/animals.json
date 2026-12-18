@@ -16593,7 +16593,7 @@
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC3514880"
       ],
       [
-        "亚洲野生与家养双峰驼的全基因组测序（Communications Biology 2020，PMC6946651）",
+        "亚洲野生与家养双峰驼的全基因组测序（PMC6946651）",
         "https://pmc.ncbi.nlm.nih.gov/articles/6946651"
       ]
     ],
@@ -16611,7 +16611,7 @@
     "range": "蒙古南部和中国西北（内蒙古、新疆、青海、甘肃、宁夏）",
     "env": "长有低矮灌丛的沙质谷地",
     "size": "头体长70—90毫米，尾长150—162毫米",
-    "life": "资料不详（跳鼠平均寿命2—3年）",
+    "life": "资料不详",
     "diet": "昆虫",
     "iucn": "资料不详",
     "cn_protect": "资料不详（未能核对2021年名录原文）",
@@ -16638,7 +16638,7 @@
     "fam": "沙鸡科",
     "range": "中亚：从乌兹别克斯坦向东到中国西北和蒙古的半荒漠与草原",
     "env": "半荒漠和干旱草原",
-    "size": "体长30—41厘米",
+    "size": "资料不详",
     "life": "资料不详",
     "diet": "以干燥的种子为主",
     "iucn": "无危（LC）",
@@ -16666,14 +16666,14 @@
     "fam": "蚺科",
     "range": "从伊朗经中亚南部到中国西部和蒙古",
     "env": "开阔草原、沙丘和荒漠",
-    "size": "沙蟒属中体型较大的种类",
+    "size": "资料不详",
     "life": "资料不详",
-    "diet": "小型鸟类、荒漠蜥蜴等小型动物",
+    "diet": "资料不详",
     "iucn": "资料不详",
     "cn_protect": "资料不详（未能核对2021年名录原文）",
     "src": [
       [
-        "中乌兹别克斯坦的两栖爬行动物（Amphibian & Reptile Conservation 2017，Plazi 存档）",
+        "中乌兹别克斯坦的两栖爬行动物（Plazi 存档）",
         "https://treatment.plazi.org/GgServer/html/D14EC77B0522FFAEFF5AF9397D04AFF4"
       ],
       [
@@ -16705,7 +16705,7 @@
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC4835728"
       ],
       [
-        "亚洲龙鱼全基因组测序与辐鳍鱼演化（Genome Biology and Evolution 2015，PMC4684697）",
+        "亚洲龙鱼全基因组测序与辐鳍鱼演化（PMC4684697）",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC4684697"
       ]
     ],
@@ -16729,7 +16729,7 @@
     "cn_protect": "资料不详（中国分布的绿蟾蜍类多属该复合群其他种）",
     "src": [
       [
-        "绿蟾蜍卵和蝌蚪的耐盐性（Alytes 2019，隆德大学）",
+        "绿蟾蜍卵和蝌蚪的耐盐性（隆德大学）",
         "https://lup.lub.lu.se/record/10960f84-8652-44cc-aabc-97b4fc49ccfa"
       ],
       [
@@ -16786,7 +16786,7 @@
     "src": [
       [
         "Proturans Protura spp.（佛罗里达大学食品与农业科学研究所）",
-        "https://edis.ifas.ufl.edu/publication/IN200/pdf"
+        "https://ask.ifas.ufl.edu/publication/IN200"
       ],
       [
         "原尾纲生态学概要（Revue suisse de Zoologie 2019）",
