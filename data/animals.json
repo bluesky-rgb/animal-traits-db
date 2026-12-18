@@ -17690,5 +17690,229 @@
       ]
     ],
     "upd": "2026-12-18"
+  },
+  {
+    "aid": "MAM-145",
+    "cn": "豺",
+    "alias": "亚洲野犬",
+    "en": "Dhole",
+    "sci": "Cuon alpinus",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "犬科",
+    "range": "中亚、南亚、东亚和东南亚",
+    "env": "森林；常在林间道路、河床和空地休息",
+    "size": "头体长约90厘米，尾长40—45厘米，肩高约50厘米",
+    "life": "野外平均约10年",
+    "diet": "高度肉食：鹿、野猪、野山羊等",
+    "iucn": "濒危（EN）",
+    "cn_protect": "国家一级（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "Cuon alpinus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/cuon_alpinus"
+      ],
+      [
+        "Dhole（史密森“生命的运动”项目）",
+        "https://movementoflife.si.edu/species/dhole/"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "MAM-146",
+    "cn": "水鹿",
+    "alias": "",
+    "en": "Sambar",
+    "sci": "Rusa unicolor",
+    "cls": "哺乳纲",
+    "ord": "偶蹄目",
+    "fam": "鹿科",
+    "range": "印度、斯里兰卡、缅甸、中国南部、台湾、东南亚至婆罗洲、苏门答腊和爪哇",
+    "env": "森林；也被引入澳大利亚等地",
+    "size": "东方最大的鹿；初生幼崽约10千克",
+    "life": "野外平均约20年，圈养超过26年",
+    "diet": "植食：草、草本、灌木和嫩叶等",
+    "iucn": "易危（VU）",
+    "cn_protect": "国家二级（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "Rusa unicolor（Mammalian Species 2011，美国地质调查局）",
+        "https://pubs.usgs.gov/publication/70154920"
+      ],
+      [
+        "Rusa unicolor（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Rusa_unicolor"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "AVE-078",
+    "cn": "中华凤头燕鸥",
+    "alias": "",
+    "en": "Chinese crested tern",
+    "sci": "Thalasseus bernsteini",
+    "cls": "鸟纲",
+    "ord": "鸻形目",
+    "fam": "鸥科",
+    "range": "繁殖地限于东海和黄海沿岸岛屿（浙江、福建马祖等）",
+    "env": "近海岛屿，与大凤头燕鸥混群繁殖",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "小型或幼年集群鱼类",
+    "iucn": "极危（CR）",
+    "cn_protect": "国家一级（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "东中国混群繁殖的中华凤头燕鸥繁殖生物学（Bird Conservation International 2011）",
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/D57491036428BB68A396F6A6FE24FE6C/S0959270910000547a.pdf/breeding_biology_of_chinese_crested_terns_in_mixed_species_colonies_in_eastern_china.pdf"
+      ],
+      [
+        "中华凤头燕鸥招引恢复项目（奥杜邦学会海鸟研究所）",
+        "https://seabirdinstitute.audubon.org/node/4646"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "REP-078",
+    "cn": "蓝尾石龙子",
+    "alias": "",
+    "en": "Blue-tailed skink",
+    "sci": "Plestiodon elegans",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "石龙子科",
+    "range": "中国等东亚地区",
+    "env": "资料不详",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "蓝尾石龙子尾部颜色的个体发育变化（Ecology and Evolution 2023，PMC10242887）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10242887"
+      ],
+      [
+        "两种石龙子的幼体与成体体色（Ecology and Evolution，PMC6636199 图1）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6636199/figure/ece35358-fig-0001"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "FIS-076",
+    "cn": "达氏鲟",
+    "alias": "长江鲟",
+    "en": "Yangtze sturgeon",
+    "sci": "Acipenser dabryanus",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲟形目",
+    "fam": "鲟科",
+    "range": "中国特有，现仅限长江流域，历史上也见于黄河流域",
+    "env": "淡水底层，通常水深8—10米",
+    "size": "可达2.5米，但通常小得多",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "野外灭绝（EW，2022年）",
+    "cn_protect": "国家一级（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "Sinosturio dabryanus（FishBase）",
+        "https://fishbase.org/summary/8737"
+      ],
+      [
+        "Dabry's sturgeon（维基百科）",
+        "https://en.wikipedia.org/wiki/Dabry%27s_sturgeon"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "AMP-076",
+    "cn": "中国瘰螈",
+    "alias": "",
+    "en": "Chinese warty newt",
+    "sci": "Paramesotriton chinensis",
+    "cls": "两栖纲",
+    "ord": "有尾目",
+    "fam": "蝾螈科",
+    "range": "中国特有：重庆至湖南、安徽、浙江、福建、广东和广西",
+    "env": "亚热带或热带湿润低地森林、河流和淡水沼泽",
+    "size": "雌性全长可达151毫米，雄性略短",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "无危（LC）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "瘰螈属列入附录的提案（CITES CoP18）",
+        "https://cites.org/sites/default/files/eng/cop/18/prop/020119_d/E-CoP18-Prop_draft-Paramesotriton-sppxx.pdf"
+      ],
+      [
+        "Paramesotriton chinensis（美国自然历史博物馆《世界两栖动物》）",
+        "https://amphibiansoftheworld.amnh.org/Amphibia/Caudata/Salamandridae/Pleurodelinae/Paramesotriton/Paramesotriton-chinensis"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "INS-078",
+    "cn": "中华虎甲",
+    "alias": "引路虫",
+    "en": "Chinese tiger beetle",
+    "sci": "Cicindela chinensis",
+    "cls": "昆虫纲",
+    "ord": "鞘翅目",
+    "fam": "虎甲科（也有资料归入步甲科）",
+    "range": "东亚",
+    "env": "地面开阔处；幼虫在地下竖直洞穴中",
+    "size": "幼虫体长15—22毫米",
+    "life": "资料不详",
+    "diet": "成虫和幼虫均为捕食性，幼虫常捕食蚂蚁",
+    "iucn": "未评估（NE）",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "中华虎甲幼虫两种视觉反应的行为分析（Journal of Comparative Physiology A 1998）",
+        "https://link.springer.com/doi/10.1007/s003590050178"
+      ],
+      [
+        "中华虎甲幼虫的距离估计（Journal of Experimental Biology 2001）",
+        "https://cob.silverchair.com/jeb/article-pdf/204/4/615/1240504/615.pdf"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "XEN-001",
+    "cn": "博氏异涡虫（暂译）",
+    "alias": "",
+    "en": "Xenoturbella",
+    "sci": "Xenoturbella bocki",
+    "cls": "异涡虫纲（暂译）",
+    "ord": "Xenoturbellida（中文目名资料不详）",
+    "fam": "Xenoturbellidae（中文科名资料不详）",
+    "range": "主要见于瑞典西海岸峡湾",
+    "env": "峡湾海底泥质沉积物",
+    "size": "小型",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "异涡虫基因组与早期动物演化（eLife 2024，PMC11521371）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11521371"
+      ],
+      [
+        "异涡虫研究综述（Zoological Letters 2015，PMC4657256）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4657256"
+      ]
+    ],
+    "upd": "2026-12-18"
   }
 ]

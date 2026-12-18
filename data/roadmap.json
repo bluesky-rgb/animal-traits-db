@@ -363,6 +363,10 @@
         [
           "第76批：新增 8 种（云豹、藏酋猴、黄腹角雉、滑鼠蛇、鳇、安吉小鲵、田鳖、罗斯科夫绿虫），32 条特点",
           true
+        ],
+        [
+          "第77批：新增 8 种（豺、水鹿、中华凤头燕鸥、蓝尾石龙子、达氏鲟、中国瘰螈、中华虎甲、博氏异涡虫），32 条特点",
+          true
         ]
       ]
     },
@@ -436,7 +440,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 144,
+      "target": 146,
       "batch": 1,
       "candidates": [
         [
@@ -1014,6 +1018,14 @@
         [
           "藏酋猴",
           "Macaca thibetana"
+        ],
+        [
+          "豺",
+          "Cuon alpinus"
+        ],
+        [
+          "水鹿",
+          "Rusa unicolor"
         ]
       ]
     },
@@ -1022,7 +1034,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 77,
+      "target": 78,
       "batch": 2,
       "candidates": [
         [
@@ -1328,6 +1340,10 @@
         [
           "黄腹角雉",
           "Tragopan caboti"
+        ],
+        [
+          "中华凤头燕鸥",
+          "Thalasseus bernsteini"
         ]
       ]
     },
@@ -1336,7 +1352,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 77,
+      "target": 78,
       "batch": 2,
       "candidates": [
         [
@@ -1642,6 +1658,10 @@
         [
           "滑鼠蛇",
           "Ptyas mucosa"
+        ],
+        [
+          "蓝尾石龙子",
+          "Plestiodon elegans"
         ]
       ]
     },
@@ -1655,7 +1675,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 75,
+      "target": 76,
       "batch": 3,
       "candidates": [
         [
@@ -1957,6 +1977,10 @@
         [
           "鳇",
           "Huso dauricus"
+        ],
+        [
+          "达氏鲟",
+          "Acipenser dabryanus"
         ]
       ]
     },
@@ -1965,7 +1989,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 75,
+      "target": 76,
       "batch": 3,
       "candidates": [
         [
@@ -2267,6 +2291,10 @@
         [
           "安吉小鲵",
           "Hynobius amjiensis"
+        ],
+        [
+          "中国瘰螈",
+          "Paramesotriton chinensis"
         ]
       ]
     },
@@ -2275,7 +2303,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 77,
+      "target": 78,
       "batch": 4,
       "candidates": [
         [
@@ -2585,6 +2613,10 @@
         [
           "田鳖",
           "Lethocerus deyrollei"
+        ],
+        [
+          "中华虎甲",
+          "Cicindela chinensis"
         ]
       ]
     },
@@ -2711,9 +2743,10 @@
         "颚口动物纲（暂译）",
         "微颚动物纲（暂译）",
         "真环口纲（暂译）",
-        "无腔动物纲（暂译）"
+        "无腔动物纲（暂译）",
+        "异涡虫纲（暂译）"
       ],
-      "target": 76,
+      "target": 77,
       "batch": 5,
       "candidates": [
         [
@@ -3015,6 +3048,10 @@
         [
           "罗斯科夫绿虫（暂译）",
           "Symsagittifera roscoffensis"
+        ],
+        [
+          "博氏异涡虫（暂译）",
+          "Xenoturbella bocki"
         ]
       ]
     }
