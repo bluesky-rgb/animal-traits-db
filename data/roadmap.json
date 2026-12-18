@@ -359,6 +359,10 @@
         [
           "第75批：新增 8 种（白鱀豚、小爪水獭、勺嘴鹬、三线闭壳龟、川陕哲罗鲑、雷山髭蟾、雷氏萤、潘多拉共生虫），32 条特点",
           true
+        ],
+        [
+          "第76批：新增 8 种（云豹、藏酋猴、黄腹角雉、滑鼠蛇、鳇、安吉小鲵、田鳖、罗斯科夫绿虫），32 条特点",
+          true
         ]
       ]
     },
@@ -432,7 +436,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 142,
+      "target": 144,
       "batch": 1,
       "candidates": [
         [
@@ -1002,6 +1006,14 @@
         [
           "小爪水獭",
           "Aonyx cinereus"
+        ],
+        [
+          "云豹",
+          "Neofelis nebulosa"
+        ],
+        [
+          "藏酋猴",
+          "Macaca thibetana"
         ]
       ]
     },
@@ -1010,7 +1022,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 76,
+      "target": 77,
       "batch": 2,
       "candidates": [
         [
@@ -1312,6 +1324,10 @@
         [
           "勺嘴鹬",
           "Calidris pygmaea"
+        ],
+        [
+          "黄腹角雉",
+          "Tragopan caboti"
         ]
       ]
     },
@@ -1320,7 +1336,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 76,
+      "target": 77,
       "batch": 2,
       "candidates": [
         [
@@ -1622,6 +1638,10 @@
         [
           "三线闭壳龟",
           "Cuora trifasciata"
+        ],
+        [
+          "滑鼠蛇",
+          "Ptyas mucosa"
         ]
       ]
     },
@@ -1635,7 +1655,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 74,
+      "target": 75,
       "batch": 3,
       "candidates": [
         [
@@ -1933,6 +1953,10 @@
         [
           "川陕哲罗鲑",
           "Hucho bleekeri"
+        ],
+        [
+          "鳇",
+          "Huso dauricus"
         ]
       ]
     },
@@ -1941,7 +1965,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 74,
+      "target": 75,
       "batch": 3,
       "candidates": [
         [
@@ -2239,6 +2263,10 @@
         [
           "雷山髭蟾",
           "Leptobrachium leishanense"
+        ],
+        [
+          "安吉小鲵",
+          "Hynobius amjiensis"
         ]
       ]
     },
@@ -2247,7 +2275,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 76,
+      "target": 77,
       "batch": 4,
       "candidates": [
         [
@@ -2553,6 +2581,10 @@
         [
           "雷氏萤（暂译）",
           "Aquatica leii"
+        ],
+        [
+          "田鳖",
+          "Lethocerus deyrollei"
         ]
       ]
     },
@@ -2678,9 +2710,10 @@
         "原尾纲",
         "颚口动物纲（暂译）",
         "微颚动物纲（暂译）",
-        "真环口纲（暂译）"
+        "真环口纲（暂译）",
+        "无腔动物纲（暂译）"
       ],
-      "target": 75,
+      "target": 76,
       "batch": 5,
       "candidates": [
         [
@@ -2978,6 +3011,10 @@
         [
           "潘多拉共生虫（暂译）",
           "Symbion pandora"
+        ],
+        [
+          "罗斯科夫绿虫（暂译）",
+          "Symsagittifera roscoffensis"
         ]
       ]
     }

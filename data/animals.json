@@ -17466,5 +17466,229 @@
       ]
     ],
     "upd": "2026-12-18"
+  },
+  {
+    "aid": "MAM-143",
+    "cn": "云豹",
+    "alias": "",
+    "en": "Clouded leopard",
+    "sci": "Neofelis nebulosa",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "猫科",
+    "range": "尼泊尔、孟加拉国、印度东北部经中南半岛至中国南部；台湾种群已灭绝",
+    "env": "森林，高度树栖",
+    "size": "资料不详",
+    "life": "平均12—15年，圈养可达17年",
+    "diet": "哺乳动物，包括有蹄类、灵长类和啮齿类",
+    "iucn": "易危（VU）",
+    "cn_protect": "国家一级（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "Clouded leopard（史密森国家动物园）",
+        "https://nationalzoo.si.edu/animals/clouded-leopard"
+      ],
+      [
+        "Clouded Leopard 资料（丹佛动物园）",
+        "https://denverzoo.org/wp-content/uploads/2018/09/Clouded-Leopard.pdf"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "MAM-144",
+    "cn": "藏酋猴",
+    "alias": "",
+    "en": "Tibetan macaque",
+    "sci": "Macaca thibetana",
+    "cls": "哺乳纲",
+    "ord": "灵长目",
+    "fam": "猴科",
+    "range": "中国东部和中部",
+    "env": "山地",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "国家二级（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "雄性藏酋猴对“桥接”婴猴的选择（Current Zoology，PMC5055545）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5055545"
+      ],
+      [
+        "黄山藏酋猴的社会与生活史（Springer 2020）",
+        "https://link.springer.com/chapter/10.1007/978-3-030-27920-2_2"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "AVE-077",
+    "cn": "黄腹角雉",
+    "alias": "",
+    "en": "Cabot's tragopan",
+    "sci": "Tragopan caboti",
+    "cls": "鸟纲",
+    "ord": "鸡形目",
+    "fam": "雉科",
+    "range": "中国东南部特有：浙江、福建、江西、湖南、广西、广东的山地",
+    "env": "常绿阔叶林和针阔混交林",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以地面的根、嫩芽、芽苞、花、果实和种子为主",
+    "iucn": "易危（VU）",
+    "cn_protect": "国家一级（据研究文献）",
+    "src": [
+      [
+        "黄腹角雉物种概况（国际鸟盟）",
+        "https://datazone.birdlife.org/species/factsheet/cabots-tragopan-tragopan-caboti/text"
+      ],
+      [
+        "为黄腹角雉提供人工巢台（Oryx 2005）",
+        "https://cambridge.org/core/services/aop-cambridge-core/content/view/S0030605305000396"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "REP-077",
+    "cn": "滑鼠蛇",
+    "alias": "",
+    "en": "Oriental rat snake",
+    "sci": "Ptyas mucosa",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "游蛇科",
+    "range": "南亚和东南亚广布，西至伊朗、土库曼斯坦",
+    "env": "森林、农田和人类居住地附近等多种生境，海拔0—4000米",
+    "size": "最长记录3.7米",
+    "life": "资料不详",
+    "diet": "泛化捕食者：蛙、蛇、鼠、蜥蜴等",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "西爪哇商业捕获滑鼠蛇的性二型与繁殖生物学（Australian Journal of Zoology，CSIRO）",
+        "https://publish.csiro.au/ZO/fulltext/ZO23030"
+      ],
+      [
+        "滑鼠蛇的同类相食（Herpetology Notes 2023，印度科学研究所存档）",
+        "https://eprints.iisc.ac.in/83596/1/her_not_16_661-663_2023.pdf"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "FIS-075",
+    "cn": "鳇",
+    "alias": "达氏鳇",
+    "en": "Kaluga",
+    "sci": "Huso dauricus",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲟形目",
+    "fam": "鲟科",
+    "range": "黑龙江（阿穆尔河）流域特有，从河口到上游及大支流和湖泊",
+    "env": "主要在淡水，部分时间在河口和海中（半溯河洄游）",
+    "size": "可超过5.6米、1000千克",
+    "life": "资料不详",
+    "diet": "主动捕食鱼类，如胡瓜鱼、鲑和鲱",
+    "iucn": "极危（CR）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "黑龙江特有鲟类：鳇和史氏鲟（Environmental Biology of Fishes 1997，Springer）",
+        "https://link.springer.com/chapter/10.1007/0-306-46854-9_13"
+      ],
+      [
+        "Kaluga Sturgeon（美国国家海洋渔业局）",
+        "https://www.fisheries.noaa.gov/species/kaluga-sturgeon"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "AMP-075",
+    "cn": "安吉小鲵",
+    "alias": "",
+    "en": "Anji salamander",
+    "sci": "Hynobius amjiensis",
+    "cls": "两栖纲",
+    "ord": "有尾目",
+    "fam": "小鲵科",
+    "range": "浙江安吉龙王山顶（模式产地）",
+    "env": "海拔约1300米的泥炭藓沼泽",
+    "size": "成体全长153—166毫米",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "濒危（EN）",
+    "cn_protect": "国家一级（据研究文献）",
+    "src": [
+      [
+        "Hynobius amjiensis（AmphibiaWeb，加州大学伯克利分校）",
+        "https://amphibiaweb.org/species/3879"
+      ],
+      [
+        "胚前期观察揭示安吉小鲵独特的繁殖策略（Animals 2024，PMC11505314）",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11505314/"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "INS-077",
+    "cn": "田鳖",
+    "alias": "",
+    "en": "Giant water bug",
+    "sci": "Lethocerus deyrollei",
+    "cls": "昆虫纲",
+    "ord": "半翅目",
+    "fam": "负子蝽科",
+    "range": "东亚",
+    "env": "水生植物茂密的静水",
+    "size": "体长4.8—6.5厘米",
+    "life": "资料不详",
+    "diet": "捕食性",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "田鳖的雄虫护卵行为（Journal of Ethology 1988）",
+        "https://link.springer.com/doi/10.1007/BF02350877"
+      ],
+      [
+        "田鳖雌虫的毁卵行为与雄虫的护卵（Journal of Ethology 1991）",
+        "https://link.springer.com/doi/10.1007/BF02350293"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "ACO-001",
+    "cn": "罗斯科夫绿虫（暂译）",
+    "alias": "",
+    "en": "Roscoff worm",
+    "sci": "Symsagittifera roscoffensis",
+    "cls": "无腔动物纲（暂译）",
+    "ord": "无腔目 Acoela",
+    "fam": "Convolutidae（中文科名资料不详）",
+    "range": "东北大西洋沿岸，从英国威尔士到葡萄牙",
+    "env": "潮间带沙滩上的小水洼",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "依靠体内共生藻类的光合作用获得营养",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "光共生海洋虫的野外环境与分子鉴定（Symbiosis 2024，斯旺西大学）",
+        "https://cronfa.swan.ac.uk/Record/cronfa65190"
+      ],
+      [
+        "奇妙的无腔动物罗斯科夫绿虫：从光共生到脑再生（PMC4183113）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4183113"
+      ]
+    ],
+    "upd": "2026-12-18"
   }
 ]
