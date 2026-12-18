@@ -17242,5 +17242,229 @@
       ]
     ],
     "upd": "2026-12-17"
+  },
+  {
+    "aid": "MAM-141",
+    "cn": "白鱀豚",
+    "alias": "长江白鱀豚、白鳍豚",
+    "en": "Baiji",
+    "sci": "Lipotes vexillifer",
+    "cls": "哺乳纲",
+    "ord": "鲸目（偶蹄目鲸下目）",
+    "fam": "白鱀豚科",
+    "range": "仅见于长江中下游干流及相邻的钱塘江",
+    "env": "淡水，完全生活在河流中",
+    "size": "资料不详",
+    "life": "资料不详（唯一圈养个体“淇淇”存活22年）",
+    "diet": "资料不详",
+    "iucn": "极危（可能已灭绝）",
+    "cn_protect": "国家一级（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "2006年长江白鱀豚调查：可能已灭绝（Biology Letters 2007，PMC2391192）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2391192"
+      ],
+      [
+        "白鱀豚：为什么这种灭绝的江豚仍然重要（伦敦自然历史博物馆）",
+        "https://www.nhm.ac.uk/discover/baiji-why-this-extinct-river-dolphin-still-matters.html"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "MAM-142",
+    "cn": "小爪水獭",
+    "alias": "亚洲小爪水獭",
+    "en": "Asian small-clawed otter",
+    "sci": "Aonyx cinereus",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "鼬科",
+    "range": "南亚和东南亚，北至中国南部",
+    "env": "溪流、湿地和稻田等水域",
+    "size": "13种水獭中体型最小",
+    "life": "资料不详",
+    "diet": "甲壳类、贝类等，用灵巧的前爪取食",
+    "iucn": "易危（VU）",
+    "cn_protect": "国家二级（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "水獭“抛石子”行为的驱动因素与功能（Royal Society Open Science 2020，PMC7277247）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7277247"
+      ],
+      [
+        "小爪水獭对新工具的灵活使用（International Journal of Comparative Psychology，加州大学 eScholarship）",
+        "https://journalpub.escholarship.org/uclapsych_ijcp/article/5405/galley/3257/download"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "AVE-076",
+    "cn": "勺嘴鹬",
+    "alias": "",
+    "en": "Spoon-billed sandpiper",
+    "sci": "Calidris pygmaea",
+    "cls": "鸟纲",
+    "ord": "鸻形目",
+    "fam": "鹬科",
+    "range": "繁殖于白令海沿岸的俄罗斯楚科奇，越冬于中国南部、东南亚和孟加拉国",
+    "env": "沿海泥滩",
+    "size": "翼长98—106毫米，嘴长19—24毫米",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "极危（CR）",
+    "cn_protect": "国家一级（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "勺嘴鹬全球种群数量的首次正式估计（Oryx 2016）",
+        "https://cambridge.org/core/services/aop-cambridge-core/content/view/S0030605316000806"
+      ],
+      [
+        "评估“人工育雏”对勺嘴鹬的影响（Diversity 2023）",
+        "https://mdpi.com/1424-2818/15/4/584"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "REP-076",
+    "cn": "三线闭壳龟",
+    "alias": "金钱龟、金头龟、红肚龟",
+    "en": "Golden coin turtle",
+    "sci": "Cuora trifasciata",
+    "cls": "爬行纲",
+    "ord": "龟鳖目",
+    "fam": "地龟科",
+    "range": "曾分布于中国南部（福建、广东、广西、海南、香港）及越南北部、老挝、缅甸；野外现在主要只知见于香港",
+    "env": "低至中海拔森林中的溪流和溪岸；半水栖",
+    "size": "背甲长20—32厘米（香港个体平均约15厘米）",
+    "life": "圈养约30年",
+    "diet": "杂食：蠕虫、蛙、蟹、果实、植物和腐肉",
+    "iucn": "极危（CR）",
+    "cn_protect": "国家一级（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "Chinese three-striped box turtle（史密森国家动物园）",
+        "https://nationalzoo.si.edu/animals/chinese-three-striped-box-turtle"
+      ],
+      [
+        "Cuora trifasciata（香港大学生物科学学院香港爬行动物）",
+        "https://biosch.hku.hk/ecology/hkreptiles/turtle/Cuora_trifasciata.html"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "FIS-074",
+    "cn": "川陕哲罗鲑",
+    "alias": "虎嘉鱼",
+    "en": "Sichuan taimen",
+    "sci": "Hucho bleekeri",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲑形目",
+    "fam": "鲑科",
+    "range": "长江流域特有：四川大渡河、岷江上游，青海玛可河，陕西秦岭太白河等汉江上游支流",
+    "env": "海拔1000米以上、水温低、含氧高的清澈河流",
+    "size": "资料不详（文献记载最大可达2米）",
+    "life": "资料不详",
+    "diet": "肉食性",
+    "iucn": "极危（CR）",
+    "cn_protect": "国家一级（2021年，据研究文献）",
+    "src": [
+      [
+        "环境DNA检测秦岭川陕哲罗鲑残存种群（Fishes 2023）",
+        "https://mdpi.com/2410-3888/8/12/570"
+      ],
+      [
+        "用全基因组SNP估计川陕哲罗鲑隔离种群的近交水平（Ecology and Evolution，PMC7029085）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7029085"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "AMP-074",
+    "cn": "雷山髭蟾",
+    "alias": "",
+    "en": "Leishan moustache toad",
+    "sci": "Leptobrachium leishanense",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "角蟾科",
+    "range": "中国贵州（雷山）等地",
+    "env": "山区溪流",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "雷山髭蟾婚刺的基因组与转录组研究（Nature Communications 2019，PMC6895153）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6895153"
+      ],
+      [
+        "髭蟾婚刺种间差异的泛基因组研究（Genome Research）",
+        "https://genome.cshlp.org/content/36/11/2278"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "INS-076",
+    "cn": "雷氏萤（暂译）",
+    "alias": "水生萤火虫",
+    "en": "Aquatic firefly",
+    "sci": "Aquatica leii",
+    "cls": "昆虫纲",
+    "ord": "鞘翅目",
+    "fam": "萤科",
+    "range": "中国",
+    "env": "稻田等水域；幼虫水生",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "未评估（NE）",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "雷氏萤基因组与成虫发光器发育（Nature Communications 2024，PMC10914744）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10914744/"
+      ],
+      [
+        "水生萤火虫属概述与中国新记录（Insects，PMC10817006）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10817006"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "CYC-001",
+    "cn": "潘多拉共生虫（暂译）",
+    "alias": "",
+    "en": "Symbion pandora",
+    "sci": "Symbion pandora",
+    "cls": "真环口纲（暂译）",
+    "ord": "Symbiida（中文目名资料不详）",
+    "fam": "Symbiidae（中文科名资料不详）",
+    "range": "北半球海域，随宿主挪威海螯虾分布",
+    "env": "附着在挪威海螯虾的口器刚毛上",
+    "size": "宽不足0.5毫米；取食阶段长约347微米",
+    "life": "资料不详",
+    "diet": "滤食宿主进食时散落的食物碎屑",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "环口动物是一个与内肛动物相近的新门（Nature 1995）",
+        "https://www.nature.com/articles/378711a0"
+      ],
+      [
+        "Cycliophora（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Cycliophora/"
+      ]
+    ],
+    "upd": "2026-12-18"
   }
 ]
