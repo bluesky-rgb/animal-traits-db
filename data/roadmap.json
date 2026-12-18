@@ -351,6 +351,10 @@
         [
           "第73批：新增 8 种（黑麂、白唇鹿、中华秋沙鸭、变色树蜥、刀鲚、镇海棘螈、金斑喙凤蝶、奇异颚口虫），32 条特点",
           true
+        ],
+        [
+          "第74批：新增 8 种（高黎贡白眉长臂猿、赤斑羚、白鹤、四爪陆龟、鲥、红瘰疣螈、双叉犀金龟、马氏微颚虫），32 条特点",
+          true
         ]
       ]
     },
@@ -424,7 +428,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 138,
+      "target": 140,
       "batch": 1,
       "candidates": [
         [
@@ -978,6 +982,14 @@
         [
           "白唇鹿",
           "Przewalskium albirostre"
+        ],
+        [
+          "高黎贡白眉长臂猿",
+          "Hoolock tianxing"
+        ],
+        [
+          "赤斑羚",
+          "Naemorhedus baileyi"
         ]
       ]
     },
@@ -986,7 +998,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 74,
+      "target": 75,
       "batch": 2,
       "candidates": [
         [
@@ -1280,6 +1292,10 @@
         [
           "中华秋沙鸭",
           "Mergus squamatus"
+        ],
+        [
+          "白鹤",
+          "Leucogeranus leucogeranus"
         ]
       ]
     },
@@ -1288,7 +1304,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 74,
+      "target": 75,
       "batch": 2,
       "candidates": [
         [
@@ -1582,6 +1598,10 @@
         [
           "变色树蜥",
           "Calotes versicolor"
+        ],
+        [
+          "四爪陆龟",
+          "Testudo horsfieldii"
         ]
       ]
     },
@@ -1595,7 +1615,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 72,
+      "target": 73,
       "batch": 3,
       "candidates": [
         [
@@ -1885,6 +1905,10 @@
         [
           "刀鲚",
           "Coilia nasus"
+        ],
+        [
+          "鲥",
+          "Tenualosa reevesii"
         ]
       ]
     },
@@ -1893,7 +1917,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 72,
+      "target": 73,
       "batch": 3,
       "candidates": [
         [
@@ -2183,6 +2207,10 @@
         [
           "镇海棘螈",
           "Echinotriton chinhaiensis"
+        ],
+        [
+          "红瘰疣螈",
+          "Tylototriton shanjing"
         ]
       ]
     },
@@ -2191,7 +2219,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 74,
+      "target": 75,
       "batch": 4,
       "candidates": [
         [
@@ -2489,6 +2517,10 @@
         [
           "金斑喙凤蝶",
           "Teinopalpus aureus"
+        ],
+        [
+          "双叉犀金龟",
+          "Trypoxylus dichotomus"
         ]
       ]
     },
@@ -2612,9 +2644,10 @@
         "尾腔纲",
         "少足纲",
         "原尾纲",
-        "颚口动物纲（暂译）"
+        "颚口动物纲（暂译）",
+        "微颚动物纲（暂译）"
       ],
-      "target": 73,
+      "target": 74,
       "batch": 5,
       "candidates": [
         [
@@ -2904,6 +2937,10 @@
         [
           "奇异颚口虫（暂译）",
           "Gnathostomula paradoxa"
+        ],
+        [
+          "马氏微颚虫（暂译）",
+          "Limnognathia maerski"
         ]
       ]
     }

@@ -17018,5 +17018,229 @@
       ]
     ],
     "upd": "2026-12-17"
+  },
+  {
+    "aid": "MAM-139",
+    "cn": "高黎贡白眉长臂猿",
+    "alias": "天行长臂猿",
+    "en": "Skywalker hoolock gibbon",
+    "sci": "Hoolock tianxing",
+    "cls": "哺乳纲",
+    "ord": "灵长目",
+    "fam": "长臂猿科",
+    "range": "缅甸东部和中国云南西南部（伊洛瓦底江—恩梅开江以东）",
+    "env": "森林林冠层",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "濒危（EN，描述者建议）",
+    "cn_protect": "国家一级（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "基于整合分类学的白眉长臂猿新种描述（American Journal of Primatology 2017，史密森学会）",
+        "https://profiles.si.edu/display/sro_141450"
+      ],
+      [
+        "Hoolock tianxing（哺乳动物多样性数据库）",
+        "https://mammaldiversity.org/taxon/1000726"
+      ]
+    ],
+    "upd": "2026-12-17"
+  },
+  {
+    "aid": "MAM-140",
+    "cn": "赤斑羚",
+    "alias": "红斑羚",
+    "en": "Red goral",
+    "sci": "Naemorhedus baileyi",
+    "cls": "哺乳纲",
+    "ord": "偶蹄目",
+    "fam": "牛科",
+    "range": "中国西藏东南部、云南西北部，以及印度东北部和缅甸北部",
+    "env": "海拔2000—4500米的陡峭多岩针叶林、灌丛和草甸",
+    "size": "头体长约100厘米，肩高约60厘米，体重20—30千克",
+    "life": "圈养约15年",
+    "diet": "植食",
+    "iucn": "易危（VU）",
+    "cn_protect": "国家一级（据《生物多样性》2021年文献所列）",
+    "src": [
+      [
+        "Nemorhaedus baileyi（《世界哺乳动物手册》第2卷，Plazi 存档）",
+        "https://tb.plazi.org/GgServer/html/03F5071399C9FF720371F5DFF854F4D5"
+      ],
+      [
+        "中国有蹄类的分布与研究现状（生物多样性 2021）",
+        "https://www.biodiversity-science.net/CN/Y2021/V29/I5/668"
+      ]
+    ],
+    "upd": "2026-12-17"
+  },
+  {
+    "aid": "AVE-075",
+    "cn": "白鹤",
+    "alias": "",
+    "en": "Siberian crane",
+    "sci": "Leucogeranus leucogeranus",
+    "cls": "鸟纲",
+    "ord": "鹤形目",
+    "fam": "鹤科",
+    "range": "东部种群繁殖于俄罗斯雅库特，越冬于中国鄱阳湖",
+    "env": "浅水湿地；近年也到草地和农田觅食",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "越冬期传统食物为苦草冬芽（块茎）",
+    "iucn": "极危（CR）",
+    "cn_protect": "国家一级（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "白鹤觅食生境转变的驱动因素（Ecology and Evolution 2020，PMC7593143）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7593143"
+      ],
+      [
+        "沉水植物崩溃对鄱阳湖四种鹤食性的影响（Frontiers in Zoology 2021，PMC8130136）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8130136"
+      ]
+    ],
+    "upd": "2026-12-17"
+  },
+  {
+    "aid": "REP-075",
+    "cn": "四爪陆龟",
+    "alias": "中亚陆龟、俄罗斯陆龟",
+    "en": "Central Asian tortoise",
+    "sci": "Testudo horsfieldii",
+    "cls": "爬行纲",
+    "ord": "龟鳖目",
+    "fam": "陆龟科",
+    "range": "中亚至阿富汗、巴基斯坦（中国新疆有分布）",
+    "env": "干旱草原和多沙地带",
+    "size": "背甲长13—25厘米，雌性较大",
+    "life": "资料不详",
+    "diet": "草本和多汁植物",
+    "iucn": "易危（VU，IUCN 2.3 标准）",
+    "cn_protect": "国家一级（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "Russian tortoise（生命大百科）",
+        "https://eol.org/pages/452960/articles"
+      ],
+      [
+        "Russian tortoise（维基百科）",
+        "https://en.wikipedia.org/wiki/Russian_tortoise"
+      ]
+    ],
+    "upd": "2026-12-17"
+  },
+  {
+    "aid": "FIS-073",
+    "cn": "鲥",
+    "alias": "鲥鱼",
+    "en": "Reeves shad",
+    "sci": "Tenualosa reevesii",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲱形目",
+    "fam": "鲱科（FishBase 现归 Dorosomatidae）",
+    "range": "中国沿海至东南亚，曾溯长江等河流产卵",
+    "env": "海洋、河口和淡水；溯河洄游",
+    "size": "最大全长61.6厘米，常见40厘米，最大体重5千克",
+    "life": "最长记录8年",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "Tenualosa reevesii（FishBase）",
+        "https://fishbase.se/summary/1598"
+      ],
+      [
+        "长江白鱀豚、白鲟和鲥的最后目击记录（PLoS ONE，PMC3362568）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3362568"
+      ]
+    ],
+    "upd": "2026-12-17"
+  },
+  {
+    "aid": "AMP-073",
+    "cn": "红瘰疣螈",
+    "alias": "",
+    "en": "Mandarin newt",
+    "sci": "Tylototriton shanjing",
+    "cls": "两栖纲",
+    "ord": "有尾目",
+    "fam": "蝾螈科",
+    "range": "云南西部、中部和南部，怒江、澜沧江和元江流域的山区",
+    "env": "山区；繁殖期进入池塘或水坑",
+    "size": "全长可达20厘米",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "近危（NT，据有尾类网站）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "Tylototriton shanjing（AmphibiaWeb，加州大学伯克利分校）",
+        "https://amphibiaweb.org/species/4307"
+      ],
+      [
+        "疣螈属列入附录的提案（CITES CoP18）",
+        "https://cites.org/sites/default/files/eng/cop/18/prop/020119_d/E-CoP18-Prop_draft-Tylototriton-spp.pdf"
+      ]
+    ],
+    "upd": "2026-12-17"
+  },
+  {
+    "aid": "INS-075",
+    "cn": "双叉犀金龟",
+    "alias": "独角仙",
+    "en": "Japanese rhinoceros beetle",
+    "sci": "Trypoxylus dichotomus",
+    "cls": "昆虫纲",
+    "ord": "鞘翅目",
+    "fam": "金龟科",
+    "range": "东亚",
+    "env": "森林；雄虫在树液处争斗",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "成虫取食树液",
+    "iucn": "未评估（NE）",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "犀金龟性选择武器的条件依赖性生长（Integrative and Comparative Biology 2014，蒙大拿大学）",
+        "https://www.umt.edu/emlen-lab/documents/emlen-publications/johnsetal2014.pdf"
+      ],
+      [
+        "用新一代测序研究双叉犀金龟角的形成（美国国家科学基金会存档）",
+        "https://par.nsf.gov/servlets/purl/10330228"
+      ]
+    ],
+    "upd": "2026-12-17"
+  },
+  {
+    "aid": "MGN-001",
+    "cn": "马氏微颚虫（暂译）",
+    "alias": "",
+    "en": "Limnognathia",
+    "sci": "Limnognathia maerski",
+    "cls": "微颚动物纲（暂译）",
+    "ord": "Limnognathida（中文目名资料不详）",
+    "fam": "Limnognathiidae（中文科名资料不详）",
+    "range": "格陵兰迪斯科岛；后来在克罗泽群岛、英国等地也有发现",
+    "env": "淡水泉中的苔藓或沙中",
+    "size": "体长约100—150微米",
+    "life": "资料不详",
+    "diet": "细菌、蓝藻和硅藻",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "微颚动物肌肉系统的详细重建（Frontiers in Zoology 2014，PMC4333266）",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4333266/"
+      ],
+      [
+        "Micrognathozoa（Encyclopedia.com 收录的《格日梅克动物生活百科》）",
+        "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/micrognathozoa-jaw-animals"
+      ]
+    ],
+    "upd": "2026-12-17"
   }
 ]
