@@ -379,6 +379,10 @@
         [
           "第80批：新增 8 种（果子狸、大灵猫、仙八色鸫、铜蜓蜥、日本鳗鲡、中国雨蛙、中华剑角蝗、日本二胚虫），32 条特点",
           true
+        ],
+        [
+          "第81批：新增 8 种（黑叶猴、大足鼠耳蝠、白冠长尾雉、中华花龟、青鱼、黑斑肥螈、巨圆臀大蜓、大刺头虾），32 条特点",
+          true
         ]
       ]
     },
@@ -452,7 +456,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 152,
+      "target": 154,
       "batch": 1,
       "candidates": [
         [
@@ -1062,6 +1066,14 @@
         [
           "大灵猫",
           "Viverra zibetha"
+        ],
+        [
+          "黑叶猴",
+          "Trachypithecus francoisi"
+        ],
+        [
+          "大足鼠耳蝠",
+          "Myotis pilosus"
         ]
       ]
     },
@@ -1070,7 +1082,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 81,
+      "target": 82,
       "batch": 2,
       "candidates": [
         [
@@ -1392,6 +1404,10 @@
         [
           "仙八色鸫",
           "Pitta nympha"
+        ],
+        [
+          "白冠长尾雉",
+          "Syrmaticus reevesii"
         ]
       ]
     },
@@ -1400,7 +1416,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 81,
+      "target": 82,
       "batch": 2,
       "candidates": [
         [
@@ -1722,6 +1738,10 @@
         [
           "铜蜓蜥",
           "Sphenomorphus indicus"
+        ],
+        [
+          "中华花龟",
+          "Mauremys sinensis"
         ]
       ]
     },
@@ -1735,7 +1755,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 79,
+      "target": 80,
       "batch": 3,
       "candidates": [
         [
@@ -2053,6 +2073,10 @@
         [
           "日本鳗鲡",
           "Anguilla japonica"
+        ],
+        [
+          "青鱼",
+          "Mylopharyngodon piceus"
         ]
       ]
     },
@@ -2061,7 +2085,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 79,
+      "target": 80,
       "batch": 3,
       "candidates": [
         [
@@ -2379,6 +2403,10 @@
         [
           "中国雨蛙",
           "Hyla chinensis"
+        ],
+        [
+          "黑斑肥螈",
+          "Pachytriton brevipes"
         ]
       ]
     },
@@ -2387,7 +2415,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 81,
+      "target": 82,
       "batch": 4,
       "candidates": [
         [
@@ -2713,6 +2741,10 @@
         [
           "中华剑角蝗",
           "Acrida cinerea"
+        ],
+        [
+          "巨圆臀大蜓",
+          "Anotogaster sieboldii"
         ]
       ]
     },
@@ -2843,9 +2875,10 @@
         "异涡虫纲（暂译）",
         "羽鳃纲",
         "海樽纲",
-        "二胚动物纲（暂译）"
+        "二胚动物纲（暂译）",
+        "头虾纲"
       ],
-      "target": 80,
+      "target": 81,
       "batch": 5,
       "candidates": [
         [
@@ -3163,6 +3196,10 @@
         [
           "日本二胚虫（暂译）",
           "Dicyema japonicum"
+        ],
+        [
+          "大刺头虾（暂译）",
+          "Hutchinsoniella macracantha"
         ]
       ]
     }

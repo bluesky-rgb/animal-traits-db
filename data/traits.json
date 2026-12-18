@@ -63308,5 +63308,825 @@
     "st": "已核实",
     "note": "",
     "upd": "2026-12-18"
+  },
+  {
+    "tid": "T-2601",
+    "aid": "MAM-153",
+    "sys": "生存",
+    "f": "睡在悬崖洞穴里",
+    "d": "在非人灵长类中，利用洞穴是相当罕见的现象，几乎只见于偏好石灰岩山地森林的乌叶猴属物种。在广西弄岗，研究发现黑叶猴选择悬崖上的岩架和洞穴过夜；在贵州麻阳河也记录到它们用洞穴作夜宿地，研究者提出了避寒避雨、获取矿物和躲避捕食者三种可能的解释。",
+    "h": "悬崖洞穴为它们提供了安全的夜宿地。",
+    "m": "“猴子都睡在树上”——黑叶猴常睡在岩洞里。",
+    "w": "陡峭的岩壁让捕食者难以接近。",
+    "src": [
+      [
+        "麻阳河保护区黑叶猴利用洞穴的观察（Zoological Research 2006，南佛罗里达大学存档）",
+        "https://digitalcommons.usf.edu/kip_articles/6121",
+        "论文"
+      ],
+      [
+        "弄岗黑叶猴的夜宿地选择（International Journal of Primatology）",
+        "https://link.springer.com/doi/10.1007/s10764-009-9348-z",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-18"
+  },
+  {
+    "tid": "T-2602",
+    "aid": "MAM-153",
+    "sys": "代谢",
+    "f": "在极端环境中调节体温",
+    "d": "黑叶猴是西南中国和越南北部石灰岩森林的特有种，这里气候条件极端。在广西扶绥的研究发现，黑叶猴通过调整行为和选择不同的支撑物来减轻热应激，这是对石灰岩生境极端气候的适应。",
+    "h": "行为调节让它们不必消耗太多能量就能应对冷热。",
+    "m": "“动物只能靠身体调节体温”——行为也是重要手段。",
+    "w": "选择阴凉或向阳的位置，调节身体受热。",
+    "src": [
+      [
+        "扶绥黑叶猴的行为调整与支撑物利用（Ecology and Evolution，PMC7297789）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7297789",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-18"
+  },
+  {
+    "tid": "T-2603",
+    "aid": "MAM-153",
+    "sys": "代谢",
+    "f": "吃叶子的“复胃”",
+    "d": "黑叶猴以树叶为主食。它们的唾液腺较大，胃有囊状扩张，并依靠特殊的细菌来消化富含纤维的叶子和其他植物。黑叶猴所属的“黑叶猴组”也被称为喀斯特或石灰岩叶猴。",
+    "h": "特化的消化系统让它们能以树叶为生。",
+    "m": "“猴子都爱吃水果”——叶猴主要吃树叶。",
+    "w": "胃中的细菌发酵分解植物纤维。",
+    "src": [
+      [
+        "François' Langur（洛杉矶动物园）",
+        "https://lazoo.org/?p=4073",
+        "动物园/水族馆"
+      ],
+      [
+        "Trachypithecus francoisi（《世界哺乳动物手册》第3卷，Plazi 存档）",
+        "https://publication.plazi.org/GgServer/html/CE199B17FFBAFFBFFF3E638BF8C9F6E4",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-18"
+  },
+  {
+    "tid": "T-2604",
+    "aid": "MAM-153",
+    "sys": "生存",
+    "f": "孤立的小种群",
+    "d": "黑叶猴被IUCN列为濒危。2009—2010年，研究者在重庆东南部调查了它的现状，并与历史记录比较；当地是海拔200—2250米、以石灰岩山地和陡峭河谷为主的地貌，种群呈孤立分布、规模较小。",
+    "h": "孤立的小种群更容易受到干扰而消失。",
+    "m": "“受保护的猴子数量都在增加”——许多种群仍然孤立且稀少。",
+    "w": "石灰岩山地被农田和村庄分割。",
+    "src": [
+      [
+        "重庆濒危黑叶猴的调查与现状（Oryx）",
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/62651EE73A19C0448993CA847788D253/S0030605311001396a.pdf/a-census-and-status-review-of-the-endangered-francois-langur-trachypithecus-francoisi-in-chongqing-china.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-18"
+  },
+  {
+    "tid": "T-2605",
+    "aid": "MAM-154",
+    "sys": "代谢",
+    "f": "会捕鱼的蝙蝠",
+    "d": "粪便分析在大足鼠耳蝠的粪便中发现了至少三种小鱼的鳞片以及六个目昆虫的碎片，证明它是一种吃鱼的蝙蝠。在老挝的两只个体中，97%的粪便含有鱼鳞。据报道，北京附近种群的食物中60%是宽鳍鱲。",
+    "h": "从吃虫扩展到吃鱼，开辟了新的食物来源。",
+    "m": "“蝙蝠只吃虫子和果子”——大足鼠耳蝠会捕鱼。",
+    "w": "掠过水面时用大脚抓起水中的小鱼。",
+    "src": [
+      [
+        "粪便分析证实大足鼠耳蝠吃鱼（文献记录）",
+        "https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_miscellaneous_19220035",
+        "论文"
+      ],
+      [
+        "Myotis pilosus（《世界哺乳动物手册》第9卷，Plazi 存档）",
+        "https://publication.plazi.org/GgServer/html/4C3D87E8FF2F6A90FF509F02145BB6A2",
+        "论文"
+      ],
+      [
+        "Rickett's big-footed bat（维基百科）",
+        "https://en.wikipedia.org/wiki/Rickett%27s_big-footed_bat",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "北京种群的食物比例来自维基百科。",
+    "upd": "2026-12-18"
+  },
+  {
+    "tid": "T-2606",
+    "aid": "MAM-154",
+    "sys": "运动",
+    "f": "超大的脚和利爪",
+    "d": "大足鼠耳蝠的脚非常大，爪子十分强壮，很适合抓鱼；它的毛短而紧贴皮肤，像天鹅绒一样。它飞行快速敏捷，贴着水面高速飞行捕鱼。研究发现，它比近缘的毛腿鼠耳蝠（M. fimbriatus）体型更大、后足更长、体重更重。",
+    "h": "大脚是它从吃虫转向吃鱼的关键形态特征。",
+    "m": "“蝙蝠的脚只用来倒挂”——它的大脚还能捕鱼。",
+    "w": "宽大的脚掌和强壮的爪能抓住滑溜的鱼。",
+    "src": [
+      [
+        "Myotis pilosus（《世界哺乳动物手册》第9卷，Plazi 存档）",
+        "https://publication.plazi.org/GgServer/html/4C3D87E8FF2F6A90FF509F02145BB6A2",
+        "论文"
+      ],
+      [
+        "大足鼠耳蝠（布里斯托大学中国蝙蝠资料）",
+        "https://www.bio.bris.ac.uk/research/bats/China/myotis%20ricketti.htm",
+        "大学"
+      ],
+      [
+        "大足鼠耳蝠食性扩展研究数据（Dryad）",
+        "https://datadryad.org/dataset/doi:10.5061/dryad.n5s8cs5",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-18"
+  },
+  {
+    "tid": "T-2607",
+    "aid": "MAM-154",
+    "sys": "感官",
+    "f": "用回声定位“扫”水面",
+    "d": "和鼠耳蝠属其他“拖网”捕食的蝙蝠一样，大足鼠耳蝠发出短促的宽频回声定位声：放飞个体的叫声在4毫秒内从约70 kHz下扫到28 kHz，能量最集中在41 kHz左右。",
+    "h": "宽频叫声有助于探测水面的细微波动，为推测。",
+    "m": "“蝙蝠在水面上听不清”——它能用回声定位捕捉水面猎物。",
+    "w": "平静的水面像镜子一样反射声波，便于发现水面目标，为推测。",
+    "src": [
+      [
+        "粪便分析证实大足鼠耳蝠吃鱼（文献记录）",
+        "https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_miscellaneous_19220035",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-18"
+  },
+  {
+    "tid": "T-2608",
+    "aid": "MAM-154",
+    "sys": "繁殖",
+    "f": "把精子存到春天",
+    "d": "大足鼠耳蝠在10月到次年4月交配，精子被储存起来，直到冬眠结束后的5—6月才排卵受精。它常与其他蝙蝠甚至雨燕共用栖所，夏季和冬季栖所可能在同一个洞穴中。研究还在中国识别出三个对应不同地理种群的谱系。",
+    "h": "储存精子让交配和受精在时间上分开。",
+    "m": "“动物交配后马上怀孕”——这种蝙蝠可以延迟受精。",
+    "w": "冬眠期间不适合怀孕，延迟受精可让幼崽在食物丰富的季节出生。",
+    "src": [
+      [
+        "Myotis pilosus（《世界哺乳动物手册》第9卷，Plazi 存档）",
+        "https://publication.plazi.org/GgServer/html/4C3D87E8FF2F6A90FF509F02145BB6A2",
+        "论文"
+      ],
+      [
+        "大足鼠耳蝠（布里斯托大学中国蝙蝠资料）",
+        "https://www.bio.bris.ac.uk/research/bats/China/myotis%20ricketti.htm",
+        "大学"
+      ],
+      [
+        "Myotis pilosus 分类（《世界哺乳动物手册》，Plazi）",
+        "https://treatment.plazi.org/GgServer/html/4C3D87E8FF2F6A90FF509F02145BB6A2",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-18"
+  },
+  {
+    "tid": "T-2609",
+    "aid": "AVE-082",
+    "sys": "皮肤与体色",
+    "f": "鸟类中最长的尾羽",
+    "d": "雄性白冠长尾雉有一条极长的银白色尾羽，上面有栗褐色横斑，可长达2.4米。2008年版《吉尼斯世界纪录》将它列为天然尾羽最长的鸟类。它的头为白色，眼部有一道黑色窄带。",
+    "h": "超长尾羽是雄鸟吸引雌鸟的“招牌”。",
+    "m": "“孔雀的尾巴最长”——白冠长尾雉的尾羽更长。",
+    "w": "性选择推动了尾羽的极端延长。",
+    "src": [
+      [
+        "Reeves's pheasant（维基百科）",
+        "https://en.wikipedia.org/wiki/Reeves%27s_pheasant",
+        "媒体"
+      ],
+      [
+        "白冠长尾雉在英国的历史（剑桥大学出版社）",
+        "https://www.cambridge.org/core/product/B9BC6DD83A97A68C1A0A36E0706BE6B6/core-reader",
+        "论文"
+      ]
+    ],
+    "st": "待核实",
+    "note": "尾长和吉尼斯纪录来自维基百科。",
+    "upd": "2026-12-18"
+  },
+  {
+    "tid": "T-2610",
+    "aid": "AVE-082",
+    "sys": "生存",
+    "f": "京剧头饰上的翎子",
+    "d": "白冠长尾雉的长尾羽被用来制作中国戏曲（戏曲）的头饰“翎子”，在禁猎禁贸之前曾对其种群构成相当大的威胁。研究估计中国每年对这种羽毛的需求约为1159.4对；稳定同位素分析显示，戏曲剧团使用的羽毛很可能来自野外。研究建议加强对羽毛来源的监管，并通过人工饲养获取羽毛。",
+    "h": "文化需求可能成为野生动物的隐性威胁。",
+    "m": "“戏服用的羽毛都是人工的”——许多可能来自野生个体。",
+    "w": "同位素特征能区分野生和饲养来源的羽毛。",
+    "src": [
+      [
+        "文化发展与野生动物保护的冲突：白冠长尾雉（Conservation Letters 2024）",
+        "https://doaj.org/article/bf0a86a0d1af4a57826e57fbb4e2cc95",
+        "论文"
+      ],
+      [
+        "白冠长尾雉物种概况（国际鸟盟）",
+        "https://datazone.birdlife.org/species/factsheet/reevess-pheasant-syrmaticus-reevesii/text",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-18"
+  },
+  {
+    "tid": "T-2611",
+    "aid": "AVE-082",
+    "sys": "生存",
+    "f": "种群急剧下降",
+    "d": "白冠长尾雉是中国中部特有种，被IUCN列为易危。全国性调查发现，包括保护区在内的46个地点种群都在下降，不过保护区内的种群密度高于保护区外。狩猎以及生境丧失和破碎化被认为是导致其快速下降的主要原因。",
+    "h": "保护区内外都需要加强保护和管理。",
+    "m": "“建了保护区就安全了”——保护区内的种群也在下降。",
+    "w": "森林破碎化和偷猎共同作用。",
+    "src": [
+      [
+        "易危的白冠长尾雉急剧下降（Oryx）",
+        "https://resolve.cambridge.org/core/journals/oryx/article/dramatic-decline-of-the-vulnerable-reevess-pheasant-syrmaticus-reevesii-endemic-to-central-china/3FB6156C1F34B8605C0DC0AA465A249B",
+        "论文"
+      ],
+      [
+        "白冠长尾雉调查（Oryx 全文）",
+        "https://www.cambridge.org/core/product/3FB6156C1F34B8605C0DC0AA465A249B/core-reader",
+        "论文"
+      ],
+      [
+        "白冠长尾雉物种概况（国际鸟盟）",
+        "https://datazone.birdlife.org/species/factsheet/reevess-pheasant-syrmaticus-reevesii/text",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-18"
+  },
+  {
+    "tid": "T-2612",
+    "aid": "AVE-082",
+    "sys": "生存",
+    "f": "19世纪远渡英国",
+    "d": "早在1831年第一只活体运抵英国之前，欧洲博物学家就已描述过这种尾巴极长的神秘美丽鸟类，有人还见过成捆的尾羽。英国在华的非正式帝国扩张促进了白冠长尾雉在英国的传播。它的英文名纪念英国博物学家约翰·里夫斯，他首先把活体带到欧洲。",
+    "h": "人类活动让这种中国特有鸟类走向世界。",
+    "m": "“外来鸟种都是近代才引入的”——白冠长尾雉19世纪就到了英国。",
+    "w": "华丽的外表使它成为受欢迎的观赏鸟。",
+    "src": [
+      [
+        "白冠长尾雉在英国的历史（剑桥大学出版社）",
+        "https://www.cambridge.org/core/product/B9BC6DD83A97A68C1A0A36E0706BE6B6/core-reader",
+        "论文"
+      ],
+      [
+        "Reeves's pheasant（维基百科）",
+        "https://en.wikipedia.org/wiki/Reeves%27s_pheasant",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-18"
+  },
+  {
+    "tid": "T-2613",
+    "aid": "REP-082",
+    "sys": "遗传",
+    "f": "在野外与草龟杂交",
+    "d": "在台湾的野外调查中发现了两只形态介于两种龟之间的个体。研究者测定了线粒体和核基因，确认它们都是杂交种，分别独立起源于雌性中华草龟（乌龟）与雄性中华花龟的交配。研究者认为，这可能是贸易动物造成的“遗传污染”。",
+    "h": "人为放生和贸易可能导致本地物种的遗传混杂。",
+    "m": "“不同种的龟不会杂交”——闭壳龟类和花龟类杂交并不罕见。",
+    "w": "近缘种之间生殖隔离较弱。",
+    "src": [
+      [
+        "台湾野生龟类杂交（岭南大学存档）",
+        "https://commons.ln.edu.hk/sw_master/5257",
+        "大学"
+      ],
+      [
+        "台湾野生龟类杂交的DNA证据（Conservation Genetics 2010）",
+        "https://link.springer.com/doi/10.1007/s10592-010-0066-z",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-18"
+  },
+  {
+    "tid": "T-2614",
+    "aid": "REP-082",
+    "sys": "遗传",
+    "f": "金门的基因渗入",
+    "d": "金门诸岛是中国东南部仅存健康的中华草龟自然种群栖息地之一。但自1990年代后期以来，人为扩散使中华花龟在当地建立了引入种群，两种龟发生混杂。研究发现，池塘中引入的花龟越多，基因渗入程度越高，而且离公路越近的池塘渗入程度可能越高。",
+    "h": "道路和生境改变增加了外来种与本地种相遇的机会。",
+    "m": "“同属的龟混在一起没关系”——会威胁本地种群的遗传完整性。",
+    "w": "人为扩散打破了两种龟的地理隔离。",
+    "src": [
+      [
+        "金门人为扩散导致的花龟基因渗入（台湾大学学术库）",
+        "https://scholars.lib.ntu.edu.tw/signposting/describedby/0fd0cf69-c34e-4215-8fdf-ee20f837c3f9",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-18"
+  },
+  {
+    "tid": "T-2615",
+    "aid": "REP-082",
+    "sys": "生存",
+    "f": "日本列为入侵物种",
+    "d": "中华花龟原产台湾、中国南部和越南北部，栖息于池塘、沟渠和缓流河流等低地淡水。由于可能与本地龟类竞争和杂交，日本已将中华花龟及其与日本石龟、黄喉拟水龟、乌龟的杂交种都列为入侵外来物种。在香港也观察到疑似的杂交个体。",
+    "h": "宠物贸易可能把本地物种变成外来入侵者。",
+    "m": "“宠物龟放生是做好事”——可能危害当地龟类。",
+    "w": "外来龟与本地龟竞争资源并杂交。",
+    "src": [
+      [
+        "Ocadia sinensis（日本国立环境研究所入侵物种数据库）",
+        "https://www.nies.go.jp/biodiversity/invasive/DB/detail/30340e.html",
+        "政府机构"
+      ],
+      [
+        "中华花龟生态风险筛查（美国鱼类及野生动物管理局）",
+        "https://fws.gov/media/ecological-risk-screening-summary-chinese-striped-necked-turtle-mauremys-sinensis-uncertain",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-18"
+  },
+  {
+    "tid": "T-2616",
+    "aid": "REP-082",
+    "sys": "皮肤与体色",
+    "f": "颈部的金色细纹",
+    "d": "中华花龟又被称为“金线龟”，身体带绿色，颈部有许多细纹。幼龟背甲灰绿色，有三条明显的纵棱；成年后颜色褪为褐色，两侧的棱也逐渐消失。它被IUCN列为濒危，并列入CITES附录III。",
+    "h": "颈部条纹是辨认花龟的重要特征。",
+    "m": "“龟壳颜色一辈子不变”——花龟长大后颜色会改变。",
+    "w": "随着年龄增长，色素和甲壳结构发生变化。",
+    "src": [
+      [
+        "Chinese stripe-necked turtle（维基百科）",
+        "https://www.wikipedia.com/wiki/Ocadia_sinensis",
+        "媒体"
+      ],
+      [
+        "韩国花龟与中华草龟杂交的高分辨率熔解标记（bioRxiv 预印本）",
+        "https://www.biorxiv.org/content/10.1101/2023.12.21.572907.full.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "外形描述来自维基百科。",
+    "upd": "2026-12-18"
+  },
+  {
+    "tid": "T-2617",
+    "aid": "FIS-080",
+    "sys": "代谢",
+    "f": "喉咙里的“磨盘”",
+    "d": "青鱼口中没有牙齿，但咽部有咽齿，每侧通常一列4—5颗大型臼齿状牙齿，形似人的臼齿。成年青鱼主要吃蚌和螺，用咽齿压碎贝壳；咽齿上方的角质垫帮助固定猎物。属名 Mylopharyngodon 就意为“咽喉里的磨牙”。",
+    "h": "强大的咽齿让它能吃硬壳的软体动物。",
+    "m": "“鱼都用嘴里的牙咬东西”——鲤科鱼用咽齿咀嚼。",
+    "w": "咽部肌肉收缩使上下咽齿相互挤压，压碎贝壳。",
+    "src": [
+      [
+        "Black carp（美国鱼类及野生动物管理局）",
+        "https://fws.gov/species/black-carp-mylopharyngodon-piceus",
+        "政府机构"
+      ],
+      [
+        "Black Carp（密苏里州自然保护部）",
+        "https://mdc.mo.gov/discover-nature/field-guide/black-carp",
+        "政府机构"
+      ],
+      [
+        "Black carp（维基百科）",
+        "https://Www.wikipedia.org/wiki/Black_carp",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-18"
+  },
+  {
+    "tid": "T-2618",
+    "aid": "FIS-080",
+    "sys": "代谢",
+    "f": "从吃浮游动物到吃螺蚌",
+    "d": "青鱼幼鱼主要吃浮游动物、昆虫幼虫和碎屑，成年后转为以蚌和螺为主，也吃淡水虾、小龙虾和昆虫。它的外形与草鱼相似，但草鱼以水草为食；青鱼的肠道约1.25米，只有草鱼（约2.5米）的一半长。",
+    "h": "肠道长度反映了食性的差异。",
+    "m": "“青鱼和草鱼吃的一样”——一个吃螺蚌，一个吃水草。",
+    "w": "动物性食物比植物更易消化，所需肠道较短。",
+    "src": [
+      [
+        "Black carp（美国鱼类及野生动物管理局旧版页面）",
+        "https://legacy.fws.gov/species/black-carp-mylopharyngodon-piceus",
+        "政府机构"
+      ],
+      [
+        "Black carp（美国鱼类及野生动物管理局）",
+        "https://fws.gov/species/black-carp-mylopharyngodon-piceus",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-18"
+  },
+  {
+    "tid": "T-2619",
+    "aid": "FIS-080",
+    "sys": "生存",
+    "f": "入侵密西西比河",
+    "d": "青鱼于20世纪70年代被引入美国，用于控制养殖池塘中的螺类。1990年代洪水期间，它从养殖场逃逸进入密西西比河流域。研究发现，野外的青鱼主要是可育的自然繁殖个体，已在多条河流中繁殖，说明它已在当地建立种群。",
+    "h": "本来用于生物防治的鱼，变成了入侵物种。",
+    "m": "“引进外来鱼帮忙除螺很安全”——可能带来更大的生态问题。",
+    "w": "洪水使养殖鱼逃入自然水体。",
+    "src": [
+      [
+        "青鱼在密西西比河流域的建群（美国地质调查局）",
+        "https://pubs.usgs.gov/publication/70240227",
+        "政府机构"
+      ],
+      [
+        "Black carp（美国鱼类及野生动物管理局旧版页面）",
+        "https://legacy.fws.gov/species/black-carp-mylopharyngodon-piceus",
+        "政府机构"
+      ],
+      [
+        "Black Carp（入侵鲤鱼区域协调委员会）",
+        "https://icrcc.fws.gov/invasive-carp/black-carp",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-18"
+  },
+  {
+    "tid": "T-2620",
+    "aid": "FIS-080",
+    "sys": "生存",
+    "f": "威胁北美本土蚌类",
+    "d": "上密西西比河流域70%以上的本土淡水蚌类面临威胁，青鱼以蚌和螺为食的习性引起了管理者对这些蚌类长期健康的高度担忧。它可长到1.5米以上、70千克，寿命超过15年；4—6岁性成熟，春末夏初洄游到上游湍急水域产卵。",
+    "h": "外来捕食者可能加速本土濒危物种的衰退。",
+    "m": "“鱼吃螺蚌是好事”——对濒危的本土蚌类却是灾难。",
+    "w": "本土蚌类没有进化出应对这种捕食者的防御。",
+    "src": [
+      [
+        "Black Carp（入侵鲤鱼区域协调委员会）",
+        "https://icrcc.fws.gov/invasive-carp/black-carp",
+        "政府机构"
+      ],
+      [
+        "Black carp（美国鱼类及野生动物管理局旧版页面）",
+        "https://legacy.fws.gov/species/black-carp-mylopharyngodon-piceus",
+        "政府机构"
+      ],
+      [
+        "Black Carp（密苏里州自然保护部）",
+        "https://mdc.mo.gov/discover-nature/field-guide/black-carp",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-18"
+  },
+  {
+    "tid": "T-2621",
+    "aid": "AMP-080",
+    "sys": "运动",
+    "f": "桨一样的尾巴",
+    "d": "黑斑肥螈生活在溪流中，长着又长又扁、像船桨一样的尾巴，用来推动身体前进。肥螈属的蝾螈身体粗壮、皮肤光滑，头大而扁，唇褶明显，四肢和趾短粗；它们同时用肺和皮肤呼吸。",
+    "h": "桨状尾巴适合在流水中游泳。",
+    "m": "“蝾螈的尾巴都是圆的”——肥螈的尾巴侧扁如桨。",
+    "w": "侧扁的尾巴增加了推水的面积。",
+    "src": [
+      [
+        "Spotted paddle-tail newt（维基百科）",
+        "https://en.wikipedia.org/wiki/Spotted_paddle-tail_newt",
+        "媒体"
+      ],
+      [
+        "Pachytriton brevipes（AmphibiaWeb，加州大学伯克利分校）",
+        "https://amphibiaweb.org/species/4267",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "形态描述主要来自维基百科。",
+    "upd": "2026-12-18"
+  },
+  {
+    "tid": "T-2622",
+    "aid": "AMP-080",
+    "sys": "生存",
+    "f": "从不离开溪流",
+    "d": "黑斑肥螈从未被观察到离开溪流，几乎完全水栖，主要在夜间活动、数量也更多，可能捕食蝌蚪等小型猎物。肥螈属是高度特化的水栖蝾螈，特有于中国东南部的山区小溪。",
+    "h": "完全水栖使它高度依赖清洁的溪流。",
+    "m": "“蝾螈都会上岸生活”——肥螈几乎从不离开水。",
+    "w": "溪流中的食物和庇护所足以满足它的需要。",
+    "src": [
+      [
+        "Pachytriton brevipes（AmphibiaWeb，加州大学伯克利分校）",
+        "https://amphibiaweb.org/species/4267",
+        "大学"
+      ],
+      [
+        "肥螈属新种描述（Zootaxa，哈佛大学 Hanken 实验室）",
+        "https://hankenlab.oeb.harvard.edu/resource/pdf-15",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-18"
+  },
+  {
+    "tid": "T-2623",
+    "aid": "AMP-080",
+    "sys": "遗传",
+    "f": "一个种变成八个种",
+    "d": "1985年，《世界两栖动物物种》只承认肥螈属的一个物种——黑斑肥螈；如今肥螈属已有8个物种被承认。宠物贸易中长期流通的“肥螈A、B、C、D”等表型，没有一个能归入黑斑肥螈。",
+    "h": "分类研究揭示了被低估的物种多样性。",
+    "m": "“看起来都一样就是同一种”——肥螈属有许多隐存种。",
+    "w": "山区溪流的隔离促进了物种分化。",
+    "src": [
+      [
+        "Pachytriton brevipes（AmphibiaWeb，加州大学伯克利分校）",
+        "https://amphibiaweb.org/species/4267",
+        "大学"
+      ],
+      [
+        "Paramesotriton labiatus（AmphibiaWeb）",
+        "https://amphibiaweb.org/species/4268",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-18"
+  },
+  {
+    "tid": "T-2624",
+    "aid": "AMP-080",
+    "sys": "沟通",
+    "f": "好斗的蝾螈",
+    "d": "肥螈属以好斗和领地性著称，主要见于雄性，偶尔也见于雌性。处于繁殖期的雄性尾部可能出现蓝白色斑点；被更强势的个体欺负时，它们可能会离开水体。肥螈属的物种利用流水和吸食机制捕食。",
+    "h": "领地行为有助于保护有限的溪流资源。",
+    "m": "“蝾螈性情温顺”——肥螈相当好斗。",
+    "w": "溪流中适宜的隐蔽处有限，引发竞争。",
+    "src": [
+      [
+        "Spotted paddle-tail newt（维基百科）",
+        "https://en.wikipedia.org/wiki/Spotted_paddle-tail_newt",
+        "媒体"
+      ],
+      [
+        "Pachytriton brevipes（有尾类饲养资料网站）",
+        "https://caudata.org/cc/species/Pachytriton/Pachytriton.shtml",
+        "媒体"
+      ],
+      [
+        "Pachytriton inexpectatus（AmphibiaWeb，加州大学伯克利分校）",
+        "https://amphibiaweb.org/species/7661",
+        "大学"
+      ]
+    ],
+    "st": "待核实",
+    "note": "好斗行为信息来自维基百科和饲养网站。",
+    "upd": "2026-12-18"
+  },
+  {
+    "tid": "T-2625",
+    "aid": "INS-082",
+    "sys": "皮肤与体色",
+    "f": "绿眼黄环的大蜻蜓",
+    "d": "巨圆臀大蜓是东亚最大的蜻蜓，体长95—100毫米。它有一对大大的绿色复眼，额上部和下唇基部有黄色条纹，胸部黑色并有倾斜的黄带，腹部有分节的黄斑；雄性腹长6.8—7.5厘米，雌性7.8—8.5厘米。",
+    "h": "醒目的黄黑斑纹是它的识别特征。",
+    "m": "“蜻蜓都很小”——巨圆臀大蜓体长近10厘米。",
+    "w": "黄黑相间的花纹可能起警示或伪装作用，为推测。",
+    "src": [
+      [
+        "Anotogaster sieboldii（台湾林业部门 CITES 昆虫鉴定手册）",
+        "https://subjectweb.forest.gov.tw/books/book_03e/insect_91.htm",
+        "政府机构"
+      ],
+      [
+        "Anotogaster sieboldii（维基百科）",
+        "https://en.wikipedia.org/wiki/Anotogaster_sieboldii",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-18"
+  },
+  {
+    "tid": "T-2626",
+    "aid": "INS-082",
+    "sys": "沟通",
+    "f": "在水面上空巡逻",
+    "d": "巨圆臀大蜓有很强的领地行为，通常绕着一片特定的水域来回飞行巡逻。它广泛分布于东古北区，从库页岛、日本、中国东部直到台湾；有研究者认为台湾的种群可能属于一个尚未命名的类群。",
+    "h": "占据水域有利于雄性遇到前来产卵的雌性。",
+    "m": "“蜻蜓随意乱飞”——许多蜻蜓会巡逻自己的领地。",
+    "w": "固定巡逻路线有助于驱逐竞争者。",
+    "src": [
+      [
+        "Anotogaster sieboldii（台湾林业部门 CITES 昆虫鉴定手册）",
+        "https://subjectweb.forest.gov.tw/books/book_03e/insect_91.htm",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-18"
+  },
+  {
+    "tid": "T-2627",
+    "aid": "INS-082",
+    "sys": "繁殖",
+    "f": "水下生活3到5年",
+    "d": "巨圆臀大蜓的卵在产下后一个月内孵化。稚虫可在水中生活3—5年，蜕皮多达10次，可长到5厘米；它们和成虫一样是捕食者，长大后会捕食蝌蚪、水生昆虫和小鱼。成虫羽化后一两个月就能交配产卵。",
+    "h": "漫长的稚虫期是蜻蜓一生的主要阶段。",
+    "m": "“蜻蜓一生都在天上飞”——它大部分时间生活在水下。",
+    "w": "水下稚虫期让它有充足时间积累能量。",
+    "src": [
+      [
+        "Anotogaster sieboldii（维基百科）",
+        "https://en.wikipedia.org/wiki/Anotogaster_sieboldii",
+        "媒体"
+      ],
+      [
+        "Anotogaster sieboldii（JungleDragon）",
+        "https://www.jungledragon.com/specie/4469/anotogaster-sieboldii.html",
+        "媒体"
+      ]
+    ],
+    "st": "待核实",
+    "note": "仅有维基百科及转载来源。",
+    "upd": "2026-12-18"
+  },
+  {
+    "tid": "T-2628",
+    "aid": "INS-082",
+    "sys": "生存",
+    "f": "依赖清凉的山溪",
+    "d": "喜欢河流的蜻蜓通常出现在凉爽湍急、岸边有枝叶悬垂的溪流附近，它们的稚虫藏在河床的石头和木头下。成虫有时会离开水边，到山顶、草地或森林中活动，这些环境对蜻蜓的生活史同样重要。",
+    "h": "保护溪流和周边森林对蜻蜓同样重要。",
+    "m": "“蜻蜓只需要水”——成虫还依赖陆地生境。",
+    "w": "稚虫在水中发育，成虫则需要陆地觅食和成熟。",
+    "src": [
+      [
+        "三瓶山的蜻蜓（日本国土交通省多语言解说）",
+        "https://www.mlit.go.jp/tagengo-db/common/001563167.pdf",
+        "政府机构"
+      ],
+      [
+        "Anotogaster sieboldii（台湾林业部门 CITES 昆虫鉴定手册）",
+        "https://subjectweb.forest.gov.tw/books/book_03e/insect_91.htm",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "溪流蜻蜓的一般特征。",
+    "upd": "2026-12-18"
+  },
+  {
+    "tid": "T-2629",
+    "aid": "CPH-001",
+    "sys": "遗传",
+    "f": "8只标本建立一个新纲",
+    "d": "1954年，研究者从长岛海峡海底挖出8只一种新的甲壳动物。1955年，桑德斯据此描述了大刺头虾，并为它建立了甲壳动物的一个新类群——头虾纲（最初作为亚纲）。头虾纲的记录大多基于极少的标本。",
+    "h": "少量标本也能揭示一个全新的类群。",
+    "m": "“甲壳动物早就研究透了”——20世纪50年代还发现了新纲。",
+    "w": "生活在海底泥中，体型微小，难以被发现。",
+    "src": [
+      [
+        "Cephalocarids（Encyclopedia.com，另一词条）",
+        "https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/cephalocarids-cephalocarida",
+        "媒体"
+      ],
+      [
+        "加勒比海的头虾纲记录（洛杉矶县自然历史博物馆）",
+        "https://research.nhm.org/pdfs/4581/4581.pdf",
+        "博物馆"
+      ],
+      [
+        "Brachypoda（维基百科）",
+        "https://Www.wikipedia.org/wiki/Brachypoda",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-18"
+  },
+  {
+    "tid": "T-2630",
+    "aid": "CPH-001",
+    "sys": "运动",
+    "f": "像叶片一样的腿",
+    "d": "头虾的头部短而宽，覆盖着坚固的背甲，像马蹄一样，没有眼睛。胸部8节，每节有一对桨状、双枝型的附肢；腹部11节，没有附肢，尾端有一对细长的丝状尾叉。它的附肢扁平呈叶状，靠体液压力维持形状。",
+    "h": "相似的胸肢让它被视为原始甲壳动物的代表。",
+    "m": "“虾都有眼睛和很多不同的腿”——头虾无眼，胸肢彼此相似。",
+    "w": "叶状附肢既用于运动也用于取食。",
+    "src": [
+      [
+        "Cephalocarids（Encyclopedia.com，另一词条）",
+        "https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/cephalocarids-cephalocarida",
+        "媒体"
+      ],
+      [
+        "Cephalocarida（Encyclopedia.com 收录的《格日梅克动物生活百科》）",
+        "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/cephalocarida-cephalocarids",
+        "媒体"
+      ]
+    ],
+    "st": "待核实",
+    "note": "仅有百科类来源。",
+    "upd": "2026-12-18"
+  },
+  {
+    "tid": "T-2631",
+    "aid": "CPH-001",
+    "sys": "生存",
+    "f": "“最原始的甲壳动物”？",
+    "d": "头虾刚被发现时，被认为是现存最原始的甲壳动物。这一观点主要基于对大刺头虾的详细研究：它们的附肢扁平如叶，而且彼此相似。它生活在含絮状有机质的细泥中，以沉积在海底凹处的絮状碎屑为食。",
+    "h": "头虾为理解甲壳动物的祖先形态提供了线索。",
+    "m": "“简单的结构一定原始”——学界对此仍有讨论。",
+    "w": "在水流平缓的凹处，有机碎屑容易沉积。",
+    "src": [
+      [
+        "Cephalocarida（Encyclopedia.com 收录的《格日梅克动物生活百科》）",
+        "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/cephalocarida-cephalocarids",
+        "媒体"
+      ],
+      [
+        "Hutchinsoniella（维基百科）",
+        "https://en.wikipedia.org/wiki/Hutchinsoniella",
+        "媒体"
+      ]
+    ],
+    "st": "待核实",
+    "note": "仅有百科类来源。",
+    "upd": "2026-12-18"
+  },
+  {
+    "tid": "T-2632",
+    "aid": "CPH-001",
+    "sys": "繁殖",
+    "f": "刚孵出只有3对腿",
+    "d": "刚孵出的头虾幼体没有眼睛，只有3对位于头部的功能附肢，需要经历多次变态才能成为成体；当幼体长齐全部附肢后即可视为成体。在长岛海峡，它在6月到9月底繁殖，期间产3窝，每窝2个胚胎。",
+    "h": "逐步增加附肢的发育方式在甲壳动物中较为原始。",
+    "m": "“小虾孵出来就和成虾一样”——头虾要经过多次变态。",
+    "w": "每次蜕皮增加新的体节和附肢。",
+    "src": [
+      [
+        "Cephalocarids（Encyclopedia.com，另一词条）",
+        "https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/cephalocarids-cephalocarida",
+        "媒体"
+      ],
+      [
+        "Hutchinsoniella（维基百科）",
+        "https://en.wikipedia.org/wiki/Hutchinsoniella",
+        "媒体"
+      ]
+    ],
+    "st": "待核实",
+    "note": "仅有百科类来源；繁殖次数信息来自维基百科。",
+    "upd": "2026-12-18"
   }
 ]
