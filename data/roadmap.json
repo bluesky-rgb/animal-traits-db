@@ -343,6 +343,10 @@
         [
           "第71批：新增 8 种（北海狮、伪虎鲸、黑脸琵鹭、太平洋丽龟、黄唇鱼、海蛙、大洋海黾、赫氏少足虫），32 条特点",
           true
+        ],
+        [
+          "第72批：新增 8 种（野骆驼、长耳跳鼠、毛腿沙鸡、东方沙蟒、亚洲龙鱼、绿蟾蜍、突尼斯箭蚁、多氏无管原尾虫），32 条特点",
+          true
         ]
       ]
     },
@@ -416,7 +420,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 134,
+      "target": 136,
       "batch": 1,
       "candidates": [
         [
@@ -954,6 +958,14 @@
         [
           "伪虎鲸",
           "Pseudorca crassidens"
+        ],
+        [
+          "野骆驼",
+          "Camelus ferus"
+        ],
+        [
+          "长耳跳鼠",
+          "Euchoreutes naso"
         ]
       ]
     },
@@ -962,7 +974,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 72,
+      "target": 73,
       "batch": 2,
       "candidates": [
         [
@@ -1248,6 +1260,10 @@
         [
           "黑脸琵鹭",
           "Platalea minor"
+        ],
+        [
+          "毛腿沙鸡",
+          "Syrrhaptes paradoxus"
         ]
       ]
     },
@@ -1256,7 +1272,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 72,
+      "target": 73,
       "batch": 2,
       "candidates": [
         [
@@ -1542,6 +1558,10 @@
         [
           "太平洋丽龟",
           "Lepidochelys olivacea"
+        ],
+        [
+          "东方沙蟒",
+          "Eryx tataricus"
         ]
       ]
     },
@@ -1555,7 +1575,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 70,
+      "target": 71,
       "batch": 3,
       "candidates": [
         [
@@ -1837,6 +1857,10 @@
         [
           "黄唇鱼",
           "Bahaba taipingensis"
+        ],
+        [
+          "亚洲龙鱼",
+          "Scleropages formosus"
         ]
       ]
     },
@@ -1845,7 +1869,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 70,
+      "target": 71,
       "batch": 3,
       "candidates": [
         [
@@ -2127,6 +2151,10 @@
         [
           "海蛙",
           "Fejervarya cancrivora"
+        ],
+        [
+          "绿蟾蜍",
+          "Bufotes viridis"
         ]
       ]
     },
@@ -2135,7 +2163,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 72,
+      "target": 73,
       "batch": 4,
       "candidates": [
         [
@@ -2425,6 +2453,10 @@
         [
           "大洋海黾（暂译）",
           "Halobates germanus"
+        ],
+        [
+          "突尼斯箭蚁（暂译）",
+          "Cataglyphis fortis"
         ]
       ]
     },
@@ -2546,9 +2578,10 @@
         "铠甲动物纲（暂译）",
         "内肛动物纲（暂译）",
         "尾腔纲",
-        "少足纲"
+        "少足纲",
+        "原尾纲"
       ],
-      "target": 71,
+      "target": 72,
       "batch": 5,
       "candidates": [
         [
@@ -2830,6 +2863,10 @@
         [
           "赫氏少足虫（暂译）",
           "Pauropus huxleyi"
+        ],
+        [
+          "多氏无管原尾虫（暂译）",
+          "Acerentomon doderoi"
         ]
       ]
     }

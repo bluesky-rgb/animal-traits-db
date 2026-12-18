@@ -16570,5 +16570,229 @@
       ]
     ],
     "upd": "2026-12-17"
+  },
+  {
+    "aid": "MAM-135",
+    "cn": "野骆驼",
+    "alias": "野双峰驼",
+    "en": "Wild Bactrian camel",
+    "sci": "Camelus ferus",
+    "cls": "哺乳纲",
+    "ord": "偶蹄目",
+    "fam": "骆驼科",
+    "range": "中国西北部和蒙古西南部",
+    "env": "戈壁和荒漠，如新疆的嘎顺戈壁和罗布泊荒漠",
+    "size": "驼峰约为家养双峰驼的一半",
+    "life": "资料不详",
+    "diet": "植食",
+    "iucn": "极危（CR）",
+    "cn_protect": "国家一级（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "野生与家养双峰驼基因组测序（Nature Communications 2012，PMC3514880）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3514880"
+      ],
+      [
+        "亚洲野生与家养双峰驼的全基因组测序（Communications Biology 2020，PMC6946651）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/6946651"
+      ]
+    ],
+    "upd": "2026-12-17"
+  },
+  {
+    "aid": "MAM-136",
+    "cn": "长耳跳鼠",
+    "alias": "",
+    "en": "Long-eared jerboa",
+    "sci": "Euchoreutes naso",
+    "cls": "哺乳纲",
+    "ord": "啮齿目",
+    "fam": "跳鼠科",
+    "range": "蒙古南部和中国西北（内蒙古、新疆、青海、甘肃、宁夏）",
+    "env": "长有低矮灌丛的沙质谷地",
+    "size": "头体长70—90毫米，尾长150—162毫米",
+    "life": "资料不详（跳鼠平均寿命2—3年）",
+    "diet": "昆虫",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "Euchoreutes naso（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Euchoreutes_naso/"
+      ],
+      [
+        "Euchoreutes naso（哺乳动物多样性数据库）",
+        "https://mammaldiversity.org/taxon/1001996"
+      ]
+    ],
+    "upd": "2026-12-17"
+  },
+  {
+    "aid": "AVE-073",
+    "cn": "毛腿沙鸡",
+    "alias": "",
+    "en": "Pallas's sandgrouse",
+    "sci": "Syrrhaptes paradoxus",
+    "cls": "鸟纲",
+    "ord": "沙鸡目",
+    "fam": "沙鸡科",
+    "range": "中亚：从乌兹别克斯坦向东到中国西北和蒙古的半荒漠与草原",
+    "env": "半荒漠和干旱草原",
+    "size": "体长30—41厘米",
+    "life": "资料不详",
+    "diet": "以干燥的种子为主",
+    "iucn": "无危（LC）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "Pallas's Sandgrouse（英国鸟类学信托基金会）",
+        "https://bto.org/understanding-birds/birdfacts/pallass-sandgrouse"
+      ],
+      [
+        "古尔德《亚洲鸟类》毛腿沙鸡条目（堪萨斯大学数字图书馆）",
+        "https://digital.lib.ku.edu/islandora/object/ku-gould%3A15844/datastream/OCR/download"
+      ]
+    ],
+    "upd": "2026-12-17"
+  },
+  {
+    "aid": "REP-073",
+    "cn": "东方沙蟒",
+    "alias": "沙蟒",
+    "en": "Tartar sand boa",
+    "sci": "Eryx tataricus",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "蚺科",
+    "range": "从伊朗经中亚南部到中国西部和蒙古",
+    "env": "开阔草原、沙丘和荒漠",
+    "size": "沙蟒属中体型较大的种类",
+    "life": "资料不详",
+    "diet": "小型鸟类、荒漠蜥蜴等小型动物",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "中乌兹别克斯坦的两栖爬行动物（Amphibian & Reptile Conservation 2017，Plazi 存档）",
+        "https://treatment.plazi.org/GgServer/html/D14EC77B0522FFAEFF5AF9397D04AFF4"
+      ],
+      [
+        "东方沙蟒线粒体全基因组（Mitochondrial DNA Part B 2019）",
+        "https://informahealthcare.com/doi/abs/10.1080/23802359.2019.1617061"
+      ]
+    ],
+    "upd": "2026-12-17"
+  },
+  {
+    "aid": "FIS-071",
+    "cn": "亚洲龙鱼",
+    "alias": "金龙鱼、红龙鱼",
+    "en": "Asian arowana",
+    "sci": "Scleropages formosus",
+    "cls": "辐鳍鱼纲",
+    "ord": "骨舌鱼目",
+    "fam": "骨舌鱼科",
+    "range": "东南亚",
+    "env": "淡水",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详（列入 CITES 附录，被视为濒危）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "亚洲龙鱼基因组揭示早期硬骨鱼演化（Scientific Reports 2016，PMC4835728）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4835728"
+      ],
+      [
+        "亚洲龙鱼全基因组测序与辐鳍鱼演化（Genome Biology and Evolution 2015，PMC4684697）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4684697"
+      ]
+    ],
+    "upd": "2026-12-17"
+  },
+  {
+    "aid": "AMP-071",
+    "cn": "绿蟾蜍",
+    "alias": "欧洲绿蟾蜍",
+    "en": "European green toad",
+    "sci": "Bufotes viridis",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "蟾蜍科",
+    "range": "欧亚大陆广布（狭义种主要在欧洲；广义绿蟾蜍复合群延伸至中亚）",
+    "env": "多种生境，包括半咸水",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详（中国分布的绿蟾蜍类多属该复合群其他种）",
+    "src": [
+      [
+        "绿蟾蜍卵和蝌蚪的耐盐性（Alytes 2019，隆德大学）",
+        "https://lup.lub.lu.se/record/10960f84-8652-44cc-aabc-97b4fc49ccfa"
+      ],
+      [
+        "古北界绿蟾蜍辐射的多位点系统发育与多倍体形成（PMC5829204）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5829204"
+      ]
+    ],
+    "upd": "2026-12-17"
+  },
+  {
+    "aid": "INS-073",
+    "cn": "突尼斯箭蚁（暂译）",
+    "alias": "沙漠蚁",
+    "en": "Desert ant",
+    "sci": "Cataglyphis fortis",
+    "cls": "昆虫纲",
+    "ord": "膜翅目",
+    "fam": "蚁科",
+    "range": "北非（如突尼斯）的盐沼和荒漠",
+    "env": "平坦、缺少地标的盐沼",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "觅食猎物并衔回巢中（具体食性资料不详）",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "沙漠蚁的路径整合（PNAS 1988，PMC281735）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC281735"
+      ],
+      [
+        "沙漠蚁里程计：考虑步长和步速的步数积分器（Journal of Experimental Biology 2007，苏黎世大学）",
+        "https://www.imls.uzh.ch/static/CMS_publications/wehner/literatur/pdf07/92.pdf"
+      ]
+    ],
+    "upd": "2026-12-17"
+  },
+  {
+    "aid": "PRT-001",
+    "cn": "多氏无管原尾虫（暂译）",
+    "alias": "原尾虫",
+    "en": "Proturan",
+    "sci": "Acerentomon doderoi",
+    "cls": "原尾纲",
+    "ord": "Acerentomata（中文目名资料不详）",
+    "fam": "Acerentomidae（中文科名资料不详）",
+    "range": "1907年描述于意大利",
+    "env": "土壤",
+    "size": "微小",
+    "life": "资料不详",
+    "diet": "资料不详（培养中曾观察到取食菌根真菌）",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Proturans Protura spp.（佛罗里达大学食品与农业科学研究所）",
+        "https://edis.ifas.ufl.edu/publication/IN200/pdf"
+      ],
+      [
+        "原尾纲生态学概要（Revue suisse de Zoologie 2019）",
+        "https://bioone.org/journals/Revue-suisse-de-Zoologie/volume-126/issue-2/zenodo.3463443/A-synopsis-of-the-ecology-of-Protura-Arthropoda-Hexapoda/10.5281/zenodo.3463443.full"
+      ]
+    ],
+    "upd": "2026-12-17"
   }
 ]
