@@ -18362,5 +18362,229 @@
       ]
     ],
     "upd": "2026-12-18"
+  },
+  {
+    "aid": "MAM-151",
+    "cn": "果子狸",
+    "alias": "花面狸",
+    "en": "Masked palm civet",
+    "sci": "Paguma larvata",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "灵猫科",
+    "range": "印度次大陆、东南亚至中国，是分布最广的灵猫",
+    "env": "亚热带和热带森林、农田和乡村",
+    "size": "资料不详",
+    "life": "圈养可达20年，野外平均约10年",
+    "diet": "杂食：以果实和小型哺乳动物为主",
+    "iucn": "无危（LC）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "Paguma larvata（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Paguma_larvata"
+      ],
+      [
+        "华中地区果子狸的空间组织与活动模式（Journal of Mammalogy，PMC7107440）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7107440"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "MAM-152",
+    "cn": "大灵猫",
+    "alias": "",
+    "en": "Large Indian civet",
+    "sci": "Viverra zibetha",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "灵猫科",
+    "range": "尼泊尔、印度东北部经中南半岛至马来半岛和中国南部",
+    "env": "草地、灌丛和茂密森林，常在人类居住地附近",
+    "size": "头体长可达85厘米，尾长可达46厘米，体重可达9千克",
+    "life": "资料不详",
+    "diet": "鱼、鸟、蜥蜴、蛙、昆虫、蝎子、蟹等",
+    "iucn": "无危（LC）",
+    "cn_protect": "国家一级（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "Viverra zibetha（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Viverra_zibetha"
+      ],
+      [
+        "Viverra zibetha（新加坡国家公园局）",
+        "https://www.nparks.gov.sg/florafaunaweb/fauna/2/2/228"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "AVE-081",
+    "cn": "仙八色鸫",
+    "alias": "",
+    "en": "Fairy pitta",
+    "sci": "Pitta nympha",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "八色鸫科",
+    "range": "繁殖于台湾、朝鲜半岛、日本以及中国东部和东南部，越冬于婆罗洲等地",
+    "env": "森林",
+    "size": "体长16—20厘米",
+    "life": "资料不详",
+    "diet": "以蚯蚓为主，也吃蜘蛛、昆虫、蛞蝓和蜗牛",
+    "iucn": "易危（VU）",
+    "cn_protect": "国家二级（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "仙八色鸫物种概况（国际鸟盟）",
+        "https://datazone.birdlife.org/species/factsheet/fairy-pitta-pitta-nympha/details"
+      ],
+      [
+        "评估仙八色鸫的食性特化以指导保护（PeerJ 2024）",
+        "https://peerj.com/articles/17189"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "REP-081",
+    "cn": "铜蜓蜥",
+    "alias": "",
+    "en": "Indian forest skink",
+    "sci": "Sphenomorphus indicus",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "石龙子科",
+    "range": "中国南部（包括台湾、香港）及南亚、东南亚",
+    "env": "森林地面",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "台湾雾社铜蜓蜥的繁殖周期与性二型（Zoological Studies 1996）",
+        "https://zoolstud.sinica.edu.tw/Journals/35.1/55.pdf"
+      ],
+      [
+        "胎生铜蜓蜥的选择体温、热耐受与食物同化（Netherlands Journal of Zoology）",
+        "https://bohrium.dp.tech/paper/arxiv/5488ec2145ce471f9092756d"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "FIS-079",
+    "cn": "日本鳗鲡",
+    "alias": "鳗鱼、白鳝",
+    "en": "Japanese eel",
+    "sci": "Anguilla japonica",
+    "cls": "辐鳍鱼纲",
+    "ord": "鳗鲡目",
+    "fam": "鳗鲡科",
+    "range": "主要分布于台湾、中国大陆、朝鲜半岛和日本；产卵场在西马里亚纳海岭",
+    "env": "降海洄游：在河流中生长，入海产卵",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "日本鳗鲡产卵场与海洋结构及西马里亚纳海岭的关系（PLoS ONE 2014，PMC3923831）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3923831"
+      ],
+      [
+        "日本鳗鲡产卵场的发现（Nature 1992）",
+        "https://www.nature.com/articles/356789a0.pdf"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "AMP-079",
+    "cn": "中国雨蛙",
+    "alias": "",
+    "en": "Chinese tree toad",
+    "sci": "Hyla chinensis",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "雨蛙科",
+    "range": "中国东南部和东部，以及台湾",
+    "env": "森林中的树木和灌丛，也见于稻田、池塘和玉米地，海拔200—1000米",
+    "size": "体长25—33毫米",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "无危（LC）",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "Hyla chinensis（AmphibiaWeb，加州大学伯克利分校）",
+        "https://amphibiaweb.org/species/765"
+      ],
+      [
+        "Hyla chinensis（美国自然历史博物馆《世界两栖动物》）",
+        "https://amphibiansoftheworld.amnh.org/Amphibia/Anura/Hylidae/Hyla/Hyla-chinensis"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "INS-081",
+    "cn": "中华剑角蝗",
+    "alias": "",
+    "en": "Chinese grasshopper",
+    "sci": "Acrida cinerea",
+    "cls": "昆虫纲",
+    "ord": "直翅目",
+    "fam": "剑角蝗科（GBIF 归入蝗科）",
+    "range": "中国、日本、东南亚和印度尼西亚",
+    "env": "草地和农田",
+    "size": "体长约5—8厘米",
+    "life": "资料不详",
+    "diet": "植食",
+    "iucn": "未评估（NE）",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "Acrida cinerea（生命大百科）",
+        "https://eol.org/pages/605242/articles"
+      ],
+      [
+        "中华剑角蝗线粒体全基因组及与直翅目的比较（Comparative and Functional Genomics 2010）",
+        "https://rcastoragev2.blob.core.windows.net/933daea921722fcc2b2aea21adc6cea1/PMC3004375.pdf"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "DCY-001",
+    "cn": "日本二胚虫（暂译）",
+    "alias": "",
+    "en": "Dicyemid",
+    "sci": "Dicyema japonicum",
+    "cls": "二胚动物纲（暂译）",
+    "ord": "Dicyemida（中文目名资料不详）",
+    "fam": "Dicyemidae（中文科名资料不详）",
+    "range": "章鱼体内（研究样本来自日本）",
+    "env": "章鱼的肾囊中",
+    "size": "微小（成体只有数十个细胞）",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "二胚虫类中生动物的生物学（Zoological Science 2003）",
+        "https://bioone.org/journals/zoological-science/volume-20/issue-5/zsj.20.519/Biology-of-Dicyemid-Mesozoans/10.2108/zsj.20.519.full"
+      ],
+      [
+        "二胚虫各生活史阶段的基因表达（Zoological Letters 2019，PMC6854800）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6854800"
+      ]
+    ],
+    "upd": "2026-12-18"
   }
 ]

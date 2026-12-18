@@ -375,6 +375,10 @@
         [
           "第79批：新增 8 种（貉、红白鼯鼠、鸳鸯、丽纹龙蜥、团头鲂、棘胸蛙、柞蚕、大西洋火体虫），32 条特点",
           true
+        ],
+        [
+          "第80批：新增 8 种（果子狸、大灵猫、仙八色鸫、铜蜓蜥、日本鳗鲡、中国雨蛙、中华剑角蝗、日本二胚虫），32 条特点",
+          true
         ]
       ]
     },
@@ -448,7 +452,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 150,
+      "target": 152,
       "batch": 1,
       "candidates": [
         [
@@ -1050,6 +1054,14 @@
         [
           "红白鼯鼠",
           "Petaurista alborufus"
+        ],
+        [
+          "果子狸",
+          "Paguma larvata"
+        ],
+        [
+          "大灵猫",
+          "Viverra zibetha"
         ]
       ]
     },
@@ -1058,7 +1070,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 80,
+      "target": 81,
       "batch": 2,
       "candidates": [
         [
@@ -1376,6 +1388,10 @@
         [
           "鸳鸯",
           "Aix galericulata"
+        ],
+        [
+          "仙八色鸫",
+          "Pitta nympha"
         ]
       ]
     },
@@ -1384,7 +1400,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 80,
+      "target": 81,
       "batch": 2,
       "candidates": [
         [
@@ -1702,6 +1718,10 @@
         [
           "丽纹龙蜥",
           "Diploderma splendidum"
+        ],
+        [
+          "铜蜓蜥",
+          "Sphenomorphus indicus"
         ]
       ]
     },
@@ -1715,7 +1735,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 78,
+      "target": 79,
       "batch": 3,
       "candidates": [
         [
@@ -2029,6 +2049,10 @@
         [
           "团头鲂",
           "Megalobrama amblycephala"
+        ],
+        [
+          "日本鳗鲡",
+          "Anguilla japonica"
         ]
       ]
     },
@@ -2037,7 +2061,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 78,
+      "target": 79,
       "batch": 3,
       "candidates": [
         [
@@ -2351,6 +2375,10 @@
         [
           "棘胸蛙",
           "Quasipaa spinosa"
+        ],
+        [
+          "中国雨蛙",
+          "Hyla chinensis"
         ]
       ]
     },
@@ -2359,7 +2387,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 80,
+      "target": 81,
       "batch": 4,
       "candidates": [
         [
@@ -2681,6 +2709,10 @@
         [
           "柞蚕",
           "Antheraea pernyi"
+        ],
+        [
+          "中华剑角蝗",
+          "Acrida cinerea"
         ]
       ]
     },
@@ -2810,9 +2842,10 @@
         "无腔动物纲（暂译）",
         "异涡虫纲（暂译）",
         "羽鳃纲",
-        "海樽纲"
+        "海樽纲",
+        "二胚动物纲（暂译）"
       ],
-      "target": 79,
+      "target": 80,
       "batch": 5,
       "candidates": [
         [
@@ -3126,6 +3159,10 @@
         [
           "大西洋火体虫（暂译）",
           "Pyrosoma atlanticum"
+        ],
+        [
+          "日本二胚虫（暂译）",
+          "Dicyema japonicum"
         ]
       ]
     }
