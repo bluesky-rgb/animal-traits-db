@@ -18138,5 +18138,229 @@
       ]
     ],
     "upd": "2026-12-18"
+  },
+  {
+    "aid": "MAM-149",
+    "cn": "貉",
+    "alias": "",
+    "en": "Common raccoon dog",
+    "sci": "Nyctereutes procyonoides",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "犬科",
+    "range": "原产东亚（西伯利亚东部、中国、越南北部、朝鲜半岛）；已被引入并扩散到欧洲",
+    "env": "森林边缘、灌丛、沼泽和芦苇丛，多靠近水域；海拔0—3000米",
+    "size": "体重夏季4—6千克，冬眠前6—10千克",
+    "life": "资料不详",
+    "diet": "杂食：小型啮齿类、浆果和果实、农作物、腐肉、鱼和甲壳类",
+    "iucn": "无危（LC）",
+    "cn_protect": "国家二级（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "Nyctereutes procyonoides（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Nyctereutes_procyonoides"
+      ],
+      [
+        "貉基因组揭示杂食、高繁殖力与冬眠的遗传基础（iScience 2022，PMC9523411）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9523411/"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "MAM-150",
+    "cn": "红白鼯鼠",
+    "alias": "",
+    "en": "Red and white giant flying squirrel",
+    "sci": "Petaurista alborufus",
+    "cls": "哺乳纲",
+    "ord": "啮齿目",
+    "fam": "松鼠科",
+    "range": "中国大陆（台湾种群可能为独立物种），可能延伸至南亚东北部和东南亚北部",
+    "env": "山地阔叶林和针阔混交林",
+    "size": "头体长350—580毫米，尾长400—615毫米，体重1.2—1.9千克",
+    "life": "资料不详",
+    "diet": "杂食：种子、橡子、坚果、树皮、果实、叶片和昆虫等",
+    "iucn": "无危（LC）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "Petaurista alborufus（《世界哺乳动物手册》第6卷，Plazi 存档）",
+        "https://tb.plazi.org/GgServer/html/064D0660FFF3ED0FFA63F827FEF7F025"
+      ],
+      [
+        "Petaurista alborufus 生境（《世界哺乳动物手册》第6卷，Plazi）",
+        "https://treatment.plazi.org/GgServer/html/064D0660FFF3ED0FFA63F827FEF7F025"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "AVE-080",
+    "cn": "鸳鸯",
+    "alias": "",
+    "en": "Mandarin duck",
+    "sci": "Aix galericulata",
+    "cls": "鸟纲",
+    "ord": "雁形目",
+    "fam": "鸭科",
+    "range": "繁殖于西伯利亚东部、中国和日本，越冬于中国南部和日本；已在英国形成野化种群",
+    "env": "林间池塘和湍急的多石溪流",
+    "size": "体长约45厘米，体重520—630克",
+    "life": "资料不详",
+    "diet": "水生植物、稻谷等",
+    "iucn": "无危（LC）",
+    "cn_protect": "国家二级（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "Aix galericulata（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Aix_galericulata"
+      ],
+      [
+        "Mandarin Duck（英国鸟类学信托基金会）",
+        "https://www.bto.org/understanding-birds/birdfacts/mandarin-duck"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "REP-080",
+    "cn": "丽纹龙蜥",
+    "alias": "丽纹攀蜥",
+    "en": "Green striped tree dragon",
+    "sci": "Diploderma splendidum",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "鬣蜥科",
+    "range": "中国长江流域；狭义种限于湖北宜昌模式产地附近",
+    "env": "资料不详",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以昆虫为主",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "Diploderma splendidum（爬行动物数据库）",
+        "https://reptile-database.reptarium.cz/Diploderma/splendidum"
+      ],
+      [
+        "云南巧家龙蜥属新种描述（Taxonomy 2024，MDPI）",
+        "https://mdpi.com/2673-6500/4/2/20"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "FIS-078",
+    "cn": "团头鲂",
+    "alias": "武昌鱼",
+    "en": "Blunt snout bream",
+    "sci": "Megalobrama amblycephala",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲤形目",
+    "fam": "鲤科",
+    "range": "中国",
+    "env": "淡水",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "植食",
+    "iucn": "资料不详",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "团头鲂基因组揭示肌间刺发育与植食适应（GigaScience 2017，PMC5570040）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5570040"
+      ],
+      [
+        "团头鲂基因组（GigaScience 原文）",
+        "https://academic.oup.com/gigascience/article/6/7/gix039/3847731"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "AMP-078",
+    "cn": "棘胸蛙",
+    "alias": "石蛙",
+    "en": "Giant spiny frog",
+    "sci": "Quasipaa spinosa",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "叉舌蛙科",
+    "range": "中国南部",
+    "env": "山区溪流",
+    "size": "体长10—14厘米",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "Quasipaa spinosa（香港大学生物科学学院香港两栖动物）",
+        "https://biosch.hku.hk/ecology/hkamphibians/Database/Species_profile/Quasipaa_spinosa.htm"
+      ],
+      [
+        "棘胸蛙婚刺季节变化的形态、转录组与代谢组研究（International Journal of Molecular Sciences 2024，PMC11354522）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11354522"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "INS-080",
+    "cn": "柞蚕",
+    "alias": "",
+    "en": "Chinese oak silkworm",
+    "sci": "Antheraea pernyi",
+    "cls": "昆虫纲",
+    "ord": "鳞翅目",
+    "fam": "大蚕蛾科",
+    "range": "中国（主要在东北），也在朝鲜、韩国、日本和印度饲养",
+    "env": "柞树（栎树）林",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "幼虫取食柞树（栎属）叶片",
+    "iucn": "未评估（NE）",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "根据古籍重建中国柞蚕的起源与传播（Journal of Insect Science 2010，PMC3016963）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3016963"
+      ],
+      [
+        "柞蚕蛹全长cDNA文库的构建（PMC2702828）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2702828"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "THA-001",
+    "cn": "大西洋火体虫（暂译）",
+    "alias": "火体虫",
+    "en": "Pyrosome",
+    "sci": "Pyrosoma atlanticum",
+    "cls": "海樽纲",
+    "ord": "火体虫目 Pyrosomida（中文名暂译）",
+    "fam": "火体虫科 Pyrosomatidae（中文名暂译）",
+    "range": "各大洋北纬50度至南纬50度之间",
+    "env": "大洋上层，昼夜垂直迁移至750米深",
+    "size": "群体可长达60厘米，宽4—6厘米",
+    "life": "资料不详",
+    "diet": "滤食浮游植物等",
+    "iucn": "未评估（NE）",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "Pyrosoma atlanticum（斯克里普斯海洋研究所浮游动物指南）",
+        "https://sio-legacy.ucsd.edu/zooplanktonguide/species/pyrosoma-atlanticum"
+      ],
+      [
+        "火体虫的生物发光机制（Scientific Reports 2020）",
+        "https://link.springer.com/10.1038/s41598-020-73446-w"
+      ]
+    ],
+    "upd": "2026-12-18"
   }
 ]

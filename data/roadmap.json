@@ -371,6 +371,10 @@
         [
           "第78批：新增 8 种（羚牛、金猫、白鹇、黑眉锦蛇、滇池金线鲃、大树蛙、光肩星天牛、隐秘杆壁虫），32 条特点",
           true
+        ],
+        [
+          "第79批：新增 8 种（貉、红白鼯鼠、鸳鸯、丽纹龙蜥、团头鲂、棘胸蛙、柞蚕、大西洋火体虫），32 条特点",
+          true
         ]
       ]
     },
@@ -444,7 +448,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 148,
+      "target": 150,
       "batch": 1,
       "candidates": [
         [
@@ -1038,6 +1042,14 @@
         [
           "金猫",
           "Catopuma temminckii"
+        ],
+        [
+          "貉",
+          "Nyctereutes procyonoides"
+        ],
+        [
+          "红白鼯鼠",
+          "Petaurista alborufus"
         ]
       ]
     },
@@ -1046,7 +1058,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 79,
+      "target": 80,
       "batch": 2,
       "candidates": [
         [
@@ -1360,6 +1372,10 @@
         [
           "白鹇",
           "Lophura nycthemera"
+        ],
+        [
+          "鸳鸯",
+          "Aix galericulata"
         ]
       ]
     },
@@ -1368,7 +1384,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 79,
+      "target": 80,
       "batch": 2,
       "candidates": [
         [
@@ -1682,6 +1698,10 @@
         [
           "黑眉锦蛇",
           "Elaphe taeniura"
+        ],
+        [
+          "丽纹龙蜥",
+          "Diploderma splendidum"
         ]
       ]
     },
@@ -1695,7 +1715,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 77,
+      "target": 78,
       "batch": 3,
       "candidates": [
         [
@@ -2005,6 +2025,10 @@
         [
           "滇池金线鲃",
           "Sinocyclocheilus grahami"
+        ],
+        [
+          "团头鲂",
+          "Megalobrama amblycephala"
         ]
       ]
     },
@@ -2013,7 +2037,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 77,
+      "target": 78,
       "batch": 3,
       "candidates": [
         [
@@ -2323,6 +2347,10 @@
         [
           "大树蛙",
           "Zhangixalus dennysi"
+        ],
+        [
+          "棘胸蛙",
+          "Quasipaa spinosa"
         ]
       ]
     },
@@ -2331,7 +2359,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 79,
+      "target": 80,
       "batch": 4,
       "candidates": [
         [
@@ -2649,6 +2677,10 @@
         [
           "光肩星天牛",
           "Anoplophora glabripennis"
+        ],
+        [
+          "柞蚕",
+          "Antheraea pernyi"
         ]
       ]
     },
@@ -2777,9 +2809,10 @@
         "真环口纲（暂译）",
         "无腔动物纲（暂译）",
         "异涡虫纲（暂译）",
-        "羽鳃纲"
+        "羽鳃纲",
+        "海樽纲"
       ],
-      "target": 78,
+      "target": 79,
       "batch": 5,
       "candidates": [
         [
@@ -3089,6 +3122,10 @@
         [
           "隐秘杆壁虫（暂译）",
           "Rhabdopleura recondita"
+        ],
+        [
+          "大西洋火体虫（暂译）",
+          "Pyrosoma atlanticum"
         ]
       ]
     }
