@@ -16794,5 +16794,229 @@
       ]
     ],
     "upd": "2026-12-17"
+  },
+  {
+    "aid": "MAM-137",
+    "cn": "黑麂",
+    "alias": "",
+    "en": "Black muntjac",
+    "sci": "Muntiacus crinifrons",
+    "cls": "哺乳纲",
+    "ord": "偶蹄目",
+    "fam": "鹿科",
+    "range": "中国东部：浙江、安徽南部、江西、福建北部",
+    "env": "林下灌丛茂密的山地森林，有时也见于灌丛，海拔可达1000米",
+    "size": "头体长90—110厘米，尾长20厘米，肩高55厘米，体重20—25千克",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "易危（VU）",
+    "cn_protect": "国家一级（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "Muntiacus crinifrons（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Muntiacus_crinifrons"
+      ],
+      [
+        "Muntiacus crinifrons（《世界哺乳动物手册》第2卷，Plazi 存档）",
+        "https://publication.plazi.org/GgServer/html/03A087C4FFC6FFC7FA76F9AAEC6EF3B1"
+      ]
+    ],
+    "upd": "2026-12-17"
+  },
+  {
+    "aid": "MAM-138",
+    "cn": "白唇鹿",
+    "alias": "",
+    "en": "White-lipped deer",
+    "sci": "Przewalskium albirostre",
+    "cls": "哺乳纲",
+    "ord": "偶蹄目",
+    "fam": "鹿科",
+    "range": "青藏高原东部（青海、西藏、四川、甘肃）",
+    "env": "高海拔开阔山地，森林边缘、草甸和灌丛交错",
+    "size": "资料不详",
+    "life": "野外16—18年，圈养记录19年",
+    "diet": "植食",
+    "iucn": "易危（VU）",
+    "cn_protect": "国家一级（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "Przewalskium albirostre（Mammalian Species 2010，美国地质调查局）",
+        "https://www.usgs.gov/publications/przewalskium-albirostre-artiodactyla-cervidae"
+      ],
+      [
+        "Przewalskium albirostris（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Przewalskium_albirostris"
+      ]
+    ],
+    "upd": "2026-12-17"
+  },
+  {
+    "aid": "AVE-074",
+    "cn": "中华秋沙鸭",
+    "alias": "",
+    "en": "Scaly-sided merganser",
+    "sci": "Mergus squamatus",
+    "cls": "鸟纲",
+    "ord": "雁形目",
+    "fam": "鸭科",
+    "range": "繁殖于俄罗斯远东、朝鲜和中国东北（黑龙江、吉林、内蒙古），越冬于中国中部和南部",
+    "env": "流经原始森林的河流",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以鱼类为主",
+    "iucn": "濒危（EN）",
+    "cn_protect": "国家一级（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "中华秋沙鸭物种概况（国际鸟盟）",
+        "https://datazone.birdlife.org/species/factsheet/scaly-sided-merganser-mergus-squamatus/text"
+      ],
+      [
+        "中华秋沙鸭的种群数量与繁殖范围（Bird Conservation International 2014）",
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/D4B015ECE8733B20A93C8F8BE9F4B9A2/S0959270913000610a.pdf/the-population-size-and-breeding-range-of-the-scaly-sided-merganser-mergus-squamatus.pdf"
+      ]
+    ],
+    "upd": "2026-12-17"
+  },
+  {
+    "aid": "REP-074",
+    "cn": "变色树蜥",
+    "alias": "鸡冠蛇、马鬃蛇",
+    "en": "Oriental garden lizard",
+    "sci": "Calotes versicolor",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "鬣蜥科",
+    "range": "印度—马来亚地区广布（包括中国南部），也被引入其他地区",
+    "env": "农田、树林、灌丛、绿篱和花园",
+    "size": "全长可达37厘米",
+    "life": "资料不详",
+    "diet": "昆虫",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "Calotes versicolor（香港大学生物科学学院香港爬行动物）",
+        "https://biosch.hku.hk/ecology/hkreptiles/lizard/Calotes_versicolor.html"
+      ],
+      [
+        "变色树蜥的卵与幼体记录（IRCF Reptiles & Amphibians 2020，堪萨斯大学）",
+        "https://journals.ku.edu/reptilesandamphibians/article/download/14425/13258"
+      ]
+    ],
+    "upd": "2026-12-17"
+  },
+  {
+    "aid": "FIS-072",
+    "cn": "刀鲚",
+    "alias": "长江刀鱼",
+    "en": "Chinese tapertail anchovy",
+    "sci": "Coilia nasus",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲱形目",
+    "fam": "鳀科",
+    "range": "西北太平洋：中国、朝鲜半岛和日本沿海",
+    "env": "近海、河口，以及长江等大河和相连的大型湖泊",
+    "size": "中小型",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "刀鲚无缺口基因组组装（Scientific Data，PMC10244340）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10244340"
+      ],
+      [
+        "刀鲚与湖泊栖息地的连通（PMC7397703）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7397703"
+      ]
+    ],
+    "upd": "2026-12-17"
+  },
+  {
+    "aid": "AMP-072",
+    "cn": "镇海棘螈",
+    "alias": "",
+    "en": "Chinhai spiny newt",
+    "sci": "Echinotriton chinhaiensis",
+    "cls": "两栖纲",
+    "ord": "有尾目",
+    "fam": "蝾螈科",
+    "range": "仅见于浙江宁波北仑区的一小片地区",
+    "env": "温带森林、淡水沼泽和池塘周边",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "极危（CR）",
+    "cn_protect": "国家一级（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "Echinotriton chinhaiensis（AmphibiaWeb，加州大学伯克利分校）",
+        "https://amphibiaweb.org/species/4249"
+      ],
+      [
+        "镇海棘螈和高山棘螈列入附录的提案（CITES CoP18）",
+        "https://cites.org/sites/default/files/eng/cop/18/prop/020119_d/E-CoP18-Prop_draft-Echinotriton-chinhaiensis-Echonotriton-maxiquadratusxx.pdf"
+      ]
+    ],
+    "upd": "2026-12-17"
+  },
+  {
+    "aid": "INS-074",
+    "cn": "金斑喙凤蝶",
+    "alias": "",
+    "en": "Golden Kaiser-i-Hind",
+    "sci": "Teinopalpus aureus",
+    "cls": "昆虫纲",
+    "ord": "鳞翅目",
+    "fam": "凤蝶科",
+    "range": "中国南部山地（主要在南岭和武夷山），可能也见于越南",
+    "env": "中高海拔原始阔叶林的林冠层",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "幼虫取食木兰科植物",
+    "iucn": "资料不详",
+    "cn_protect": "国家一级（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "森林质量和寄主植物数量限制金斑喙凤蝶（Insects 2022，PMC9780839）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9780839/"
+      ],
+      [
+        "金斑喙凤蝶潜在分布预测与受威胁状况评估（Insects 2024）",
+        "https://mdpi.com/2075-4450/15/11/879"
+      ]
+    ],
+    "upd": "2026-12-17"
+  },
+  {
+    "aid": "GNA-001",
+    "cn": "奇异颚口虫（暂译）",
+    "alias": "",
+    "en": "Jaw worm",
+    "sci": "Gnathostomula paradoxa",
+    "cls": "颚口动物纲（暂译）",
+    "ord": "Bursovaginoidea（中文目名资料不详）",
+    "fam": "Gnathostomulidae（中文科名资料不详）",
+    "range": "北海与波罗的海：德国叙尔特岛潮间带和基尔湾",
+    "env": "海底砂砾和泥沙中，基尔湾样点水深3.5—7米",
+    "size": "微小（颚口动物大多体长0.5—1毫米）",
+    "life": "资料不详",
+    "diet": "细菌、真菌和原生生物（颚口动物的一般食性）",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Gnathostomula paradoxa（全球生物多样性信息网络）",
+        "https://www.gbif.org/species/2307163"
+      ],
+      [
+        "Jaw Worms 颚口动物（生命大百科）",
+        "https://eol.org/pages/8747/articles"
+      ]
+    ],
+    "upd": "2026-12-17"
   }
 ]

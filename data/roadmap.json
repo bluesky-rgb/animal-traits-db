@@ -347,6 +347,10 @@
         [
           "第72批：新增 8 种（野骆驼、长耳跳鼠、毛腿沙鸡、东方沙蟒、亚洲龙鱼、绿蟾蜍、突尼斯箭蚁、多氏无管原尾虫），32 条特点",
           true
+        ],
+        [
+          "第73批：新增 8 种（黑麂、白唇鹿、中华秋沙鸭、变色树蜥、刀鲚、镇海棘螈、金斑喙凤蝶、奇异颚口虫），32 条特点",
+          true
         ]
       ]
     },
@@ -420,7 +424,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 136,
+      "target": 138,
       "batch": 1,
       "candidates": [
         [
@@ -966,6 +970,14 @@
         [
           "长耳跳鼠",
           "Euchoreutes naso"
+        ],
+        [
+          "黑麂",
+          "Muntiacus crinifrons"
+        ],
+        [
+          "白唇鹿",
+          "Przewalskium albirostre"
         ]
       ]
     },
@@ -974,7 +986,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 73,
+      "target": 74,
       "batch": 2,
       "candidates": [
         [
@@ -1264,6 +1276,10 @@
         [
           "毛腿沙鸡",
           "Syrrhaptes paradoxus"
+        ],
+        [
+          "中华秋沙鸭",
+          "Mergus squamatus"
         ]
       ]
     },
@@ -1272,7 +1288,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 73,
+      "target": 74,
       "batch": 2,
       "candidates": [
         [
@@ -1562,6 +1578,10 @@
         [
           "东方沙蟒",
           "Eryx tataricus"
+        ],
+        [
+          "变色树蜥",
+          "Calotes versicolor"
         ]
       ]
     },
@@ -1575,7 +1595,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 71,
+      "target": 72,
       "batch": 3,
       "candidates": [
         [
@@ -1861,6 +1881,10 @@
         [
           "亚洲龙鱼",
           "Scleropages formosus"
+        ],
+        [
+          "刀鲚",
+          "Coilia nasus"
         ]
       ]
     },
@@ -1869,7 +1893,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 71,
+      "target": 72,
       "batch": 3,
       "candidates": [
         [
@@ -2155,6 +2179,10 @@
         [
           "绿蟾蜍",
           "Bufotes viridis"
+        ],
+        [
+          "镇海棘螈",
+          "Echinotriton chinhaiensis"
         ]
       ]
     },
@@ -2163,7 +2191,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 73,
+      "target": 74,
       "batch": 4,
       "candidates": [
         [
@@ -2457,6 +2485,10 @@
         [
           "突尼斯箭蚁（暂译）",
           "Cataglyphis fortis"
+        ],
+        [
+          "金斑喙凤蝶",
+          "Teinopalpus aureus"
         ]
       ]
     },
@@ -2579,9 +2611,10 @@
         "内肛动物纲（暂译）",
         "尾腔纲",
         "少足纲",
-        "原尾纲"
+        "原尾纲",
+        "颚口动物纲（暂译）"
       ],
-      "target": 72,
+      "target": 73,
       "batch": 5,
       "candidates": [
         [
@@ -2867,6 +2900,10 @@
         [
           "多氏无管原尾虫（暂译）",
           "Acerentomon doderoi"
+        ],
+        [
+          "奇异颚口虫（暂译）",
+          "Gnathostomula paradoxa"
         ]
       ]
     }
