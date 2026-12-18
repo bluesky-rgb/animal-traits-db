@@ -367,6 +367,10 @@
         [
           "第77批：新增 8 种（豺、水鹿、中华凤头燕鸥、蓝尾石龙子、达氏鲟、中国瘰螈、中华虎甲、博氏异涡虫），32 条特点",
           true
+        ],
+        [
+          "第78批：新增 8 种（羚牛、金猫、白鹇、黑眉锦蛇、滇池金线鲃、大树蛙、光肩星天牛、隐秘杆壁虫），32 条特点",
+          true
         ]
       ]
     },
@@ -440,7 +444,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 146,
+      "target": 148,
       "batch": 1,
       "candidates": [
         [
@@ -1026,6 +1030,14 @@
         [
           "水鹿",
           "Rusa unicolor"
+        ],
+        [
+          "羚牛",
+          "Budorcas taxicolor"
+        ],
+        [
+          "金猫",
+          "Catopuma temminckii"
         ]
       ]
     },
@@ -1034,7 +1046,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 78,
+      "target": 79,
       "batch": 2,
       "candidates": [
         [
@@ -1344,6 +1356,10 @@
         [
           "中华凤头燕鸥",
           "Thalasseus bernsteini"
+        ],
+        [
+          "白鹇",
+          "Lophura nycthemera"
         ]
       ]
     },
@@ -1352,7 +1368,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 78,
+      "target": 79,
       "batch": 2,
       "candidates": [
         [
@@ -1662,6 +1678,10 @@
         [
           "蓝尾石龙子",
           "Plestiodon elegans"
+        ],
+        [
+          "黑眉锦蛇",
+          "Elaphe taeniura"
         ]
       ]
     },
@@ -1675,7 +1695,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 76,
+      "target": 77,
       "batch": 3,
       "candidates": [
         [
@@ -1981,6 +2001,10 @@
         [
           "达氏鲟",
           "Acipenser dabryanus"
+        ],
+        [
+          "滇池金线鲃",
+          "Sinocyclocheilus grahami"
         ]
       ]
     },
@@ -1989,7 +2013,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 76,
+      "target": 77,
       "batch": 3,
       "candidates": [
         [
@@ -2295,6 +2319,10 @@
         [
           "中国瘰螈",
           "Paramesotriton chinensis"
+        ],
+        [
+          "大树蛙",
+          "Zhangixalus dennysi"
         ]
       ]
     },
@@ -2303,7 +2331,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 78,
+      "target": 79,
       "batch": 4,
       "candidates": [
         [
@@ -2617,6 +2645,10 @@
         [
           "中华虎甲",
           "Cicindela chinensis"
+        ],
+        [
+          "光肩星天牛",
+          "Anoplophora glabripennis"
         ]
       ]
     },
@@ -2744,9 +2776,10 @@
         "微颚动物纲（暂译）",
         "真环口纲（暂译）",
         "无腔动物纲（暂译）",
-        "异涡虫纲（暂译）"
+        "异涡虫纲（暂译）",
+        "羽鳃纲"
       ],
-      "target": 77,
+      "target": 78,
       "batch": 5,
       "candidates": [
         [
@@ -3052,6 +3085,10 @@
         [
           "博氏异涡虫（暂译）",
           "Xenoturbella bocki"
+        ],
+        [
+          "隐秘杆壁虫（暂译）",
+          "Rhabdopleura recondita"
         ]
       ]
     }
