@@ -19034,5 +19034,229 @@
       ]
     ],
     "upd": "2026-12-18"
+  },
+  {
+    "aid": "MAM-157",
+    "cn": "岩羊",
+    "alias": "",
+    "en": "Blue sheep / Bharal",
+    "sci": "Pseudois nayaur",
+    "cls": "哺乳纲",
+    "ord": "偶蹄目",
+    "fam": "牛科",
+    "range": "北起祁连山、南至喜马拉雅山脉的青藏高原周边高山",
+    "env": "靠近悬崖的高山草甸和开阔坡地",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "草食，在开阔的高山草甸上取食",
+    "iucn": "无危（LC）",
+    "cn_protect": "国家二级（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "尼泊尔马囊岩羊密度及其与雪豹的关系（Ecology and Evolution 2021，PMC7790628）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7790628"
+      ],
+      [
+        "雪豹捕食对岩羊补充的作用（于韦斯屈莱大学存档）",
+        "https://jyx.jyu.fi/jyx/Record/jyx_123456789_61782"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "MAM-158",
+    "cn": "花鼠",
+    "alias": "",
+    "en": "Siberian chipmunk",
+    "sci": "Tamias sibiricus",
+    "cls": "哺乳纲",
+    "ord": "啮齿目",
+    "fam": "松鼠科",
+    "range": "亚洲北部，从俄罗斯中部到中国、朝鲜半岛和日本北部；在欧洲有引入种群",
+    "env": "森林",
+    "size": "体重50—150克",
+    "life": "野外最多2—5年，圈养6—10年",
+    "diet": "种子、坚果等，会贮藏食物",
+    "iucn": "无危（LC）",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "Tamias sibiricus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Tamias_sibiricus/"
+      ],
+      [
+        "花鼠冬眠期下丘脑转录组分析（PMC11701215）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11701215"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "AVE-084",
+    "cn": "画眉",
+    "alias": "",
+    "en": "Chinese hwamei",
+    "sci": "Garrulax canorus",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "噪鹛科",
+    "range": "中国南部和中南半岛；已被引入台湾、日本和夏威夷群岛",
+    "env": "林下灌丛",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "无危（LC）",
+    "cn_protect": "国家二级（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "画眉高度复杂鸣唱的地理变异（Zoological Studies 2004，台湾“中研院”）",
+        "https://zoolstud.sinica.edu.tw/issue.php?id=1532"
+      ],
+      [
+        "Chinese Hwamei（eBird，康奈尔鸟类学实验室）",
+        "https://ebird.org/species/melthr/TW-MIA"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "REP-084",
+    "cn": "疣尾蜥虎",
+    "alias": "",
+    "en": "Common house gecko",
+    "sci": "Hemidactylus frenatus",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "壁虎科",
+    "range": "原产南亚、东南亚和近大洋洲，现已入侵世界多地",
+    "env": "城市建筑等人类居所附近",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "夜间捕食昆虫",
+    "iucn": "无危（LC）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "入侵性疣尾蜥虎的鸣叫行为及其对早期发现的意义（Wildlife Research 2020，詹姆斯·库克大学）",
+        "https://portfolio.jcu.edu.au/Publications/JCU170190"
+      ],
+      [
+        "疣尾蜥虎的背景匹配与亮度变化（Biological Invasions 2025）",
+        "https://link.springer.com/article/10.1007/s10530-025-03615-3"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "FIS-082",
+    "cn": "鳡",
+    "alias": "水老虎",
+    "en": "Yellowcheek carp",
+    "sci": "Elopichthys bambusa",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲤形目",
+    "fam": "鲤科（FishBase 归入 Xenocyprididae）",
+    "range": "东亚特有：从俄罗斯黑龙江经中国至越南红河",
+    "env": "河流和湖泊的上层水体，偏好较温暖的水域",
+    "size": "全长可达2米，体重52.2千克",
+    "life": "资料不详",
+    "diet": "肉食性，追捕其他鱼类",
+    "iucn": "资料不详",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "鳡的染色体水平基因组（Scientific Data 2024，PMC11043341）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11043341"
+      ],
+      [
+        "Elopichthys bambusa（FishBase）",
+        "https://fishbase.mnhn.fr/summary/Elopichthys-bambusa"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "AMP-082",
+    "cn": "山溪鲵",
+    "alias": "",
+    "en": "Stream salamander",
+    "sci": "Batrachuperus pinchonii",
+    "cls": "两栖纲",
+    "ord": "有尾目",
+    "fam": "小鲵科",
+    "range": "中国特有：四川、云南等地（模式产地附近为四川宝兴）",
+    "env": "高山冷水溪流",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "易危（VU）",
+    "cn_protect": "国家二级（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "Batrachuperus pinchonii（AmphibiaWeb，加州大学伯克利分校）",
+        "https://amphibiaweb.org/species/3874"
+      ],
+      [
+        "山溪鲵线粒体全基因组（PMC7800445）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7800445"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "INS-084",
+    "cn": "秋赤蜻（暂译）",
+    "alias": "",
+    "en": "Autumn darter",
+    "sci": "Sympetrum frequens",
+    "cls": "昆虫纲",
+    "ord": "蜻蜓目",
+    "fam": "蜻科",
+    "range": "日本",
+    "env": "稻田（繁殖）；夏季迁往凉爽山地",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "幼虫在水中捕食其他小动物",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "气候变暖与1990年代秋赤蜻种群下降（Scientific Reports 2020，PMC7391746）",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7391746/"
+      ],
+      [
+        "稻田中的赤蜻衰退与保护（神户大学等，AGRIS 收录）",
+        "https://agris.fao.org/search/zh/records/67656009c0e94e3bc2918a80"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "ARG-001",
+    "cn": "叶状鲺（暂译）",
+    "alias": "",
+    "en": "Common fish louse",
+    "sci": "Argulus foliaceus",
+    "cls": "鳃尾纲",
+    "ord": "Arguloida（中文目名资料不详）",
+    "fam": "鲺科",
+    "range": "欧洲、中亚和北美的温带地区",
+    "env": "淡水为主，也见于半咸水和海水；寄生在鱼体表",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "寄生，吸食宿主鱼",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Argulus foliaceus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Argulus_foliaceus/"
+      ],
+      [
+        "鳃尾类（约翰斯·霍普金斯大学出版社《甲壳动物幼体图鉴》节选）",
+        "https://muse.jhu.edu/books/9781421411989/9781421411989-29.pdf"
+      ]
+    ],
+    "upd": "2026-12-18"
   }
 ]

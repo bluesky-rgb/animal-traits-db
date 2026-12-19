@@ -387,6 +387,10 @@
         [
           "第82批：新增 8 种（猞猁、紫貂、褐马鸡、无蹼壁虎、松江鲈、沼水蛙、长尾管蚜蝇、典型须虾），32 条特点",
           true
+        ],
+        [
+          "第83批：新增 8 种（岩羊、花鼠、画眉、疣尾蜥虎、鳡、山溪鲵、秋赤蜻、叶状鲺），32 条特点",
+          true
         ]
       ]
     },
@@ -460,7 +464,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 156,
+      "target": 158,
       "batch": 1,
       "candidates": [
         [
@@ -1086,6 +1090,14 @@
         [
           "紫貂",
           "Martes zibellina"
+        ],
+        [
+          "岩羊",
+          "Pseudois nayaur"
+        ],
+        [
+          "花鼠",
+          "Tamias sibiricus"
         ]
       ]
     },
@@ -1094,7 +1106,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 83,
+      "target": 84,
       "batch": 2,
       "candidates": [
         [
@@ -1424,6 +1436,10 @@
         [
           "褐马鸡",
           "Crossoptilon mantchuricum"
+        ],
+        [
+          "画眉",
+          "Garrulax canorus"
         ]
       ]
     },
@@ -1432,7 +1448,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 83,
+      "target": 84,
       "batch": 2,
       "candidates": [
         [
@@ -1762,6 +1778,10 @@
         [
           "无蹼壁虎",
           "Gekko swinhonis"
+        ],
+        [
+          "疣尾蜥虎",
+          "Hemidactylus frenatus"
         ]
       ]
     },
@@ -1775,7 +1795,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 81,
+      "target": 82,
       "batch": 3,
       "candidates": [
         [
@@ -2101,6 +2121,10 @@
         [
           "松江鲈",
           "Trachidermus fasciatus"
+        ],
+        [
+          "鳡",
+          "Elopichthys bambusa"
         ]
       ]
     },
@@ -2109,7 +2133,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 81,
+      "target": 82,
       "batch": 3,
       "candidates": [
         [
@@ -2435,6 +2459,10 @@
         [
           "沼水蛙",
           "Hylarana guentheri"
+        ],
+        [
+          "山溪鲵",
+          "Batrachuperus pinchonii"
         ]
       ]
     },
@@ -2443,7 +2471,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 83,
+      "target": 84,
       "batch": 4,
       "candidates": [
         [
@@ -2777,6 +2805,10 @@
         [
           "长尾管蚜蝇",
           "Eristalis tenax"
+        ],
+        [
+          "秋赤蜻（暂译）",
+          "Sympetrum frequens"
         ]
       ]
     },
@@ -2909,9 +2941,10 @@
         "海樽纲",
         "二胚动物纲（暂译）",
         "头虾纲",
-        "须虾纲"
+        "须虾纲",
+        "鳃尾纲"
       ],
-      "target": 82,
+      "target": 83,
       "batch": 5,
       "candidates": [
         [
@@ -3237,6 +3270,10 @@
         [
           "典型须虾（暂译）",
           "Derocheilocaris typica"
+        ],
+        [
+          "叶状鲺（暂译）",
+          "Argulus foliaceus"
         ]
       ]
     }
