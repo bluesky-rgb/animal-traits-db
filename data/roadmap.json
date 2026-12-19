@@ -427,6 +427,10 @@
         [
           "第92批：新增 8 种（美洲黑熊、东部灰松鼠、冠蓝鸦、拟鳄龟、大口黑鲈、斑泥螈、迪氏小仰蝽、叶虾尾盘轮虫），32 条特点",
           true
+        ],
+        [
+          "第93批：新增 8 种（北美河狸、东部棉尾兔、旅鸫、蛇蜥、斑点叉尾鮰、大鳗螈、湖泊水黾、异常新颅贝），32 条特点",
+          true
         ]
       ]
     },
@@ -500,7 +504,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 176,
+      "target": 178,
       "batch": 1,
       "candidates": [
         [
@@ -1206,6 +1210,14 @@
         [
           "东部灰松鼠",
           "Sciurus carolinensis"
+        ],
+        [
+          "北美河狸",
+          "Castor canadensis"
+        ],
+        [
+          "东部棉尾兔",
+          "Sylvilagus floridanus"
         ]
       ]
     },
@@ -1214,7 +1226,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 93,
+      "target": 94,
       "batch": 2,
       "candidates": [
         [
@@ -1584,6 +1596,10 @@
         [
           "冠蓝鸦",
           "Cyanocitta cristata"
+        ],
+        [
+          "旅鸫",
+          "Turdus migratorius"
         ]
       ]
     },
@@ -1592,7 +1608,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 93,
+      "target": 94,
       "batch": 2,
       "candidates": [
         [
@@ -1962,6 +1978,10 @@
         [
           "拟鳄龟",
           "Chelydra serpentina"
+        ],
+        [
+          "蛇蜥",
+          "Anguis fragilis"
         ]
       ]
     },
@@ -1975,7 +1995,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 91,
+      "target": 92,
       "batch": 3,
       "candidates": [
         [
@@ -2341,6 +2361,10 @@
         [
           "大口黑鲈",
           "Micropterus salmoides"
+        ],
+        [
+          "斑点叉尾鮰",
+          "Ictalurus punctatus"
         ]
       ]
     },
@@ -2349,7 +2373,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 91,
+      "target": 92,
       "batch": 3,
       "candidates": [
         [
@@ -2715,6 +2739,10 @@
         [
           "斑泥螈",
           "Necturus maculosus"
+        ],
+        [
+          "大鳗螈",
+          "Siren lacertina"
         ]
       ]
     },
@@ -2723,7 +2751,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 93,
+      "target": 94,
       "batch": 4,
       "candidates": [
         [
@@ -3097,6 +3125,10 @@
         [
           "迪氏小仰蝽（暂译）",
           "Anisops deanei"
+        ],
+        [
+          "湖泊水黾（暂译）",
+          "Gerris lacustris"
         ]
       ]
     },
@@ -3239,9 +3271,10 @@
         "同骨海绵纲",
         "异缓步纲",
         "有针纲",
-        "尾盘轮虫纲（暂译）"
+        "尾盘轮虫纲（暂译）",
+        "颅贝纲（暂译）"
       ],
-      "target": 92,
+      "target": 93,
       "batch": 5,
       "candidates": [
         [
@@ -3607,6 +3640,10 @@
         [
           "叶虾尾盘轮虫（暂译）",
           "Seison nebaliae"
+        ],
+        [
+          "异常新颅贝（暂译）",
+          "Novocrania anomala"
         ]
       ]
     }
