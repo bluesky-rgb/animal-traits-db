@@ -20826,5 +20826,229 @@
       ]
     ],
     "upd": "2026-12-18"
+  },
+  {
+    "aid": "MAM-173",
+    "cn": "美洲狮",
+    "alias": "",
+    "en": "Puma / Cougar",
+    "sci": "Puma concolor",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "猫科",
+    "range": "美洲，北至加拿大艾伯塔等地",
+    "env": "多种生境，冬季狩猎常选陡峭崎岖的针叶林和山桃花心木林",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以大型有蹄类为主，如鹿",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "独居大型食肉动物的食物贮藏揭示中等体型猎物的重要性（Journal of Mammalogy 2023，美国地质调查局）",
+        "https://pubs.usgs.gov/publication/70254845"
+      ],
+      [
+        "美国犹他州西北部和爱达荷州南部美洲狮的冬季狩猎生境（Wildlife Biology 2003）",
+        "https://bioone.org/journals/wildlife-biology/volume-9/issue-2/wlb.2003.034/Winter-hunting-habitat-of-pumas-Puma-concolor-in-northwestern-Utah/10.2981/wlb.2003.034.full"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "MAM-174",
+    "cn": "白尾鹿",
+    "alias": "",
+    "en": "White-tailed deer",
+    "sci": "Odocoileus virginianus",
+    "cls": "哺乳纲",
+    "ord": "偶蹄目",
+    "fam": "鹿科",
+    "range": "北美等地",
+    "env": "森林、草原、农田等",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "草食",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "白尾鹿幼崽的逃避捕食行为（Animal Behaviour 2012，美国地质调查局）",
+        "https://pubs.usgs.gov/publication/70043254"
+      ],
+      [
+        "有利于幼崽存活的白尾鹿避敌行为（艾奥瓦州立大学博士论文 1985）",
+        "https://dr.lib.iastate.edu/handle/20.500.12876/80782"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "AVE-092",
+    "cn": "麻雀",
+    "alias": "树麻雀",
+    "en": "Eurasian tree sparrow",
+    "sci": "Passer montanus",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "雀科",
+    "range": "欧亚大陆广布；已被引入北美等地",
+    "env": "东亚城镇中常见；欧洲多见于有稀疏林木的开阔乡村",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "谷物、种子、果实、花和无脊椎动物",
+    "iucn": "无危（LC）",
+    "cn_protect": "未列入（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "城市与乡村麻雀巢址、繁殖时间和巢分布的比较（Japanese Journal of Ornithology）",
+        "https://www.jstage.jst.go.jp/article/jjo/62/1/62_16/_article/-char/en"
+      ],
+      [
+        "Eurasian Tree Sparrow（All About Birds，康奈尔鸟类学实验室）",
+        "https://www.allaboutbirds.org/guide/Eurasian_Tree_Sparrow/food"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "REP-092",
+    "cn": "环颈蜥",
+    "alias": "",
+    "en": "Common collared lizard",
+    "sci": "Crotaphytus collaris",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "环颈蜥科",
+    "range": "美国西部和中部（东至密苏里）以及墨西哥北部",
+    "env": "多种生境中的岩石区，植被稀疏",
+    "size": "全长近25厘米，雄性大于雌性",
+    "life": "资料不详",
+    "diet": "蝗虫、蟋蟀等昆虫，也吃其他蜥蜴",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "环颈蜥（亚利桑那—索诺拉沙漠博物馆）",
+        "https://desertmuseum.org/books/nhsd_collared_lizard.php?print=y"
+      ],
+      [
+        "运动能力与性选择：环颈蜥冲刺速度的个体差异（Copeia 2006）",
+        "https://bioone.org/journals/copeia/volume-2006/issue-2/0045-8511(2006)6[216:LPASSI]2.0.CO;2/Locomotor-Performance-and-Sexual-Selection--Individual-Variation-in-Sprint/10.1643/0045-8511(2006)6[216:LPASSI]2.0.CO;2.full"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "FIS-090",
+    "cn": "河鲈",
+    "alias": "",
+    "en": "European perch",
+    "sci": "Perca fluviatilis",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲈形目",
+    "fam": "鲈科",
+    "range": "欧洲等地，是欧洲最常见的淡水鱼之一",
+    "env": "湖泊等淡水",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "随生长依次以浮游动物、大型无脊椎动物和鱼类为食",
+    "iucn": "无危（LC）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "欧洲河鲈的早期食鱼性（科隆大学博士论文 2003）",
+        "https://kups.ub.uni-koeln.de/1027/1/beeckpeter.pdf"
+      ],
+      [
+        "河鲈的同类相食与竞争（Ecology 2000，AGRIS 收录）",
+        "https://agris.fao.org/search/es/records/65de42b87c7033e84bea5aa7"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "AMP-090",
+    "cn": "美洲蟾蜍",
+    "alias": "",
+    "en": "American toad",
+    "sci": "Anaxyrus americanus",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "蟾蜍科",
+    "range": "加拿大和美国东部（佛罗里达大部除外）",
+    "env": "森林、开阔地、城郊庭院、湿地，甚至高山",
+    "size": "体长5—10厘米",
+    "life": "资料不详",
+    "diet": "昆虫、蜗牛、蜘蛛等多种无脊椎动物",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "美洲蟾蜍（缅因州内陆渔业和野生动物部）",
+        "https://maine.gov/ifw/fish-wildlife/wildlife/species-information/reptiles-amphibians/american-toad.html"
+      ],
+      [
+        "美洲蟾蜍（佐治亚大学萨凡纳河生态实验室）",
+        "https://srelherp.uga.edu/frogs-and-toads/american-toad"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "INS-092",
+    "cn": "黄缘龙虱",
+    "alias": "",
+    "en": "Great diving beetle",
+    "sci": "Dytiscus marginalis",
+    "cls": "昆虫纲",
+    "ord": "鞘翅目",
+    "fam": "龙虱科",
+    "range": "欧洲和亚洲北部",
+    "env": "有植物的静水或缓流",
+    "size": "成虫27—35毫米，幼虫可达60毫米",
+    "life": "资料不详",
+    "diet": "捕食性，猎物包括小鱼、蝌蚪和其他无脊椎动物",
+    "iucn": "资料不详",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "Great diving beetle（英国野生动物信托）",
+        "https://wildlifetrusts.org/node/732"
+      ],
+      [
+        "Dytiscus marginalis（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Dytiscus_marginalis"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "ENO-001",
+    "cn": "粗壮蛭纽虫（暂译）",
+    "alias": "",
+    "en": "Commensal ribbon worm",
+    "sci": "Malacobdella grossa",
+    "cls": "有针纲",
+    "ord": "单针目（暂译）",
+    "fam": "蛭纽虫科（暂译）",
+    "range": "资料不详（北大西洋等地有记录）",
+    "env": "海洋双壳类的外套腔内",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "取食被带入宿主鳃部的细小食物颗粒",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "DNA条形码支持蛭纽虫属物种鉴定（Zoological Studies 2015）",
+        "https://zoolstud.sinica.edu.tw/issue.php?id=696"
+      ],
+      [
+        "共栖纽虫的胚后发育与生活方式转变（Frontiers in Zoology 2024）",
+        "https://link.springer.com/article/10.1186/s12983-024-00533-3"
+      ]
+    ],
+    "upd": "2026-12-18"
   }
 ]
