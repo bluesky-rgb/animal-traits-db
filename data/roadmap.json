@@ -423,6 +423,10 @@
         [
           "第91批：新增 8 种（美洲狮、白尾鹿、麻雀、环颈蜥、河鲈、美洲蟾蜍、黄缘龙虱、粗壮蛭纽虫），32 条特点",
           true
+        ],
+        [
+          "第92批：新增 8 种（美洲黑熊、东部灰松鼠、冠蓝鸦、拟鳄龟、大口黑鲈、斑泥螈、迪氏小仰蝽、叶虾尾盘轮虫），32 条特点",
+          true
         ]
       ]
     },
@@ -496,7 +500,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 174,
+      "target": 176,
       "batch": 1,
       "candidates": [
         [
@@ -1194,6 +1198,14 @@
         [
           "白尾鹿",
           "Odocoileus virginianus"
+        ],
+        [
+          "美洲黑熊",
+          "Ursus americanus"
+        ],
+        [
+          "东部灰松鼠",
+          "Sciurus carolinensis"
         ]
       ]
     },
@@ -1202,7 +1214,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 92,
+      "target": 93,
       "batch": 2,
       "candidates": [
         [
@@ -1568,6 +1580,10 @@
         [
           "麻雀",
           "Passer montanus"
+        ],
+        [
+          "冠蓝鸦",
+          "Cyanocitta cristata"
         ]
       ]
     },
@@ -1576,7 +1592,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 92,
+      "target": 93,
       "batch": 2,
       "candidates": [
         [
@@ -1942,6 +1958,10 @@
         [
           "环颈蜥",
           "Crotaphytus collaris"
+        ],
+        [
+          "拟鳄龟",
+          "Chelydra serpentina"
         ]
       ]
     },
@@ -1955,7 +1975,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 90,
+      "target": 91,
       "batch": 3,
       "candidates": [
         [
@@ -2317,6 +2337,10 @@
         [
           "河鲈",
           "Perca fluviatilis"
+        ],
+        [
+          "大口黑鲈",
+          "Micropterus salmoides"
         ]
       ]
     },
@@ -2325,7 +2349,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 90,
+      "target": 91,
       "batch": 3,
       "candidates": [
         [
@@ -2687,6 +2711,10 @@
         [
           "美洲蟾蜍",
           "Anaxyrus americanus"
+        ],
+        [
+          "斑泥螈",
+          "Necturus maculosus"
         ]
       ]
     },
@@ -2695,7 +2723,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 92,
+      "target": 93,
       "batch": 4,
       "candidates": [
         [
@@ -3065,6 +3093,10 @@
         [
           "黄缘龙虱",
           "Dytiscus marginalis"
+        ],
+        [
+          "迪氏小仰蝽（暂译）",
+          "Anisops deanei"
         ]
       ]
     },
@@ -3206,9 +3238,10 @@
         "无触手纲",
         "同骨海绵纲",
         "异缓步纲",
-        "有针纲"
+        "有针纲",
+        "尾盘轮虫纲（暂译）"
       ],
-      "target": 91,
+      "target": 92,
       "batch": 5,
       "candidates": [
         [
@@ -3570,6 +3603,10 @@
         [
           "粗壮蛭纽虫（暂译）",
           "Malacobdella grossa"
+        ],
+        [
+          "叶虾尾盘轮虫（暂译）",
+          "Seison nebaliae"
         ]
       ]
     }

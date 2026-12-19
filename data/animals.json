@@ -21050,5 +21050,229 @@
       ]
     ],
     "upd": "2026-12-18"
+  },
+  {
+    "aid": "MAM-175",
+    "cn": "美洲黑熊",
+    "alias": "",
+    "en": "American black bear",
+    "sci": "Ursus americanus",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "熊科",
+    "range": "北美，从育空冻原到路易斯安那河湾",
+    "env": "森林等多种生境",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "杂食",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "黑熊冬眠：代谢抑制独立于体温（Science 2011，PubMed 21330544）",
+        "https://pubmed.ncbi.nlm.nih.gov/21330544/"
+      ],
+      [
+        "冬眠（废用）不影响黑熊的骨形成（Journal of Experimental Biology 2003，美国地质调查局）",
+        "https://pubs.usgs.gov/publication/70025362"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "MAM-176",
+    "cn": "东部灰松鼠",
+    "alias": "",
+    "en": "Eastern grey squirrel",
+    "sci": "Sciurus carolinensis",
+    "cls": "哺乳纲",
+    "ord": "啮齿目",
+    "fam": "松鼠科",
+    "range": "北美东部",
+    "env": "森林、城市公园和校园",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "坚果、种子等，分散贮藏食物",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "灰松鼠食物贮藏中的观众效应：避免被偷的策略（Animal Cognition 2007）",
+        "https://link.springer.com/article/10.1007/s10071-006-0026-7"
+      ],
+      [
+        "东部灰松鼠分散贮食行为的演化与行为适应（奥本大学博士论文 2023）",
+        "https://etd.auburn.edu/handle/10415/8766"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "AVE-093",
+    "cn": "冠蓝鸦",
+    "alias": "",
+    "en": "Blue jay",
+    "sci": "Cyanocitta cristata",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "鸦科",
+    "range": "北美东部和中部，正逐渐向西北扩展",
+    "env": "森林边缘，也能适应城市",
+    "size": "体长约25—30厘米",
+    "life": "资料不详",
+    "diet": "以橡子、坚果和种子为主，也吃毛虫、蝗虫、甲虫等",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "冠蓝鸦（美国国家公园管理局，密西西比河国家河流与游憩区）",
+        "https://www.nps.gov/miss/learn/nature/bluejay2.htm"
+      ],
+      [
+        "冠蓝鸦与模仿（Ontario Birds 2002，新墨西哥大学 SORA 存档）",
+        "https://sora.unm.edu/sites/default/files/7-12%20OB%20Vol%2020%231%20Apr2002.pdf"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "REP-093",
+    "cn": "拟鳄龟",
+    "alias": "",
+    "en": "Common snapping turtle",
+    "sci": "Chelydra serpentina",
+    "cls": "爬行纲",
+    "ord": "龟鳖目",
+    "fam": "鳄龟科",
+    "range": "北美",
+    "env": "湖泊、河流等淡水",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "拟鳄龟主性比在环境性别决定下的可遗传变异（Genetics 1992，PMC1204949）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1204949"
+      ],
+      [
+        "孵化温度与饱食程度影响拟鳄龟的运动和探索行为（美国国家科学基金会公共访问库）",
+        "https://par.nsf.gov/biblio/10148218"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "FIS-091",
+    "cn": "大口黑鲈",
+    "alias": "加州鲈",
+    "en": "Largemouth bass",
+    "sci": "Micropterus salmoides",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲈形目",
+    "fam": "棘臀鱼科",
+    "range": "原产北美东部（北至魁北克、南至墨西哥北部）；已被引入50多个国家",
+    "env": "淡水湖泊、水库",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "肉食性",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "休闲垂钓选择性地捕走繁殖潜力最高的大口黑鲈（PNAS 2012，PMC3529059）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3529059"
+      ],
+      [
+        "Micropterus salmoides（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Micropterus_salmoides"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "AMP-091",
+    "cn": "斑泥螈",
+    "alias": "",
+    "en": "Common mudpuppy",
+    "sci": "Necturus maculosus",
+    "cls": "两栖纲",
+    "ord": "有尾目",
+    "fam": "洞螈科",
+    "range": "北美：从马尼托巴东南部到魁北克南部，南至密苏里南部和佐治亚北部",
+    "env": "河流、多水草的池塘、大湖和常年溪流，可深达30米",
+    "size": "20—33厘米",
+    "life": "资料不详",
+    "diet": "捕食多种小型动物",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Necturus maculosus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/necturus_maculosus"
+      ],
+      [
+        "Mudpuppy（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/mudpuppy"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "INS-093",
+    "cn": "迪氏小仰蝽（暂译）",
+    "alias": "",
+    "en": "Backswimmer",
+    "sci": "Anisops deanei",
+    "cls": "昆虫纲",
+    "ord": "半翅目",
+    "fam": "仰蝽科",
+    "range": "澳大利亚",
+    "env": "淡水水体的中层",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "捕食性",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "潜水昆虫增强浮力气泡（Nature 2006）",
+        "https://www.nature.com/articles/441171a/email/correspondent/c1/new"
+      ],
+      [
+        "迪氏小仰蝽血红蛋白的特性（Insect Biochemistry and Molecular Biology 2012，哈佛大学 ADS 摘要）",
+        "https://ui.adsabs.harvard.edu/abs/2012IBMB...42..603W"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "SEI-001",
+    "cn": "叶虾尾盘轮虫（暂译）",
+    "alias": "",
+    "en": "Seisonid rotifer",
+    "sci": "Seison nebaliae",
+    "cls": "尾盘轮虫纲（暂译）",
+    "ord": "Seisonida（中文目名资料不详）",
+    "fam": "Seisonidae（中文科名资料不详）",
+    "range": "欧洲沿海（如法国英吉利海峡沿岸）、鄂霍次克海等",
+    "env": "海洋，附生在叶虾（Nebalia）身上",
+    "size": "可达2.5毫米",
+    "life": "资料不详",
+    "diet": "胃中发现碎屑、藻类和细菌",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "附生尾盘轮虫的基因组与转录组（BMC Genomics 2021，PMC8351084）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8351084"
+      ],
+      [
+        "尾盘轮虫纲的生殖生物学（Hydrobiologia）",
+        "https://link.springer.com/doi/10.1007/BF00025879"
+      ]
+    ],
+    "upd": "2026-12-18"
   }
 ]
