@@ -399,6 +399,10 @@
         [
           "第85批：新增 8 种（猕猴、荒漠猫、大鸨、白条锦蛇、宽鳍鱲、华南湍蛙、白蜡虫、纽虫直泳虫），32 条特点",
           true
+        ],
+        [
+          "第86批：新增 8 种（沙狐、蒙古野驴、灰鹤、大耳沙蜥、暗色沙塘鳢、虎纹蛙、双齿多刺蚁、冠苔虫），32 条特点",
+          true
         ]
       ]
     },
@@ -472,7 +476,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 162,
+      "target": 164,
       "batch": 1,
       "candidates": [
         [
@@ -1122,6 +1126,14 @@
         [
           "荒漠猫",
           "Felis bieti"
+        ],
+        [
+          "沙狐",
+          "Vulpes corsac"
+        ],
+        [
+          "蒙古野驴",
+          "Equus hemionus"
         ]
       ]
     },
@@ -1130,7 +1142,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 86,
+      "target": 87,
       "batch": 2,
       "candidates": [
         [
@@ -1472,6 +1484,10 @@
         [
           "大鸨",
           "Otis tarda"
+        ],
+        [
+          "灰鹤",
+          "Grus grus"
         ]
       ]
     },
@@ -1480,7 +1496,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 86,
+      "target": 87,
       "batch": 2,
       "candidates": [
         [
@@ -1822,6 +1838,10 @@
         [
           "白条锦蛇",
           "Elaphe dione"
+        ],
+        [
+          "大耳沙蜥",
+          "Phrynocephalus mystaceus"
         ]
       ]
     },
@@ -1835,7 +1855,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 84,
+      "target": 85,
       "batch": 3,
       "candidates": [
         [
@@ -2173,6 +2193,10 @@
         [
           "宽鳍鱲",
           "Zacco platypus"
+        ],
+        [
+          "暗色沙塘鳢",
+          "Odontobutis obscura"
         ]
       ]
     },
@@ -2181,7 +2205,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 84,
+      "target": 85,
       "batch": 3,
       "candidates": [
         [
@@ -2519,6 +2543,10 @@
         [
           "华南湍蛙",
           "Amolops ricketti"
+        ],
+        [
+          "虎纹蛙",
+          "Hoplobatrachus rugulosus"
         ]
       ]
     },
@@ -2527,7 +2555,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 86,
+      "target": 87,
       "batch": 4,
       "candidates": [
         [
@@ -2873,6 +2901,10 @@
         [
           "白蜡虫",
           "Ericerus pela"
+        ],
+        [
+          "双齿多刺蚁",
+          "Polyrhachis dives"
         ]
       ]
     },
@@ -3008,9 +3040,10 @@
         "须虾纲",
         "鳃尾纲",
         "桨足纲（暂译）",
-        "直泳动物纲（暂译）"
+        "直泳动物纲（暂译）",
+        "被唇纲"
       ],
-      "target": 85,
+      "target": 86,
       "batch": 5,
       "candidates": [
         [
@@ -3348,6 +3381,10 @@
         [
           "纽虫直泳虫（暂译）",
           "Intoshia linei"
+        ],
+        [
+          "冠苔虫（暂译）",
+          "Cristatella mucedo"
         ]
       ]
     }
