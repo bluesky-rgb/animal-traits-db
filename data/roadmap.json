@@ -395,6 +395,10 @@
         [
           "第84批：新增 8 种（西方狍、梅花鹿、普通翠鸟、宁波滑蜥、鲇、花狭口蛙、东方蝼蛄、图卢姆桨足虫），32 条特点",
           true
+        ],
+        [
+          "第85批：新增 8 种（猕猴、荒漠猫、大鸨、白条锦蛇、宽鳍鱲、华南湍蛙、白蜡虫、纽虫直泳虫），32 条特点",
+          true
         ]
       ]
     },
@@ -468,7 +472,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 160,
+      "target": 162,
       "batch": 1,
       "candidates": [
         [
@@ -1110,6 +1114,14 @@
         [
           "梅花鹿",
           "Cervus nippon"
+        ],
+        [
+          "猕猴",
+          "Macaca mulatta"
+        ],
+        [
+          "荒漠猫",
+          "Felis bieti"
         ]
       ]
     },
@@ -1118,7 +1130,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 85,
+      "target": 86,
       "batch": 2,
       "candidates": [
         [
@@ -1456,6 +1468,10 @@
         [
           "普通翠鸟",
           "Alcedo atthis"
+        ],
+        [
+          "大鸨",
+          "Otis tarda"
         ]
       ]
     },
@@ -1464,7 +1480,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 85,
+      "target": 86,
       "batch": 2,
       "candidates": [
         [
@@ -1802,6 +1818,10 @@
         [
           "宁波滑蜥",
           "Scincella modesta"
+        ],
+        [
+          "白条锦蛇",
+          "Elaphe dione"
         ]
       ]
     },
@@ -1815,7 +1835,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 83,
+      "target": 84,
       "batch": 3,
       "candidates": [
         [
@@ -2149,6 +2169,10 @@
         [
           "鲇",
           "Silurus asotus"
+        ],
+        [
+          "宽鳍鱲",
+          "Zacco platypus"
         ]
       ]
     },
@@ -2157,7 +2181,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 83,
+      "target": 84,
       "batch": 3,
       "candidates": [
         [
@@ -2491,6 +2515,10 @@
         [
           "花狭口蛙",
           "Kaloula pulchra"
+        ],
+        [
+          "华南湍蛙",
+          "Amolops ricketti"
         ]
       ]
     },
@@ -2499,7 +2527,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 85,
+      "target": 86,
       "batch": 4,
       "candidates": [
         [
@@ -2841,6 +2869,10 @@
         [
           "东方蝼蛄",
           "Gryllotalpa orientalis"
+        ],
+        [
+          "白蜡虫",
+          "Ericerus pela"
         ]
       ]
     },
@@ -2975,9 +3007,10 @@
         "头虾纲",
         "须虾纲",
         "鳃尾纲",
-        "桨足纲（暂译）"
+        "桨足纲（暂译）",
+        "直泳动物纲（暂译）"
       ],
-      "target": 84,
+      "target": 85,
       "batch": 5,
       "candidates": [
         [
@@ -3311,6 +3344,10 @@
         [
           "图卢姆桨足虫（暂译）",
           "Xibalbanus tulumensis"
+        ],
+        [
+          "纽虫直泳虫（暂译）",
+          "Intoshia linei"
         ]
       ]
     }
