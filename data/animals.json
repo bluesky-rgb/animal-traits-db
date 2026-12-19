@@ -19930,5 +19930,229 @@
       ]
     ],
     "upd": "2026-12-18"
+  },
+  {
+    "aid": "MAM-165",
+    "cn": "大耳猬",
+    "alias": "",
+    "en": "Long-eared hedgehog",
+    "sci": "Hemiechinus auritus",
+    "cls": "哺乳纲",
+    "ord": "劳亚食虫目",
+    "fam": "猬科",
+    "range": "埃及、小亚细亚、阿富汗、印度部分地区、中亚、俄罗斯东南部、中国新疆和蒙古",
+    "env": "干旱荒漠和草原，常在小灌木下挖洞",
+    "size": "头体长120—270毫米，尾长10—50毫米",
+    "life": "资料不详",
+    "diet": "以昆虫为主",
+    "iucn": "无危（LC）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "Hemiechinus auritus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Hemiechinus_auritus"
+      ],
+      [
+        "大耳猬听力图（托莱多大学）",
+        "https://www.utoledo.edu/al/psychology/research/psychobio/audiograms/hedgehog.html"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "MAM-166",
+    "cn": "欧鼹",
+    "alias": "",
+    "en": "European mole",
+    "sci": "Talpa europaea",
+    "cls": "哺乳纲",
+    "ord": "劳亚食虫目",
+    "fam": "鼹科",
+    "range": "欧洲",
+    "env": "地下隧道系统，草地、农田等",
+    "size": "体长11—16厘米，体重70—130克",
+    "life": "资料不详",
+    "diet": "以蚯蚓为主，也吃昆虫等无脊椎动物",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "欧鼹的地貌作用：用摄影测量长期监测鼹丘（牛津大学存档）",
+        "https://ora.ox.ac.uk/objects/uuid:fce13fcd-a7ff-4610-8762-bcf220bb2f39/files/r1n79h598k"
+      ],
+      [
+        "苏格兰东南部牧场欧鼹的食性（Acta Theriologica）",
+        "https://rcin.org.pl//Content/10597/PDF/BI002_2613_Cz-40-2_Acta-T24-nr27-378-389_o.pdf"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "AVE-088",
+    "cn": "松鸦",
+    "alias": "",
+    "en": "Eurasian jay",
+    "sci": "Garrulus glandarius",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "鸦科",
+    "range": "欧亚大陆广布",
+    "env": "森林",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "杂食，秋季大量贮藏橡子等种子",
+    "iucn": "无危（LC）",
+    "cn_protect": "未列入（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "松鸦能克服当前欲望、为两种未来需求做计划（Biology Letters，PMC3297405）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3297405"
+      ],
+      [
+        "松鸦为未来贮食的两种假说检验（Scientific Reports 2021，PMC7804264）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7804264"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "REP-088",
+    "cn": "南草蜥",
+    "alias": "",
+    "en": "Asian grass lizard",
+    "sci": "Takydromus sexlineatus",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "蜥蜴科",
+    "range": "从印度向东到中国南部，向南到马来半岛北部和婆罗洲",
+    "env": "低地高草丛，干燥开阔的向阳处",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "白蚁、鼠妇、蟋蟀和蝇类等",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "南草蜥眼斑亚种（香港大学香港爬行动物）",
+        "https://biosch.hku.hk/ecology/hkreptiles/lizard/Takydromus_sexlineatus_ocellatus.html"
+      ],
+      [
+        "南草蜥繁殖分配的季节变化（Animals 2024，PMC11047575）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11047575"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "FIS-086",
+    "cn": "䱗",
+    "alias": "",
+    "en": "Sharpbelly",
+    "sci": "Hemiculter leucisculus",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲤形目",
+    "fam": "鲤科",
+    "range": "原产黑龙江流域向南至中国、朝鲜半岛、日本；已被引入里海南部、伊朗、阿塞拜疆、俄罗斯南部和底格里斯河流域",
+    "env": "淡水河流和湖泊",
+    "size": "标准体长可达200毫米",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "中国䱗的种群遗传结构与沿气候梯度的形态分化（Ecology and Evolution 2021，PMC8207360）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8207360"
+      ],
+      [
+        "入侵物种䱗的全球入侵风险空间格局（中国科学院水生生物研究所）",
+        "https://ihb.cas.cn/sourcedb/cn/gb/lw/202012/t20201228_5847310.html"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "AMP-086",
+    "cn": "花背蟾蜍",
+    "alias": "",
+    "en": "Mongolian toad",
+    "sci": "Strauchbufo raddei",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "蟾蜍科",
+    "range": "东北亚：中国、朝鲜、蒙古和俄罗斯",
+    "env": "林缘、灌丛、草甸、森林草原和草原，荒漠中依赖永久水源",
+    "size": "体长不超过9厘米",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "无危（LC）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "Strauchbufo raddei（AmphibiaWeb，加州大学伯克利分校）",
+        "https://amphibiaweb.org/species/265"
+      ],
+      [
+        "用环境模型重建花背蟾蜍的历史分布（PeerJ 2020）",
+        "https://peerj.com/articles/9216"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "INS-088",
+    "cn": "近缘蝎蛉（暂译）",
+    "alias": "",
+    "en": "Scorpionfly",
+    "sci": "Panorpa cognata",
+    "cls": "昆虫纲",
+    "ord": "长翅目",
+    "fam": "蝎蛉科",
+    "range": "欧洲",
+    "env": "资料不详",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "留还是走？近缘蝎蛉依身体状况和地位做出的求偶决策（Animal Behaviour 2009，格罗宁根大学存档）",
+        "https://rug.nl/research/gelifes/tres/publications/_pdf/enanimbehav09.pdf"
+      ],
+      [
+        "多情的蝎蛉：近缘蝎蛉漫长配对前奏的原因与后果（比勒费尔德大学）",
+        "https://pub.uni-bielefeld.de/record/2395725"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "STE-001",
+    "cn": "象牙环口苔虫（暂译）",
+    "alias": "",
+    "en": "Cyclostome bryozoan",
+    "sci": "Crisia eburnea",
+    "cls": "狭唇纲",
+    "ord": "环口目",
+    "fam": "资料不详",
+    "range": "资料不详",
+    "env": "海洋",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "滤食",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "三合一：环口目苔藓虫的胎生、合胞胎盘与多胚生殖（BMC Ecology and Evolution 2021，PMC8042935）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8042935"
+      ],
+      [
+        "环口目苔藓虫 Crisia eburnea 的神经系统（俄罗斯高等经济大学存档）",
+        "https://publications.hse.ru/pubs/share/direct/313102508.pdf"
+      ]
+    ],
+    "upd": "2026-12-18"
   }
 ]

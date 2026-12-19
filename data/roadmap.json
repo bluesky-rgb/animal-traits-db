@@ -403,6 +403,10 @@
         [
           "第86批：新增 8 种（沙狐、蒙古野驴、灰鹤、大耳沙蜥、暗色沙塘鳢、虎纹蛙、双齿多刺蚁、冠苔虫），32 条特点",
           true
+        ],
+        [
+          "第87批：新增 8 种（大耳猬、欧鼹、松鸦、南草蜥、䱗、花背蟾蜍、近缘蝎蛉、象牙环口苔虫），32 条特点",
+          true
         ]
       ]
     },
@@ -476,7 +480,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 164,
+      "target": 166,
       "batch": 1,
       "candidates": [
         [
@@ -1134,6 +1138,14 @@
         [
           "蒙古野驴",
           "Equus hemionus"
+        ],
+        [
+          "大耳猬",
+          "Hemiechinus auritus"
+        ],
+        [
+          "欧鼹",
+          "Talpa europaea"
         ]
       ]
     },
@@ -1142,7 +1154,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 87,
+      "target": 88,
       "batch": 2,
       "candidates": [
         [
@@ -1488,6 +1500,10 @@
         [
           "灰鹤",
           "Grus grus"
+        ],
+        [
+          "松鸦",
+          "Garrulus glandarius"
         ]
       ]
     },
@@ -1496,7 +1512,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 87,
+      "target": 88,
       "batch": 2,
       "candidates": [
         [
@@ -1842,6 +1858,10 @@
         [
           "大耳沙蜥",
           "Phrynocephalus mystaceus"
+        ],
+        [
+          "南草蜥",
+          "Takydromus sexlineatus"
         ]
       ]
     },
@@ -1855,7 +1875,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 85,
+      "target": 86,
       "batch": 3,
       "candidates": [
         [
@@ -2197,6 +2217,10 @@
         [
           "暗色沙塘鳢",
           "Odontobutis obscura"
+        ],
+        [
+          "䱗",
+          "Hemiculter leucisculus"
         ]
       ]
     },
@@ -2205,7 +2229,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 85,
+      "target": 86,
       "batch": 3,
       "candidates": [
         [
@@ -2547,6 +2571,10 @@
         [
           "虎纹蛙",
           "Hoplobatrachus rugulosus"
+        ],
+        [
+          "花背蟾蜍",
+          "Strauchbufo raddei"
         ]
       ]
     },
@@ -2555,7 +2583,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 87,
+      "target": 88,
       "batch": 4,
       "candidates": [
         [
@@ -2905,6 +2933,10 @@
         [
           "双齿多刺蚁",
           "Polyrhachis dives"
+        ],
+        [
+          "近缘蝎蛉（暂译）",
+          "Panorpa cognata"
         ]
       ]
     },
@@ -3041,9 +3073,10 @@
         "鳃尾纲",
         "桨足纲（暂译）",
         "直泳动物纲（暂译）",
-        "被唇纲"
+        "被唇纲",
+        "狭唇纲"
       ],
-      "target": 86,
+      "target": 87,
       "batch": 5,
       "candidates": [
         [
@@ -3385,6 +3418,10 @@
         [
           "冠苔虫（暂译）",
           "Cristatella mucedo"
+        ],
+        [
+          "象牙环口苔虫（暂译）",
+          "Crisia eburnea"
         ]
       ]
     }
