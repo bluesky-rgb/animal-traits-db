@@ -19258,5 +19258,229 @@
       ]
     ],
     "upd": "2026-12-18"
+  },
+  {
+    "aid": "MAM-159",
+    "cn": "西方狍",
+    "alias": "欧洲狍",
+    "en": "European roe deer",
+    "sci": "Capreolus capreolus",
+    "cls": "哺乳纲",
+    "ord": "偶蹄目",
+    "fam": "鹿科",
+    "range": "欧洲",
+    "env": "森林、林缘和农田",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "草食",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "狍的胚胎延迟着床（Journal of Reproduction and Fertility 1974）",
+        "https://scilit.com/publications/7cf47955710cd6b660f1b88426a027fd"
+      ],
+      [
+        "狍的妊娠推迟（Wildlife Biology 1997）",
+        "https://bioone.org/journals/wildlife-biology/volume-3/issue-1/wlb.1997.001/Displacement-of-pregnancy-in-roe-deer-Capreolus-capreolus/10.2981/wlb.1997.001.full"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "MAM-160",
+    "cn": "梅花鹿",
+    "alias": "",
+    "en": "Sika deer",
+    "sci": "Cervus nippon",
+    "cls": "哺乳纲",
+    "ord": "偶蹄目",
+    "fam": "鹿科",
+    "range": "东亚；中国有大量人工饲养群体",
+    "env": "森林及林缘",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "草食",
+    "iucn": "无危（LC）",
+    "cn_protect": "野生种群为国家一级（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "梅花鹿高质量组学数据揭示鹿茸再生的基因与细胞调控（Genome Research 2025）",
+        "https://genome.cshlp.org/content/35/1/188"
+      ],
+      [
+        "鹿茸组织再生综述（PMC7773678）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7773678"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "AVE-085",
+    "cn": "普通翠鸟",
+    "alias": "",
+    "en": "Common kingfisher",
+    "sci": "Alcedo atthis",
+    "cls": "鸟纲",
+    "ord": "佛法僧目",
+    "fam": "翠鸟科",
+    "range": "欧亚大陆、北非至东南亚和新几内亚等地，共7个亚种",
+    "env": "清澈的河流、溪流和湿地",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "主要以鱼为食，潜水捕获",
+    "iucn": "无危（LC）",
+    "cn_protect": "未列入（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "Common Kingfisher（Birds of the World，康奈尔鸟类学实验室）",
+        "https://www.hbw.com/species/common-kingfisher-alcedo-atthis"
+      ],
+      [
+        "翠鸟喙形态与俯冲入水性能（PMC6544885）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6544885"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "REP-085",
+    "cn": "宁波滑蜥",
+    "alias": "",
+    "en": "Modest ground skink",
+    "sci": "Scincella modesta",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "石龙子科",
+    "range": "中国特有：主要分布于长江以南，分布不连续；模式产地为宁波",
+    "env": "阔叶林，通常在丘陵或山区",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "无危（LC，据爬行动物数据库）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "Scincella modesta（香港大学香港爬行动物）",
+        "https://biosch.hku.hk/ecology/hkreptiles/lizard/Scincella_modesta.html"
+      ],
+      [
+        "宁波滑蜥线粒体全基因组（PMC7748710）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7748710"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "FIS-083",
+    "cn": "鲇",
+    "alias": "",
+    "en": "Amur catfish",
+    "sci": "Silurus asotus",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲇形目",
+    "fam": "鲇科",
+    "range": "东亚：日本、朝鲜半岛、台湾、中国和俄罗斯黑龙江流域",
+    "env": "低地河流、池塘和湖泊的底层",
+    "size": "最大全长130厘米，最大体重30千克",
+    "life": "资料不详",
+    "diet": "肉食性",
+    "iucn": "资料不详",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "Silurus asotus（FishBase）",
+        "https://www.fishbase.se/summary/6566"
+      ],
+      [
+        "鲇生态风险筛查摘要（美国鱼类及野生动物管理局 2016）",
+        "https://fws.gov/sites/default/files/documents/Ecological-Risk-Screening-Summary-Amur-Catfish.pdf"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "AMP-083",
+    "cn": "花狭口蛙",
+    "alias": "",
+    "en": "Banded bullfrog",
+    "sci": "Kaloula pulchra",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "姬蛙科",
+    "range": "南亚至东南亚及中国南部；已被引入台湾、菲律宾、关岛等地",
+    "env": "适应力强，见于淹水草地、路边水坑和城市排水沟",
+    "size": "雄性体长54—70毫米，雌性57—75毫米",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "无危（LC）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "Kaloula pulchra（AmphibiaWeb，加州大学伯克利分校）",
+        "https://amphibiaweb.org/species/2157"
+      ],
+      [
+        "马来西亚花狭口蛙的防御行为（Reptiles & Amphibians 2021）",
+        "https://journals.ku.edu/reptilesandamphibians/article/download/15371/13899"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "INS-085",
+    "cn": "东方蝼蛄",
+    "alias": "",
+    "en": "Oriental mole cricket",
+    "sci": "Gryllotalpa orientalis",
+    "cls": "昆虫纲",
+    "ord": "直翅目",
+    "fam": "蝼蛄科",
+    "range": "亚洲大部和澳大拉西亚",
+    "env": "潮湿肥沃的土壤，如河漫滩和溪流、池塘岸边",
+    "size": "体长约20毫米",
+    "life": "资料不详",
+    "diet": "多食性，啃食植物根部",
+    "iucn": "资料不详",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "蝼蛄科（澳大利亚联邦科学与工业研究组织昆虫学部）",
+        "https://ento.csiro.au/education/insects/orthoptera_families/gryllotalpidae.html"
+      ],
+      [
+        "Gryllotalpa orientalis（维基百科）",
+        "https://en.wikipedia.org/wiki/Gryllotalpa_orientalis"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "REM-001",
+    "cn": "图卢姆桨足虫（暂译）",
+    "alias": "",
+    "en": "Remipede",
+    "sci": "Xibalbanus tulumensis",
+    "cls": "桨足纲（暂译）",
+    "ord": "Nectiopoda（中文目名资料不详）",
+    "fam": "Xibalbanidae（中文科名资料不详）",
+    "range": "墨西哥尤卡坦半岛的海岸咸水洞穴",
+    "env": "海岸地下洞穴中的咸水层",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "捕食其他小型甲壳动物",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "科苏梅尔岛桨足类新种及尤卡坦 Xibalbanus 的分子系统（法兰克福大学存档）",
+        "https://publikationen.ub.uni-frankfurt.de/frontdoor/index/index/year/2018/docId/46165"
+      ],
+      [
+        "加尔维斯顿科学家在咸水洞穴发现甲壳动物新种（德州农工大学）",
+        "https://global.tamu.edu/global_services/mexico/research-collaborations/galveston-discovery"
+      ]
+    ],
+    "upd": "2026-12-18"
   }
 ]

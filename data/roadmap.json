@@ -391,6 +391,10 @@
         [
           "第83批：新增 8 种（岩羊、花鼠、画眉、疣尾蜥虎、鳡、山溪鲵、秋赤蜻、叶状鲺），32 条特点",
           true
+        ],
+        [
+          "第84批：新增 8 种（西方狍、梅花鹿、普通翠鸟、宁波滑蜥、鲇、花狭口蛙、东方蝼蛄、图卢姆桨足虫），32 条特点",
+          true
         ]
       ]
     },
@@ -464,7 +468,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 158,
+      "target": 160,
       "batch": 1,
       "candidates": [
         [
@@ -1098,6 +1102,14 @@
         [
           "花鼠",
           "Tamias sibiricus"
+        ],
+        [
+          "西方狍",
+          "Capreolus capreolus"
+        ],
+        [
+          "梅花鹿",
+          "Cervus nippon"
         ]
       ]
     },
@@ -1106,7 +1118,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 84,
+      "target": 85,
       "batch": 2,
       "candidates": [
         [
@@ -1440,6 +1452,10 @@
         [
           "画眉",
           "Garrulax canorus"
+        ],
+        [
+          "普通翠鸟",
+          "Alcedo atthis"
         ]
       ]
     },
@@ -1448,7 +1464,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 84,
+      "target": 85,
       "batch": 2,
       "candidates": [
         [
@@ -1782,6 +1798,10 @@
         [
           "疣尾蜥虎",
           "Hemidactylus frenatus"
+        ],
+        [
+          "宁波滑蜥",
+          "Scincella modesta"
         ]
       ]
     },
@@ -1795,7 +1815,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 82,
+      "target": 83,
       "batch": 3,
       "candidates": [
         [
@@ -2125,6 +2145,10 @@
         [
           "鳡",
           "Elopichthys bambusa"
+        ],
+        [
+          "鲇",
+          "Silurus asotus"
         ]
       ]
     },
@@ -2133,7 +2157,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 82,
+      "target": 83,
       "batch": 3,
       "candidates": [
         [
@@ -2463,6 +2487,10 @@
         [
           "山溪鲵",
           "Batrachuperus pinchonii"
+        ],
+        [
+          "花狭口蛙",
+          "Kaloula pulchra"
         ]
       ]
     },
@@ -2471,7 +2499,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 84,
+      "target": 85,
       "batch": 4,
       "candidates": [
         [
@@ -2809,6 +2837,10 @@
         [
           "秋赤蜻（暂译）",
           "Sympetrum frequens"
+        ],
+        [
+          "东方蝼蛄",
+          "Gryllotalpa orientalis"
         ]
       ]
     },
@@ -2942,9 +2974,10 @@
         "二胚动物纲（暂译）",
         "头虾纲",
         "须虾纲",
-        "鳃尾纲"
+        "鳃尾纲",
+        "桨足纲（暂译）"
       ],
-      "target": 83,
+      "target": 84,
       "batch": 5,
       "candidates": [
         [
@@ -3274,6 +3307,10 @@
         [
           "叶状鲺（暂译）",
           "Argulus foliaceus"
+        ],
+        [
+          "图卢姆桨足虫（暂译）",
+          "Xibalbanus tulumensis"
         ]
       ]
     }
