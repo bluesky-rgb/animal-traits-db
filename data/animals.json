@@ -20154,5 +20154,229 @@
       ]
     ],
     "upd": "2026-12-18"
+  },
+  {
+    "aid": "MAM-167",
+    "cn": "野猪",
+    "alias": "",
+    "en": "Wild boar",
+    "sci": "Sus scrofa",
+    "cls": "哺乳纲",
+    "ord": "偶蹄目",
+    "fam": "猪科",
+    "range": "原产欧亚大陆，现已分布于除南极洲外的各大洲",
+    "env": "森林、草地等多种生境",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "杂食，靠拱土觅食",
+    "iucn": "无危（LC）",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "野猪拱土作为密度指标：意大利中部保护区的环境驱动因素（Ecological Indicators 2025，锡耶纳大学存档）",
+        "https://usiena-air.unisi.it/bitstream/11365/1299134/2/Rooting.pdf"
+      ],
+      [
+        "野猪拱土对瑞典北方森林真菌的干扰（PMC9558969）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9558969"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "MAM-168",
+    "cn": "中华斑羚",
+    "alias": "",
+    "en": "Chinese goral",
+    "sci": "Naemorhedus griseus",
+    "cls": "哺乳纲",
+    "ord": "偶蹄目",
+    "fam": "牛科",
+    "range": "缅甸、中国、印度、泰国、越南等地山区；北京和内蒙古东北部也有种群",
+    "env": "山地森林和陡坡",
+    "size": "肩高50—78厘米，体长82—130厘米",
+    "life": "资料不详",
+    "diet": "草食",
+    "iucn": "资料不详",
+    "cn_protect": "国家二级（据 Animals 2024 论文）",
+    "src": [
+      [
+        "种群生存力分析显示北京中华斑羚局部种群存在灭绝风险（Animals 2024）",
+        "https://mdpi.com/2076-2615/14/7/1126"
+      ],
+      [
+        "非侵入性遗传分析显示中华斑羚种群连通性低（2019，AGRIS 收录）",
+        "https://agris.fao.org/search/zh/records/68514b7baab9439e79fc118a"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "AVE-089",
+    "cn": "珠颈斑鸠",
+    "alias": "",
+    "en": "Spotted dove",
+    "sci": "Spilopelia chinensis",
+    "cls": "鸟纲",
+    "ord": "鸽形目",
+    "fam": "鸠鸽科",
+    "range": "东亚、南亚和东南亚；已被引入世界多地",
+    "env": "常在地面觅食，多靠近人类居所",
+    "size": "体长约31厘米，体重约159克",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "无危（LC）",
+    "cn_protect": "未列入（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "东部珠颈斑鸠物种概况（国际鸟盟）",
+        "https://datazone.birdlife.org/species/factsheet/eastern-spotted-dove-spilopelia-chinensis/details"
+      ],
+      [
+        "珠颈斑鸠（香港理工大学绿色校园）",
+        "https://polyu.edu.hk/greencampus/fauna/bird/spotted_dove.html"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "REP-089",
+    "cn": "中国水蛇",
+    "alias": "",
+    "en": "Chinese water snake",
+    "sci": "Myrrophis chinensis",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "水蛇科",
+    "range": "中国、台湾和越南",
+    "env": "高度水栖，适应鱼塘和稻田等人工环境",
+    "size": "全长可达80厘米",
+    "life": "资料不详",
+    "diet": "鱼类和两栖类",
+    "iucn": "资料不详",
+    "cn_protect": "据研究文献为中国受保护蛇类（未核对2021年名录原文）",
+    "src": [
+      [
+        "中国水蛇精子超微结构（The European Zoological Journal 2018）",
+        "https://doaj.org/article/5ccff3ab79fb4036b24ddb22ef2c6c0d"
+      ],
+      [
+        "中国水蛇线粒体全基因组（PMC10453999）",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10453999/"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "FIS-087",
+    "cn": "高体鳑鲏",
+    "alias": "",
+    "en": "Rosy bitterling",
+    "sci": "Rhodeus ocellatus",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲤形目",
+    "fam": "鲤科",
+    "range": "东亚；在日本部分地区为外来种",
+    "env": "有淡水蚌的静水或缓流",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "硅藻、丝状藻和腐烂芦苇等",
+    "iucn": "资料不详",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "操作性别比对高体鳑鲏雄鱼繁殖行为的影响（Zoological Studies）",
+        "https://zoologicalstudies.springeropen.com/articles/10.1186/1810-522X-52-21"
+      ],
+      [
+        "高体鳑鲏孵化前的早期胚胎发育（莱顿大学）",
+        "https://scholarlypublications.universiteitleiden.nl/access/item%3A3278982/view"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "AMP-087",
+    "cn": "镇海林蛙",
+    "alias": "",
+    "en": "Zhenhai brown frog",
+    "sci": "Rana zhenhaiensis",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "蛙科",
+    "range": "中国特有；模式产地为浙江宁波镇海柴桥，海拔100米",
+    "env": "资料不详",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "无危（LC）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "Rana zhenhaiensis（美国自然历史博物馆《世界两栖动物》）",
+        "https://amphibiansoftheworld.amnh.org/Amphibia/Anura/Ranidae/Rana/Rana-zhenhaiensis"
+      ],
+      [
+        "镇海林蛙线粒体全基因组（PMC7706828）",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7706828/"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "INS-089",
+    "cn": "金凤蝶",
+    "alias": "",
+    "en": "Old World swallowtail",
+    "sci": "Papilio machaon",
+    "cls": "昆虫纲",
+    "ord": "鳞翅目",
+    "fam": "凤蝶科",
+    "range": "资料不详",
+    "env": "资料不详",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "金凤蝶蛹色对滞育及滞育后表现的影响（Dryad 数据集 2026）",
+        "https://datadryad.org/dataset/doi:10.5061/dryad.0gb5mkmgp"
+      ],
+      [
+        "凤蝶蛹色二态的演化与生态遗传（弗吉尼亚理工大学博士论文）",
+        "https://vtechworks.lib.vt.edu/bitstreams/441f009c-8272-461b-a6b3-48c7c1606671/download"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "NUD-001",
+    "cn": "卵形瓜水母（暂译）",
+    "alias": "",
+    "en": "Comb jelly",
+    "sci": "Beroe ovata",
+    "cls": "无触手纲",
+    "ord": "瓜水母目",
+    "fam": "瓜水母科",
+    "range": "原产地资料不详；1990年代末进入黑海",
+    "env": "海洋浮游",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "专吃其他栉水母",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Beroe ovata（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Beroe_ovata"
+      ],
+      [
+        "黑海入侵者 Beroe ovata 的种群动态与对浮游生物群落的影响（Journal of Plankton Research 2003，VLIZ 存档）",
+        "https://www.vliz.be/imisdocs/publications/ocrd/232301.pdf"
+      ]
+    ],
+    "upd": "2026-12-18"
   }
 ]

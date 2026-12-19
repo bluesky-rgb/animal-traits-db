@@ -407,6 +407,10 @@
         [
           "第87批：新增 8 种（大耳猬、欧鼹、松鸦、南草蜥、䱗、花背蟾蜍、近缘蝎蛉、象牙环口苔虫），32 条特点",
           true
+        ],
+        [
+          "第88批：新增 8 种（野猪、中华斑羚、珠颈斑鸠、中国水蛇、高体鳑鲏、镇海林蛙、金凤蝶、卵形瓜水母），32 条特点",
+          true
         ]
       ]
     },
@@ -480,7 +484,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 166,
+      "target": 168,
       "batch": 1,
       "candidates": [
         [
@@ -1146,6 +1150,14 @@
         [
           "欧鼹",
           "Talpa europaea"
+        ],
+        [
+          "野猪",
+          "Sus scrofa"
+        ],
+        [
+          "中华斑羚",
+          "Naemorhedus griseus"
         ]
       ]
     },
@@ -1154,7 +1166,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 88,
+      "target": 89,
       "batch": 2,
       "candidates": [
         [
@@ -1504,6 +1516,10 @@
         [
           "松鸦",
           "Garrulus glandarius"
+        ],
+        [
+          "珠颈斑鸠",
+          "Spilopelia chinensis"
         ]
       ]
     },
@@ -1512,7 +1528,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 88,
+      "target": 89,
       "batch": 2,
       "candidates": [
         [
@@ -1862,6 +1878,10 @@
         [
           "南草蜥",
           "Takydromus sexlineatus"
+        ],
+        [
+          "中国水蛇",
+          "Myrrophis chinensis"
         ]
       ]
     },
@@ -1875,7 +1895,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 86,
+      "target": 87,
       "batch": 3,
       "candidates": [
         [
@@ -2221,6 +2241,10 @@
         [
           "䱗",
           "Hemiculter leucisculus"
+        ],
+        [
+          "高体鳑鲏",
+          "Rhodeus ocellatus"
         ]
       ]
     },
@@ -2229,7 +2253,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 86,
+      "target": 87,
       "batch": 3,
       "candidates": [
         [
@@ -2575,6 +2599,10 @@
         [
           "花背蟾蜍",
           "Strauchbufo raddei"
+        ],
+        [
+          "镇海林蛙",
+          "Rana zhenhaiensis"
         ]
       ]
     },
@@ -2583,7 +2611,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 88,
+      "target": 89,
       "batch": 4,
       "candidates": [
         [
@@ -2937,6 +2965,10 @@
         [
           "近缘蝎蛉（暂译）",
           "Panorpa cognata"
+        ],
+        [
+          "金凤蝶",
+          "Papilio machaon"
         ]
       ]
     },
@@ -3074,9 +3106,10 @@
         "桨足纲（暂译）",
         "直泳动物纲（暂译）",
         "被唇纲",
-        "狭唇纲"
+        "狭唇纲",
+        "无触手纲"
       ],
-      "target": 87,
+      "target": 88,
       "batch": 5,
       "candidates": [
         [
@@ -3422,6 +3455,10 @@
         [
           "象牙环口苔虫（暂译）",
           "Crisia eburnea"
+        ],
+        [
+          "卵形瓜水母（暂译）",
+          "Beroe ovata"
         ]
       ]
     }
