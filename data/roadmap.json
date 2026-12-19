@@ -383,6 +383,10 @@
         [
           "第81批：新增 8 种（黑叶猴、大足鼠耳蝠、白冠长尾雉、中华花龟、青鱼、黑斑肥螈、巨圆臀大蜓、大刺头虾），32 条特点",
           true
+        ],
+        [
+          "第82批：新增 8 种（猞猁、紫貂、褐马鸡、无蹼壁虎、松江鲈、沼水蛙、长尾管蚜蝇、典型须虾），32 条特点",
+          true
         ]
       ]
     },
@@ -456,7 +460,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 154,
+      "target": 156,
       "batch": 1,
       "candidates": [
         [
@@ -1074,6 +1078,14 @@
         [
           "大足鼠耳蝠",
           "Myotis pilosus"
+        ],
+        [
+          "猞猁",
+          "Lynx lynx"
+        ],
+        [
+          "紫貂",
+          "Martes zibellina"
         ]
       ]
     },
@@ -1082,7 +1094,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 82,
+      "target": 83,
       "batch": 2,
       "candidates": [
         [
@@ -1408,6 +1420,10 @@
         [
           "白冠长尾雉",
           "Syrmaticus reevesii"
+        ],
+        [
+          "褐马鸡",
+          "Crossoptilon mantchuricum"
         ]
       ]
     },
@@ -1416,7 +1432,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 82,
+      "target": 83,
       "batch": 2,
       "candidates": [
         [
@@ -1742,6 +1758,10 @@
         [
           "中华花龟",
           "Mauremys sinensis"
+        ],
+        [
+          "无蹼壁虎",
+          "Gekko swinhonis"
         ]
       ]
     },
@@ -1755,7 +1775,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 80,
+      "target": 81,
       "batch": 3,
       "candidates": [
         [
@@ -2077,6 +2097,10 @@
         [
           "青鱼",
           "Mylopharyngodon piceus"
+        ],
+        [
+          "松江鲈",
+          "Trachidermus fasciatus"
         ]
       ]
     },
@@ -2085,7 +2109,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 80,
+      "target": 81,
       "batch": 3,
       "candidates": [
         [
@@ -2407,6 +2431,10 @@
         [
           "黑斑肥螈",
           "Pachytriton brevipes"
+        ],
+        [
+          "沼水蛙",
+          "Hylarana guentheri"
         ]
       ]
     },
@@ -2415,7 +2443,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 82,
+      "target": 83,
       "batch": 4,
       "candidates": [
         [
@@ -2745,6 +2773,10 @@
         [
           "巨圆臀大蜓",
           "Anotogaster sieboldii"
+        ],
+        [
+          "长尾管蚜蝇",
+          "Eristalis tenax"
         ]
       ]
     },
@@ -2876,9 +2908,10 @@
         "羽鳃纲",
         "海樽纲",
         "二胚动物纲（暂译）",
-        "头虾纲"
+        "头虾纲",
+        "须虾纲"
       ],
-      "target": 81,
+      "target": 82,
       "batch": 5,
       "candidates": [
         [
@@ -3200,6 +3233,10 @@
         [
           "大刺头虾（暂译）",
           "Hutchinsoniella macracantha"
+        ],
+        [
+          "典型须虾（暂译）",
+          "Derocheilocaris typica"
         ]
       ]
     }
