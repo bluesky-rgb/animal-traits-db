@@ -415,6 +415,10 @@
         [
           "第89批：新增 8 种（伶鼬、雪兔、黑枕黄鹂、中国壁虎、长薄鳅、黑蹼树蛙、薄翅螳、裂叶奥斯卡海绵），32 条特点",
           true
+        ],
+        [
+          "第90批：新增 8 种（浣熊、麝牛、苍鹭、东部围栏蜥、蓝鳃太阳鱼、春雨蛙、紫木蜂、龟形棘缓步虫），32 条特点",
+          true
         ]
       ]
     },
@@ -488,7 +492,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 170,
+      "target": 172,
       "batch": 1,
       "candidates": [
         [
@@ -1170,6 +1174,14 @@
         [
           "雪兔",
           "Lepus timidus"
+        ],
+        [
+          "浣熊",
+          "Procyon lotor"
+        ],
+        [
+          "麝牛",
+          "Ovibos moschatus"
         ]
       ]
     },
@@ -1178,7 +1190,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 90,
+      "target": 91,
       "batch": 2,
       "candidates": [
         [
@@ -1536,6 +1548,10 @@
         [
           "黑枕黄鹂",
           "Oriolus chinensis"
+        ],
+        [
+          "苍鹭",
+          "Ardea cinerea"
         ]
       ]
     },
@@ -1544,7 +1560,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 90,
+      "target": 91,
       "batch": 2,
       "candidates": [
         [
@@ -1902,6 +1918,10 @@
         [
           "中国壁虎",
           "Gekko chinensis"
+        ],
+        [
+          "东部围栏蜥（暂译）",
+          "Sceloporus undulatus"
         ]
       ]
     },
@@ -1915,7 +1935,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 88,
+      "target": 89,
       "batch": 3,
       "candidates": [
         [
@@ -2269,6 +2289,10 @@
         [
           "长薄鳅",
           "Leptobotia elongata"
+        ],
+        [
+          "蓝鳃太阳鱼",
+          "Lepomis macrochirus"
         ]
       ]
     },
@@ -2277,7 +2301,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 88,
+      "target": 89,
       "batch": 3,
       "candidates": [
         [
@@ -2631,6 +2655,10 @@
         [
           "黑蹼树蛙",
           "Rhacophorus nigropalmatus"
+        ],
+        [
+          "春雨蛙（暂译）",
+          "Pseudacris crucifer"
         ]
       ]
     },
@@ -2639,7 +2667,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 90,
+      "target": 91,
       "batch": 4,
       "candidates": [
         [
@@ -3001,6 +3029,10 @@
         [
           "薄翅螳",
           "Mantis religiosa"
+        ],
+        [
+          "紫木蜂",
+          "Xylocopa violacea"
         ]
       ]
     },
@@ -3140,9 +3172,10 @@
         "被唇纲",
         "狭唇纲",
         "无触手纲",
-        "同骨海绵纲"
+        "同骨海绵纲",
+        "异缓步纲"
       ],
-      "target": 89,
+      "target": 90,
       "batch": 5,
       "candidates": [
         [
@@ -3496,6 +3529,10 @@
         [
           "裂叶奥斯卡海绵（暂译）",
           "Oscarella lobularis"
+        ],
+        [
+          "龟形棘缓步虫（暂译）",
+          "Echiniscus testudo"
         ]
       ]
     }

@@ -20602,5 +20602,229 @@
       ]
     ],
     "upd": "2026-12-18"
+  },
+  {
+    "aid": "MAM-171",
+    "cn": "浣熊",
+    "alias": "",
+    "en": "Raccoon",
+    "sci": "Procyon lotor",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "浣熊科",
+    "range": "北美",
+    "env": "森林、水边，也大量生活在城市中",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "杂食",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "野生浣熊在创新性解决问题中表现出灵活性与个体差异（Proc. R. Soc. B 2024，加州大学伯克利分校存档）",
+        "https://escholarship.org/uc/item/14p6405f"
+      ],
+      [
+        "用RFID装置评估野生浣熊的学习与认知灵活性（PMC9637273）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9637273"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "MAM-172",
+    "cn": "麝牛",
+    "alias": "",
+    "en": "Muskox",
+    "sci": "Ovibos moschatus",
+    "cls": "哺乳纲",
+    "ord": "偶蹄目",
+    "fam": "牛科",
+    "range": "北极苔原：加拿大和格陵兰为原生种群，阿拉斯加和俄罗斯部分地区为重引入种群",
+    "env": "开阔的北极苔原",
+    "size": "体重约300千克（育空政府资料）",
+    "life": "12—20年",
+    "diet": "草、莎草、杂类草、木本植物和地衣",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "麝牛：环形防御（美国国家公园管理局，北极之门国家公园）",
+        "https://www.nps.gov/gaar/learn/nature/muskox-circle-defense.htm"
+      ],
+      [
+        "麝牛（阿拉斯加州渔猎部）",
+        "https://adfg.alaska.gov/static/education/wns/muskox.pdf"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "AVE-091",
+    "cn": "苍鹭",
+    "alias": "",
+    "en": "Grey heron",
+    "sci": "Ardea cinerea",
+    "cls": "鸟纲",
+    "ord": "鹈形目",
+    "fam": "鹭科",
+    "range": "欧亚大陆和非洲等地",
+    "env": "湿地、河湖，集群在树上营巢",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以鱼为主，也吃其他小动物",
+    "iucn": "无危（LC）",
+    "cn_protect": "未列入（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "苍鹭的觅食生境与非鱼类食物组成（Animals 2024，PMC11393861）",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11393861/"
+      ],
+      [
+        "景观特征对波兰苍鹭繁殖群位置的影响（Comptes Rendus Biologies 2016）",
+        "https://comptes-rendus.academie-sciences.fr/biologies/articles/10.1016/j.crvi.2016.09.006/"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "REP-091",
+    "cn": "东部围栏蜥（暂译）",
+    "alias": "",
+    "en": "Eastern fence lizard",
+    "sci": "Sceloporus undulatus",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "角蜥科",
+    "range": "美国东部，从新泽西到阿拉巴马沿海",
+    "env": "开阔、常受干扰、阳光充足的地块",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "蜥蜴快速适应入侵火蚁的威胁（宾夕法尼亚州立大学）",
+        "https://www.psu.edu/news/research/story/lizards-quickly-adapt-threat-invasive-fire-ants"
+      ],
+      [
+        "新捕食者入侵逆转本地蜥蜴多种性状的纬度梯度（美国整合与比较生物学会会议摘要）",
+        "https://sicb.org/?p=15638"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "FIS-089",
+    "cn": "蓝鳃太阳鱼",
+    "alias": "",
+    "en": "Bluegill",
+    "sci": "Lepomis macrochirus",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲈形目",
+    "fam": "棘臀鱼科",
+    "range": "北美",
+    "env": "湖泊浅水区",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "蓝鳃太阳鱼的偷配雄鱼与护巢雄鱼（PMC1088714）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1088714"
+      ],
+      [
+        "蓝鳃太阳鱼护巢雄鱼与偷配雄鱼的精子特征（Behavioral Ecology and Sociobiology 2000）",
+        "https://link.springer.com/doi/10.1007/s002650000268"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "AMP-089",
+    "cn": "春雨蛙（暂译）",
+    "alias": "",
+    "en": "Spring peeper",
+    "sci": "Pseudacris crucifer",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "雨蛙科",
+    "range": "北美东部：美国东半部和加拿大东南部",
+    "env": "半永久性沼泽和湿地附近的森林",
+    "size": "成体2—2.5厘米，体重3—5克",
+    "life": "资料不详",
+    "diet": "蚂蚁、甲虫、蝇类等小型昆虫",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "春雨蛙（佛罗里达自然历史博物馆）",
+        "https://www.floridamuseum.ufl.edu/discover-herps/florida-frog-calls/spring-peeper/"
+      ],
+      [
+        "春雨蛙与西部合唱蛙耐冻性与抗冻物质动员的性别差异（美国整合与比较生物学会会议摘要）",
+        "https://sicb.org/?p=28811"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "INS-091",
+    "cn": "紫木蜂",
+    "alias": "",
+    "en": "Violet carpenter bee",
+    "sci": "Xylocopa violacea",
+    "cls": "昆虫纲",
+    "ord": "膜翅目",
+    "fam": "蜜蜂科",
+    "range": "欧洲等地",
+    "env": "枯木、木杆中筑巢",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "花蜜和花粉",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详",
+    "src": [
+      [
+        "紫木蜂生物学：巨型巢穴（Entomologica 1996，巴里大学）",
+        "https://ojs.cimedoc.uniba.it/index.php/entomol/article/download/667/511"
+      ],
+      [
+        "紫木蜂（柏林自然博物馆 Naturblick）",
+        "https://naturblick.museumfuernaturkunde.berlin/species/portrait/23355?lang=en"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "HET-001",
+    "cn": "龟形棘缓步虫（暂译）",
+    "alias": "",
+    "en": "Tardigrade",
+    "sci": "Echiniscus testudo",
+    "cls": "异缓步纲",
+    "ord": "棘缓步目（暂译）",
+    "fam": "棘缓步科（暂译）",
+    "range": "全北界温带（模式描述于欧洲），新西兰也有记录",
+    "env": "苔藓",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "未评估（NE）",
+    "cn_protect": "资料不详",
+    "src": [
+      [
+        "孤雌生殖缓步动物 Echiniscus testudo 的遗传多样性（Journal of Limnology 2013）",
+        "https://www.jlimnol.it/index.php/jlimnol/article/view/758"
+      ],
+      [
+        "四种缓步动物隐生能力的比较（PMC9833599）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9833599"
+      ]
+    ],
+    "upd": "2026-12-18"
   }
 ]
