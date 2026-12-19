@@ -20378,5 +20378,229 @@
       ]
     ],
     "upd": "2026-12-18"
+  },
+  {
+    "aid": "MAM-169",
+    "cn": "伶鼬",
+    "alias": "",
+    "en": "Least weasel",
+    "sci": "Mustela nivalis",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "鼬科",
+    "range": "欧亚大陆、北美和北非，环北方分布",
+    "env": "苔原、泰加林、草原、森林、农田等",
+    "size": "北美最小的个体平均约45克、全长约190毫米",
+    "life": "资料不详",
+    "diet": "以田鼠等小型啮齿类为主",
+    "iucn": "无危（LC）",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "Mustela nivalis（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Mustela_nivalis/"
+      ],
+      [
+        "伶鼬的代谢、食物消耗与同化效率（Oecologia 1977，PubMed 28308972）",
+        "https://pubmed.ncbi.nlm.nih.gov/28308972/"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "MAM-170",
+    "cn": "雪兔",
+    "alias": "",
+    "en": "Mountain hare",
+    "sci": "Lepus timidus",
+    "cls": "哺乳纲",
+    "ord": "兔形目",
+    "fam": "兔科",
+    "range": "欧亚大陆北部和高山地区，包括苏格兰和挪威",
+    "env": "有季节性积雪的高山和北方地区",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "草食",
+    "iucn": "无危（LC）",
+    "cn_protect": "国家二级（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "物候未改变导致雪兔伪装失配加剧（Proc. R. Soc. B 2020，PMC7779512）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7779512"
+      ],
+      [
+        "海拔、纬度和气候区决定雪兔换毛（Ecology and Evolution 2023，瑞典农业科学大学）",
+        "https://pub.epsilon.slu.se/id/document/20419799"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "AVE-090",
+    "cn": "黑枕黄鹂",
+    "alias": "",
+    "en": "Black-naped oriole",
+    "sci": "Oriolus chinensis",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "黄鹂科",
+    "range": "亚洲多地；中国有繁殖种群",
+    "env": "大树、园林、种植园和乡村花园",
+    "size": "体长约23—28厘米",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "无危（LC）",
+    "cn_protect": "未列入（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "黑枕黄鹂物种概况（国际鸟盟）",
+        "https://datazone.birdlife.org/species/factsheet/black-naped-oriole-oriolus-chinensis/details"
+      ],
+      [
+        "黑枕黄鹂（香港观鸟会《香港鸟类志》）",
+        "https://avifauna.hkbws.org.hk/species/0250/032400"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "REP-090",
+    "cn": "中国壁虎",
+    "alias": "",
+    "en": "Chinese gecko",
+    "sci": "Gekko chinensis",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "壁虎科",
+    "range": "中国南部（包括香港）等地",
+    "env": "老房子外墙、灌丛、草地岩石区，最常见于森林树皮下",
+    "size": "全长可达18厘米，吻肛长7厘米",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "Gekko chinensis（香港大学香港爬行动物）",
+        "https://biosch.hku.hk/ecology/hkreptiles/lizard/Gekko_chinensis.html"
+      ],
+      [
+        "中国南部与越南北部壁虎属新种（Zootaxa 2013）",
+        "https://www.mapress.com/zootaxa/2013/f/zt03652p518.pdf"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "FIS-088",
+    "cn": "长薄鳅",
+    "alias": "",
+    "en": "Elongate loach",
+    "sci": "Leptobotia elongata",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲤形目",
+    "fam": "沙鳅科",
+    "range": "中国特有：长江中上游",
+    "env": "流水，底栖",
+    "size": "最大标准体长50厘米，最大体重3千克",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "易危（VU）",
+    "cn_protect": "国家二级（据通行资料，未核对2021年名录原文）",
+    "src": [
+      [
+        "Leptobotia elongata（FishBase）",
+        "https://fishbase.se/summary/55405"
+      ],
+      [
+        "易危长薄鳅雌雄染色体水平基因组（Scientific Data 2024）",
+        "https://doaj.org/article/f57346f0da1c4801bb2820c74d72f112"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "AMP-088",
+    "cn": "黑蹼树蛙",
+    "alias": "",
+    "en": "Wallace's flying frog",
+    "sci": "Rhacophorus nigropalmatus",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "树蛙科",
+    "range": "马来半岛至印度尼西亚西部，包括婆罗洲和苏门答腊；AmphibiaWeb 还列出缅甸和泰国",
+    "env": "热带湿润森林的树冠",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "昆虫",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Rhacophorus nigropalmatus（AmphibiaWeb，加州大学伯克利分校）",
+        "https://amphibiaweb.org/species/4524"
+      ],
+      [
+        "Rhacophorus nigropalmatus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Rhacophorus_nigropalmatus"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "INS-090",
+    "cn": "薄翅螳",
+    "alias": "",
+    "en": "European mantis",
+    "sci": "Mantis religiosa",
+    "cls": "昆虫纲",
+    "ord": "螳螂目",
+    "fam": "螳科",
+    "range": "欧洲、亚洲、非洲和北美",
+    "env": "资料不详",
+    "size": "雌性7—9厘米，雄性6—7厘米",
+    "life": "资料不详",
+    "diet": "捕食性",
+    "iucn": "资料不详",
+    "cn_protect": "未列入国家重点保护野生动物名录",
+    "src": [
+      [
+        "欧洲螳螂雌性之间的同类相食（莱布尼茨生物多样性变化分析研究所）",
+        "https://bonn.leibniz-lib.de/de/print/13457"
+      ],
+      [
+        "与菊花丛中的雄性薄翅螳相遇（加州大学农业与自然资源部 Bug Squad）",
+        "https://ucanr.edu/node/115210"
+      ]
+    ],
+    "upd": "2026-12-18"
+  },
+  {
+    "aid": "HOM-001",
+    "cn": "裂叶奥斯卡海绵（暂译）",
+    "alias": "",
+    "en": "Homoscleromorph sponge",
+    "sci": "Oscarella lobularis",
+    "cls": "同骨海绵纲",
+    "ord": "同骨海绵目（暂译）",
+    "fam": "资料不详",
+    "range": "地中海西北部等",
+    "env": "海洋",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "滤食",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Oscarella lobularis 的再生：上皮形态发生与化生（PLOS ONE 2015，PMC4536211）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4536211"
+      ],
+      [
+        "海绵 Oscarella lobularis 解离—重聚实验揭示的上皮形态发生机制演化（BMC Ecology and Evolution 2021，PMC8380372）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8380372"
+      ]
+    ],
+    "upd": "2026-12-18"
   }
 ]

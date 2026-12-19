@@ -411,6 +411,10 @@
         [
           "第88批：新增 8 种（野猪、中华斑羚、珠颈斑鸠、中国水蛇、高体鳑鲏、镇海林蛙、金凤蝶、卵形瓜水母），32 条特点",
           true
+        ],
+        [
+          "第89批：新增 8 种（伶鼬、雪兔、黑枕黄鹂、中国壁虎、长薄鳅、黑蹼树蛙、薄翅螳、裂叶奥斯卡海绵），32 条特点",
+          true
         ]
       ]
     },
@@ -484,7 +488,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 168,
+      "target": 170,
       "batch": 1,
       "candidates": [
         [
@@ -1158,6 +1162,14 @@
         [
           "中华斑羚",
           "Naemorhedus griseus"
+        ],
+        [
+          "伶鼬",
+          "Mustela nivalis"
+        ],
+        [
+          "雪兔",
+          "Lepus timidus"
         ]
       ]
     },
@@ -1166,7 +1178,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 89,
+      "target": 90,
       "batch": 2,
       "candidates": [
         [
@@ -1520,6 +1532,10 @@
         [
           "珠颈斑鸠",
           "Spilopelia chinensis"
+        ],
+        [
+          "黑枕黄鹂",
+          "Oriolus chinensis"
         ]
       ]
     },
@@ -1528,7 +1544,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 89,
+      "target": 90,
       "batch": 2,
       "candidates": [
         [
@@ -1882,6 +1898,10 @@
         [
           "中国水蛇",
           "Myrrophis chinensis"
+        ],
+        [
+          "中国壁虎",
+          "Gekko chinensis"
         ]
       ]
     },
@@ -1895,7 +1915,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 87,
+      "target": 88,
       "batch": 3,
       "candidates": [
         [
@@ -2245,6 +2265,10 @@
         [
           "高体鳑鲏",
           "Rhodeus ocellatus"
+        ],
+        [
+          "长薄鳅",
+          "Leptobotia elongata"
         ]
       ]
     },
@@ -2253,7 +2277,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 87,
+      "target": 88,
       "batch": 3,
       "candidates": [
         [
@@ -2603,6 +2627,10 @@
         [
           "镇海林蛙",
           "Rana zhenhaiensis"
+        ],
+        [
+          "黑蹼树蛙",
+          "Rhacophorus nigropalmatus"
         ]
       ]
     },
@@ -2611,7 +2639,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 89,
+      "target": 90,
       "batch": 4,
       "candidates": [
         [
@@ -2969,6 +2997,10 @@
         [
           "金凤蝶",
           "Papilio machaon"
+        ],
+        [
+          "薄翅螳",
+          "Mantis religiosa"
         ]
       ]
     },
@@ -3107,9 +3139,10 @@
         "直泳动物纲（暂译）",
         "被唇纲",
         "狭唇纲",
-        "无触手纲"
+        "无触手纲",
+        "同骨海绵纲"
       ],
-      "target": 88,
+      "target": 89,
       "batch": 5,
       "candidates": [
         [
@@ -3459,6 +3492,10 @@
         [
           "卵形瓜水母（暂译）",
           "Beroe ovata"
+        ],
+        [
+          "裂叶奥斯卡海绵（暂译）",
+          "Oscarella lobularis"
         ]
       ]
     }
