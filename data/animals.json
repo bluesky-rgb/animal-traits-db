@@ -21498,5 +21498,229 @@
       ]
     ],
     "upd": "2026-12-18"
+  },
+  {
+    "aid": "MAM-179",
+    "cn": "美洲獾",
+    "alias": "",
+    "en": "American badger",
+    "sci": "Taxidea taxus",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "鼬科",
+    "range": "北美：从加拿大西部经美国到墨西哥南部",
+    "env": "开阔草原等砂壤土地带，也见于农田、牧场和公园",
+    "size": "全长约66—89厘米，体重约6—14千克",
+    "life": "资料不详",
+    "diet": "以掘穴啮齿动物为主，如地松鼠、囊鼠、草原犬鼠，也吃蛇、蜥蜴、昆虫、腐肉等",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Taxidea taxus（美国农业部林务局火灾影响信息系统 FEIS）",
+        "https://research.fs.usda.gov/feis/species-reviews/tata"
+      ],
+      [
+        "American Badger（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/american-badger"
+      ]
+    ],
+    "upd": "2026-12-19"
+  },
+  {
+    "aid": "MAM-180",
+    "cn": "美洲鼠兔",
+    "alias": "",
+    "en": "American pika",
+    "sci": "Ochotona princeps",
+    "cls": "哺乳纲",
+    "ord": "兔形目",
+    "fam": "鼠兔科",
+    "range": "北美西部山地",
+    "env": "林线附近或以上的岩屑坡（碎石坡）",
+    "size": "资料不详",
+    "life": "最长3—7年",
+    "diet": "植食性，夏季直接取食并贮存干草堆",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "鼠兔（美国国家公园管理局）",
+        "https://home.nps.gov/articles/pikas-brief.htm"
+      ],
+      [
+        "整理食品库：贮藏管理提高越冬食物质量（Journal of Mammalogy 2017，美国地质调查局）",
+        "https://pubs.usgs.gov/publication/70192071"
+      ]
+    ],
+    "upd": "2026-12-19"
+  },
+  {
+    "aid": "AVE-095",
+    "cn": "北美红雀",
+    "alias": "",
+    "en": "Northern cardinal",
+    "sci": "Cardinalis cardinalis",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "美洲雀科",
+    "range": "北美东部至墨西哥和中美洲（共18个公认亚种）",
+    "env": "资料不详",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "种子、果实，繁殖季也吃昆虫",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "野生北美红雀种群中的类胡萝卜素可得性与羽色（The Auk 1997，SORA 存档）",
+        "https://sora.unm.edu/sites/default/files/journals/auk/v114n04/p0796-p0800.pdf"
+      ],
+      [
+        "北美红雀（康奈尔鸟类学实验室 Birds of the World）",
+        "https://birdsoftheworld.org/bow/species/norcar/cur/appearance"
+      ]
+    ],
+    "upd": "2026-12-19"
+  },
+  {
+    "aid": "REP-095",
+    "cn": "佛罗里达地鼠龟（暂译）",
+    "alias": "",
+    "en": "Gopher tortoise",
+    "sci": "Gopherus polyphemus",
+    "cls": "爬行纲",
+    "ord": "龟鳖目",
+    "fam": "陆龟科",
+    "range": "美国东南部沿海平原，大部分分布在佛罗里达州",
+    "env": "长叶松沙丘等干燥高地",
+    "size": "平均甲长23—28厘米",
+    "life": "野外40—60年",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Gopher Tortoise Commensals（佛罗里达鱼类和野生动物保护委员会）",
+        "https://myfwc.com/wildlifehabitats/wildlife/gopher-tortoise/commensals/"
+      ],
+      [
+        "Gopher Tortoise: Gopherus polyphemus（佛罗里达大学 IFAS）",
+        "https://blogs.ifas.ufl.edu/okeechobeeco/?p=236"
+      ]
+    ],
+    "upd": "2026-12-19"
+  },
+  {
+    "aid": "FIS-093",
+    "cn": "弓鳍鱼",
+    "alias": "",
+    "en": "Bowfin",
+    "sci": "Amia calva",
+    "cls": "辐鳍鱼纲",
+    "ord": "弓鳍鱼目",
+    "fam": "弓鳍鱼科",
+    "range": "北美",
+    "env": "淡水",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "肉食性",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Bowfin（佛罗里达自然历史博物馆）",
+        "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/bowfin/"
+      ],
+      [
+        "弓鳍鱼与眼斑雀鳝活动时的空气呼吸（Journal of Experimental Biology 1998，犹他大学）",
+        "https://farmer.biology.utah.edu/manuscripts/1998 JEB201.pdf"
+      ]
+    ],
+    "upd": "2026-12-19"
+  },
+  {
+    "aid": "AMP-093",
+    "cn": "地鼠蛙（暂译）",
+    "alias": "",
+    "en": "Gopher frog",
+    "sci": "Lithobates capito",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "蛙科",
+    "range": "美国东南部沿海平原（南卡罗来纳、佐治亚、佛罗里达、亚拉巴马等地）",
+    "env": "长叶松—线草稀树草原等干燥生境；在孤立的临时性湿地繁殖",
+    "size": "6—10厘米",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "地鼠蛙、洞穴与火：长叶松生态系统中的相互作用（佛罗里达大学 IFAS EDIS）",
+        "https://ask.ifas.ufl.edu/uw295"
+      ],
+      [
+        "Gopher frog（美国鱼类和野生动物管理局）",
+        "https://www.fws.gov/species/gopher-frog-lithobates-capito"
+      ]
+    ],
+    "upd": "2026-12-19"
+  },
+  {
+    "aid": "INS-095",
+    "cn": "雪树蟋（暂译）",
+    "alias": "温度计蟋蟀",
+    "en": "Snowy tree cricket",
+    "sci": "Oecanthus fultoni",
+    "cls": "昆虫纲",
+    "ord": "直翅目",
+    "fam": "蟋蟀科",
+    "range": "北美",
+    "env": "资料不详",
+    "size": "资料不详",
+    "life": "一年一代",
+    "diet": "取食叶片，也会危害果实",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "新大陆的温度计蟋蟀：Oecanthus rileyi 种组（Journal of Orthoptera Research 2010，BioOne）",
+        "https://bioone.org/journals/journal-of-orthoptera-research/volume-19/issue-2/034.019.0227/New-World-Thermometer-Crickets--The-Oecanthus-rileyi-Species-Group/10.1665/034.019.0227.full"
+      ],
+      [
+        "Snowy tree cricket（蒙特利尔生命空间昆虫馆）",
+        "https://espacepourlavie.ca/en/insects-arthropods/snowy-tree-cricket"
+      ]
+    ],
+    "upd": "2026-12-19"
+  },
+  {
+    "aid": "SOL-001",
+    "cn": "夸氏线沟腹虫（暂译）",
+    "alias": "",
+    "en": "Solenogaster",
+    "sci": "Nematomenia quattriniae",
+    "cls": "沟腹纲",
+    "ord": "Pholidoskepia（中文目名资料不详）",
+    "fam": "Dondersiidae（中文科名资料不详）",
+    "range": "美国路易斯安那州外海大陆坡（墨西哥湾）",
+    "env": "深海，采集于581米深处，附着在水螅虫 Acryptolaria abies 上",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "推测以所附着的水螅虫为食",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "与水螅虫相关的 Dondersiidae 新种（Zoosystematics and Evolution 2026，美国国家海洋和大气管理局文献库）",
+        "https://repository.library.noaa.gov/view/noaa/73041"
+      ],
+      [
+        "同上论文全文（NOAA 文献库 PDF）",
+        "https://repository.library.noaa.gov/view/noaa/73041/noaa_73041_DS1.pdf"
+      ]
+    ],
+    "upd": "2026-12-19"
   }
 ]
