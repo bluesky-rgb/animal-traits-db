@@ -21722,5 +21722,229 @@
       ]
     ],
     "upd": "2026-12-19"
+  },
+  {
+    "aid": "MAM-181",
+    "cn": "环尾猫",
+    "alias": "",
+    "en": "Ringtail",
+    "sci": "Bassariscus astutus",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "浣熊科",
+    "range": "北美干旱地区：墨西哥南部（格雷罗、瓦哈卡、韦拉克鲁斯）至美国西南部，北达俄勒冈南部",
+    "env": "峡谷、台地、岩壁和碎石坡，常在水源附近",
+    "size": "体长30—46厘米，尾长与体长相当，体重不足1.4千克",
+    "life": "资料不详",
+    "diet": "杂食：昆虫等节肢动物、果实和小型温血动物，随季节变化",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "环尾猫后肢肌学与后足反转（Journal of Mammalogy 2016，BioOne）",
+        "https://complete.bioone.org/journals/journal-of-mammalogy/volume-97/issue-1/gyv171/Hind-limb-myology-of-the-ringtail-Bassariscus-astutus-and-the/10.1093/jmammal/gyv171.full"
+      ],
+      [
+        "Ringtail（圣地亚哥动物园）",
+        "https://animals.sandiegozoo.org/node/521"
+      ]
+    ],
+    "upd": "2026-12-19"
+  },
+  {
+    "aid": "MAM-182",
+    "cn": "条纹臭鼬",
+    "alias": "",
+    "en": "Striped skunk",
+    "sci": "Mephitis mephitis",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "臭鼬科",
+    "range": "北美大部分地区：美国本土大部、加拿大南部和墨西哥北部",
+    "env": "林地、森林、田野与林缘过渡带，也常见于城郊和农田",
+    "size": "全长465—815毫米，体重0.7—6.3千克",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Mephitis mephitis（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/mephitis_mephitis"
+      ],
+      [
+        "Species Spotlight - Striped Skunk（美国国家公园管理局）",
+        "https://www.nps.gov/articles/species-spotlight-striped-skunk.htm"
+      ]
+    ],
+    "upd": "2026-12-19"
+  },
+  {
+    "aid": "AVE-096",
+    "cn": "东蓝鸲",
+    "alias": "",
+    "en": "Eastern bluebird",
+    "sci": "Sialia sialis",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "鸫科",
+    "range": "北美：从加拿大到墨西哥，从大西洋沿岸到落基山脉",
+    "env": "开阔地带；树洞营巢，乐于使用人工巢箱",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "东蓝鸲雄鸟紫外—蓝色结构色与巢箱竞争（Animal Behaviour 2005，阿巴拉契亚州立大学存档）",
+        "https://biology.appstate.edu/sites/default/files/5_siefferman_hill_2005.pdf"
+      ],
+      [
+        "养育环境对东蓝鸲蓝色结构色的影响（PMC2719904）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2719904"
+      ]
+    ],
+    "upd": "2026-12-19"
+  },
+  {
+    "aid": "REP-096",
+    "cn": "刺鳖",
+    "alias": "",
+    "en": "Spiny softshell turtle",
+    "sci": "Apalone spinifera",
+    "cls": "爬行纲",
+    "ord": "龟鳖目",
+    "fam": "鳖科",
+    "range": "北美：美国中东部至威斯康星、明尼苏达，南达墨西哥；安大略南部也有分布",
+    "env": "有沙洲或泥洲的河流、湖泊和大池塘",
+    "size": "背甲：雌性约18—46厘米，雄性约13—24厘米",
+    "life": "资料不详",
+    "diet": "水生昆虫、螯虾、螺、蝌蚪和鱼等",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Northern Spiny Softshell（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/northern-spiny-softshell"
+      ],
+      [
+        "刺鳖的 ZZ/ZW 微染色体系统（Chromosome Research 2013）",
+        "https://www.doi.org/10.1007/S10577-013-9343-2"
+      ]
+    ],
+    "upd": "2026-12-19"
+  },
+  {
+    "aid": "FIS-094",
+    "cn": "匙吻鲟",
+    "alias": "",
+    "en": "American paddlefish",
+    "sci": "Polyodon spathula",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲟形目",
+    "fam": "匙吻鲟科",
+    "range": "密西西比河全流域",
+    "env": "中西部大河的浑浊水体",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "浮游动物，如水蚤",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "匙吻鲟吻部是电感受器官：浮游取食的新适应（BioScience 2007，BioOne）",
+        "https://bioone.org/journals/BioScience/volume-57/issue-5/B570505/The-Paddlefish-Rostrum-as-an-Electrosensory-Organ--A-Novel/10.1641/B570505.full"
+      ],
+      [
+        "Tuning in to Paddlefish（密苏里州保护局 Conservationist 2001）",
+        "https://mdc.mo.gov/magazines/conservationist/2001-01/tuning-paddlefish"
+      ]
+    ],
+    "upd": "2026-12-19"
+  },
+  {
+    "aid": "AMP-094",
+    "cn": "东部锄足蟾（暂译）",
+    "alias": "",
+    "en": "Eastern spadefoot",
+    "sci": "Scaphiopus holbrookii",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "锄足蟾科",
+    "range": "美国东部：北至马萨诸塞，南至佛罗里达，西至亚拉巴马等地",
+    "env": "松软沙质土壤地区；在无鱼的孤立临时性池塘繁殖",
+    "size": "成体4—8厘米",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "飓风蟾蜍：东部锄足蟾（佛罗里达大学 IFAS EDIS）",
+        "https://ask.ifas.ufl.edu/publication/UW474"
+      ],
+      [
+        "东部锄足蟾繁殖池选择与移动（Journal of Herpetology 2004，美国农业部林务局）",
+        "https://research.fs.usda.gov/treesearch/9439"
+      ]
+    ],
+    "upd": "2026-12-19"
+  },
+  {
+    "aid": "INS-096",
+    "cn": "变色妖萤（暂译）",
+    "alias": "",
+    "en": "Femme fatale firefly",
+    "sci": "Photuris versicolor",
+    "cls": "昆虫纲",
+    "ord": "鞘翅目",
+    "fam": "萤科",
+    "range": "北美（资料不详）",
+    "env": "资料不详",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "雌性成虫捕食其他萤火虫的雄虫",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "变色妖萤交配后成为攻击性拟态者（Nature 1975）",
+        "https://www.nature.com/articles/255628a0.pdf"
+      ],
+      [
+        "妖萤属的攻击性拟态：萤火虫中的蛇蝎美人（Science 1965，佛罗里达大学存档）",
+        "https://entnemdept.ufl.edu/baldwin/webbugs/3005_5006/docs/firefly%20paper.pdf"
+      ]
+    ],
+    "upd": "2026-12-19"
+  },
+  {
+    "aid": "MER-001",
+    "cn": "蝗虫索线虫（暂译）",
+    "alias": "",
+    "en": "Grasshopper nematode",
+    "sci": "Mermis nigrescens",
+    "cls": "刺嘴纲（暂译）",
+    "ord": "Mermithida（中文目名资料不详）",
+    "fam": "Mermithidae（中文科名资料不详）",
+    "range": "北美和欧洲多地；亚洲也有记录",
+    "env": "成虫生活在土壤中，幼虫寄生于蝗虫等直翅目昆虫体内",
+    "size": "成熟雌虫长约100毫米",
+    "life": "多数一年完成生活史；缺乏降雨时雌虫可在土中存活2—3年",
+    "diet": "幼虫在昆虫体腔内发育；成虫不取食",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Mermis nigrescens（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Mermis_nigrescens/"
+      ],
+      [
+        "线虫 Mermis nigrescens 眼的结构（core.ac.uk 存档论文）",
+        "https://core.ac.uk/download/80537604.pdf"
+      ]
+    ],
+    "upd": "2026-12-19"
   }
 ]

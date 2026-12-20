@@ -435,6 +435,10 @@
         [
           "第94批：新增 8 种（美洲獾、美洲鼠兔、北美红雀、佛罗里达地鼠龟、弓鳍鱼、地鼠蛙、雪树蟋、夸氏线沟腹虫），32 条特点",
           true
+        ],
+        [
+          "第95批：新增 8 种（环尾猫、条纹臭鼬、东蓝鸲、刺鳖、匙吻鲟、东部锄足蟾、变色妖萤、蝗虫索线虫），32 条特点",
+          true
         ]
       ]
     },
@@ -508,7 +512,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 180,
+      "target": 182,
       "batch": 1,
       "candidates": [
         [
@@ -1230,6 +1234,14 @@
         [
           "美洲鼠兔",
           "Ochotona princeps"
+        ],
+        [
+          "环尾猫",
+          "Bassariscus astutus"
+        ],
+        [
+          "条纹臭鼬",
+          "Mephitis mephitis"
         ]
       ]
     },
@@ -1238,7 +1250,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 95,
+      "target": 96,
       "batch": 2,
       "candidates": [
         [
@@ -1616,6 +1628,10 @@
         [
           "北美红雀",
           "Cardinalis cardinalis"
+        ],
+        [
+          "东蓝鸲",
+          "Sialia sialis"
         ]
       ]
     },
@@ -1624,7 +1640,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 95,
+      "target": 96,
       "batch": 2,
       "candidates": [
         [
@@ -2002,6 +2018,10 @@
         [
           "佛罗里达地鼠龟（暂译）",
           "Gopherus polyphemus"
+        ],
+        [
+          "刺鳖",
+          "Apalone spinifera"
         ]
       ]
     },
@@ -2015,7 +2035,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 93,
+      "target": 94,
       "batch": 3,
       "candidates": [
         [
@@ -2389,6 +2409,10 @@
         [
           "弓鳍鱼",
           "Amia calva"
+        ],
+        [
+          "匙吻鲟",
+          "Polyodon spathula"
         ]
       ]
     },
@@ -2397,7 +2421,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 93,
+      "target": 94,
       "batch": 3,
       "candidates": [
         [
@@ -2771,6 +2795,10 @@
         [
           "地鼠蛙（暂译）",
           "Lithobates capito"
+        ],
+        [
+          "东部锄足蟾（暂译）",
+          "Scaphiopus holbrookii"
         ]
       ]
     },
@@ -2779,7 +2807,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 95,
+      "target": 96,
       "batch": 4,
       "candidates": [
         [
@@ -3161,6 +3189,10 @@
         [
           "雪树蟋（暂译）",
           "Oecanthus fultoni"
+        ],
+        [
+          "变色妖萤（暂译）",
+          "Photuris versicolor"
         ]
       ]
     },
@@ -3305,9 +3337,10 @@
         "有针纲",
         "尾盘轮虫纲（暂译）",
         "颅贝纲（暂译）",
-        "沟腹纲"
+        "沟腹纲",
+        "刺嘴纲（暂译）"
       ],
-      "target": 94,
+      "target": 95,
       "batch": 5,
       "candidates": [
         [
@@ -3681,6 +3714,10 @@
         [
           "夸氏线沟腹虫（暂译）",
           "Nematomenia quattriniae"
+        ],
+        [
+          "蝗虫索线虫（暂译）",
+          "Mermis nigrescens"
         ]
       ]
     }
