@@ -439,6 +439,10 @@
         [
           "第95批：新增 8 种（环尾猫、条纹臭鼬、东蓝鸲、刺鳖、匙吻鲟、东部锄足蟾、变色妖萤、蝗虫索线虫），32 条特点",
           true
+        ],
+        [
+          "第96批：新增 8 种（南方鼯鼠、敏狐、小嘲鸫、麝香龟、黄金鲈、北蟋蛙、巨掘穴蜉蝣、海参纽皮虫），32 条特点；合并重复条目灰树蛙（Hyla versicolor 并入 Dryophytes versicolor）",
+          true
         ]
       ]
     },
@@ -512,7 +516,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 182,
+      "target": 184,
       "batch": 1,
       "candidates": [
         [
@@ -1242,6 +1246,14 @@
         [
           "条纹臭鼬",
           "Mephitis mephitis"
+        ],
+        [
+          "南方鼯鼠",
+          "Glaucomys volans"
+        ],
+        [
+          "敏狐",
+          "Vulpes velox"
         ]
       ]
     },
@@ -1250,7 +1262,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 96,
+      "target": 97,
       "batch": 2,
       "candidates": [
         [
@@ -1632,6 +1644,10 @@
         [
           "东蓝鸲",
           "Sialia sialis"
+        ],
+        [
+          "小嘲鸫",
+          "Mimus polyglottos"
         ]
       ]
     },
@@ -1640,7 +1656,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 96,
+      "target": 97,
       "batch": 2,
       "candidates": [
         [
@@ -2022,6 +2038,10 @@
         [
           "刺鳖",
           "Apalone spinifera"
+        ],
+        [
+          "麝香龟",
+          "Sternotherus odoratus"
         ]
       ]
     },
@@ -2035,7 +2055,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 94,
+      "target": 95,
       "batch": 3,
       "candidates": [
         [
@@ -2413,6 +2433,10 @@
         [
           "匙吻鲟",
           "Polyodon spathula"
+        ],
+        [
+          "黄金鲈",
+          "Perca flavescens"
         ]
       ]
     },
@@ -2649,10 +2673,6 @@
           "Andrias japonicus"
         ],
         [
-          "灰树蛙",
-          "Hyla versicolor"
-        ],
-        [
           "东方蝾螈",
           "Cynops orientalis"
         ],
@@ -2799,6 +2819,10 @@
         [
           "东部锄足蟾（暂译）",
           "Scaphiopus holbrookii"
+        ],
+        [
+          "北蟋蛙（暂译）",
+          "Acris crepitans"
         ]
       ]
     },
@@ -2807,7 +2831,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 96,
+      "target": 97,
       "batch": 4,
       "candidates": [
         [
@@ -3193,6 +3217,10 @@
         [
           "变色妖萤（暂译）",
           "Photuris versicolor"
+        ],
+        [
+          "巨掘穴蜉蝣（暂译）",
+          "Hexagenia limbata"
         ]
       ]
     },
@@ -3338,9 +3366,10 @@
         "尾盘轮虫纲（暂译）",
         "颅贝纲（暂译）",
         "沟腹纲",
-        "刺嘴纲（暂译）"
+        "刺嘴纲（暂译）",
+        "纽皮虫纲（暂译）"
       ],
-      "target": 95,
+      "target": 96,
       "batch": 5,
       "candidates": [
         [
@@ -3718,6 +3747,10 @@
         [
           "蝗虫索线虫（暂译）",
           "Mermis nigrescens"
+        ],
+        [
+          "海参纽皮虫（暂译）",
+          "Meara stichopi"
         ]
       ]
     }

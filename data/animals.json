@@ -5522,7 +5522,7 @@
   {
     "aid": "AMP-021",
     "cn": "灰树蛙",
-    "alias": "东部灰树蛙、四倍体灰树蛙",
+    "alias": "东部灰树蛙、四倍体灰树蛙；学名异名 Hyla versicolor",
     "en": "Gray treefrog",
     "sci": "Dryophytes versicolor",
     "cls": "两栖纲",
@@ -5543,9 +5543,17 @@
       [
         "Journal of Experimental Biology 2003：灰树蛙两个物种的能量储备与冷冻反应",
         "https://cob.silverchair.com/jeb/article/206/16/2859/13723/Geographic-variation-in-energy-storage-and"
+      ],
+      [
+        "灰树蛙能量储存与冰冻生理反应的地理差异（Journal of Experimental Biology 2003）",
+        "https://cob.silverchair.com/jeb/article/206/16/2859/13723/Geographic-variation-in-energy-storage-and"
+      ],
+      [
+        "科氏灰树蛙的抗冻保护物质系统（Journal of Comparative Physiology B 2018）",
+        "https://link.springer.com/article/10.1007/s00360-018-1153-6"
       ]
     ],
-    "upd": "2026-12-08"
+    "upd": "2026-12-20"
   },
   {
     "aid": "INS-023",
@@ -13571,34 +13579,6 @@
       [
         "接收者偏好的演化变化：雌性偏好函数的比较（Proc. R. Soc. B 1998，PMC1689508）",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC1689508"
-      ]
-    ],
-    "upd": "2026-12-12"
-  },
-  {
-    "aid": "AMP-057",
-    "cn": "灰树蛙",
-    "alias": "东部灰树蛙",
-    "en": "Gray treefrog",
-    "sci": "Hyla versicolor",
-    "cls": "两栖纲",
-    "ord": "无尾目",
-    "fam": "雨蛙科",
-    "range": "北美洲东部",
-    "env": "林地",
-    "size": "资料不详",
-    "life": "资料不详",
-    "diet": "昆虫等小型无脊椎动物",
-    "iucn": "无危（LC，未复核最新评估）",
-    "cn_protect": "非中国原生物种",
-    "src": [
-      [
-        "灰树蛙能量储存与冰冻生理反应的地理差异（Journal of Experimental Biology 2003）",
-        "https://cob.silverchair.com/jeb/article/206/16/2859/13723/Geographic-variation-in-energy-storage-and"
-      ],
-      [
-        "科氏灰树蛙的抗冻保护物质系统（Journal of Comparative Physiology B 2018）",
-        "https://link.springer.com/article/10.1007/s00360-018-1153-6"
       ]
     ],
     "upd": "2026-12-12"
@@ -21946,5 +21926,229 @@
       ]
     ],
     "upd": "2026-12-19"
+  },
+  {
+    "aid": "MAM-183",
+    "cn": "南方鼯鼠",
+    "alias": "",
+    "en": "Southern flying squirrel",
+    "sci": "Glaucomys volans",
+    "cls": "哺乳纲",
+    "ord": "啮齿目",
+    "fam": "松鼠科",
+    "range": "北美东半部（加拿大东南部至佛罗里达），以及中美洲部分地区",
+    "env": "落叶林和混交林，常见松树与橡树、山核桃、胡桃等硬木",
+    "size": "体长约23—25厘米，体重约57—113克",
+    "life": "野外可活5—6年，圈养可达10年",
+    "diet": "以种子和坚果为主，也吃地衣、真菌，偶尔捕食无脊椎动物",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Southern Flying Squirrel（马里兰州自然资源部）",
+        "https://dnr.maryland.gov/wildlife/Pages/plants_wildlife/Southern_FlyingSquirrel.aspx"
+      ],
+      [
+        "新大陆鼯鼠的紫外荧光（Journal of Mammalogy 2019，BioOne）",
+        "https://complete.bioone.org/journals/journal-of-mammalogy/volume-100/issue-1/gyy177/Ultraviolet-fluorescence-discovered-in-New-World-flying-squirrels-Glaucomys/10.1093/jmammal/gyy177.full"
+      ]
+    ],
+    "upd": "2026-12-20"
+  },
+  {
+    "aid": "MAM-184",
+    "cn": "敏狐",
+    "alias": "",
+    "en": "Swift fox",
+    "sci": "Vulpes velox",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "犬科",
+    "range": "北美西部大平原的草原",
+    "env": "矮草草原和混合草原，也见于荒漠",
+    "size": "全长70—88厘米（含尾），肩高30—32厘米，体重1.6—3.0千克",
+    "life": "资料不详",
+    "diet": "多种哺乳动物、鸟类、昆虫、植物和腐肉",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Swift Fox COSEWIC 评估与现状报告 2009（加拿大政府）",
+        "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/swift-fox-2009/chapter-3.html"
+      ],
+      [
+        "Swift Fox（科罗拉多州公园与野生动物局）",
+        "https://cpw.state.co.us/species/swift-fox"
+      ]
+    ],
+    "upd": "2026-12-20"
+  },
+  {
+    "aid": "AVE-097",
+    "cn": "小嘲鸫",
+    "alias": "",
+    "en": "Northern mockingbird",
+    "sci": "Mimus polyglottos",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "嘲鸫科",
+    "range": "美国本土各地常见",
+    "env": "城市等多种生境",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "城市小嘲鸫迅速学会识别个人（PNAS 2009，PMC2690012）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2690012"
+      ],
+      [
+        "野生小嘲鸫能区分熟悉的人（Scientific Reports 2023）",
+        "https://www.nature.com/articles/s41598-023-36225-x"
+      ]
+    ],
+    "upd": "2026-12-20"
+  },
+  {
+    "aid": "REP-097",
+    "cn": "麝香龟",
+    "alias": "",
+    "en": "Common musk turtle",
+    "sci": "Sternotherus odoratus",
+    "cls": "爬行纲",
+    "ord": "龟鳖目",
+    "fam": "动胸龟科",
+    "range": "北美东部",
+    "env": "水体底部",
+    "size": "多数成体背甲约11厘米",
+    "life": "可活20—30年",
+    "diet": "水生昆虫、蚯蚓、螯虾、软体动物、小鱼、蝌蚪、藻类、植物种子和腐肉",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Eastern Musk Turtle（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/eastern-musk-turtle"
+      ],
+      [
+        "麝香龟口咽部在取食和水下呼吸中的功能（The Anatomical Record 2010）",
+        "https://zendy.io/title/10.1002/ar.21185"
+      ]
+    ],
+    "upd": "2026-12-20"
+  },
+  {
+    "aid": "FIS-095",
+    "cn": "黄金鲈",
+    "alias": "",
+    "en": "Yellow perch",
+    "sci": "Perca flavescens",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲈形目",
+    "fam": "鲈科",
+    "range": "北美：从加拿大中西部和哈德逊湾地区东至新不伦瑞克，南至南卡罗来纳，西至堪萨斯",
+    "env": "池塘、湖泊和缓流河流，常在靠近水草的清水中",
+    "size": "常见体长约19厘米，最长记录约50厘米",
+    "life": "寿命较短，捕获个体很少超过7岁",
+    "diet": "多种无脊椎动物和小型鱼类",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Yellow perch（美国鱼类和野生动物管理局）",
+        "https://www.fws.gov/species/yellow-perch-perca-flavescens"
+      ],
+      [
+        "Perca flavescens（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Perca_flavescens"
+      ]
+    ],
+    "upd": "2026-12-20"
+  },
+  {
+    "aid": "AMP-095",
+    "cn": "北蟋蛙（暂译）",
+    "alias": "",
+    "en": "Northern cricket frog",
+    "sci": "Acris crepitans",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "雨蛙科",
+    "range": "美国落基山脉以东大部分地区及墨西哥东北部",
+    "env": "湿地",
+    "size": "资料不详",
+    "life": "寿命短，种群约每16个月更替一代",
+    "diet": "资料不详",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Acris crepitans（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Acris_crepitans"
+      ],
+      [
+        "北蟋蛙喉与耳结构的性别和种群差异（Current Zoology，PMC6595425）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6595425"
+      ]
+    ],
+    "upd": "2026-12-20"
+  },
+  {
+    "aid": "INS-097",
+    "cn": "巨掘穴蜉蝣（暂译）",
+    "alias": "",
+    "en": "Giant burrowing mayfly",
+    "sci": "Hexagenia limbata",
+    "cls": "昆虫纲",
+    "ord": "蜉蝣目",
+    "fam": "蜉蝣科",
+    "range": "广布北美",
+    "env": "湖泊和溪流缓流段的软泥底",
+    "size": "成虫体长可达3厘米（不含尾须）",
+    "life": "通常两年一代，寒冷地区3—4年",
+    "diet": "稚虫主要以有机碎屑为食；亚成虫和成虫不进食",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Giant Burrowing Mayfly（佛罗里达大学 IFAS EDIS）",
+        "https://ask.ifas.ufl.edu/publication/IN1244"
+      ],
+      [
+        "Hexagenia limbata（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Hexagenia_limbata"
+      ]
+    ],
+    "upd": "2026-12-20"
+  },
+  {
+    "aid": "MEA-001",
+    "cn": "海参纽皮虫（暂译）",
+    "alias": "",
+    "en": "Nemertodermatid worm",
+    "sci": "Meara stichopi",
+    "cls": "纽皮虫纲（暂译）",
+    "ord": "Nemertodermatida（中文目名资料不详）",
+    "fam": "Nemertodermatidae（中文科名资料不详）",
+    "range": "资料不详（研究样本采自北欧沿海）",
+    "env": "海洋，共生于海参肠道内",
+    "size": "资料不详",
+    "life": "约一年一个生活周期",
+    "diet": "资料不详",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "纽皮虫 Meara stichopi 的胚胎发育与生活史（Frontiers in Zoology 2014）",
+        "https://link.springer.com/doi/10.1186/1742-9994-11-50"
+      ],
+      [
+        "同上（PMC4094782）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4094782"
+      ]
+    ],
+    "upd": "2026-12-20"
   }
 ]
