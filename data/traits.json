@@ -76013,5 +76013,910 @@
     "st": "已核实",
     "note": "",
     "upd": "2026-12-20"
+  },
+  {
+    "tid": "T-3111",
+    "aid": "MAM-185",
+    "sys": "生存",
+    "f": "九成食物是草原犬鼠",
+    "d": "黑足鼬是高度特化的捕食者，草原犬鼠占其食物的90%以上，它还完全依赖草原犬鼠的洞穴作为栖身之所。一只黑足鼬一年可吃掉100多只草原犬鼠，一个黑足鼬家庭每年至少需要250只。它自己不挖洞，而是改造草原犬鼠挖好的洞穴。",
+    "h": "高度特化让它的命运与草原犬鼠紧紧相连。",
+    "m": "“食肉动物什么都吃”——黑足鼬几乎只吃草原犬鼠。",
+    "w": "草原犬鼠既是食物又提供住所。",
+    "src": [
+      [
+        "Black-footed Ferret 资料页（美国鱼类和野生动物管理局）",
+        "https://www.fws.gov/sites/default/files/documents/2024-04/260.pdf",
+        "政府机构"
+      ],
+      [
+        "Black-Footed Ferret（美国国家公园管理局，劣地国家公园）",
+        "https://home.nps.gov/articles/000/black-footed-ferret-badl.htm",
+        "政府机构"
+      ],
+      [
+        "Black-footed ferret（史密森尼国家动物园）",
+        "https://nationalzoo.si.edu/animals/black-footed-ferret",
+        "动物园/水族馆"
+      ],
+      [
+        "Black-footed Ferret 物种页（美国鱼类和野生动物管理局）",
+        "https://www.fws.gov/node/32111",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-20"
+  },
+  {
+    "tid": "T-3112",
+    "aid": "MAM-185",
+    "sys": "生存",
+    "f": "随猎物一同衰落",
+    "d": "毒杀草原犬鼠使其地理分布缩减了98%，黑足鼬的数量也随之骤降；它对三种草原犬鼠的专一性促成了自身的衰落。黑足鼬早在1973年美国《濒危物种法》通过之前就被认为稀有，是北美濒危物种名录的首批成员。资料称，所有现存黑足鼬都只是1980年代从怀俄明一个牧场附近捕获的18只中7只个体的后代。",
+    "h": "专一的食性使物种在猎物消失时异常脆弱。",
+    "m": "“特化物种更有竞争力”——特化在环境剧变时可能成为致命弱点。",
+    "w": "猎物减少直接导致捕食者种群崩溃。",
+    "src": [
+      [
+        "物种的康复：黑足鼬（美国地质调查局）",
+        "https://www.usgs.gov/index.php/publications/rehabilitation-a-species-black-footed-ferret-mustela-nigripes",
+        "政府机构"
+      ],
+      [
+        "Black-footed ferrets（美国地质调查局）",
+        "https://www.usgs.gov/index.php/publications/black-footed-ferrets",
+        "政府机构"
+      ],
+      [
+        "Black-Footed Ferrets（美国地质调查局出版物）",
+        "https://pubs.usgs.gov/publication/70174746",
+        "政府机构"
+      ],
+      [
+        "Elizabeth Ann 是首只克隆黑足鼬（Smithsonian Magazine）",
+        "https://www.smithsonianmag.com/science-nature/the-illusion-that-makes-you-see-faces-everywhere-180977065/",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“7只奠基者”的说法来自 Smithsonian Magazine。",
+    "upd": "2026-12-20"
+  },
+  {
+    "tid": "T-3113",
+    "aid": "MAM-185",
+    "sys": "遗传",
+    "f": "北美首个克隆的本土濒危物种",
+    "d": "2020年12月10日，用30多年前去世的黑足鼬“Willa”的冷冻细胞克隆出的“Elizabeth Ann”诞生，这是北美首次克隆本土濒危物种，旨在提高遗传多样性和抗病能力。研究者指出，黑足鼬遗传变异已严重贫乏，而基因资源库中保存着现存谱系中没有的个体遗传物质。克隆采用种间体细胞核移植，以家养雪貂的卵母细胞为受体。",
+    "h": "冷冻细胞库为恢复失落的遗传多样性提供了可能。",
+    "m": "“灭绝前保存的细胞没用”——它们可以为种群注入新基因。",
+    "w": "把已故个体的基因重新引入种群，缓解近亲繁殖。",
+    "src": [
+      [
+        "遗传研究推动黑足鼬保护（美国鱼类和野生动物管理局新闻稿 2021）",
+        "https://fws.gov/press-release/2021-02/genetic-research-boosts-black-footed-ferret-conservation-efforts",
+        "政府机构"
+      ],
+      [
+        "以黑足鼬为例评估克隆作为遗传恢复工具（PMC4567841）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4567841",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-20"
+  },
+  {
+    "tid": "T-3114",
+    "aid": "MAM-185",
+    "sys": "运动",
+    "f": "夜行的地下猎手",
+    "d": "黑足鼬主要在夜间活动，白天待在草原犬鼠洞穴中，大多在黑暗中外出，因此难以观察；它不定期、不定时地出现在地面上。幼鼬约90天大时就达到成体体型的90%，能熟练捕杀草原犬鼠并开始独立生活。它在冬季也保持活跃。",
+    "h": "夜行和穴居帮助它在开阔草原上避开天敌。",
+    "m": "“鼬科动物都在白天捕猎”——黑足鼬几乎只在夜间活动。",
+    "w": "在洞中捕捉熟睡的草原犬鼠更容易得手，为推测。",
+    "src": [
+      [
+        "Black-footed ferrets（美国地质调查局）",
+        "https://www.usgs.gov/index.php/publications/black-footed-ferrets",
+        "政府机构"
+      ],
+      [
+        "Black-footed Ferret 物种页（美国鱼类和野生动物管理局）",
+        "https://www.fws.gov/node/32111",
+        "政府机构"
+      ],
+      [
+        "Black-Footed Ferret（美国国家公园管理局，劣地国家公园）",
+        "https://home.nps.gov/articles/000/black-footed-ferret-badl.htm",
+        "政府机构"
+      ],
+      [
+        "Black-footed Ferret 资料页（美国鱼类和野生动物管理局）",
+        "https://www.fws.gov/sites/default/files/documents/2024-04/260.pdf",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-20"
+  },
+  {
+    "tid": "T-3115",
+    "aid": "MAM-186",
+    "sys": "生存",
+    "f": "伏击型猎手",
+    "d": "短尾猫以肉食为主，猎物包括兔、啮齿动物、林鼠、豪猪、浣熊、鹿崽、鸟类、两栖爬行动物和昆虫。它会从地面、树上、倒木或岩石上潜行或伏击猎物。在艾奥瓦州南部2002—2006年间收集的死亡个体中，60%的胃内容物含有东部棉尾兔残骸。",
+    "h": "灵活的伏击策略让它能利用多种猎物。",
+    "m": "“猫科动物只追捕大型猎物”——短尾猫以兔和鼠为主。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Bobcat（加利福尼亚州鱼类和野生动物局）",
+        "https://wildlife.ca.gov/Conservation/Mammals/Bobcat",
+        "政府机构"
+      ],
+      [
+        "艾奥瓦州短尾猫的秋冬季食性（Journal of the Iowa Academy of Science 2007，core.ac.uk）",
+        "https://core.ac.uk/download/222989286.pdf",
+        "论文"
+      ],
+      [
+        "Bobcat facts（康涅狄格州能源与环境保护部）",
+        "https://www.ct.gov/deep/bobcatfacts",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-20"
+  },
+  {
+    "tid": "T-3116",
+    "aid": "MAM-186",
+    "sys": "生存",
+    "f": "猎物决定一切",
+    "d": "佐治亚长叶松林中为期两年的研究发现，短尾猫的食物始终以啮齿动物为主，并根据猎物可得性选择建立家域的生境。另一项研究指出，短尾猫的生态似乎由猎物可得性驱动，它们捕食巢穴捕食者，可能反而对鹌鹑有利；含鹿残骸的粪便降解更快，因此用粪便研究食性可能低估鹿的比例。",
+    "h": "猎物分布塑造了它的空间利用方式。",
+    "m": "“捕食者对猎鸟一定有害”——短尾猫可能间接保护了鹌鹑。",
+    "w": "捕食巢穴捕食者可降低鹌鹑巢的损失。",
+    "src": [
+      [
+        "佐治亚长叶松林中短尾猫的家域与食性（佐治亚大学硕士论文 2003）",
+        "https://openscholar.uga.edu/record/10990/files/cochrane_jessica_c_200312_ms.pdf",
+        "大学"
+      ],
+      [
+        "食物投放与火烧对短尾猫的影响（佐治亚大学硕士论文 2003）",
+        "https://openscholar.uga.edu/record/9729/files/godbois_ivy_a_200305_ms.pdf",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-20"
+  },
+  {
+    "tid": "T-3117",
+    "aid": "MAM-186",
+    "sys": "运动",
+    "f": "雄性领地是雌性的三倍",
+    "d": "在弗吉尼亚西部阿巴拉契亚山区，研究者用GPS项圈追踪了20只短尾猫（14雄6雌），发现定居雄性的平均家域为33.9平方公里，约为雌性（12.1平方公里）的3倍；不同季节的家域面积没有差异，但位置略有变动。它们偏好靠近开阔林冠的地点，回避森林内部。",
+    "h": "雄性家域大，可覆盖多只雌性的领地，为推测。",
+    "m": "“同种动物的活动范围差不多”——雄性短尾猫的家域大得多。",
+    "w": "林缘和开阔地猎物较丰富，为推测。",
+    "src": [
+      [
+        "弗吉尼亚西部阿巴拉契亚山区短尾猫的空间生态（弗吉尼亚理工大学硕士论文 2019）",
+        "https://vtechworks.lib.vt.edu/bitstream/handle/10919/93275/Mcnitt_DC_T_2019.pdf",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-20"
+  },
+  {
+    "tid": "T-3118",
+    "aid": "MAM-186",
+    "sys": "生存",
+    "f": "北美最常见的野猫",
+    "d": "短尾猫是北美最常见的野生猫科动物，也是康涅狄格州唯一的野猫。它的尾巴呈“截短”状，比美洲狮或家猫的尾巴短得多，英文名 bobcat 即由此而来。20世纪70年代初毛皮价格大涨，加上19世纪森林砍伐减少了栖息地，康涅狄格州于1972年把它列为禁猎的受保护毛皮动物，近年数量似有增加。哈尔（Hall）承认它有12个亚种。",
+    "h": "合理保护让短尾猫在多地恢复。",
+    "m": "“野猫在美国东部已经消失”——短尾猫正在回归。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Bobcat 野生动物资料（康涅狄格州能源与环境保护部）",
+        "https://Portal.CT.gov/-/media/deep/wildlife/pdf_files/outreach/fact_sheets/bobcatpdf.pdf",
+        "政府机构"
+      ],
+      [
+        "Bobcat 概况（康涅狄格州能源与环境保护部）",
+        "https://portal.ct.gov/deep/wildlife/fact-sheets/bobcat",
+        "政府机构"
+      ],
+      [
+        "Bobcat（加利福尼亚州鱼类和野生动物局）",
+        "https://wildlife.ca.gov/Conservation/Mammals/Bobcat",
+        "政府机构"
+      ],
+      [
+        "Lynx rufus（美国农业部林务局火灾影响信息系统 FEIS）",
+        "https://www.fs.usda.gov/database/feis/animals/mammal/lyru/all.html",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-20"
+  },
+  {
+    "tid": "T-3119",
+    "aid": "AVE-098",
+    "sys": "代谢",
+    "f": "围成一圈过夜",
+    "d": "夜间，鹑群通常在地面上紧密地围成一圈，头朝外、尾朝向圆心，这可能既为了保温，也为了保持警戒。秋冬季它们组成10—15只的鹑群。实验发现，温度越低，栖息圆盘越紧凑、紧凑队形也越频繁，支持“抱团是节省能量的适应性反应”这一观点。",
+    "h": "头朝外的圆阵让每只鸟都能朝不同方向警戒。",
+    "m": "“鸟睡觉时各自分散”——山齿鹑围成圆圈集体过夜。",
+    "w": "抱团减少了暴露在冷空气中的体表面积。",
+    "src": [
+      [
+        "Northern Bobwhite 食性与行为（康奈尔鸟类学实验室 All About Birds）",
+        "https://www.allaboutbirds.org/guide/Northern_Bobwhite/food",
+        "科研机构"
+      ],
+      [
+        "关于封面：山齿鹑（Bird Observer，SORA 存档）",
+        "https://sora.unm.edu/sites/default/files/BirdObserver16.1_Page56_About%20the%20Cover%20-%20Northern%20Bobwhite_J.%20B.%20Hallett%2C%20Jr..pdf",
+        "论文"
+      ],
+      [
+        "一群山齿鹑的生物能量学（Wilson Bulletin 1973，SORA 存档）",
+        "https://sora.unm.edu/sites/default/files/journals/wilson/v085n01/p0052-p0059.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-20"
+  },
+  {
+    "tid": "T-3120",
+    "aid": "AVE-098",
+    "sys": "沟通",
+    "f": "全雌鹑群更和平",
+    "d": "研究者最初让4雄4雌组成鹑群，它们和睦相处到第四天，随后雄鸟之间变得极具攻击性。由于已有研究发现雌性山齿鹑在没有雄鸟时很少表现攻击性，研究者改组了一个全雌鹑群：第一天关在一起就形成了典型的栖息圆盘，整个实验期间都没有明显的攻击行为。",
+    "h": "雄鸟间的竞争可能影响鹑群的稳定。",
+    "m": "“鸟群总是和谐的”——雄鹑之间也会激烈争斗。",
+    "w": "资料不详",
+    "src": [
+      [
+        "山齿鹑的能量需求与鹑群行为（BioStor 存档）",
+        "https://archive.org/download/biostor-200108/biostor-200108.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-20"
+  },
+  {
+    "tid": "T-3121",
+    "aid": "AVE-098",
+    "sys": "生存",
+    "f": "鹑群很少合并",
+    "d": "理论预测山齿鹑在非繁殖季会维持最适的鹑群规模，以躲避捕食者、调节体温和高效觅食。但在俄亥俄西南部的研究中，尽管10月至次年3月平均鹑群规模每周下降3.2%，两个鹑群合并的情况只出现6次，307只佩戴无线电标记的个体中只有1只换了鹑群。鹑群间的时空隔离和较低的日移动距离（约139米）可能抑制了合并。",
+    "h": "低密度下鹑群难以重组，可能降低越冬存活。",
+    "m": "“小群一定会合并成大群”——山齿鹑的鹑群很少合并。",
+    "w": "鹑群彼此相距较远，很少相遇。",
+    "src": [
+      [
+        "低密度种群中山齿鹑鹑群成员与大小的动态（Wilson Journal of Ornithology，BioOne）",
+        "https://complete.bioone.org/journals/the-wilson-journal-of-ornithology/volume-125/issue-4/13-062.1/Covey-Membership-and-Size-Dynamics-in-a-Low-Density-Population/10.1676/13-062.1.full",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-20"
+  },
+  {
+    "tid": "T-3122",
+    "aid": "AVE-098",
+    "sys": "代谢",
+    "f": "冬季体重增加，产热能力不变",
+    "d": "在其自然分布北缘的研究发现，冬季山齿鹑的体重显著高于春末，但最大产热能力并无季节差异。山齿鹑是相对大型的非雀形目鸟类，原产地主要是冬季较温和的地区。它被列入“急剧下降的常见鸟类”名单，曾是北美经济上最重要的猎鸟之一。",
+    "h": "季节性调整体重可能是其越冬适应的一部分。",
+    "m": "“鸟类冬天一定会提高产热能力”——山齿鹑的最大产热能力并无季节差异。",
+    "w": "增加的体重可能作为能量储备，为推测。",
+    "src": [
+      [
+        "季节对山齿鹑代谢和体温调节的影响（The Condor 1997，SORA 存档）",
+        "https://sora.unm.edu/sites/default/files/journals/condor/v099n02/p0478-p0489.pdf",
+        "论文"
+      ],
+      [
+        "Northern Bobwhite 食性与行为（康奈尔鸟类学实验室 All About Birds）",
+        "https://www.allaboutbirds.org/guide/Northern_Bobwhite/food",
+        "科研机构"
+      ],
+      [
+        "温度和风对冬季山齿鹑代谢的影响（National Quail Symposium 2017，core.ac.uk）",
+        "https://core.ac.uk/download/268795991.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-20"
+  },
+  {
+    "tid": "T-3123",
+    "aid": "REP-098",
+    "sys": "运动",
+    "f": "以速度取胜",
+    "d": "顾名思义，北美游蛇移动很快，尤其在高草和灌丛中；它依靠速度和敏捷性逃避捕食者、追上猎物。它是白天活动、主动搜寻猎物的蛇类，常被鹰、隼、臭鼬和美洲獾捕食，也常用速度逃离。",
+    "h": "速度既是捕猎武器，也是逃生手段。",
+    "m": "“蛇都是伏击猎手”——游蛇主动追捕猎物。",
+    "w": "细长的身体适合在草丛中快速穿行。",
+    "src": [
+      [
+        "Eastern Yellow-Bellied Racer and Southern Black Racer（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/eastern-yellow-bellied-racer-southern-black-racer",
+        "政府机构"
+      ],
+      [
+        "Eastern Yellowbelly Racer（美国国家公园管理局，大角山国家游憩区）",
+        "https://www.nps.gov/bica/learn/nature/eastern-yellowbelly-racer.htm",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-20"
+  },
+  {
+    "tid": "T-3124",
+    "aid": "REP-098",
+    "sys": "感官",
+    "f": "竖起头来“潜望”",
+    "d": "和许多蛇一样，视觉和嗅觉是北美游蛇重要的感知通道。资料称，它视力极佳，常把头抬离地面以更好地观察四周，这种行为被爱好者称为“潜望”。它偏爱开阔的草地型生境，在那里能充分发挥敏锐的视力和速度。",
+    "h": "抬头观察扩大了视野。",
+    "m": "“蛇的视力都很差”——游蛇视力很好。",
+    "w": "在开阔地抬高头部可看得更远。",
+    "src": [
+      [
+        "Coluber constrictor（生命大百科）",
+        "https://media.eol.org/pages/2922433/articles",
+        "科研机构"
+      ],
+      [
+        "Eastern racer（维基百科）",
+        "https://en.Wikipedia.com/wiki/Coluber",
+        "媒体"
+      ],
+      [
+        "North American racer（animalia.bio）",
+        "https://www.animalia.bio/eastern-racer",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "“潜望”行为描述来自维基百科等媒体资料。",
+    "upd": "2026-12-20"
+  },
+  {
+    "tid": "T-3125",
+    "aid": "REP-098",
+    "sys": "防御",
+    "f": "名叫“缢蛇”却不缠绕",
+    "d": "北美游蛇的种名 constrictor 意为“缠绕者”，但它捕食时用嘴迅速咬住猎物并活吞；较大的猎物常被压在地上咬死后再吞下。它的食性很广，是中层捕食者，既吃许多小型动物，也被更大的捕食者吃掉。",
+    "h": "活吞小猎物比缠绕更节省时间。",
+    "m": "“名字叫缠绕者就会缠绕”——游蛇主要靠咬和压制。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Racer 捕食与体色（密苏里州保护局）",
+        "https://mdc.mo.gov/node/219493",
+        "政府机构"
+      ],
+      [
+        "Coluber constrictor（生命大百科）",
+        "https://media.eol.org/pages/2922433/articles",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-20"
+  },
+  {
+    "tid": "T-3126",
+    "aid": "REP-098",
+    "sys": "皮肤与体色",
+    "f": "长大后换装",
+    "d": "密苏里州至少有两个北美游蛇亚种。东部黄腹游蛇3岁及以上的成体背部为均一的颜色，可以是棕褐、褐、橄榄等色；南部黑游蛇通常为均一的深灰至蓝黑色，下巴和喉部为明显的白色。在圣路易斯地区捕获的游蛇体色偏蓝，类似分布在密西西比河以东的第三个亚种——蓝游蛇。",
+    "h": "成体与幼体体色不同，可能适应不同的生活方式，为推测。",
+    "m": "“同一种蛇长得都一样”——游蛇亚种和年龄间颜色差异很大。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Racer 捕食与体色（密苏里州保护局）",
+        "https://mdc.mo.gov/node/219493",
+        "政府机构"
+      ],
+      [
+        "Eastern Yellow-Bellied Racer and Southern Black Racer（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/eastern-yellow-bellied-racer-southern-black-racer",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-20"
+  },
+  {
+    "tid": "T-3127",
+    "aid": "FIS-096",
+    "sys": "代谢",
+    "f": "喉咙里的“碎螺机”",
+    "d": "驼背太阳鱼大量取食软体动物，用咽颌把它们压碎。它的咽部长着臼齿状的牙齿，非常适合压碎螺壳。研究发现，它只在吃螺时才表现出“压碎”模式的肌肉活动；而近缘的红耳太阳鱼则无论吃什么，连鱼和蠕虫也一律压碎。",
+    "h": "灵活的肌肉控制让它根据食物调整取食方式。",
+    "m": "“鱼都是囫囵吞下食物”——太阳鱼会在喉咙里压碎螺壳。",
+    "w": "咽颌上下协同收缩产生强大的压碎力。",
+    "src": [
+      [
+        "软体动物可得性对驼背太阳鱼食性和咽颌形态的影响（Oecologia，Springer）",
+        "https://link.springer.com/article/10.1007/BF00317802",
+        "论文"
+      ],
+      [
+        "Pumpkinseed（南卡罗来纳州自然资源部）",
+        "https://dnr.sc.gov/fish/species/pumpkinseed.html",
+        "政府机构"
+      ],
+      [
+        "太阳鱼咽颌肌肉的形态与电活动（Lauder 1983，哈佛大学）",
+        "https://sites.harvard.edu/glauder/files/2022/03/Lauder-1983.pdf",
+        "论文"
+      ],
+      [
+        "Pumpkinseed（麦吉尔大学加拿大生物多样性）",
+        "https://canadianbiodiversity.mcgill.ca/english/species/fish/fishpages/lep_gib.htm",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-20"
+  },
+  {
+    "tid": "T-3128",
+    "aid": "FIS-096",
+    "sys": "代谢",
+    "f": "吃螺多，咽颌就更强壮",
+    "d": "在威斯康星6个湖泊的研究中，软体动物越丰富，驼背太阳鱼食物中软体动物的比例越高，咽颌也越粗壮、压碎能力更强。共同园实验表明，这种差异主要来自表型可塑性而非遗传：在饲料中加入螺类后，提升咽颌的肌肉质量增加了约230%。",
+    "h": "食物能直接塑造鱼的身体结构。",
+    "m": "“鱼的形态完全由基因决定”——驼背太阳鱼的咽颌会随食物改变。",
+    "w": "肌肉和骨骼像“用进废退”一样响应咀嚼负荷。",
+    "src": [
+      [
+        "软体动物可得性对驼背太阳鱼食性和咽颌形态的影响（Oecologia，Springer）",
+        "https://link.springer.com/article/10.1007/BF00317802",
+        "论文"
+      ],
+      [
+        "驼背太阳鱼咽颌形态的表型可塑性（Mittelbach 等 1999，加州大学戴维斯分校）",
+        "https://fishlab.ucdavis.edu/wp-content/uploads/sites/397/2020/06/Mittelbach-et-al-1999.pdf",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-20"
+  },
+  {
+    "tid": "T-3129",
+    "aid": "FIS-096",
+    "sys": "生存",
+    "f": "遇到更强的对手就让路",
+    "d": "驼背太阳鱼和红耳太阳鱼是姐妹种，都是形态和行为上特化的食软体鱼类。红耳太阳鱼的压碎力约为驼背太阳鱼的2倍。在密歇根没有红耳太阳鱼的湖泊中，成年驼背太阳鱼的食物以螺为主（超过80%）；而在引入红耳太阳鱼的湖泊中，它转而以软体无脊椎动物为主，螺只占约30%，但生长速度并无差异。",
+    "h": "竞争者可以改变物种的食性。",
+    "m": "“食性是物种固有的”——驼背太阳鱼会因竞争者而改变食谱。",
+    "w": "红耳太阳鱼减少了螺类资源。",
+    "src": [
+      [
+        "食软体太阳鱼的形态、取食表现、食性与竞争能力（密歇根州立大学博士论文 1996）",
+        "https://d.lib.msu.edu/etd/25984/FULL_TEXT/view",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-20"
+  },
+  {
+    "tid": "T-3130",
+    "aid": "FIS-096",
+    "sys": "繁殖",
+    "f": "雄鱼护巢会咬人",
+    "d": "与其他太阳鱼一样，驼背太阳鱼在晚春产卵，水温超过约21°C时开始；雄鱼筑巢并保护后代免受捕食者侵害，甚至会啄靠近巢穴的人手或脚。它面部有放射状的波浪形蓝色虹彩纹，鳃盖后缘有深橙色新月斑。它比多数太阳鱼更耐寒，是魁北克最常见、分布最广的小型太阳鱼。",
+    "h": "雄鱼护巢提高了后代存活率。",
+    "m": "“小鱼不会保护后代”——雄驼背太阳鱼会勇敢护巢。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Pumpkinseed（麦吉尔大学加拿大生物多样性）",
+        "https://canadianbiodiversity.mcgill.ca/english/species/fish/fishpages/lep_gib.htm",
+        "大学"
+      ],
+      [
+        "Pumpkinseed（美国国家公园管理局，密西西比河国家河流与游憩区）",
+        "https://www.nps.gov/miss/learn/nature/pumpkinseed-lepomis-gibossus.htm",
+        "政府机构"
+      ],
+      [
+        "Pumpkinseed（南卡罗来纳州自然资源部）",
+        "https://dnr.sc.gov/fish/species/pumpkinseed.html",
+        "政府机构"
+      ],
+      [
+        "Pumpkinseed 外观（美国国家公园管理局）",
+        "https://home.nps.gov/miss/learn/nature/pumpkinseed-lepomis-gibossus.htm",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-20"
+  },
+  {
+    "tid": "T-3131",
+    "aid": "AMP-096",
+    "sys": "沟通",
+    "f": "像拨响松弛的班卓琴弦",
+    "d": "雄性绿蛙的叫声是爆发式的“嘣”声，像拨响一根松弛的班卓琴弦，可能只叫一声，也可能连叫三四声。绿蛙能发出多达6种叫声：吸引雌蛙时用求偶鸣叫和高强度求偶鸣叫；有其他雄蛙闯入领地时，会先发出一连串低吼再接一声求偶鸣叫。雄蛙有成对的声囊，白天和夜晚都会鸣叫。",
+    "h": "不同叫声承担求偶和领地防御等不同功能。",
+    "m": "“蛙只有一种叫声”——绿蛙有多达6种叫声。",
+    "w": "资料不详",
+    "src": [
+      [
+        "North American Green Frog（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/north-american-green-frog",
+        "政府机构"
+      ],
+      [
+        "绿蛙（密歇根大学 BioKIDS）",
+        "https://biokids.umich.edu/critters/Lithobates_clamitans",
+        "大学"
+      ],
+      [
+        "铜蛙/绿蛙（密歇根大学 BioKIDS）",
+        "https://www.biokids.umich.edu/critters/Lithobates_clamitans_clamitans",
+        "大学"
+      ],
+      [
+        "Green Frog（明尼苏达州自然资源部）",
+        "https://dnr.state.mn.us/reptiles_amphibians/frogs_toads/truefrogs/green.html",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-20"
+  },
+  {
+    "tid": "T-3132",
+    "aid": "AMP-096",
+    "sys": "繁殖",
+    "f": "雌蛙看中的是“房子”",
+    "d": "雄蛙在浅水中建立领地，通常在领地内选定地点鸣叫，偶尔巡视边界；挺水植物丰富的地点最受青睐，雄蛙为此激烈竞争。雌蛙根据领地是否适合产卵来选择配偶，繁殖期还可能有“卫星雄蛙”出现。雌蛙在5—7月产卵，最多3000—4000枚，卵在3—7天内孵化。",
+    "h": "好的领地意味着更高的卵和蝌蚪存活率。",
+    "m": "“雌蛙只听叫声挑对象”——绿蛙雌蛙更看重领地。",
+    "w": "挺水植物为卵提供附着和保护。",
+    "src": [
+      [
+        "绿蛙（密歇根大学 BioKIDS）",
+        "https://biokids.umich.edu/critters/Lithobates_clamitans",
+        "大学"
+      ],
+      [
+        "North American Green Frog 习性（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/green-frog",
+        "政府机构"
+      ],
+      [
+        "Green Frog（明尼苏达州自然资源部）",
+        "https://dnr.state.mn.us/reptiles_amphibians/frogs_toads/truefrogs/green.html",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-20"
+  },
+  {
+    "tid": "T-3133",
+    "aid": "AMP-096",
+    "sys": "代谢",
+    "f": "蝌蚪可以越冬",
+    "d": "绿蛙的蝌蚪期长短差异很大，从3个月到22个月不等。由于幼体常以蝌蚪形态越冬，绿蛙需要深沼泽、大池塘和湖泊等永久性水体。成蛙通常在不结冰、含氧充足的流动溪流中，躲在大石头或杂物下越冬。",
+    "h": "可变的蝌蚪期让它适应不同的环境条件。",
+    "m": "“蝌蚪几周就变成青蛙”——绿蛙蝌蚪可能要将近两年。",
+    "w": "在永久水体中越冬，等待条件合适再变态。",
+    "src": [
+      [
+        "铜蛙/绿蛙（密歇根大学 BioKIDS）",
+        "https://www.biokids.umich.edu/critters/Lithobates_clamitans_clamitans",
+        "大学"
+      ],
+      [
+        "Green Frog（威斯康星州自然资源部）",
+        "https://dnr.wisconsin.gov/topic/WildlifeHabitat/Herps/6136",
+        "政府机构"
+      ],
+      [
+        "North American Green Frog 习性（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/green-frog",
+        "政府机构"
+      ],
+      [
+        "Green Frog（缅因州内陆渔业与野生动物局）",
+        "https://www.maine.gov/IFW/fish-wildlife/wildlife/species-information/reptiles-amphibians/green-frog.html",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-20"
+  },
+  {
+    "tid": "T-3134",
+    "aid": "AMP-096",
+    "sys": "皮肤与体色",
+    "f": "雄蛙的鼓膜比眼睛大",
+    "d": "成年雄性绿蛙喉部亮黄色，外鼓膜大而显眼，雄蛙的鼓膜比眼睛还大。它背部两侧各有一条只延伸到身体中部的背侧褶，这是区别于牛蛙的特征——牛蛙没有这条褶。有些绿蛙其实是褐色、铜色甚至蓝色；资料称，蓝色个体是由于一种阻碍黄色素合成的基因突变（缺黄色素症）。",
+    "h": "大鼓膜可能帮助雄蛙更好地感知同类叫声。",
+    "m": "“绿蛙一定是绿色的”——有的绿蛙是褐色、铜色甚至蓝色。",
+    "w": "缺少黄色素时只剩蓝色结构色。",
+    "src": [
+      [
+        "North American Green Frog（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/north-american-green-frog",
+        "政府机构"
+      ],
+      [
+        "Green Frog（明尼苏达州自然资源部）",
+        "https://dnr.state.mn.us/reptiles_amphibians/frogs_toads/truefrogs/green.html",
+        "政府机构"
+      ],
+      [
+        "Lithobates clamitans（维基百科）",
+        "https://en.Wikipedia.com/wiki/Rana_clamitans",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "缺黄色素症的解释来自维基百科。",
+    "upd": "2026-12-20"
+  },
+  {
+    "tid": "T-3135",
+    "aid": "INS-098",
+    "sys": "防御",
+    "f": "黑色雌蝶扮演有毒的凤蝶",
+    "d": "东方虎纹凤蝶的雌蝶有两种类型：一种是“黑色型”，几乎全黑，拟态有毒的箭尾凤蝶（Battus philenor）；另一种是“黄色型”，与雄蝶相似。黑色型雌蝶是箭尾凤蝶的贝氏拟态者。资料称，成虫本身可食，黑色型在箭尾凤蝶更常见的南方更普遍。",
+    "h": "可食的蝴蝶借有毒物种的外表躲避鸟类捕食。",
+    "m": "“同种雌蝶长得都一样”——东方虎纹凤蝶雌蝶有黄、黑两型。",
+    "w": "捕食者学会回避有毒的箭尾凤蝶后，也会避开相似的黑色型。",
+    "src": [
+      [
+        "雄性选择不能解释东方虎纹凤蝶拟态与非拟态雌蝶的共有性状（Evolutionary Biology 2013，蒙特克莱尔州立大学）",
+        "https://digitalcommons.montclair.edu/biology-facpubs/161",
+        "大学"
+      ],
+      [
+        "黑色东方虎纹凤蝶雌蝶与近缘种杂交后代的雌性体色（Journal of the Lepidopterists' Society，BioStor）",
+        "https://archive.org/download/biostor-116062/biostor-116062.pdf",
+        "论文"
+      ],
+      [
+        "Eastern Tiger Swallowtail（iNaturalist 指南）",
+        "https://www.inaturalist.org/guide_taxa/365829",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "南方更普遍的说法来自 iNaturalist。",
+    "upd": "2026-12-20"
+  },
+  {
+    "tid": "T-3136",
+    "aid": "INS-098",
+    "sys": "皮肤与体色",
+    "f": "雌蝶共有的蓝色",
+    "d": "除黑色型外，黄色型雌蝶虽然整体颜色像雄蝶，但后翅背面有大片蓝色，与黑色型相当；这种蓝色在雄蝶身上几乎完全没有。研究检验了雌蝶背面蓝色的维持究竟是因为拟态，还是因为雄蝶的识别和偏好，并与没有雌性二型的姐妹种加拿大虎纹凤蝶比较，结果表明拟态可能比雄性选择更重要。",
+    "h": "雌性限定的性状可能主要由拟态而非性选择维持。",
+    "m": "“雌蝶的艳丽颜色是为了吸引雄蝶”——这里更可能是为了拟态。",
+    "w": "蓝色是模仿箭尾凤蝶的一部分。",
+    "src": [
+      [
+        "雄性选择不能解释东方虎纹凤蝶拟态与非拟态雌蝶的共有性状（Evolutionary Biology 2013，蒙特克莱尔州立大学）",
+        "https://digitalcommons.montclair.edu/biology-facpubs/161",
+        "大学"
+      ],
+      [
+        "同上论文信息（蒙特克莱尔州立大学研究门户）",
+        "https://researchwith.montclair.edu/en/publications/no-evidence-that-male-choice-contributes-to-the-maintenance-of-a-/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-20"
+  },
+  {
+    "tid": "T-3137",
+    "aid": "INS-098",
+    "sys": "遗传",
+    "f": "种组中独一无二的二型",
+    "d": "东方虎纹凤蝶雌蝶醒目的体色二型已被研究100多年，它似乎是 Papilio glaucus 种组中唯一具有这种二型的类群，其他种组成员都是单型。研究者把黑色雌蝶与近缘种雄蝶人工交配，发现杂交后代的雌性体色表达各不相同，借此探究雌性体色的遗传基础。系统发育分析显示，雌性限定拟态在凤蝶中多次独立演化。",
+    "h": "比较近缘种有助于理解拟态如何演化。",
+    "m": "“拟态只演化过一次”——雌性限定拟态在凤蝶中多次出现。",
+    "w": "资料不详",
+    "src": [
+      [
+        "黑色东方虎纹凤蝶雌蝶与近缘种杂交后代的雌性体色（Journal of the Lepidopterists' Society，BioStor）",
+        "https://archive.org/download/biostor-116062/biostor-116062.pdf",
+        "论文"
+      ],
+      [
+        "凤蝶雌性限定拟态的演化（得克萨斯大学学位论文）",
+        "https://tdl-ir.tdl.org/items/0a4386e1-0f88-4848-a3b2-f4c02ac8e36b/full",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-20"
+  },
+  {
+    "tid": "T-3138",
+    "aid": "INS-098",
+    "sys": "繁殖",
+    "f": "雄蝶的选择",
+    "d": "野外双选实验表明，东方虎纹凤蝶和加拿大虎纹凤蝶的雄蝶都更喜欢与东方虎纹凤蝶雌蝶交配。研究者在密歇根北部用细线拴住大小相当的处女雌蝶做实验时，还意外观察到一只野生黑凤蝶雄蝶追求并与东方虎纹凤蝶黑色型雌蝶成功交配。箭尾凤蝶拟态复合体中还包括黑凤蝶、黑色型虎纹凤蝶、红斑紫蛱蝶等多种蝴蝶。",
+    "h": "拟态外观可能导致其他物种的雄蝶“认错对象”。",
+    "m": "“蝴蝶不会和其他物种交配”——偶尔会发生种间交配。",
+    "w": "黑色型与黑凤蝶外观相近，可能引起误认，为推测。",
+    "src": [
+      [
+        "雌性翅色变异对虎纹凤蝶雄性择偶的影响（密歇根州立大学硕士论文）",
+        "https://d.lib.msu.edu/etd/12464/FULL_TEXT/download",
+        "大学"
+      ],
+      [
+        "东方虎纹凤蝶黑色型雌蝶与黑凤蝶雄蝶的种间交配（Journal of the Lepidopterists' Society 2003，耶鲁皮博迪博物馆）",
+        "https://images.peabody.yale.edu/lepsoc/jls/2000s/2003/2003-57(1)71-Hereau.pdf",
+        "博物馆"
+      ],
+      [
+        "拟态选择与 Papilio troilus 的亚种变异（Pan-Pacific Entomologist 1982，BioStor）",
+        "https://archive.org/download/biostor-245557/biostor-245557.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-20"
+  },
+  {
+    "tid": "T-3139",
+    "aid": "STN-001",
+    "sys": "繁殖",
+    "f": "一条链变成几条虫",
+    "d": "这种微小的淡水扁虫通常通过“横裂生殖”进行无性繁殖：身体中先发育出新的头部等前端结构，再在分裂面断开，形成一串首尾相连的“个虫链”，个虫完全成形后脱离，成为新个体。在28°C下，形成完整个虫约需42.5小时，刚分裂出的个虫约有2500个细胞。链涡虫类很少见到性成熟阶段。",
+    "h": "无性繁殖让种群在适宜条件下快速增长。",
+    "m": "“动物都靠有性生殖繁衍”——这种扁虫通常靠分裂繁殖。",
+    "w": "先长出新头再断开，保证每段都是完整个体。",
+    "src": [
+      [
+        "Stenostomum leucops：具表型可塑性的疑似物种复合体（Papéis Avulsos de Zoologia 2015，圣保罗大学）",
+        "https://revistas.usp.br/paz/article/download/108280/106597",
+        "大学"
+      ],
+      [
+        "同上摘要（圣保罗大学期刊页）",
+        "https://periodicos.usp.br/paz/article/view/108280",
+        "大学"
+      ],
+      [
+        "Stenostomum leucops 横裂生殖过程中的差异表达基因（Scientific Reports 2024，PMC11589783）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11589783",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-20"
+  },
+  {
+    "tid": "T-3140",
+    "aid": "STN-001",
+    "sys": "遗传",
+    "f": "一个名字，多个物种",
+    "d": "研究者在实验室中维持一个品系5年，发现链上形成的个虫数是一种可塑性状，取决于培养条件。分子数据显示，S. leucops 可能是一个物种复合体，其中各谱系的种内差异很大。它们位于扁形动物系统发育的基部，是一种广布全球的物种。",
+    "h": "表面上的同一物种可能藏着多个隐存种。",
+    "m": "“分布全球的物种都是同一个”——它可能是多个物种的集合。",
+    "w": "无性繁殖使谱系间容易积累遗传差异，为推测。",
+    "src": [
+      [
+        "Stenostomum leucops：具表型可塑性的疑似物种复合体（Papéis Avulsos de Zoologia 2015，圣保罗大学）",
+        "https://revistas.usp.br/paz/article/download/108280/106597",
+        "大学"
+      ],
+      [
+        "同上（SciELO）",
+        "https://scielo.br/j/paz/a/fv47qZdQc9dgQySnNhFg9Nt",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-20"
+  },
+  {
+    "tid": "T-3141",
+    "aid": "STN-001",
+    "sys": "再生",
+    "f": "百年研究的再生模型",
+    "d": "100多年来，窄口涡虫属尤其是这一物种被用于分裂和再生等实验生物学研究，最早可追溯到1900年。转录组研究发现，横裂生殖过程中的基因调控与其他扁虫分裂或截断后的再生有一些相似之处。扁形动物是最早被发现具有再生能力的动物之一，具有无性繁殖的类群中都能找到再生能力很强的物种。",
+    "h": "研究它有助于理解无性繁殖与再生的关系。",
+    "m": "“再生和繁殖毫无关系”——两者可能共用部分基因调控。",
+    "w": "两种过程都需要重建身体结构。",
+    "src": [
+      [
+        "同上（SciELO）",
+        "https://scielo.br/j/paz/a/fv47qZdQc9dgQySnNhFg9Nt",
+        "论文"
+      ],
+      [
+        "Stenostomum leucops 横裂生殖过程中的差异表达基因（Scientific Reports 2024，PMC11589783）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11589783",
+        "论文"
+      ],
+      [
+        "自由生活扁形动物的再生（PMC1784541）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1784541",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-20"
+  },
+  {
+    "tid": "T-3142",
+    "aid": "STN-001",
+    "sys": "再生",
+    "f": "长出“第二个头”",
+    "d": "在近缘的模式物种 Stenostomum brevipharyngium 中，研究者发现个体会自发地在异位长出头部，借此反转体轴极性；在横裂生殖中，新的头部和尾部结构被插入到已有的身体构造中。研究者测试了异位头部个体的存活、再生和无性繁殖能力，结果揭示了窄口涡虫属极强的发育可塑性。",
+    "h": "极强的发育可塑性是这一类群的显著特点。",
+    "m": "“动物的头尾方向不可改变”——这类扁虫的体轴可以反转。",
+    "w": "资料不详",
+    "src": [
+      [
+        "微型扁虫自发异位头部形成使体轴极性反转（bioRxiv 2025）",
+        "https://www.biorxiv.org/content/10.1101/2025.05.14.653983.full.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "研究对象为同属近缘种 S. brevipharyngium，为属级特征。",
+    "upd": "2026-12-20"
   }
 ]

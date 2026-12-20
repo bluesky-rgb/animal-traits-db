@@ -443,6 +443,10 @@
         [
           "第96批：新增 8 种（南方鼯鼠、敏狐、小嘲鸫、麝香龟、黄金鲈、北蟋蛙、巨掘穴蜉蝣、海参纽皮虫），32 条特点；合并重复条目灰树蛙（Hyla versicolor 并入 Dryophytes versicolor）",
           true
+        ],
+        [
+          "第97批：新增 8 种（黑足鼬、短尾猫、山齿鹑、北美游蛇、驼背太阳鱼、绿蛙、东方虎纹凤蝶、白眼窄口涡虫），32 条特点",
+          true
         ]
       ]
     },
@@ -516,7 +520,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 184,
+      "target": 186,
       "batch": 1,
       "candidates": [
         [
@@ -1254,6 +1258,14 @@
         [
           "敏狐",
           "Vulpes velox"
+        ],
+        [
+          "黑足鼬",
+          "Mustela nigripes"
+        ],
+        [
+          "短尾猫",
+          "Lynx rufus"
         ]
       ]
     },
@@ -1262,7 +1274,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 97,
+      "target": 98,
       "batch": 2,
       "candidates": [
         [
@@ -1648,6 +1660,10 @@
         [
           "小嘲鸫",
           "Mimus polyglottos"
+        ],
+        [
+          "山齿鹑",
+          "Colinus virginianus"
         ]
       ]
     },
@@ -1656,7 +1672,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 97,
+      "target": 98,
       "batch": 2,
       "candidates": [
         [
@@ -2042,6 +2058,10 @@
         [
           "麝香龟",
           "Sternotherus odoratus"
+        ],
+        [
+          "北美游蛇",
+          "Coluber constrictor"
         ]
       ]
     },
@@ -2055,7 +2075,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 95,
+      "target": 96,
       "batch": 3,
       "candidates": [
         [
@@ -2437,6 +2457,10 @@
         [
           "黄金鲈",
           "Perca flavescens"
+        ],
+        [
+          "驼背太阳鱼",
+          "Lepomis gibbosus"
         ]
       ]
     },
@@ -2445,7 +2469,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 94,
+      "target": 95,
       "batch": 3,
       "candidates": [
         [
@@ -2823,6 +2847,10 @@
         [
           "北蟋蛙（暂译）",
           "Acris crepitans"
+        ],
+        [
+          "绿蛙",
+          "Lithobates clamitans"
         ]
       ]
     },
@@ -2831,7 +2859,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 97,
+      "target": 98,
       "batch": 4,
       "candidates": [
         [
@@ -3221,6 +3249,10 @@
         [
           "巨掘穴蜉蝣（暂译）",
           "Hexagenia limbata"
+        ],
+        [
+          "东方虎纹凤蝶",
+          "Papilio glaucus"
         ]
       ]
     },
@@ -3367,9 +3399,10 @@
         "颅贝纲（暂译）",
         "沟腹纲",
         "刺嘴纲（暂译）",
-        "纽皮虫纲（暂译）"
+        "纽皮虫纲（暂译）",
+        "链涡虫纲（暂译）"
       ],
-      "target": 96,
+      "target": 97,
       "batch": 5,
       "candidates": [
         [
@@ -3751,6 +3784,10 @@
         [
           "海参纽皮虫（暂译）",
           "Meara stichopi"
+        ],
+        [
+          "白眼窄口涡虫（暂译）",
+          "Stenostomum leucops"
         ]
       ]
     }

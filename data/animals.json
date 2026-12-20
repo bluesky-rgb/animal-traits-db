@@ -22150,5 +22150,229 @@
       ]
     ],
     "upd": "2026-12-20"
+  },
+  {
+    "aid": "MAM-185",
+    "cn": "黑足鼬",
+    "alias": "",
+    "en": "Black-footed ferret",
+    "sci": "Mustela nigripes",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "鼬科",
+    "range": "北美西部大平原（历史分布与草原犬鼠重叠；现为重引入种群）",
+    "env": "草原犬鼠聚居地，生活在其洞穴中",
+    "size": "资料不详",
+    "life": "野外可能不足5年",
+    "diet": "草原犬鼠约占食物的90%，其余为小鼠、田鼠、兔等",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Black-footed Ferret 资料页（美国鱼类和野生动物管理局）",
+        "https://www.fws.gov/sites/default/files/documents/2024-04/260.pdf"
+      ],
+      [
+        "Black-footed ferrets（美国地质调查局）",
+        "https://www.usgs.gov/index.php/publications/black-footed-ferrets"
+      ]
+    ],
+    "upd": "2026-12-20"
+  },
+  {
+    "aid": "MAM-186",
+    "cn": "短尾猫",
+    "alias": "",
+    "en": "Bobcat",
+    "sci": "Lynx rufus",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "猫科",
+    "range": "美国本土48州，北至加拿大南部，南至墨西哥中部",
+    "env": "落叶林、针阔混交林、灌丛等多种生境",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以兔、啮齿动物为主，也吃豪猪、浣熊、鹿崽、鸟类、两栖爬行动物和昆虫",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Bobcat（加利福尼亚州鱼类和野生动物局）",
+        "https://wildlife.ca.gov/Conservation/Mammals/Bobcat"
+      ],
+      [
+        "Bobcat 野生动物资料（康涅狄格州能源与环境保护部）",
+        "https://Portal.CT.gov/-/media/deep/wildlife/pdf_files/outreach/fact_sheets/bobcatpdf.pdf"
+      ]
+    ],
+    "upd": "2026-12-20"
+  },
+  {
+    "aid": "AVE-098",
+    "cn": "山齿鹑",
+    "alias": "",
+    "en": "Northern bobwhite",
+    "sci": "Colinus virginianus",
+    "cls": "鸟纲",
+    "ord": "鸡形目",
+    "fam": "齿鹑科",
+    "range": "美国一半以上地区，并延伸到加拿大；美国东部几乎全境",
+    "env": "草地、农田与林缘",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "秋冬季吃大量豆科植物种子、豚草种子、松子和橡子",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Northern Bobwhite 食性与行为（康奈尔鸟类学实验室 All About Birds）",
+        "https://www.allaboutbirds.org/guide/Northern_Bobwhite/food"
+      ],
+      [
+        "一群山齿鹑的生物能量学（Wilson Bulletin 1973，SORA 存档）",
+        "https://sora.unm.edu/sites/default/files/journals/wilson/v085n01/p0052-p0059.pdf"
+      ]
+    ],
+    "upd": "2026-12-20"
+  },
+  {
+    "aid": "REP-098",
+    "cn": "北美游蛇",
+    "alias": "",
+    "en": "North American racer",
+    "sci": "Coluber constrictor",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "游蛇科",
+    "range": "北美与中美洲",
+    "env": "开阔草地、疏林乃至半干旱地区，通常离隐蔽处不远",
+    "size": "成体全长58—127厘米，偶达190厘米",
+    "life": "野外可活10年以上",
+    "diet": "食性很广，幼蛇吃大量软体昆虫",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Eastern Yellow-Bellied Racer and Southern Black Racer（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/eastern-yellow-bellied-racer-southern-black-racer"
+      ],
+      [
+        "Eastern Yellowbelly Racer（美国国家公园管理局，大角山国家游憩区）",
+        "https://www.nps.gov/bica/learn/nature/eastern-yellowbelly-racer.htm"
+      ]
+    ],
+    "upd": "2026-12-20"
+  },
+  {
+    "aid": "FIS-096",
+    "cn": "驼背太阳鱼",
+    "alias": "",
+    "en": "Pumpkinseed",
+    "sci": "Lepomis gibbosus",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲈形目",
+    "fam": "棘臀鱼科",
+    "range": "北美东部（加拿大魁北克等地也很常见）",
+    "env": "湖泊、池塘等淡水",
+    "size": "平均体长10—15厘米",
+    "life": "资料不详",
+    "diet": "水生昆虫、贻贝、螺和螯虾，偏爱螺类",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "软体动物可得性对驼背太阳鱼食性和咽颌形态的影响（Oecologia，Springer）",
+        "https://link.springer.com/article/10.1007/BF00317802"
+      ],
+      [
+        "Pumpkinseed（南卡罗来纳州自然资源部）",
+        "https://dnr.sc.gov/fish/species/pumpkinseed.html"
+      ]
+    ],
+    "upd": "2026-12-20"
+  },
+  {
+    "aid": "AMP-096",
+    "cn": "绿蛙",
+    "alias": "",
+    "en": "Green frog",
+    "sci": "Lithobates clamitans",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "蛙科",
+    "range": "北美东部",
+    "env": "湖泊、池塘、沟渠和溪流的浅水区；需要永久性水体",
+    "size": "吻肛长约5—11厘米",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "North American Green Frog（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/north-american-green-frog"
+      ],
+      [
+        "绿蛙（密歇根大学 BioKIDS）",
+        "https://biokids.umich.edu/critters/Lithobates_clamitans"
+      ]
+    ],
+    "upd": "2026-12-20"
+  },
+  {
+    "aid": "INS-098",
+    "cn": "东方虎纹凤蝶",
+    "alias": "",
+    "en": "Eastern tiger swallowtail",
+    "sci": "Papilio glaucus",
+    "cls": "昆虫纲",
+    "ord": "鳞翅目",
+    "fam": "凤蝶科",
+    "range": "北美东部",
+    "env": "多种生境",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "雄性选择不能解释东方虎纹凤蝶拟态与非拟态雌蝶的共有性状（Evolutionary Biology 2013，蒙特克莱尔州立大学）",
+        "https://digitalcommons.montclair.edu/biology-facpubs/161"
+      ],
+      [
+        "黑色东方虎纹凤蝶雌蝶与近缘种杂交后代的雌性体色（Journal of the Lepidopterists' Society，BioStor）",
+        "https://archive.org/download/biostor-116062/biostor-116062.pdf"
+      ]
+    ],
+    "upd": "2026-12-20"
+  },
+  {
+    "aid": "STN-001",
+    "cn": "白眼窄口涡虫（暂译）",
+    "alias": "",
+    "en": "Catenulid flatworm",
+    "sci": "Stenostomum leucops",
+    "cls": "链涡虫纲（暂译）",
+    "ord": "Catenulida（中文目名资料不详）",
+    "fam": "Stenostomidae（中文科名资料不详）",
+    "range": "世界广布",
+    "env": "淡水",
+    "size": "微小（新形成的个体约含2500个细胞）",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Stenostomum leucops：具表型可塑性的疑似物种复合体（Papéis Avulsos de Zoologia 2015，圣保罗大学）",
+        "https://revistas.usp.br/paz/article/download/108280/106597"
+      ],
+      [
+        "Stenostomum leucops 横裂生殖过程中的差异表达基因（Scientific Reports 2024，PMC11589783）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11589783"
+      ]
+    ],
+    "upd": "2026-12-20"
   }
 ]
