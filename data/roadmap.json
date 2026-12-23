@@ -531,6 +531,10 @@
         [
           "第118批：新增 8 种（北方囊鼠、领鼠兔、美洲河乌、南方鳄蜥、月眼鱼、小口钝口螈、麋鹿锹甲、夹杂带丝蚓），32 条特点",
           true
+        ],
+        [
+          "第119批：新增 8 种（金背地松鼠、白尾羚松鼠、蓝头鸦、西部石龙子、割喉鳟、北方红腿蛙、黄带熊蜂、欧洲珍珠蚌），32 条特点",
+          true
         ]
       ]
     },
@@ -604,7 +608,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 228,
+      "target": 230,
       "batch": 1,
       "candidates": [
         [
@@ -1518,6 +1522,14 @@
         [
           "领鼠兔",
           "Ochotona collaris"
+        ],
+        [
+          "金背地松鼠",
+          "Callospermophilus lateralis"
+        ],
+        [
+          "白尾羚松鼠",
+          "Ammospermophilus leucurus"
         ]
       ]
     },
@@ -1526,7 +1538,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 119,
+      "target": 120,
       "batch": 2,
       "candidates": [
         [
@@ -2000,6 +2012,10 @@
         [
           "美洲河乌",
           "Cinclus mexicanus"
+        ],
+        [
+          "蓝头鸦",
+          "Gymnorhinus cyanocephalus"
         ]
       ]
     },
@@ -2008,7 +2024,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 119,
+      "target": 120,
       "batch": 2,
       "candidates": [
         [
@@ -2482,6 +2498,10 @@
         [
           "南方鳄蜥（暂译）",
           "Elgaria multicarinata"
+        ],
+        [
+          "西部石龙子",
+          "Plestiodon skiltonianus"
         ]
       ]
     },
@@ -2495,7 +2515,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 117,
+      "target": 118,
       "batch": 3,
       "candidates": [
         [
@@ -2965,6 +2985,10 @@
         [
           "月眼鱼",
           "Hiodon tergisus"
+        ],
+        [
+          "割喉鳟",
+          "Oncorhynchus clarkii"
         ]
       ]
     },
@@ -2973,7 +2997,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 116,
+      "target": 117,
       "batch": 3,
       "candidates": [
         [
@@ -3439,6 +3463,10 @@
         [
           "小口钝口螈",
           "Ambystoma texanum"
+        ],
+        [
+          "北方红腿蛙",
+          "Rana aurora"
         ]
       ]
     },
@@ -3447,7 +3475,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 119,
+      "target": 120,
       "batch": 4,
       "candidates": [
         [
@@ -3925,6 +3953,10 @@
         [
           "麋鹿锹甲（暂译）",
           "Lucanus elaphus"
+        ],
+        [
+          "黄带熊蜂",
+          "Bombus terricola"
         ]
       ]
     },
@@ -4082,7 +4114,7 @@
         "多足水螅纲（暂译）",
         "游线虫纲（暂译）"
       ],
-      "target": 118,
+      "target": 119,
       "batch": 5,
       "candidates": [
         [
@@ -4552,6 +4584,10 @@
         [
           "夹杂带丝蚓",
           "Lumbriculus variegatus"
+        ],
+        [
+          "欧洲珍珠蚌",
+          "Margaritifera margaritifera"
         ]
       ]
     }
