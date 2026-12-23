@@ -28034,5 +28034,241 @@
       ]
     ],
     "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-237",
+    "cn": "西部斑臭鼬",
+    "alias": "",
+    "en": "Western spotted skunk",
+    "sci": "Spilogale gracilis",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "臭鼬科",
+    "range": "北美西部（美国西半部，北至不列颠哥伦比亚，南至得克萨斯西南部等地）",
+    "env": "资料不详",
+    "size": "雄性全长约42厘米、体重约565克；雌性约36厘米、368克",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Spilogale gracilis（得克萨斯理工大学）",
+        "https://www.depts.ttu.edu/nsrl/mammals-of-texas-online-edition/Accounts_Carnivora/Spilogale_gracilis.php"
+      ],
+      [
+        "Spilogale gracilis（不列颠哥伦比亚省物种与生态系统资源）",
+        "https://a100.gov.bc.ca/pub/eswp/speciesSummary.do?id=18163"
+      ],
+      [
+        "Western Spotted Skunk（怀俄明州狩猎与渔业部）",
+        "https://wgfd.wyo.gov/media/7695/download"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-238",
+    "cn": "理氏地松鼠",
+    "alias": "学名异名 Spermophilus richardsonii",
+    "en": "Richardson's ground squirrel",
+    "sci": "Urocitellus richardsonii",
+    "cls": "哺乳纲",
+    "ord": "啮齿目",
+    "fam": "松鼠科",
+    "range": "北美北部草原，研究多在加拿大艾伯塔和萨斯喀彻温",
+    "env": "草地、田野、起伏丘陵和农田，群居于地下洞穴",
+    "size": "雄性出眠时约300克，入眠前约450–500克；雄性大于雌性",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Spermophilus richardsonii（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Spermophilus_richardsonii"
+      ],
+      [
+        "Richardson's ground squirrels' ultrasonic alarm（Nature 2004）",
+        "https://www.nature.com/articles/430523a"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AVE-124",
+    "cn": "北美白眉山雀",
+    "alias": "",
+    "en": "Mountain chickadee",
+    "sci": "Poecile gambeli",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "山雀科",
+    "range": "北美西部山地（如内华达山脉）",
+    "env": "山地森林，沿海拔梯度连续分布",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详；冬季依赖贮藏的食物",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Elevation-related differences in memory and the hippocampus in mountain chickadees（Animal Behaviour 2012）",
+        "https://pure.psu.edu/en/publications/elevation-related-differences-in-memory-and-the-hippocampus-in-mo/"
+      ],
+      [
+        "Elevation-related differences in annual survival of mountain chickadees（Behav. Ecol. Sociobiol. 2020）",
+        "https://par.nsf.gov/servlets/purl/10208283"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "REP-124",
+    "cn": "西部带纹睑虎（暂译）",
+    "alias": "",
+    "en": "Western banded gecko",
+    "sci": "Coleonyx variegatus",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "睑虎科",
+    "range": "美国西南部莫哈韦沙漠和索诺拉沙漠，南至下加利福尼亚和墨西哥北部",
+    "env": "开阔荒漠、荒漠草地、峡谷和山坡，常在岩石等遮蔽物附近，也见于沙质干河床和沙丘",
+    "size": "不含尾巴的体长很少超过7.6厘米；刚孵出约2.5厘米",
+    "life": "资料不详",
+    "diet": "小型昆虫、蜘蛛等小型节肢动物",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Western Banded Gecko（亚利桑那-索诺拉沙漠博物馆）",
+        "https://desertmuseum.org/books/nhsd_banded_gecko.php"
+      ],
+      [
+        "Western Banded Gecko（DesertUSA）",
+        "https://www.desertusa.com/reptiles/western-banded-gecko.html"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "FIS-122",
+    "cn": "驼背鲦（暂译）",
+    "alias": "",
+    "en": "Humpback chub",
+    "sci": "Gila cypha",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲤形目",
+    "fam": "雅罗鱼科",
+    "range": "美国科罗拉多河流域特有，仅见于温水峡谷河段：亚利桑那小科罗拉多河、大峡谷段科罗拉多河和哈瓦苏溪，犹他和科罗拉多的若干峡谷",
+    "env": "深峡谷中的急流河段",
+    "size": "约30厘米",
+    "life": "资料不详",
+    "diet": "资料不详；有机会时也会吃鱼",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Humpback chub（美国鱼类及野生动物管理局）",
+        "https://www.fws.gov/species/humpback-chub-gila-cypha"
+      ],
+      [
+        "Humpback Chub（大峡谷国家公园）",
+        "https://home.nps.gov/grca/learn/nature/fish-humpback-chub.htm"
+      ],
+      [
+        "This odd Colorado River fish faces an uncertain future（国家地理）",
+        "https://www.nationalgeographic.com/animals/article/this-odd-colorado-river-fish-faces-an-uncertain-future"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AMP-122",
+    "cn": "长趾钝口螈",
+    "alias": "",
+    "en": "Long-toed salamander",
+    "sci": "Ambystoma macrodactylum",
+    "cls": "两栖纲",
+    "ord": "有尾目",
+    "fam": "钝口螈科",
+    "range": "北美西北部：从阿拉斯加东南部经不列颠哥伦比亚、华盛顿、俄勒冈到加州北部，东至爱达荷北部、蒙大拿西部和艾伯塔西南部",
+    "env": "繁殖期在池塘、湖泊和缓流溪流，平时在附近陆地",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Ambystoma macrodactylum（AmphibiaWeb，加州大学伯克利分校）",
+        "https://amphibiaweb.org/species/3840"
+      ],
+      [
+        "Long-toed salamander（华盛顿州鱼类及野生动物部）",
+        "https://wdfw.wa.gov/species-habitats/species/ambystoma-macrodactylum"
+      ],
+      [
+        "Ambystoma macrodactylum（生命百科全书）",
+        "https://media.eol.org/pages/1019449/articles"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "INS-124",
+    "cn": "北美负子蝽（暂译）",
+    "alias": "",
+    "en": "Giant water bug",
+    "sci": "Belostoma flumineum",
+    "cls": "昆虫纲",
+    "ord": "半翅目",
+    "fam": "负子蝽科",
+    "range": "北美（研究多在美国伊利诺伊州中东部）",
+    "env": "湿地、沼泽和池塘",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Male backspace availability in the giant water bug（Behav. Ecol. Sociobiol. 1990）",
+        "https://link.springer.com/article/10.1007/BF00178321"
+      ],
+      [
+        "Mating Behavior of the Giant Waterbug Belostoma flumineum（东伊利诺伊大学硕士论文）",
+        "https://core.ac.uk/download/154554174.pdf"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "CRU-009",
+    "cn": "阿兹特克钩虾（暂译）",
+    "alias": "",
+    "en": "Hyalella azteca",
+    "sci": "Hyalella azteca",
+    "cls": "软甲纲",
+    "ord": "端足目",
+    "fam": "Hyalellidae（中文科名资料不详）",
+    "range": "资料不详（北美标准毒性测试常用种）",
+    "env": "淡水，生活于水底沉积物中",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Use of sublethal endpoints in sediment toxicity tests with Hyalella azteca（美国地质调查局）",
+        "https://www.usgs.gov/node/132666"
+      ],
+      [
+        "Hyalella azteca 繁殖毒性测试方法（Environ. Toxicol. Chem. 2024）",
+        "https://academic.oup.com/etc/article/43/4/712/7728750"
+      ]
+    ],
+    "upd": "2026-12-23"
   }
 ]

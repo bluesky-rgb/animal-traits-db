@@ -547,6 +547,10 @@
         [
           "第122批：新增 8 种（汤氏大耳蝠、西部跳鼠、岩鹪鹩、普通叉鬣蜥、魔鬼洞鳉、喀斯喀特蛙、加州锯天牛、长尾鲎虫），32 条特点",
           true
+        ],
+        [
+          "第123批：新增 8 种（西部斑臭鼬、理氏地松鼠、北美白眉山雀、西部带纹睑虎、驼背鲦、长趾钝口螈、北美负子蝽、阿兹特克钩虾），32 条特点",
+          true
         ]
       ]
     },
@@ -620,7 +624,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 236,
+      "target": 238,
       "batch": 1,
       "candidates": [
         [
@@ -1566,6 +1570,14 @@
         [
           "西部跳鼠（暂译）",
           "Zapus princeps"
+        ],
+        [
+          "西部斑臭鼬",
+          "Spilogale gracilis"
+        ],
+        [
+          "理氏地松鼠",
+          "Urocitellus richardsonii"
         ]
       ]
     },
@@ -1574,7 +1586,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 123,
+      "target": 124,
       "batch": 2,
       "candidates": [
         [
@@ -2064,6 +2076,10 @@
         [
           "岩鹪鹩",
           "Salpinctes obsoletus"
+        ],
+        [
+          "北美白眉山雀",
+          "Poecile gambeli"
         ]
       ]
     },
@@ -2072,7 +2088,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 123,
+      "target": 124,
       "batch": 2,
       "candidates": [
         [
@@ -2562,6 +2578,10 @@
         [
           "普通叉鬣蜥（暂译）",
           "Sauromalus ater"
+        ],
+        [
+          "西部带纹睑虎（暂译）",
+          "Coleonyx variegatus"
         ]
       ]
     },
@@ -2575,7 +2595,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 121,
+      "target": 122,
       "batch": 3,
       "candidates": [
         [
@@ -3061,6 +3081,10 @@
         [
           "魔鬼洞鳉",
           "Cyprinodon diabolis"
+        ],
+        [
+          "驼背鲦（暂译）",
+          "Gila cypha"
         ]
       ]
     },
@@ -3069,7 +3093,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 120,
+      "target": 121,
       "batch": 3,
       "candidates": [
         [
@@ -3551,6 +3575,10 @@
         [
           "喀斯喀特蛙（暂译）",
           "Rana cascadae"
+        ],
+        [
+          "长趾钝口螈",
+          "Ambystoma macrodactylum"
         ]
       ]
     },
@@ -3559,7 +3587,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 123,
+      "target": 124,
       "batch": 4,
       "candidates": [
         [
@@ -4053,6 +4081,10 @@
         [
           "加州锯天牛（暂译）",
           "Prionus californicus"
+        ],
+        [
+          "北美负子蝽（暂译）",
+          "Belostoma flumineum"
         ]
       ]
     },
@@ -4210,7 +4242,7 @@
         "多足水螅纲（暂译）",
         "游线虫纲（暂译）"
       ],
-      "target": 122,
+      "target": 123,
       "batch": 5,
       "candidates": [
         [
@@ -4696,6 +4728,10 @@
         [
           "长尾鲎虫",
           "Triops longicaudatus"
+        ],
+        [
+          "阿兹特克钩虾（暂译）",
+          "Hyalella azteca"
         ]
       ]
     }

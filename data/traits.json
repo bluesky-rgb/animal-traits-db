@@ -99528,5 +99528,750 @@
     "st": "已核实",
     "note": "",
     "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3943",
+    "aid": "MAM-237",
+    "sys": "繁殖",
+    "f": "秋天交配，春天才生",
+    "d": "西部斑臭鼬雌性在9月下旬至10月交配，受精卵会长时间不着床（延迟着床），总妊娠期长达210–230天，每胎4至6只。幼崽出生约一个月后离巢，此后一直跟随母亲直到接近长成。东部斑臭鼬只在其分布区北部才有延迟着床。",
+    "h": "延迟着床",
+    "m": "把产仔时间推迟到条件更好的春季，为推测",
+    "w": "资料不详",
+    "src": [
+      [
+        "Spilogale gracilis（不列颠哥伦比亚省物种与生态系统资源）",
+        "https://a100.gov.bc.ca/pub/eswp/speciesSummary.do?id=18163",
+        "政府机构"
+      ],
+      [
+        "Mephitidae（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Mephitidae",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3944",
+    "aid": "MAM-237",
+    "sys": "防御",
+    "f": "用“倒立”警告敌人",
+    "d": "臭鼬类受到威胁时会跺脚，甚至可能用前爪撑地“倒立”面对攻击者，以醒目的黑白花纹发出警告。菲尔德博物馆研究者把倒立称为斑臭鼬的招牌动作。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Mephitidae 详细信息（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/site/accounts/information/Mephitidae.html",
+        "大学"
+      ],
+      [
+        "Doubling the number of species of hand-standing spotted skunks（Phys.org）",
+        "https://phys.org/news/2021-09-species-hand-standing-skunks.pdf",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3945",
+    "aid": "MAM-237",
+    "sys": "皮肤与体色",
+    "f": "白纹比东部亲戚更多",
+    "d": "西部斑臭鼬的花纹与东部斑臭鼬相似，但白色部分更多：背部上方的黑白条纹宽度几乎相等，而东部斑臭鼬的黑色区域要宽得多。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Spilogale gracilis（得克萨斯理工大学）",
+        "https://www.depts.ttu.edu/nsrl/mammals-of-texas-online-edition/Accounts_Carnivora/Spilogale_gracilis.php",
+        "大学"
+      ],
+      [
+        "Western Spotted Skunk（怀俄明州狩猎与渔业部）",
+        "https://wgfd.wyo.gov/media/7695/download",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3946",
+    "aid": "MAM-237",
+    "sys": "遗传",
+    "f": "东西斑臭鼬是一种还是两种？",
+    "d": "美国目前承认两种斑臭鼬：东部斑臭鼬和西部斑臭鼬，但两者的区分多年来一直存在争议。2021年菲尔德博物馆的研究把斑臭鼬属的物种数翻了一倍，其中包括只分布于尤卡坦半岛的尤卡坦斑臭鼬和平原斑臭鼬。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Western Spotted Skunk（怀俄明州狩猎与渔业部）",
+        "https://wgfd.wyo.gov/media/7695/download",
+        "政府机构"
+      ],
+      [
+        "Doubling the number of species of hand-standing spotted skunks（Phys.org）",
+        "https://phys.org/news/2021-09-species-hand-standing-skunks.pdf",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3947",
+    "aid": "MAM-238",
+    "sys": "沟通",
+    "f": "人耳听不到的“悄悄话”警报",
+    "d": "理氏地松鼠会发出约8千赫的可听警报，也会发出约48千赫的纯超声警报。2004年的研究在野外证明松鼠科动物会发出纯超声信号，并用回放实验证明其功能是警告同类危险将至。可听警报传播范围更大；超声警报传得近，研究者讨论了这种多重信号策略的适应意义。",
+    "h": "高频超声发声",
+    "m": "超声可能更不容易被远处的捕食者察觉，为推测",
+    "w": "只让附近同伴听见的警报",
+    "src": [
+      [
+        "Ultrasonic alarm signal in Richardson's ground squirrel（Nature 2004）",
+        "https://www.nature.com/articles/430523a",
+        "论文"
+      ],
+      [
+        "Adaptive utility of short-range ultrasonic alarm signals（Wilson & Hare 2006）",
+        "https://www.cs.mun.ca/~dwilson/download/wilson-and-hare-2006.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3948",
+    "aid": "MAM-238",
+    "sys": "繁殖",
+    "f": "雄性比雌性早一两周醒来",
+    "d": "1979–1983年在艾伯塔南部的记录显示，无论哪年、日期早晚，成年雄性都平均比雌性早8至16天出眠；在雄性出眠的中位日，87%–100%的雌性还在冬眠。出眠较晚的雄性繁殖机会更少。",
+    "h": "资料不详",
+    "m": "提前出眠有利于在雌性醒来前占位竞争，为推测",
+    "w": "资料不详",
+    "src": [
+      [
+        "Emergence schedules of Richardson's ground squirrels（Oecologia）",
+        "https://link.springer.com/doi/10.1007/BF00366653",
+        "论文"
+      ],
+      [
+        "Spermophilus richardsonii（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Spermophilus_richardsonii",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3949",
+    "aid": "MAM-238",
+    "sys": "代谢",
+    "f": "一年里体重大起大落",
+    "d": "在艾伯塔和萨斯喀彻温山麓地带，雄性出眠时约300克；大多数雌性交配完后，雄性开始增重直到入眠，入眠前体重约450–500克。幼崽从出洞到入眠持续增重，入眠前平均体重雌性约365克、雄性约459克。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Spermophilus richardsonii（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Spermophilus_richardsonii",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3950",
+    "aid": "MAM-238",
+    "sys": "生存",
+    "f": "一场三月热浪打乱了两性节奏",
+    "d": "2012年3月的一场热浪使雌性比平均时间更早出眠并开始繁殖，造成两性之间的物候错配。研究认为，雄性出眠受内在节律触发的睾酮分泌更严格地控制，难以像雌性那样灵活响应春季气候变化。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Heatwave and phenological mismatch in Richardson's ground squirrels（Sci. Rep. 2021）",
+        "https://www.nature.com/articles/s41598-021-01214-5.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3951",
+    "aid": "AVE-124",
+    "sys": "神经",
+    "f": "海拔高600米，海马神经元多近一倍",
+    "d": "研究发现，在内华达山脉，海拔最高处的北美白眉山雀空间记忆明显更好，海马体更大，海马神经元数量几乎是仅低600米处个体的两倍，海马神经发生率也有类似的大差异。这种差异出现在仅约10千米的距离内。",
+    "h": "更大的海马体和更多神经元",
+    "m": "高海拔冬季更严酷，更依赖找回贮藏的食物",
+    "w": "小尺度上的“大脑梯度”",
+    "src": [
+      [
+        "Elevation-related differences in memory and the hippocampus in mountain chickadees（Animal Behaviour 2012）",
+        "https://pure.psu.edu/en/publications/elevation-related-differences-in-memory-and-the-hippocampus-in-mo/",
+        "论文"
+      ],
+      [
+        "Climate-Related Variation in Spatial Memory … in Food-Caching Chickadees（内华达大学里诺分校硕士论文）",
+        "https://scholarwolf.unr.edu/server/api/core/bitstreams/6b7ebd7d-d534-4b54-9ce1-80d1de8cad93/content",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3952",
+    "aid": "AVE-124",
+    "sys": "神经",
+    "f": "记得牢，但“改主意”慢",
+    "d": "高海拔的北美白眉山雀会贮藏更多食物、空间记忆更好，但在“反转学习”（食物位置改变后重新学习）中表现比低海拔个体差。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "记忆与灵活性之间的权衡",
+    "src": [
+      [
+        "Memory in wild mountain chickadees from different elevations（圣安德鲁斯大学）",
+        "https://research-portal.st-andrews.ac.uk/en/publications/memory-in-wild-mountain-chickadees-from-different-elevations-comp/",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3953",
+    "aid": "AVE-124",
+    "sys": "生存",
+    "f": "记性好的活得更久？",
+    "d": "2020年的研究比较了高、低海拔北美白眉山雀成鸟的年存活率，发现存活差异与对空间认知的自然选择相一致。这些鸟冬季依赖贮藏的食物生存。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Elevation-related differences in annual survival of mountain chickadees（Behav. Ecol. Sociobiol. 2020）",
+        "https://par.nsf.gov/servlets/purl/10208283",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3954",
+    "aid": "AVE-124",
+    "sys": "神经",
+    "f": "差异是天生的，还是环境塑造的？",
+    "d": "为区分遗传与环境可塑性，研究者把不同海拔的北美白眉山雀置于统一的圈养环境中，比较其海马形态，以检验海拔差异是否源于冬季气候严酷程度带来的不同选择压力。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Untangling elevation-related differences in the hippocampus（宾夕法尼亚州立大学）",
+        "https://pure.psu.edu/en/publications/untangling-elevation-related-differences-in-the-hippocampus-in-fo/",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3955",
+    "aid": "REP-124",
+    "sys": "感官",
+    "f": "会眨眼的壁虎",
+    "d": "与多数壁虎不同，西部带纹睑虎有可活动的眼睑，瞳孔是竖直的；趾端细长，没有扩大的吸盘状趾垫。正因为可动眼睑和没有趾垫，带纹睑虎所在的属如今被归入睑虎科，而不是会爬墙的壁虎科。",
+    "h": "可活动的眼睑",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Western Banded Gecko（亚利桑那-索诺拉沙漠博物馆）",
+        "https://desertmuseum.org/books/nhsd_banded_gecko.php",
+        "博物馆"
+      ],
+      [
+        "Western Banded Gecko（DesertUSA）",
+        "https://www.desertusa.com/reptiles/western-banded-gecko.html",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3956",
+    "aid": "REP-124",
+    "sys": "防御",
+    "f": "摇尾引开注意，必要时弃尾",
+    "d": "受到惊扰时，西部带纹睑虎会摇动尾巴，把捕食者的注意力从头部和身体上引开。尾巴上有特化的断裂面，很容易断掉；断尾后血管迅速闭合，失血很少，留下仍在扭动的尾巴。",
+    "h": "尾部断裂面",
+    "m": "资料不详",
+    "w": "以尾换命",
+    "src": [
+      [
+        "Western Banded Gecko（亚利桑那-索诺拉沙漠博物馆）",
+        "https://desertmuseum.org/books/nhsd_banded_gecko.php?print=y",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3957",
+    "aid": "REP-124",
+    "sys": "防御",
+    "f": "走起路来像蝎子？",
+    "d": "有人提出，西部带纹睑虎的步态和姿态可能在模仿同一栖息地中的一类大型蝎子。它也常被误认为是幼年的吉拉毒蜥，可从较小的体型和背部没有珠状鳞片加以区分。",
+    "h": "资料不详",
+    "m": "模仿危险动物以吓退捕食者，为推测",
+    "w": "资料不详",
+    "src": [
+      [
+        "Western Banded Gecko（亚利桑那-索诺拉沙漠博物馆）",
+        "https://desertmuseum.org/books/nhsd_banded_gecko.php?print=y",
+        "博物馆"
+      ],
+      [
+        "Western Banded Gecko（亚利桑那-索诺拉沙漠博物馆）",
+        "https://desertmuseum.org/books/nhsd_banded_gecko.php",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3958",
+    "aid": "REP-124",
+    "sys": "沟通",
+    "f": "被抓时会“吱吱”叫",
+    "d": "西部带纹睑虎被捉住时可能发出吱吱声。DesertUSA 称雄性在保卫领地对抗其他雄性时也会发出吱吱或啁啾声。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Western Banded Gecko（亚利桑那-索诺拉沙漠博物馆）",
+        "https://desertmuseum.org/books/nhsd_banded_gecko.php",
+        "博物馆"
+      ],
+      [
+        "Western Banded Gecko（DesertUSA 1998）",
+        "https://www.desertusa.com/mag98/june/papr/du_wbgecko.html",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3959",
+    "aid": "FIS-122",
+    "sys": "运动",
+    "f": "头后鼓起一道肉质驼峰",
+    "d": "驼背鲦最醒目的特征是头后方一道明显的肉质驼峰。它经历过枯水和极端洪水，也适应了高度浑浊的河水。驼峰的确切功能尚无定论，一种观点认为它能引导水流掠过身体，帮助鱼在急流中稳住姿态，为推测。",
+    "h": "肉质背部隆起",
+    "m": "科罗拉多河峡谷段水流湍急、浑浊",
+    "w": "资料不详",
+    "src": [
+      [
+        "Humpback Chub（大峡谷国家公园，完整版）",
+        "https://www.nps.gov/grca/learn/nature/fish-humpback-chub.htm?fullweb=1",
+        "政府机构"
+      ],
+      [
+        "Humpback Chub（亚利桑那州水资源部）",
+        "https://www.azwater.gov/news/articles/2023-24-05",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3960",
+    "aid": "FIS-122",
+    "sys": "生存",
+    "f": "三百五十万年的峡谷居民",
+    "d": "驼背鲦约在350万年前演化出现，只生活在科罗拉多河流域的温水峡谷中。由于峡谷生境崎岖偏远，它是科罗拉多河本地鱼类中最后一个被科学描述的物种，直到1946年才被正式描述。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Humpback chub（美国鱼类及野生动物管理局）",
+        "https://www.fws.gov/species/humpback-chub-gila-cypha",
+        "政府机构"
+      ],
+      [
+        "Humpback Chub（大峡谷国家公园）",
+        "https://home.nps.gov/grca/learn/nature/fish-humpback-chub.htm",
+        "政府机构"
+      ],
+      [
+        "Humpback Chub（大峡谷国家公园，完整版）",
+        "https://www.nps.gov/grca/learn/nature/fish-humpback-chub.htm?fullweb=1",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3961",
+    "aid": "FIS-122",
+    "sys": "繁殖",
+    "f": "大坝放出的冷水让它难以产卵",
+    "d": "格伦峡谷大坝从鲍威尔湖深处取水下泄，使科罗拉多河干流在多数年份对驼背鲦来说都太冷，只有在温泉附近等少数地点才能产卵；大峡谷种群的产卵主要发生在小科罗拉多河。部分个体多年一直留在小科罗拉多河，另一些则主要生活在干流，每隔几年才进入小科罗拉多河产卵。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Humpback Chub（大峡谷国家公园）",
+        "https://home.nps.gov/grca/learn/nature/fish-humpback-chub.htm",
+        "政府机构"
+      ],
+      [
+        "Humpback Chub in the Colorado River, Grand Canyon（美国地质调查局）",
+        "https://www.usgs.gov/centers/sbsc/science/population-dynamics-endangered-humpback-chub-grand-canyon",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3962",
+    "aid": "FIS-122",
+    "sys": "生存",
+    "f": "幼鱼夜里躲起来，成鱼偶尔吃鱼",
+    "d": "在小科罗拉多河，许多当年幼鱼会转移到遮蔽更好的夜间生境，可能是为了躲避游到岸边的成鱼；研究确认驼背鲦有机会时会吃鱼，但野外吃鱼的程度尚有争议。幼鱼在小科罗拉多河4–6月生长最快，在干流则是7–9月；干流中虹鳟数量越多，驼背鲦幼鱼存活率越低。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Ontogenesis of endangered humpback chub in the Little Colorado River（美国地质调查局 2006）",
+        "https://www.usgs.gov/publications/ontogenesis-endangered-humpback-chub-gila-cypha-little-colorado-river-arizona",
+        "政府机构"
+      ],
+      [
+        "Humpback Chub in the Colorado River（美国地质调查局，第3页）",
+        "https://www.usgs.gov/centers/southwest-biological-science-center/science/humpback-chub-colorado-river-grand-canyon?page=3",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3963",
+    "aid": "AMP-122",
+    "sys": "运动",
+    "f": "名字来自一根特别长的脚趾",
+    "d": "长趾钝口螈的名字来自后肢上格外长的第四趾（紧挨最外侧的那根）。在阿拉斯加，可凭背部醒目的纵纹和长长的第四趾，把它与当地其他两栖类轻松区分开。",
+    "h": "加长的后肢第四趾",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Long-toed salamander（华盛顿州鱼类及野生动物部）",
+        "https://wdfw.wa.gov/species-habitats/species/ambystoma-macrodactylum",
+        "政府机构"
+      ],
+      [
+        "Long-toed salamander（阿拉斯加州渔猎部）",
+        "https://www.adfg.alaska.gov/static/species/speciesinfo/_aknhp/Ltoed_salamander.pdf",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3964",
+    "aid": "AMP-122",
+    "sys": "繁殖",
+    "f": "雄性先到繁殖池",
+    "d": "长趾钝口螈的生活史随海拔和气候差异很大。每个繁殖季，个体都会迁往繁殖池，雄性比雌性先到；繁殖季雄性的泄殖腔会明显肿大。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Ambystoma macrodactylum（AmphibiaWeb，加州大学伯克利分校）",
+        "https://amphibiaweb.org/species/3840",
+        "大学"
+      ],
+      [
+        "Long-toed salamander（华盛顿州鱼类及野生动物部）",
+        "https://wdfw.wa.gov/species-habitats/species/ambystoma-macrodactylum",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3965",
+    "aid": "AMP-122",
+    "sys": "生存",
+    "f": "华盛顿州分布最广的蝾螈",
+    "d": "在华盛顿州，长趾钝口螈是分布最广、可能也是最常见的蝾螈，所有生态区都有分布，该州种群保护状态被评为“安全”。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Long-toed salamander（华盛顿州鱼类及野生动物部）",
+        "https://wdfw.wa.gov/species-habitats/species/ambystoma-macrodactylum",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3966",
+    "aid": "AMP-122",
+    "sys": "遗传",
+    "f": "圣克鲁斯亚种是濒危的孑遗种群",
+    "d": "长趾钝口螈有五个亚种，其中圣克鲁斯亚种被美国联邦列为濒危。生命百科全书称，它是更新世后曾广布加州的孑遗种群，如今集中在圣克鲁斯一带，夏眠后会长途迁回原来的繁殖地。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Ambystoma macrodactylum（美国林务局 FEIS）",
+        "https://www.fs.usda.gov/database/feis/animals/amphibian/amma/all.html",
+        "政府机构"
+      ],
+      [
+        "Ambystoma macrodactylum（生命百科全书）",
+        "https://media.eol.org/pages/1019449/articles",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3967",
+    "aid": "INS-124",
+    "sys": "繁殖",
+    "f": "雌虫把卵产在雄虫背上",
+    "d": "北美负子蝽求偶交配后，雌虫把卵产在配偶背上，由雄虫背着孵化。雄虫的孵卵期随温度而变，为6至13天；而雌虫30天内可以把部分卵分批产到多达12只雄虫背上。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "“奶爸”背着孩子过日子",
+    "src": [
+      [
+        "Male backspace availability in the giant water bug（Behav. Ecol. Sociobiol. 1990）",
+        "https://link.springer.com/article/10.1007/BF00178321",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3968",
+    "aid": "INS-124",
+    "sys": "繁殖",
+    "f": "交配、产卵、再交配",
+    "d": "实验观察显示，雌虫每产下约4枚卵，雄虫就会把雌虫推回去再次交配，如此几乎不间断地循环，直到雄虫背部约80%被卵占满，平均约102枚卵。",
+    "h": "资料不详",
+    "m": "反复交配可能让雄虫更确定所背的卵是自己的后代，为推测",
+    "w": "资料不详",
+    "src": [
+      [
+        "Mating Behavior of the Giant Waterbug Belostoma flumineum（东伊利诺伊大学硕士论文）",
+        "https://core.ac.uk/download/154554174.pdf",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3969",
+    "aid": "INS-124",
+    "sys": "繁殖",
+    "f": "动物界罕见的“全职父亲”",
+    "d": "负子蝽亚科这种完全由雄性承担的亲代投入在动物中极为罕见，其演化来历尚不清楚；田鳖属等种类的守卵行为可能代表了背负育卵演化出来之前的祖先状态。由于雄性独自育卵而成为稀缺资源，研究者预测这一物种会出现雌性争夺雄性、雄性挑选雌性的“性别角色反转”。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Paternal care in Belostomatinae（J. Insect Behav.）",
+        "https://link.springer.com/doi/10.1007/BF01049150",
+        "论文"
+      ],
+      [
+        "Evolutionary Costs Associated with Paternal Care in Belostoma flumineum（东伊利诺伊大学硕士论文）",
+        "https://core.ac.uk/download/304076204.pdf",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3970",
+    "aid": "INS-124",
+    "sys": "生存",
+    "f": "当爸爸是有代价的",
+    "d": "专著综述列出的一项研究（Gilg & Kruse 2003）题为《繁殖缩短负子蝽寿命》；另一项研究（Crowl & Alexander 1989）考察了雄虫育卵与觅食能力的关系。东伊利诺伊大学的研究也专门探讨了父亲育卵可能带来的演化代价。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Giant water bugs: biology and paternal care（Springer 专著章节）",
+        "https://link.springer.com/chapter/10.1007/978-3-030-16327-3_12",
+        "论文"
+      ],
+      [
+        "Evolutionary Costs Associated with Paternal Care in Belostoma flumineum（东伊利诺伊大学硕士论文）",
+        "https://core.ac.uk/download/304076204.pdf",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3971",
+    "aid": "CRU-009",
+    "sys": "繁殖",
+    "f": "雄虾抱着雌虾一起游",
+    "d": "阿兹特克钩虾雌雄异形，雄性通常比雌性大，并有一对增大的第二腮足，在交配前的“守护抱对”期间用它抱住雌性并帮助游泳。",
+    "h": "增大的第二腮足",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Hyalella azteca 繁殖毒性测试方法（Environ. Toxicol. Chem. 2024）",
+        "https://academic.oup.com/etc/article/43/4/712/7728750",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3972",
+    "aid": "CRU-009",
+    "sys": "繁殖",
+    "f": "约三四周开始抱对",
+    "d": "在实验室沉积物测试中，从7至8日龄开始暴露的钩虾通常在第21至28天首次出现抱对，在第28至42天之间释放第一窝幼体。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Use of sublethal endpoints in sediment toxicity tests with Hyalella azteca（美国地质调查局）",
+        "https://www.usgs.gov/node/132666",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3973",
+    "aid": "CRU-009",
+    "sys": "生存",
+    "f": "水底污染的“哨兵”",
+    "d": "阿兹特克钩虾是沉积物毒性测试的标准生物，加拿大环境部、美国材料与试验协会和美国环保署的标准方法都用它做为期42天的沉积物测试。只看存活率的短期测试只能识别严重污染，测量生长和繁殖等亚致死指标则有助于识别轻度污染的沉积物。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Hyalella azteca 繁殖毒性测试方法（Environ. Toxicol. Chem. 2024）",
+        "https://academic.oup.com/etc/article/43/4/712/7728750",
+        "论文"
+      ],
+      [
+        "Use of sublethal endpoints in sediment toxicity tests with Hyalella azteca（美国地质调查局）",
+        "https://www.usgs.gov/node/132666",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3974",
+    "aid": "CRU-009",
+    "sys": "代谢",
+    "f": "用触角节数判断生长",
+    "d": "美国地质调查局研究了阿兹特克钩虾的胚后生长发育，指标包括性成熟、蜕皮频率、蜕皮间隔、体长、触角节数的增加，以及体长与触角节数之间的关系，用作沉积物污染的亚致死指标。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Postembryonic growth and development of Hyalella azteca（美国地质调查局）",
+        "https://pubs.usgs.gov/publication/70193464",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
   }
 ]
