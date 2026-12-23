@@ -503,6 +503,10 @@
         [
           "第111批：新增 8 种（美洲貂、林跳鼠、美洲旋木雀、星点水龟、链斑狗鱼、貂蛙、美洲红斑色蟌、火焰盘蜗牛），32 条特点",
           true
+        ],
+        [
+          "第112批：新增 8 种（阿勒格尼林鼠、南方沼泽旅鼠、暗眼灯草鹀、平滑绿蛇、岩鲈、狗鱼蛙、伊利亚裳夜蛾、阿巴拉契亚溪螯虾），32 条特点",
+          true
         ]
       ]
     },
@@ -576,7 +580,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 214,
+      "target": 216,
       "batch": 1,
       "candidates": [
         [
@@ -1434,6 +1438,14 @@
         [
           "林跳鼠（暂译）",
           "Napaeozapus insignis"
+        ],
+        [
+          "阿勒格尼林鼠",
+          "Neotoma magister"
+        ],
+        [
+          "南方沼泽旅鼠（暂译）",
+          "Synaptomys cooperi"
         ]
       ]
     },
@@ -1442,7 +1454,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 112,
+      "target": 113,
       "batch": 2,
       "candidates": [
         [
@@ -1888,6 +1900,10 @@
         [
           "美洲旋木雀",
           "Certhia americana"
+        ],
+        [
+          "暗眼灯草鹀",
+          "Junco hyemalis"
         ]
       ]
     },
@@ -1896,7 +1912,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 112,
+      "target": 113,
       "batch": 2,
       "candidates": [
         [
@@ -2342,6 +2358,10 @@
         [
           "星点水龟",
           "Clemmys guttata"
+        ],
+        [
+          "平滑绿蛇",
+          "Opheodrys vernalis"
         ]
       ]
     },
@@ -2355,7 +2375,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 110,
+      "target": 111,
       "batch": 3,
       "candidates": [
         [
@@ -2797,6 +2817,10 @@
         [
           "链斑狗鱼",
           "Esox niger"
+        ],
+        [
+          "岩鲈",
+          "Ambloplites rupestris"
         ]
       ]
     },
@@ -2805,7 +2829,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 109,
+      "target": 110,
       "batch": 3,
       "candidates": [
         [
@@ -3243,6 +3267,10 @@
         [
           "貂蛙（暂译）",
           "Lithobates septentrionalis"
+        ],
+        [
+          "狗鱼蛙（暂译）",
+          "Lithobates palustris"
         ]
       ]
     },
@@ -3251,7 +3279,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 112,
+      "target": 113,
       "batch": 4,
       "candidates": [
         [
@@ -3701,6 +3729,10 @@
         [
           "美洲红斑色蟌（暂译）",
           "Hetaerina americana"
+        ],
+        [
+          "伊利亚裳夜蛾（暂译）",
+          "Catocala ilia"
         ]
       ]
     },
@@ -3858,7 +3890,7 @@
         "多足水螅纲（暂译）",
         "游线虫纲（暂译）"
       ],
-      "target": 111,
+      "target": 112,
       "batch": 5,
       "candidates": [
         [
@@ -4300,6 +4332,10 @@
         [
           "火焰盘蜗牛（暂译）",
           "Anguispira alternata"
+        ],
+        [
+          "阿巴拉契亚溪螯虾（暂译）",
+          "Cambarus bartonii"
         ]
       ]
     }

@@ -89908,5 +89908,945 @@
     "st": "已核实",
     "note": "",
     "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3591",
+    "aid": "MAM-215",
+    "sys": "生存",
+    "f": "爱收藏的“林鼠”",
+    "d": "阿勒格尼林鼠是一种“囤积鼠”：从仲夏起，它把树叶等材料塞进岩缝和受保护的岩架里储存过冬；它还会收集非食物物品，如胡蜂巢、骨头、蜕下的蛇皮，甚至糖纸和霰弹壳。它不冬眠；岩架上丢弃的橡子壳往往是它存在的良好迹象。",
+    "h": "储存食物让它不必冬眠也能度过冬季。",
+    "m": "“老鼠只收集食物”——它连蛇皮和糖纸都收藏。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Allegheny Woodrat（宾夕法尼亚州猎物委员会）",
+        "https://www.pa.gov/agencies/pgc/wildlife/discover-pa-wildlife/allegheny-woodrat",
+        "政府机构"
+      ],
+      [
+        "Allegheny Woodrat（美国国家公园管理局，新河峡谷）",
+        "https://www.nps.gov/neri/learn/nature/allegheny-woodrat.htm",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3592",
+    "aid": "MAM-215",
+    "sys": "防御",
+    "f": "枯叶“警报器”和专用厕所",
+    "d": "每只林鼠在岩石露头中用植物材料筑巢，并可能在巢周围铺上干叶和细枝，或许是作为一种警报系统。它另一个独特的行为是设立专门的排便处，通常是一块有悬岩遮蔽的平坦岩面，与居住处分开。它的巢深藏在岩石中，因此繁殖成功率很难测量；每窝最常见2—3只。",
+    "h": "干叶被踩动时发出声响，或可预警，为推测。",
+    "m": "“老鼠到处排泄”——它有固定的厕所。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Allegheny Woodrat 濒危与受威胁物种（宾夕法尼亚州猎物委员会）",
+        "https://www.pgc.pa.gov/Wildlife/EndangeredandThreatened/Pages/AlleghenyWoodrat.aspx",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3593",
+    "aid": "MAM-215",
+    "sys": "生存",
+    "f": "离不开岩石和森林",
+    "d": "理想的生境是大片密集的地表岩石，周围环绕着连续的森林；岩石必须有许多深裂缝、悬岩和岩架。在新泽西，它生活在岩石露头下方的大型碎石坡中，那里的巨石直径常超过1.2米。在宾夕法尼亚，它们通常以少于20只的群体生活，每群以一片岩石区为中心。它对人类干扰的耐受性很低。",
+    "h": "破碎的岩石区让种群彼此孤立。",
+    "m": "“林鼠就是普通老鼠”——它与褐家鼠几乎毫无共同之处。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Allegheny Woodrat（宾夕法尼亚州猎物委员会）",
+        "https://www.pa.gov/agencies/pgc/wildlife/discover-pa-wildlife/allegheny-woodrat",
+        "政府机构"
+      ],
+      [
+        "Allegheny Woodrat（新泽西州环境保护部）",
+        "https://nj.gov/dep/fgw/ensp/pdf/end-thrtened/woodrat.pdf",
+        "政府机构"
+      ],
+      [
+        "Allegheny Woodrat（美国国家公园管理局，新河峡谷）",
+        "https://www.nps.gov/neri/learn/nature/allegheny-woodrat.htm",
+        "政府机构"
+      ],
+      [
+        "Woodrat Wildlife Note（宾夕法尼亚州猎物委员会）",
+        "https://www.pgc.pa.gov:443/Education/WildlifeNotesIndex/Documents/woodrat%20hr.pdf",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3594",
+    "aid": "MAM-215",
+    "sys": "代谢",
+    "f": "栗树消失后的饥荒",
+    "d": "阿勒格尼林鼠曾是宾夕法尼亚山区的常见居民，如今已在康涅狄格和纽约绝迹，北方其余各州也记录到下降。宾州资料认为，下降的三大驱动因素是食物减少、生境破碎化和丧失，以及疾病。下降最早在美洲栗消失后不久被注意到；1960年代引入的舞毒蛾造成栎树落叶、橡子减产，进一步减少了它的食物。它在宾州被列为受威胁物种。",
+    "h": "依赖坚果的物种受森林变化影响很大。",
+    "m": "“老鼠到处都能活”——这种林鼠正在消失。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Allegheny Woodrat 现状（宾夕法尼亚州猎物委员会）",
+        "https://www.pa.gov/agencies/pgc/wildlife/discover-pa-wildlife/allegheny-woodrat.html",
+        "政府机构"
+      ],
+      [
+        "Allegheny Woodrat（宾夕法尼亚州猎物委员会）",
+        "https://www.pa.gov/agencies/pgc/wildlife/discover-pa-wildlife/allegheny-woodrat",
+        "政府机构"
+      ],
+      [
+        "Woodrat Wildlife Note（宾夕法尼亚州猎物委员会）",
+        "https://www.pgc.pa.gov:443/Education/WildlifeNotesIndex/Documents/woodrat.pdf",
+        "政府机构"
+      ],
+      [
+        "Protected Species in Pennsylvania: Allegheny Woodrat（宾夕法尼亚州立大学推广处）",
+        "https://extension.psu.edu/protected-species-in-pennsylvania-allegheny-woodrat",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3595",
+    "aid": "MAM-216",
+    "sys": "代谢",
+    "f": "有沟槽的门齿",
+    "d": "南方沼泽旅鼠的上门齿宽而呈橙色，每颗门齿前面中央有一道明显的纵沟，这是它区别于田鼠的关键特征。北方林地杂志认为，有沟的门齿和强壮的颌部让它能吃比田鼠更木质化的组织；它会剪断茎，取食植物营养丰富的上部，再把茎整齐地堆成小堆。",
+    "h": "宽大的门齿适合切割粗硬的植物。",
+    "m": "“旅鼠和田鼠牙齿一样”——它的门齿有沟槽。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Southern Bog Lemming（马萨诸塞州渔业与野生动物局）",
+        "https://www.mass.gov/info-details/southern-bog-lemming",
+        "政府机构"
+      ],
+      [
+        "Southern bog lemming（伊利诺伊州自然资源部）",
+        "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/education/cdindex/southernboglemmingapdf.pdf",
+        "政府机构"
+      ],
+      [
+        "Southern bog lemming（北方林地杂志）",
+        "https://northernwoodlands.org/assets/article-pdf/tos_bog_lemmings.pdf",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3596",
+    "aid": "MAM-216",
+    "sys": "代谢",
+    "f": "亮绿色的粪便",
+    "d": "由于吃大量绿色植物，南方沼泽旅鼠的粪便呈均匀的亮绿色；其他小型哺乳动物的粪便通常是黑色或褐色。它的通道旁常留下约8厘米长的草段堆和绿色粪便，这些是发现它的线索。由于它难以捕捉和研究，在一些州和省被列为需关注的物种。",
+    "h": "绿色粪便反映了以青草为主的食性。",
+    "m": "“老鼠粪都是黑的”——它的粪便是绿色的。",
+    "w": "资料不详",
+    "src": [
+      [
+        "南方沼泽旅鼠（密歇根大学 BioKIDS）",
+        "https://biokids.umich.edu/critters/Synaptomys_cooperi/",
+        "大学"
+      ],
+      [
+        "Southern Bog Lemming（纽约州立大学环境科学与林业学院）",
+        "https://www.esf.edu/aec/adks/mammals/bog_lemming.php",
+        "大学"
+      ],
+      [
+        "Synaptomys cooperi（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/site/accounts/information/Synaptomys_cooperi.html",
+        "大学"
+      ],
+      [
+        "Synaptomys cooperi（Mammalian Species 1007，Rose & Linzey）",
+        "https://complete.bioone.org/journals/mammalian-species/volume-53/issue-1007",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3597",
+    "aid": "MAM-216",
+    "sys": "运动",
+    "f": "草丛中的迷宫",
+    "d": "南方沼泽旅鼠在茂密植被中建造宽2.5—5厘米、相互连通的通道和隧道网络，用植物纤维筑直径15—20厘米的巢；通道连接着取食处、巢和排泄处。它也会利用其他物种的通道。它昼夜都活动，还会游泳。",
+    "h": "通道网络让它在草下安全移动。",
+    "m": "“旅鼠只生活在北极”——它分布在美国东部草地。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Southern Bog Lemming（纽约州立大学环境科学与林业学院）",
+        "https://www.esf.edu/aec/adks/mammals/bog_lemming.php",
+        "大学"
+      ],
+      [
+        "Synaptomys cooperi（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/site/accounts/information/Synaptomys_cooperi.html",
+        "大学"
+      ],
+      [
+        "Synaptomys cooperi（威斯康星大学史蒂文斯角分校）",
+        "https://www3.uwsp.edu/biology/VertebrateCollection/Pages/Vertebrates/Mammals%20of%20Wisconsin/Synaptomys%20cooperi/Synaptomys%20cooperi.aspx",
+        "大学"
+      ],
+      [
+        "Southern bog lemming（伊利诺伊州自然资源部）",
+        "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/education/cdindex/southernboglemmingapdf.pdf",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3598",
+    "aid": "MAM-216",
+    "sys": "生存",
+    "f": "名不副实的“沼泽”旅鼠",
+    "d": "与“沼泽旅鼠”这个名字相反，五大湖地区的南方沼泽旅鼠主要生活在草甸，在加拿大部分地区则见于落叶林和针叶林。它的尾巴很短，几乎不比后脚长。它所属的属名由贝尔德提出，他认为这类动物是真旅鼠与鼠类之间的“联系”。两个亚种（堪萨斯和内布拉斯加种群）已经灭绝。",
+    "h": "资料不详",
+    "m": "“沼泽旅鼠只住在沼泽”——它多住在草甸。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Synaptomys cooperi（威斯康星大学史蒂文斯角分校）",
+        "https://www3.uwsp.edu/biology/VertebrateCollection/Pages/Vertebrates/Mammals%20of%20Wisconsin/Synaptomys%20cooperi/Synaptomys%20cooperi.aspx",
+        "大学"
+      ],
+      [
+        "Southern Bog Lemming 繁殖（ODU，biostor）",
+        "https://archive.org/download/biostor-255698/biostor-255698.pdf",
+        "论文"
+      ],
+      [
+        "Synaptomys cooperi 分布（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Synaptomys_cooperi",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3599",
+    "aid": "AVE-113",
+    "sys": "沟通",
+    "f": "闪动的白色外侧尾羽",
+    "d": "暗眼灯草鹀飞行时不断拍翅并摆动尾巴，让白色的外侧尾羽闪现；从地面被惊起时，最明显的就是这些白色尾羽。密苏里资料指出，飞向灌丛时突然闪现的白色与深色尾羽对比，可用来识别它的两种色型。",
+    "h": "资料不详",
+    "m": "“小麻雀都是一身褐色”——灯草鹀有醒目的白色尾羽。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Dark-eyed Junco 生活史（康奈尔鸟类学实验室 All About Birds）",
+        "https://blog.allaboutbirds.org/guide/Dark-eyed_Junco/lifehistory",
+        "大学"
+      ],
+      [
+        "Dark-eyed Junco 简介（康奈尔鸟类学实验室）",
+        "https://allaboutbirds.org/guide/dark-eyed_junco",
+        "大学"
+      ],
+      [
+        "Dark-eyed Junco（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/dark-eyed-junco",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3600",
+    "aid": "AVE-113",
+    "sys": "繁殖",
+    "f": "尾巴越白越受青睐",
+    "d": "求偶时，雄鸟会张开或抖开翅膀和尾巴，上下跳跃，并叼起巢材或苔藓；雌鸟似乎更喜欢尾巴上白色更多的雄鸟。雄鸟还会摇动尾巴向雌鸟展示白色羽毛，并发出“chip”声和歌唱；雌雄通常在4月中旬配对。",
+    "h": "白色尾羽兼具警示和求偶功能。",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Dark-eyed Junco 生活史（康奈尔鸟类学实验室 All About Birds）",
+        "https://blog.allaboutbirds.org/guide/Dark-eyed_Junco/lifehistory",
+        "大学"
+      ],
+      [
+        "暗眼灯草鹀（密歇根大学 BioKIDS）",
+        "https://biokids.umich.edu/critters/Junco_hyemalis",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3601",
+    "aid": "AVE-113",
+    "sys": "沟通",
+    "f": "冬季鸟群的“啄序”",
+    "d": "冬季，暗眼灯草鹀组成相当大的鸟群，在越冬范围重叠的地方，一个群里可能有几个亚种；它们也与其他鹀类和蓝鸲一起觅食。鸟群通常有等级或“啄序”，较早到达的个体往往比晚到的地位更高。在越冬区，离来年繁殖地较近的地方雄鸟往往更多，这有助于雄鸟抢先建立领地。",
+    "h": "等级制度减少了群内争斗。",
+    "m": "“鸟群里没有上下级”——灯草鹀群有啄序。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Dark-eyed Junco 行为（康奈尔鸟类学实验室）",
+        "https://www.allaboutbirds.org/guide/dark-eyed_junco/credits",
+        "大学"
+      ],
+      [
+        "Dark Eyed Junco（华盛顿大学圣路易斯）",
+        "https://sites.wustl.edu/monh/?p=1571",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3602",
+    "aid": "AVE-113",
+    "sys": "遗传",
+    "f": "亚种众多的“冬之鸟”",
+    "d": "暗眼灯草鹀是北美亚种数量最多的鸟类之一，各地羽色差异很大，常见的有石板色型和俄勒冈型等。它也是北美最常见的鸟类之一，总数粗略估计约2.23亿只。它的种加词 hyemalis 在拉丁语中意为“冬天的”，因为它在北美大部分地区是冬季常见鸟。",
+    "h": "多样的亚种反映了广阔分布区内的地理分化。",
+    "m": "“同一种鸟长得都一样”——灯草鹀各地差别很大。",
+    "w": "资料不详",
+    "src": [
+      [
+        "10 Fun Facts About the Dark-eyed Junco（奥杜邦学会）",
+        "https://www.audubon.org/es/node/163548",
+        "科研机构"
+      ],
+      [
+        "Dark-eyed Junco（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/dark-eyed-junco",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3603",
+    "aid": "INS-113",
+    "sys": "皮肤与体色",
+    "f": "藏起来的橙红后翅",
+    "d": "伊利亚裳夜蛾是一种大型裳夜蛾，前翅长31—37毫米，前翅为斑驳的蓝灰色和褐色，后翅则是橙红色，带有不规则的黑色中带和缘带。它的前翅颜色变化很大；西部亚种 C. ilia zoe 很独特，未来可能被证明是与东部种群不同的物种。它最容易与另一种取食栎树的红后翅裳夜蛾混淆，但它的后翅更偏橙色。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Catocala ilia（太平洋西北蛾类，西华盛顿大学）",
+        "https://pnwmoths.biol.wwu.edu/browse/family-erebidae/subfamily-erebinae/tribe-catocalini/catocala/catocala-ilia",
+        "大学"
+      ],
+      [
+        "Catocala ilia 图版（太平洋西北蛾类，西华盛顿大学）",
+        "https://pnwmoths-alt.biol.wwu.edu/browse/family-erebidae/subfamily-erebinae/tribe-catocalini/catocala/catocala-ilia/",
+        "大学"
+      ],
+      [
+        "Ilia Underwing（北美蝴蝶与蛾类数据库）",
+        "https://www.butterfliesandmoths.org/node/8055",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3604",
+    "aid": "INS-113",
+    "sys": "防御",
+    "f": "突然亮出的“闪色”",
+    "d": "裳夜蛾类（包括伊利亚裳夜蛾）飞行时因鲜艳的后翅非常显眼，但一落下就把后翅藏起来，仿佛凭空消失，这被称为“闪色”。研究者曾利用它们受惊时飞走或落地的明确反应来做实验。以上为裳夜蛾属的共同特征。",
+    "h": "突然的颜色变化可能让捕食者失去目标，为推测。",
+    "m": "“颜色鲜艳就容易被吃”——闪色反而帮助它逃脱。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Darling Underwing（威斯康星大学密尔沃基分校野外站）",
+        "https://uwm.edu/field-station/bug-of-the-week/darling-underwing/",
+        "大学"
+      ],
+      [
+        "Underwing Moths（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/underwing-moths",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3605",
+    "aid": "INS-113",
+    "sys": "生存",
+    "f": "前翅像树皮",
+    "d": "裳夜蛾的前翅通常是暗淡的棕、灰或褐色，带有模仿树皮随机纹理的波状线条；它们白天常停歇在树干上，这解释了前翅为何有完美的树皮伪装。密苏里资料把伊利亚裳夜蛾列为后翅鲜艳的代表种之一。北美墨西哥以北有100多种裳夜蛾，即使专家也难以区分。",
+    "h": "白天停在树干上不动，靠伪装躲避鸟类。",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Underwing moths（密苏里州保护局）",
+        "https://mdc.mo.gov/node/218830",
+        "政府机构"
+      ],
+      [
+        "Underwing Moths（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/underwing-moths",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3606",
+    "aid": "INS-113",
+    "sys": "代谢",
+    "f": "躲进树皮缝的幼虫",
+    "d": "伊利亚裳夜蛾生活在有栎树的地区，幼虫为斑驳的绿色和黑色。裳夜蛾幼虫夜间在树冠中取食，白天则离开食树躲到树干基部的落叶中，或紧贴在树皮缝里隐藏自己（后者为属的共同特征）。密苏里州的裳夜蛾每年只繁殖一代。",
+    "h": "夜间取食、白天隐藏减少了被鸟发现的机会。",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Catocala ilia（太平洋西北蛾类，西华盛顿大学）",
+        "https://pnwmoths.biol.wwu.edu/browse/family-erebidae/subfamily-erebinae/tribe-catocalini/catocala/catocala-ilia",
+        "大学"
+      ],
+      [
+        "Underwing Moths（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/underwing-moths",
+        "政府机构"
+      ],
+      [
+        "Underwing moths（密苏里州保护局）",
+        "https://mdc.mo.gov/node/218830",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3607",
+    "aid": "REP-113",
+    "sys": "皮肤与体色",
+    "f": "死后变成蓝色",
+    "d": "平滑绿蛇死后不久会失去绿色，变成亮蓝色。缅因州资料解释，它的绿色来自鳞片内的黄色色素，而蓝色则由鳞片本身的结构产生；死后黄色色素很快分解，只剩下蓝色。少数个体是浅褐色而非绿色。",
+    "h": "绿色是色素与结构色的组合。",
+    "m": "“蛇死后颜色不变”——平滑绿蛇死后变蓝。",
+    "w": "黄色色素叠加在结构蓝色上，呈现绿色。",
+    "src": [
+      [
+        "Smooth Greensnake（康涅狄格州能源与环境保护部）",
+        "https://portal.ct.gov/DEEP/Wildlife/Fact-Sheets/Smooth-Greensnake",
+        "政府机构"
+      ],
+      [
+        "Smooth Greensnake（缅因州内陆渔业与野生动物部）",
+        "https://www.maine.gov/ifw/fish-wildlife/wildlife/species-information/reptiles-amphibians/smooth-greensnake.html",
+        "政府机构"
+      ],
+      [
+        "Smooth green snake（明尼苏达州自然资源部）",
+        "https://dnr.state.mn.us/reptiles_amphibians/smoothgreensnake.html",
+        "政府机构"
+      ],
+      [
+        "Opheodrys vernalis（密歇根自然特征清单，密歇根州立大学）",
+        "https://mnfi.anr.msu.edu/abstracts/zoology/Opheodrys_vernalis.pdf",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3608",
+    "aid": "REP-113",
+    "sys": "繁殖",
+    "f": "在体内“预孵”的卵",
+    "d": "平滑绿蛇兼有胎生和卵生的优势：怀卵的雌蛇在初夏把发育中的卵留在体内一段时间，因此卵产下后很快就孵化，孵化期通常不到1个月，有时只有几天，这在北美蛇类中很少见；明尼苏达资料称，有时卵甚至在产下前就已孵化。每窝产卵3—15枚。",
+    "h": "体内预孵缩短了卵暴露在外的时间。",
+    "m": "“蛇卵都要孵很久”——平滑绿蛇的卵几天就孵化。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Smooth Greensnake（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/smooth-greensnake",
+        "政府机构"
+      ],
+      [
+        "Learn about smooth greensnakes（马萨诸塞州渔业与野生动物局）",
+        "https://www.mass.gov/info-details/learn-about-smooth-greensnakes",
+        "政府机构"
+      ],
+      [
+        "Smooth green snake（明尼苏达州自然资源部）",
+        "https://dnr.state.mn.us/reptiles_amphibians/smoothgreensnake.html",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3609",
+    "aid": "REP-113",
+    "sys": "繁殖",
+    "f": "温度决定性别",
+    "d": "动物多样性网资料称，平滑绿蛇的卵若在28°C以上发育，孵出的多为雌性；在28°C以下则多为雄性。最初的孵化温度是决定性别的重要因素：若开始低于28°C、后期升高，孵出的仍是雄性。通常一窝卵孵出的幼蛇性别相同。",
+    "h": "资料不详",
+    "m": "“蛇的性别由基因决定”——此资料称它受温度影响。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Opheodrys vernalis（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Opheodrys_vernalis",
+        "大学"
+      ]
+    ],
+    "st": "待核实",
+    "note": "仅见于动物多样性网单一来源，且游蛇科的温度依赖型性别决定较罕见，待查原始研究。",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3610",
+    "aid": "REP-113",
+    "sys": "防御",
+    "f": "像草一样摇摆",
+    "d": "平滑绿蛇靠体色隐藏自己，被接近时常一动不动，依靠出色的伪装避免被发现；有些会逃出一小段距离后再静止，在植被中“消失”。它还能摆动头部，模仿随风摇曳的植物。它很少咬人自卫，主要以昆虫和蜘蛛为食。",
+    "h": "保持静止比逃跑更不容易被发现。",
+    "m": "“蛇遇到危险就会咬”——平滑绿蛇很少咬人。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Learn about smooth greensnakes（马萨诸塞州渔业与野生动物局）",
+        "https://www.mass.gov/info-details/learn-about-smooth-greensnakes",
+        "政府机构"
+      ],
+      [
+        "Smooth Greensnake（明尼苏达州生物调查）",
+        "https://www.dnr.state.mn.us/eco/mcbs/green_snake.html",
+        "政府机构"
+      ],
+      [
+        "Smooth green snake（明尼苏达州自然资源部）",
+        "https://dnr.state.mn.us/reptiles_amphibians/smoothgreensnake.html",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3611",
+    "aid": "FIS-111",
+    "sys": "皮肤与体色",
+    "f": "快速变色的红眼鱼",
+    "d": "岩鲈有鲜红的眼睛，因此被称为“红眼”。它的体色从金褐色到橄榄色，腹部白色至银色；密歇根资料称，它有一种不可思议的能力，能迅速改变体色以匹配周围环境。马里兰资料也提到它常隐藏在环境中避开捕食者。",
+    "h": "快速变色帮助它在岩石间伏击和躲藏。",
+    "m": "“鱼的颜色是固定的”——岩鲈能迅速变色。",
+    "w": "资料不详",
+    "src": [
+      [
+        "岩鲈（密歇根大学 BioKIDS）",
+        "https://biokids.umich.edu/critters/Ambloplites_rupestris/",
+        "大学"
+      ],
+      [
+        "Rock bass（密歇根州自然资源部）",
+        "https://www.michigan.gov/dnr/education/michigan-species/fish-species/rock-bass",
+        "政府机构"
+      ],
+      [
+        "Rock Bass（马里兰州自然资源部）",
+        "https://dnr.maryland.gov/fisheries/Pages/Fish-Facts.aspx?fishname=Rock+Bass",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3612",
+    "aid": "FIS-111",
+    "sys": "运动",
+    "f": "臀鳍上的六根硬棘",
+    "d": "岩鲈身体较长、嘴大，臀鳍有5—7根（常为6根）硬棘和9—11根软鳍条；密歇根资料指出，其他太阳鱼的臀鳍通常只有3根硬棘。属名 Ambloplites 意为“钝盾”，种加词 rupestris 指它偏爱“生活在岩石间”。",
+    "h": "资料不详",
+    "m": "“太阳鱼都一样”——岩鲈的臀鳍棘更多。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Rock bass（密歇根州自然资源部）",
+        "https://www.michigan.gov/dnr/education/michigan-species/fish-species/rock-bass",
+        "政府机构"
+      ],
+      [
+        "Ambloplites rupestris（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Ambloplites_rupestris",
+        "大学"
+      ],
+      [
+        "岩鲈（密歇根大学 BioKIDS）",
+        "https://biokids.umich.edu/critters/Ambloplites_rupestris/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3613",
+    "aid": "FIS-111",
+    "sys": "繁殖",
+    "f": "雄鱼守巢",
+    "d": "繁殖时，雄性岩鲈用尾巴清理砾石，挖出直径约20—30厘米的碗状浅巢，有时利用其他太阳鱼废弃的巢。雄鱼在巢内绕圈等待；雌鱼不经求偶展示便进入巢中，与雄鱼一起绕圈，双方同时排出精卵。雌鱼产卵后便离开，雄鱼守护卵和鱼苗直到它们能自由游动。卵在产后3—4天孵化，幼鱼约9—10天后离巢；约三分之一的巢因被捕食而失败。",
+    "h": "雄鱼护幼提高了后代存活率。",
+    "m": "“鱼产卵后就不管了”——雄岩鲈会守巢。",
+    "w": "资料不详",
+    "src": [
+      [
+        "岩鲈繁殖（密歇根大学 BioKIDS）",
+        "https://biokids.umich.edu/critters/Ambloplites_rupestris/index.html",
+        "大学"
+      ],
+      [
+        "Ambloplites rupestris（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Ambloplites_rupestris",
+        "大学"
+      ],
+      [
+        "Rock Bass（马里兰州自然资源部）",
+        "https://dnr.maryland.gov/fisheries/Pages/Fish-Facts.aspx?fishname=Rock+Bass",
+        "政府机构"
+      ],
+      [
+        "Rock Bass（新泽西州环境保护部）",
+        "https://www.nj.gov/dep/fgw/pdf/delriver/artdel_sp_rockbass.pdf",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3614",
+    "aid": "FIS-111",
+    "sys": "代谢",
+    "f": "晨昏大吃",
+    "d": "岩鲈是肉食性的，吃小鱼（有时包括同类幼鱼）、黄鲈、米诺鱼、昆虫和甲壳类，偶尔也从水面取食。成年岩鲈可能大量进食，尤其在傍晚和清晨。它常出现在多岩石的浅水区，也会出现在码头等靠近人类的地方。",
+    "h": "晨昏光线较暗时更利于伏击，为推测。",
+    "m": "“岩鲈是鲈鱼”——它其实属于太阳鱼科。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Rock bass（密歇根州自然资源部）",
+        "https://www.michigan.gov/dnr/education/michigan-species/fish-species/rock-bass",
+        "政府机构"
+      ],
+      [
+        "Rock Bass（康奈尔生物野外站 / 纽约海洋基金）",
+        "https://www.seagrant.sunysb.edu/olei/Factsheets/Rock Bass.pdf",
+        "大学"
+      ],
+      [
+        "Rock Bass（马里兰州自然资源部）",
+        "https://dnr.maryland.gov/fisheries/Pages/Fish-Facts.aspx?fishname=Rock+Bass",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3615",
+    "aid": "AMP-111",
+    "sys": "皮肤与体色",
+    "f": "背上两排方块",
+    "d": "狗鱼蛙背部在两条背侧褶之间有两排平行的深色方形斑块，这是它与豹蛙的主要区别——豹蛙的斑点较圆。它的底色为褐色、铜色或绿色，上颌有一条显眼的白线。",
+    "h": "资料不详",
+    "m": "“狗鱼蛙就是豹蛙”——方形斑块是它的标志。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Pickerel Frog（田纳西州野生动物资源局）",
+        "https://www.tn.gov/content/tn/twra/wildlife/amphibians/frogs-and-toads/pickerel-frog.html",
+        "政府机构"
+      ],
+      [
+        "Pickerel Frog（弗吉尼亚州野生动物资源部）",
+        "https://dwr.virginia.gov/wildlife/information/pickerel-frog/",
+        "政府机构"
+      ],
+      [
+        "Pickerel Frog（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/pickerel-frog",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3616",
+    "aid": "AMP-111",
+    "sys": "防御",
+    "f": "黄色腿内侧的警示",
+    "d": "狗鱼蛙后腿内侧和腹股沟有鲜黄色至橙色的斑块。缅因州资料推测，黄色的腹面可能向潜在捕食者表明它的皮肤分泌物有轻微毒性（味道不好）；佐治亚大学资料则认为，这种“闪色”在它逃跑时可能惊吓捕食者。弗吉尼亚资料称，由于皮肤分泌物令其难以下咽，很少有蛇会吃它。",
+    "h": "鲜艳的颜色向捕食者发出警告。",
+    "m": "“青蛙都是捕食者的美餐”——很少有蛇吃狗鱼蛙。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Pickerel Frog（田纳西州野生动物资源局）",
+        "https://www.tn.gov/content/tn/twra/wildlife/amphibians/frogs-and-toads/pickerel-frog.html",
+        "政府机构"
+      ],
+      [
+        "Pickerel Frog（缅因州内陆渔业与野生动物部）",
+        "https://www.maine.gov/IFW/fish-wildlife/wildlife/species-information/reptiles-amphibians/pickerel-frog.html",
+        "政府机构"
+      ],
+      [
+        "Pickerel Frog（佐治亚大学萨凡纳河生态实验室）",
+        "https://srelherp.uga.edu/frogs-and-toads/pickerel-frog",
+        "大学"
+      ],
+      [
+        "Pickerel Frog（弗吉尼亚州野生动物资源部）",
+        "https://dwr.virginia.gov/wildlife/information/pickerel-frog/",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3617",
+    "aid": "AMP-111",
+    "sys": "沟通",
+    "f": "低沉的鼾声",
+    "d": "狗鱼蛙的繁殖叫声是一种平稳、低沉的鼾声，单个音节难以分辨，持续1—2秒，通常在3月下旬至4月听到。在缅因州，它在4月下旬或5月初结束冬眠，气温升到10°C以上时开始繁殖；它在池塘底部的泥中冬眠。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Pickerel Frog 特征（缅因州）",
+        "https://maine.gov/ifw/fish-wildlife/wildlife/species-information/reptiles-amphibians/pickerel-frog.html",
+        "政府机构"
+      ],
+      [
+        "Pickerel Frog（田纳西州野生动物资源局）",
+        "https://www.tn.gov/content/tn/twra/wildlife/amphibians/frogs-and-toads/pickerel-frog.html",
+        "政府机构"
+      ],
+      [
+        "Pickerel Frog（缅因州内陆渔业与野生动物部）",
+        "https://www.maine.gov/IFW/fish-wildlife/wildlife/species-information/reptiles-amphibians/pickerel-frog.html",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3618",
+    "aid": "AMP-111",
+    "sys": "生存",
+    "f": "名字来自鱼饵",
+    "d": "美国国防部的资料称，尽管狗鱼蛙的皮肤分泌物对许多动物有毒，它的名字可能来自垂钓者曾用它作钓狗鱼的诱饵。它偏爱凉爽的林间溪流和泉水，但夏季常游荡到草地和杂草丛中，远离水体，甚至出现在潮湿的草坪上。",
+    "h": "资料不详",
+    "m": "“狗鱼蛙会吃狗鱼”——名字可能来自被当作钓饵。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Pickerel Frogs and the Department of Defense（美国国防部 PARC）",
+        "https://home.army.mil/bragg/download_file/view/6439/541",
+        "政府机构"
+      ],
+      [
+        "Pickerel Frog（田纳西州野生动物资源局）",
+        "https://www.tn.gov/content/tn/twra/wildlife/amphibians/frogs-and-toads/pickerel-frog.html",
+        "政府机构"
+      ],
+      [
+        "Pickerel Frog（弗吉尼亚州野生动物资源部）",
+        "https://dwr.virginia.gov/wildlife/information/pickerel-frog/",
+        "政府机构"
+      ],
+      [
+        "Pickerel Frog（缅因州内陆渔业与野生动物部）",
+        "https://www.maine.gov/IFW/fish-wildlife/wildlife/species-information/reptiles-amphibians/pickerel-frog.html",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3619",
+    "aid": "CRU-007",
+    "sys": "遗传",
+    "f": "可能是“一群”物种",
+    "d": "在弗吉尼亚山区当地30多种螯虾中，阿巴拉契亚溪螯虾是分布最广的之一，但它在分布区内种内变异很大，因此被认为可能是由多个物种组成的复合种；曾提出过几个亚种，但它们是否成立存在很大争议。它外观并不突出，很难鉴定。",
+    "h": "隔离的溪流可能促成了各地种群的分化，为推测。",
+    "m": "“一个学名就是一个物种”——它可能包含多个物种。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Appalachian Brook Crayfish（弗吉尼亚大学山湖生物站）",
+        "https://mlbs.virginia.edu/node/179",
+        "大学"
+      ],
+      [
+        "Appalachian Brook Crayfish（北卡罗来纳州野生动物资源委员会）",
+        "https://www.ncwildlife.gov/species/appalachian-brook-crayfish",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3620",
+    "aid": "CRU-007",
+    "sys": "生存",
+    "f": "大虾住大石头",
+    "d": "它偏爱清澈、凉爽、含氧量高的水，因此常出现在水流较湍急的地方；在北卡罗来纳，它见于海拔约1180米以下的蓝岭小型至中型溪流，各种底质上都有，但大多藏在石头下，而且个体越大，所在的石头越大。它在夏末和秋季繁殖。",
+    "h": "体型与藏身石块的大小相匹配。",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Appalachian Brook Crayfish（弗吉尼亚大学山湖生物站）",
+        "https://mlbs.virginia.edu/node/179",
+        "大学"
+      ],
+      [
+        "Appalachian Brook Crayfish（北卡罗来纳州野生动物资源委员会）",
+        "https://www.ncwildlife.gov/species/appalachian-brook-crayfish",
+        "政府机构"
+      ],
+      [
+        "Appalachian Brook Crayfish 分布（北卡罗来纳州）",
+        "https://www.ncwildlife.gov/index%2Ephp/species/appalachian-brook-crayfish",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3621",
+    "aid": "CRU-007",
+    "sys": "运动",
+    "f": "会挖洞的溪流居民",
+    "d": "阿巴拉契亚溪螯虾生活在溪流、小河和湖泊的底部，会建造被称为“烟囱”的洞穴：有的只是石下的简单凹洞，有的则带有侧向通道。寒冷月份它也可能在潮湿的陆地生境中挖洞。北卡资料引用的文献把它归为“三级挖洞者”（tertiary burrower）。",
+    "h": "挖洞让它躲过寒冷和捕食者。",
+    "m": "“螯虾只在水里”——它也会在潮湿的岸边挖洞。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Cambarus bartonii（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Cambarus_bartonii",
+        "大学"
+      ],
+      [
+        "Appalachian Brook Crayfish（马萨诸塞州渔业与野生动物局）",
+        "https://www.mass.gov/info-details/appalachian-brook-crayfish",
+        "政府机构"
+      ],
+      [
+        "Appalachian Brook Crayfish（北卡罗来纳州野生动物资源委员会）",
+        "https://www.ncwildlife.gov/species/appalachian-brook-crayfish",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3622",
+    "aid": "CRU-007",
+    "sys": "皮肤与体色",
+    "f": "橙褐色，偶见蓝色",
+    "d": "阿巴拉契亚溪螯虾体形略扁平，身体和螯光滑，螯稍向内弯曲。它的颜色多变，通常为橙褐色，许多个体颜色较深，有的带鞍形斑或斑驳纹；也发现过蓝色型个体。",
+    "h": "资料不详",
+    "m": "“螯虾都是红色的”——它多为褐色，甚至有蓝色。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Appalachian Brook Crayfish（弗吉尼亚大学山湖生物站）",
+        "https://mlbs.virginia.edu/node/179",
+        "大学"
+      ],
+      [
+        "Appalachian Brook Crayfish 分布（北卡罗来纳州）",
+        "https://www.ncwildlife.gov/index%2Ephp/species/appalachian-brook-crayfish",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
   }
 ]

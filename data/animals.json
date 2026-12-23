@@ -25510,5 +25510,229 @@
       ]
     ],
     "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-215",
+    "cn": "阿勒格尼林鼠",
+    "alias": "学名异名 Neotoma floridana magister",
+    "en": "Allegheny woodrat",
+    "sci": "Neotoma magister",
+    "cls": "哺乳纲",
+    "ord": "啮齿目",
+    "fam": "仓鼠科",
+    "range": "美国东部阿巴拉契亚山区，从宾夕法尼亚经西弗吉尼亚至田纳西和北卡罗来纳；已在纽约和康涅狄格绝迹",
+    "env": "被连续森林环绕的岩石露头、悬崖、岩架、巨石区和洞穴",
+    "size": "全长约43厘米（尾约20厘米），成体体重通常不到450克",
+    "life": "资料不详",
+    "diet": "以植物为主，包括橡子等坚果",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Allegheny Woodrat（宾夕法尼亚州猎物委员会）",
+        "https://www.pa.gov/agencies/pgc/wildlife/discover-pa-wildlife/allegheny-woodrat"
+      ],
+      [
+        "Protected Species in Pennsylvania: Allegheny Woodrat（宾夕法尼亚州立大学推广处）",
+        "https://extension.psu.edu/protected-species-in-pennsylvania-allegheny-woodrat"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-216",
+    "cn": "南方沼泽旅鼠（暂译）",
+    "alias": "",
+    "en": "Southern bog lemming",
+    "sci": "Synaptomys cooperi",
+    "cls": "哺乳纲",
+    "ord": "啮齿目",
+    "fam": "仓鼠科",
+    "range": "美国中西部和东部，以及加拿大东南部、新斯科舍和布雷顿角岛",
+    "env": "多种生境，包括潮湿茂密的草地、草甸、沼泽和森林",
+    "size": "全长110—140毫米，体重20—50克（平均约35克）",
+    "life": "资料不详",
+    "diet": "以禾草、莎草等绿色植物为主，也吃浆果、苔藓、真菌和少量昆虫与软体动物",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Synaptomys cooperi（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/site/accounts/information/Synaptomys_cooperi.html"
+      ],
+      [
+        "Southern Bog Lemming（纽约州立大学环境科学与林业学院）",
+        "https://www.esf.edu/aec/adks/mammals/bog_lemming.php"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AVE-113",
+    "cn": "暗眼灯草鹀",
+    "alias": "",
+    "en": "Dark-eyed junco",
+    "sci": "Junco hyemalis",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "雀鹀科",
+    "range": "北美大部分地区：在西部山区和加拿大繁殖，冬季遍布北美其余地区",
+    "env": "繁殖于森林，海拔从海平面至3300米以上；冬季常见于林地和喂鸟器下",
+    "size": "体长12.5—16.5厘米，翼展约23.5厘米，体重约19克",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Dark-eyed Junco 生活史（康奈尔鸟类学实验室 All About Birds）",
+        "https://blog.allaboutbirds.org/guide/Dark-eyed_Junco/lifehistory"
+      ],
+      [
+        "暗眼灯草鹀（密歇根大学 BioKIDS）",
+        "https://biokids.umich.edu/critters/Junco_hyemalis"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "REP-113",
+    "cn": "平滑绿蛇",
+    "alias": "学名异名 Liochlorophis vernalis",
+    "en": "Smooth green snake",
+    "sci": "Opheodrys vernalis",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "游蛇科",
+    "range": "美国东北部和中西部，以及加拿大南部（魁北克南部、安大略、马尼托巴，西至萨斯喀彻温）",
+    "env": "湿草甸、潮湿草地、湿润的后院和路边沟渠，避开沙质土壤",
+    "size": "成体全长30—66厘米",
+    "life": "圈养记录略超过6年",
+    "diet": "以昆虫和蜘蛛为主",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Opheodrys vernalis（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Opheodrys_vernalis"
+      ],
+      [
+        "Smooth Greensnake（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/smooth-greensnake"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "FIS-111",
+    "cn": "岩鲈",
+    "alias": "",
+    "en": "Rock bass",
+    "sci": "Ambloplites rupestris",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲈形目",
+    "fam": "太阳鱼科",
+    "range": "原产北美中东部，已被引入西部各州等地",
+    "env": "多岩石的浅水区，也见于水草丛生处和码头附近",
+    "size": "常见15—25厘米，最大约43厘米",
+    "life": "资料不详",
+    "diet": "小鱼（包括同类幼鱼）、黄鲈、米诺鱼、水生昆虫和螯虾等甲壳类",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Rock bass（密歇根州自然资源部）",
+        "https://www.michigan.gov/dnr/education/michigan-species/fish-species/rock-bass"
+      ],
+      [
+        "Ambloplites rupestris（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Ambloplites_rupestris"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AMP-111",
+    "cn": "狗鱼蛙（暂译）",
+    "alias": "学名异名 Rana palustris",
+    "en": "Pickerel frog",
+    "sci": "Lithobates palustris",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "蛙科",
+    "range": "北美东部",
+    "env": "凉爽的林间溪流、泉、池塘、湿草地和泥炭藓沼泽，夏季常远离水体",
+    "size": "吻肛长约4.5—7.5厘米",
+    "life": "资料不详",
+    "diet": "多种陆生和水生无脊椎动物，包括甲虫、毛虫、蜘蛛、鼠妇、螺和螯虾",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Pickerel Frog（缅因州内陆渔业与野生动物部）",
+        "https://www.maine.gov/IFW/fish-wildlife/wildlife/species-information/reptiles-amphibians/pickerel-frog.html"
+      ],
+      [
+        "Pickerel Frog（佐治亚大学萨凡纳河生态实验室）",
+        "https://srelherp.uga.edu/frogs-and-toads/pickerel-frog"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "INS-113",
+    "cn": "伊利亚裳夜蛾（暂译）",
+    "alias": "",
+    "en": "Ilia underwing",
+    "sci": "Catocala ilia",
+    "cls": "昆虫纲",
+    "ord": "鳞翅目",
+    "fam": "目夜蛾科",
+    "range": "北美",
+    "env": "有栎树的地区",
+    "size": "前翅长31—37毫米，翼展6.5—8.2厘米",
+    "life": "资料不详",
+    "diet": "幼虫取食栎树",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Catocala ilia（太平洋西北蛾类，西华盛顿大学）",
+        "https://pnwmoths.biol.wwu.edu/browse/family-erebidae/subfamily-erebinae/tribe-catocalini/catocala/catocala-ilia"
+      ],
+      [
+        "Underwing Moths（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/underwing-moths"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "CRU-007",
+    "cn": "阿巴拉契亚溪螯虾（暂译）",
+    "alias": "",
+    "en": "Appalachian brook crayfish",
+    "sci": "Cambarus bartonii",
+    "cls": "软甲纲",
+    "ord": "十足目",
+    "fam": "蝲蛄科",
+    "range": "北美东部：从加拿大新不伦瑞克至佐治亚北部；在南卡罗来纳和佐治亚仅限山区和山麓",
+    "env": "清澈、凉爽、富氧的小型至中型溪流、泉和渗流区，偶见于静水",
+    "size": "全长约15厘米",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Appalachian Brook Crayfish（北卡罗来纳州野生动物资源委员会）",
+        "https://www.ncwildlife.gov/species/appalachian-brook-crayfish"
+      ],
+      [
+        "Appalachian Brook Crayfish（马萨诸塞州渔业与野生动物局）",
+        "https://www.mass.gov/info-details/appalachian-brook-crayfish"
+      ]
+    ],
+    "upd": "2026-12-23"
   }
 ]
