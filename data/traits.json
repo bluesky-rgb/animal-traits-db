@@ -81418,5 +81418,920 @@
     "st": "已核实",
     "note": "",
     "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3303",
+    "aid": "MAM-197",
+    "sys": "生存",
+    "f": "世代相传的“果壳堆”粮仓",
+    "d": "美洲红松鼠在领地中心建有一个或多个食物贮藏堆，称为“果壳堆”：它常在固定的树枝上进食，把剥下的球果鳞片丢在树下，多年积累成堆；它会把多达20个完整球果埋进堆中过冬。果壳堆可能提供凉爽湿润的小环境，有利于种子保存。有研究报道，母松鼠会把额外的果壳堆留给后代。",
+    "h": "储粮让它整个冬天都能保持活跃。",
+    "m": "“松鼠冬天都冬眠”——美洲红松鼠靠储粮全年活动。",
+    "w": "凉爽潮湿的堆积物防止球果开裂散落种子，为推测。",
+    "src": [
+      [
+        "Tamiasciurus hudsonicus - Red Squirrel（威斯康星大学史蒂文斯角分校）",
+        "https://www3.uwsp.edu/biology/VertebrateCollection/Pages/Vertebrates/Mammals%20of%20Wisconsin/Tamiasciurus%20hudsonicus/Tamiasciurus%20hudsonicus.aspx",
+        "大学"
+      ],
+      [
+        "红松鼠行为（亚利桑那大学保护研究）",
+        "https://www.conservation.arizona.edu/content/behavior.html",
+        "大学"
+      ],
+      [
+        "Red Squirrel（育空政府）",
+        "https://yukon.ca/en/red-squirrel",
+        "政府机构"
+      ],
+      [
+        "Squirrels save for the family's future（Science News）",
+        "https://www.sciencenews.org/article/squirrels-save-familys-future",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3304",
+    "aid": "MAM-197",
+    "sys": "沟通",
+    "f": "吵闹的领地警报",
+    "d": "美洲红松鼠是独居、领地性很强的啮齿动物，会用领地鸣叫和驱赶来保卫储粮周围的区域，不仅针对同类和其他竞争者，也针对捕食者。最常见的领地行为是一种“咔咔”的连串叫声：刚出巢、返回领地、藏完或吃完食物以及发现入侵者时都会发出。",
+    "h": "声音宣告领地，减少直接打斗。",
+    "m": "“松鼠很安静”——红松鼠以吵闹的叫声著称。",
+    "w": "资料不详",
+    "src": [
+      [
+        "红松鼠行为（亚利桑那大学保护研究）",
+        "https://www.conservation.arizona.edu/content/behavior.html",
+        "大学"
+      ],
+      [
+        "Red Squirrel（育空政府）",
+        "https://yukon.ca/en/red-squirrel",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3305",
+    "aid": "MAM-197",
+    "sys": "代谢",
+    "f": "也会喝枫树汁",
+    "d": "美洲红松鼠主要吃云杉、冷杉、铁杉和松树的种子，常在石头上留下撕碎的球果；也吃树芽、果实、蘑菇、枫树汁液，偶尔吃昆虫和鸟卵。夏天它花大量时间剪下并储存青绿的云杉球果，一个贮藏点可存数蒲式耳的球果。",
+    "h": "多样的食物帮助它度过种子歉收年。",
+    "m": "“松鼠只吃坚果”——它也吃蘑菇和树汁。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Red Squirrel（缅因州内陆渔业与野生动物部）",
+        "https://www.maine.gov/ifw/fish-wildlife/wildlife/species-information/mammals/red-squirrel.html",
+        "政府机构"
+      ],
+      [
+        "Red Squirrel（阿拉斯加州渔猎部）",
+        "https://newsrelease.adfg.alaska.gov/static/education/wns/red_squirrel.pdf",
+        "政府机构"
+      ],
+      [
+        "Tamiasciurus hudsonicus - Red Squirrel（威斯康星大学史蒂文斯角分校）",
+        "https://www3.uwsp.edu/biology/VertebrateCollection/Pages/Vertebrates/Mammals%20of%20Wisconsin/Tamiasciurus%20hudsonicus/Tamiasciurus%20hudsonicus.aspx",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3306",
+    "aid": "MAM-197",
+    "sys": "运动",
+    "f": "熟悉领地的每一个巢",
+    "d": "美洲红松鼠的活动范围约0.2—0.4公顷，每只松鼠都很熟悉自己的领地，有多个巢，并似乎总知道最近的藏身处在哪里。它全年活动，但在严寒和恶劣天气时可能待在巢中。领地行为在储粮期最严格，春季稍有放松。除鼯鼠外，它是北美最小的树松鼠，体长约30厘米。",
+    "h": "多个巢分散了被捕食的风险。",
+    "m": "“动物只有一个窝”——红松鼠在领地里有多个巢。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Red Squirrel（阿拉斯加州渔猎部）",
+        "https://newsrelease.adfg.alaska.gov/static/education/wns/red_squirrel.pdf",
+        "政府机构"
+      ],
+      [
+        "格雷厄姆山红松鼠自然史（亚利桑那大学）",
+        "https://cales.arizona.edu/research/redsquirrel/mgrs-nathistory.html",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3307",
+    "aid": "MAM-198",
+    "sys": "皮肤与体色",
+    "f": "冬天换上白袍，尾尖仍黑",
+    "d": "在北方地区，长尾鼬冬季（12月至次年3、4月）会换成雪白的毛，但尾巴末端四分之一到三分之一全年保持黑色。纽约的资料称，到11月中旬它已通体雪白；换毛从腹部开始，逐渐扩展到背部，约一个月完成。在密苏里北部，冬毛只是变淡，有时才会变成全白。",
+    "h": "白色冬毛在雪地中提供伪装。",
+    "m": "“鼬全年都是棕色”——北方的长尾鼬冬天会变白。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Long-tailed weasel 食性与活动（纽约州立大学环境科学与林业学院）",
+        "https://www.esf.edu/aec/adks/mammals/longtailed_weasel.htm",
+        "大学"
+      ],
+      [
+        "Long-tailed weasel（纽约州环境保护部）",
+        "https://dec.ny.gov/nature/animals-fish-plants/long-tailed-weasel",
+        "政府机构"
+      ],
+      [
+        "Long-Tailed Weasel（密苏里州保护局）",
+        "https://mdc.mo.gov/species/long-tailed-weasel",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3308",
+    "aid": "MAM-198",
+    "sys": "代谢",
+    "f": "胃口惊人的小猎手",
+    "d": "长尾鼬每24小时需要吃下自身体重20%—30%的食物；纽约州的资料称它可吃下多达体重三分之一的食物。它几乎只吃活的动物，偏爱小鼠和田鼠，也吃鼹、鼩鼱、树松鼠、花栗鼠和雪兔；较大的猎物主要由雄性捕获。它昼夜都觅食，全年活动。",
+    "h": "细长的身体散热快，需要不断进食补充能量。",
+    "m": "“小型捕食者吃得少”——长尾鼬每天要吃掉体重的两三成。",
+    "w": "细长体型表面积大、散热多，为推测。",
+    "src": [
+      [
+        "Long-tailed weasel 食性与活动（纽约州立大学环境科学与林业学院）",
+        "https://www.esf.edu/aec/adks/mammals/longtailed_weasel.htm",
+        "大学"
+      ],
+      [
+        "Long-tailed weasel（纽约州环境保护部）",
+        "https://dec.ny.gov/nature/animals-fish-plants/long-tailed-weasel",
+        "政府机构"
+      ],
+      [
+        "Long-Tailed Weasel（密苏里州保护局）",
+        "https://mdc.mo.gov/species/long-tailed-weasel",
+        "政府机构"
+      ],
+      [
+        "Wild Guide: Long-Tailed Weasel（密苏里州保护局 2019）",
+        "https://mdc.mo.gov/magazines/conservationist/2019-01/wild-guide",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3309",
+    "aid": "MAM-198",
+    "sys": "繁殖",
+    "f": "雌雄体型相差悬殊",
+    "d": "长尾鼬两性体型差异很大，最小的雌鼬只有最大雄鼬的四分之一到一半。它的尾巴长9.5—16厘米，超过头体长的44%，这是它与白鼬相区别的特征之一。资料称，长尾鼬的妊娠期较长，前一段时间里胚胎以未着床的胚泡形式在子宫内休眠，即“延迟着床”。",
+    "h": "体型差异使雌雄可利用不同大小的猎物，为推测。",
+    "m": "“同种动物雌雄大小差不多”——长尾鼬雄性可比雌性大两到四倍。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Long-tailed Weasel（纽约州立大学环境科学与林业学院）",
+        "https://www.esf.edu/aec/adks/mammals/longtailed_weasel.php",
+        "大学"
+      ],
+      [
+        "American Weasels（Hall 1951，堪萨斯大学出版，古登堡计划）",
+        "https://www.gutenberg.org/ebooks/43272.epub.noimages",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3310",
+    "aid": "MAM-198",
+    "sys": "运动",
+    "f": "会游泳也会爬高",
+    "d": "长尾鼬身体细长呈管状，四肢短、颈长，头只比颈稍粗。它游泳能力强，追捕猎物时会爬树，有时爬得很高。它常把猎物的巢穴和洞穴改造成自己的家。",
+    "h": "细长的身体能钻进猎物的洞穴追捕。",
+    "m": "“鼬只在地面活动”——长尾鼬能游泳和爬树。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Long-tailed weasel 食性与活动（纽约州立大学环境科学与林业学院）",
+        "https://www.esf.edu/aec/adks/mammals/longtailed_weasel.htm",
+        "大学"
+      ],
+      [
+        "Long-Tailed Weasel（密苏里州保护局）",
+        "https://mdc.mo.gov/species/long-tailed-weasel",
+        "政府机构"
+      ],
+      [
+        "Long-tailed weasel（纽约州环境保护部）",
+        "https://dec.ny.gov/nature/animals-fish-plants/long-tailed-weasel",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3311",
+    "aid": "AVE-104",
+    "sys": "运动",
+    "f": "头朝下走树干",
+    "d": "白胸䴓能头朝下沿树干和树枝下面行走，这一习性使它很容易辨认。它用强壮的腿在树干上上下爬行，在树皮裂缝中寻找昆虫。资料称，与其他较小的䴓相比，它更常见于阔叶林和低海拔地区。",
+    "h": "倒着向下爬能发现向上爬的鸟看不到的缝隙。",
+    "m": "“鸟只能头朝上爬树”——白胸䴓能头朝下走。",
+    "w": "资料不详",
+    "src": [
+      [
+        "White-breasted Nuthatch（田纳西州野生动物资源局）",
+        "https://www.tn.gov/content/tn/twra/wildlife/birds/forest-birds/white-breasted-nuthatch.html",
+        "政府机构"
+      ],
+      [
+        "White-Breasted Nuthatch（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/white-breasted-nuthatch",
+        "政府机构"
+      ],
+      [
+        "White-breasted Nuthatch（亚利桑那州立大学 Ask A Biologist）",
+        "https://askabiologist.asu.edu/activities/bird/white-breasted-nuthatch",
+        "大学"
+      ],
+      [
+        "White-breasted Nuthatch（马里兰州自然资源部）",
+        "https://dnr.state.md.us/wildlife/Pages/plants_wildlife/White-breasted_Nuthatch.aspx",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3312",
+    "aid": "AVE-104",
+    "sys": "生存",
+    "f": "把种子藏进树皮",
+    "d": "秋冬季，白胸䴓会把种子藏在树皮缝中，当天或第二天一早再取回。研究者观察到，天气变冷时它取回并吃掉的存粮更多，说明储粮可能是它维持冬季稳定食物供应的策略。冬季它还会与卡罗山雀、簇山雀等组成混合鸟群。",
+    "h": "储粮和混群共同帮助它度过冬天。",
+    "m": "“小鸟冬天只能临时找食物”——白胸䴓提前藏好了食物。",
+    "w": "资料不详",
+    "src": [
+      [
+        "White Breasted Nuthatch（波科诺环境教育中心）",
+        "https://peecnature.org/learn/nature-guides/featured-critters/white-breasted-nuthatch/",
+        "科研机构"
+      ],
+      [
+        "北美䴓类的越冬策略（康奈尔鸟类学实验室 All About Birds）",
+        "https://www.allaboutbirds.org/news/wp-json/wp/v2/posts/8523",
+        "大学"
+      ],
+      [
+        "White-breasted Nuthatch（田纳西州野生动物资源局）",
+        "https://www.tn.gov/content/tn/twra/wildlife/birds/forest-birds/white-breasted-nuthatch.html",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3313",
+    "aid": "AVE-104",
+    "sys": "代谢",
+    "f": "用喙“劈开”坚果",
+    "d": "英文名 nuthatch 来自它的习性：把大的种子和坚果塞进树缝，再用喙撬开。在喂鸟器前，它常叼走一粒葵花籽，飞到附近的树上敲开。它的喙长而略向上翘。夏季它几乎只吃象甲、毛虫、甲虫等昆虫，冬季则约三分之二的食物是种子。",
+    "h": "季节性改变食谱，利用当季最丰富的食物。",
+    "m": "“小鸟啄不开坚果”——白胸䴓把坚果卡在树缝里敲开。",
+    "w": "树缝起到固定坚果的作用。",
+    "src": [
+      [
+        "White Breasted Nuthatch 资料（波科诺环境教育中心）",
+        "https://peecnature.org/?p=51178",
+        "科研机构"
+      ],
+      [
+        "White Breasted Nuthatch（波科诺环境教育中心）",
+        "https://peecnature.org/learn/nature-guides/featured-critters/white-breasted-nuthatch/",
+        "科研机构"
+      ],
+      [
+        "White-breasted Nuthatch（田纳西州野生动物资源局）",
+        "https://www.tn.gov/content/tn/twra/wildlife/birds/forest-birds/white-breasted-nuthatch.html",
+        "政府机构"
+      ],
+      [
+        "White-breasted Nuthatch（马里兰州自然资源部）",
+        "https://dnr.state.md.us/wildlife/Pages/plants_wildlife/White-breasted_Nuthatch.aspx",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3314",
+    "aid": "AVE-104",
+    "sys": "沟通",
+    "f": "鼻音的“哇哇”歌",
+    "d": "白胸䴓的歌声是一串持续2—3秒的快速鼻音“哇—哇—哇”，雄鸟在冬末春初鸣唱；常听到的叫声是鼻音的“yank”，比红胸䴓的音调低。雌雄外形相似，但雌鸟的头顶偏灰。它是一夫一妻制，为全年留鸟。",
+    "h": "独特的鼻音便于在林中相互联络。",
+    "m": "“鸟的叫声都清脆悦耳”——白胸䴓的叫声带浓重鼻音。",
+    "w": "资料不详",
+    "src": [
+      [
+        "White-breasted Nuthatch（田纳西州野生动物资源局）",
+        "https://www.tn.gov/content/tn/twra/wildlife/birds/forest-birds/white-breasted-nuthatch.html",
+        "政府机构"
+      ],
+      [
+        "White-Breasted Nuthatch（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/white-breasted-nuthatch",
+        "政府机构"
+      ],
+      [
+        "White Breasted Nuthatch（波科诺环境教育中心）",
+        "https://peecnature.org/learn/nature-guides/featured-critters/white-breasted-nuthatch/",
+        "科研机构"
+      ],
+      [
+        "White-breasted Nuthatch（马里兰州自然资源部）",
+        "https://dnr.state.md.us/wildlife/Pages/plants_wildlife/White-breasted_Nuthatch.aspx",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3315",
+    "aid": "REP-104",
+    "sys": "防御",
+    "f": "假扮响尾蛇",
+    "d": "地鼠蛇爬行较慢，易遭鹰、雕、郊狼和狐狸捕食。受威胁时，它会盘起身体、振动尾巴模仿响尾蛇，还能把头压扁成像蝮蛇那样的三角形；有时这种拟态能骗过捕食者。它的行为变化很大：有的个体被接近时一动不动，有的则盘身攻击、大声嘶嘶作响并振尾。",
+    "h": "无害的蛇模仿危险的蛇以吓退天敌。",
+    "m": "“三角形头的蛇就一定有毒”——地鼠蛇能把头压成三角形。",
+    "w": "张开颌骨使头部轮廓变宽。",
+    "src": [
+      [
+        "Gopher Snake（美国国家公园管理局，大峡谷—帕拉山国家纪念地）",
+        "https://www.nps.gov/para/learn/nature/gopher-snake.htm",
+        "政府机构"
+      ],
+      [
+        "Pituophis catenifer（美国国家物候网络）",
+        "https://mynpn.usanpn.org/npnapps/species/Pituophis/catenifer",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3316",
+    "aid": "REP-104",
+    "sys": "沟通",
+    "f": "在干草里“摇铃”",
+    "d": "一些地鼠蛇会快速振动细长的尾尖，如果正好在干草或杂草中，就会发出类似响尾蛇摇铃的声音，可能在某些时候起到警告敌人的作用。资料称，生活在没有响尾蛇的岛屿上的地鼠蛇振尾时间比加州大陆种群短，这暗示振尾可能确实是对响尾蛇的拟态。",
+    "h": "借助环境发出声音，增强拟态效果。",
+    "m": "“只有响尾蛇会发出沙沙声”——地鼠蛇在干草中也能摇出声来。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Animal Life in the Yosemite: Valley Gopher Snake（美国国家公园管理局在线书籍）",
+        "https://nps.gov/parkhistory/online_books/grinnell/reptiles14.htm",
+        "政府机构"
+      ],
+      [
+        "Pituophis catenifer（维基百科）",
+        "https://www.wikipedia.org/wiki/Gophersnake",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "岛屿种群振尾时间的说法来自维基百科。",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3317",
+    "aid": "REP-104",
+    "sys": "沟通",
+    "f": "会振动的会厌",
+    "d": "资料称，松蛇属所有种类的会厌都特化得很薄、直立而柔韧；气流从气管冲出时会厌振动，产生响亮而嘶哑的嘶嘶声，地鼠蛇、牛蛇和松蛇都以此著称。",
+    "h": "响亮的嘶声增强了恐吓效果。",
+    "m": "“蛇的嘶嘶声都很轻”——地鼠蛇的嘶声特别响亮。",
+    "w": "特化的会厌像簧片一样振动。",
+    "src": [
+      [
+        "Pituophis（维基百科）",
+        "https://EN.wikipedia.com/wiki/Pituophis",
+        "媒体"
+      ]
+    ],
+    "st": "待核实",
+    "note": "仅有维基百科来源。",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3318",
+    "aid": "REP-104",
+    "sys": "代谢",
+    "f": "在洞里把猎物压住",
+    "d": "牛蛇亚种是蒙大拿和怀俄明最大的蛇，可超过2.1米；它头小而略尖，眼睛橙色或砖红色，瞳孔圆形。它是缠绕型蛇类，通过缠紧猎物将其杀死；在洞穴里时，它会把猎物压在洞壁上再吞下。它在洞穴和岩缝之间缓慢移动寻找猎物。",
+    "h": "洞壁代替身体圈，使它能在狭窄空间里制服猎物。",
+    "m": "“蛇只能在开阔处缠绕猎物”——它在洞里也能压住猎物。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Bull Snake（美国国家公园管理局，比格霍恩峡谷）",
+        "https://www.nps.gov/bica/learn/nature/bullsnake.htm",
+        "政府机构"
+      ],
+      [
+        "Gopher Snake（美国国家公园管理局，大峡谷—帕拉山国家纪念地）",
+        "https://www.nps.gov/para/learn/nature/gopher-snake.htm",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3319",
+    "aid": "FIS-102",
+    "sys": "循环",
+    "f": "鳔当肺用",
+    "d": "长吻雀鳝的鳔富含血管，通过气管与咽相连，可作为辅助“肺”：它能在水面吞咽空气，经内壁组织吸收氧气。因此它能生活在温暖低氧、少有其他鱼能生存的水中，也能耐受比多数鱼更高的盐度；资料称它曾离水存活超过24小时。",
+    "h": "兼用鳃和鳔呼吸，适应恶劣水环境。",
+    "m": "“鱼只能用鳃呼吸”——雀鳝能用鳔呼吸空气。",
+    "w": "鳔壁的丰富血管直接从吞入的空气中吸收氧气。",
+    "src": [
+      [
+        "Long-nosed Gar（美国国家公园管理局，密西西比河国家河流与游憩区）",
+        "https://www.nps.gov/miss/learn/nature/long-nosed-gar-lepisosteus-osseus.htm",
+        "政府机构"
+      ],
+      [
+        "Longnose Gar（佛罗里达自然历史博物馆）",
+        "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/longnose-gar/",
+        "博物馆"
+      ],
+      [
+        "Longnose Gar（西弗吉尼亚州自然资源部）",
+        "https://wvdnr.gov/plants-animals/sportfish/longnose-gar/",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3320",
+    "aid": "FIS-102",
+    "sys": "防御",
+    "f": "菱形硬鳞铠甲",
+    "d": "长吻雀鳝全身覆盖厚重、相互嵌合的菱形硬鳞，形成一套“铠甲”，使它几乎没有天敌。学名 Lepisosteus 来自希腊语“鳞”和“骨”。硬鳞、上翘的歪型尾等被视为雀鳝的祖先型（原始）特征。",
+    "h": "坚硬的鳞甲让成鱼很少被捕食。",
+    "m": "“鱼鳞都很薄软”——雀鳝的鳞像骨板一样坚硬。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Lepisosteus osseus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Lepisosteus_osseus/",
+        "大学"
+      ],
+      [
+        "Longnose Gar（佛罗里达自然历史博物馆）",
+        "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/longnose-gar/",
+        "博物馆"
+      ],
+      [
+        "Spotted Gar 与雀鳝原始特征（密苏里州保护局）",
+        "https://mdc.mo.gov/node/218924",
+        "政府机构"
+      ],
+      [
+        "Long-nosed Gar（美国国家公园管理局，密西西比河国家河流与游憩区）",
+        "https://www.nps.gov/miss/learn/nature/long-nosed-gar-lepisosteus-osseus.htm",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3321",
+    "aid": "FIS-102",
+    "sys": "代谢",
+    "f": "超长的针状吻",
+    "d": "长吻雀鳝的吻细长，长度是头其余部分的两倍以上，布满尖锐的细齿。它静静漂浮在回水区，伺机用一排针一样的长牙咬住游过的鱼。成鱼主要吃鱼，在钓鱼者中名声不好，但研究显示它可能有助于控制杂鱼的过度繁殖。",
+    "h": "细长的吻侧向一甩就能夹住猎物。",
+    "m": "“雀鳝会吃光鱼”——它可能有助于控制杂鱼。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Lepisosteus osseus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Lepisosteus_osseus/",
+        "大学"
+      ],
+      [
+        "Long-nosed Gar（美国国家公园管理局，密西西比河国家河流与游憩区）",
+        "https://www.nps.gov/miss/learn/nature/long-nosed-gar-lepisosteus-osseus.htm",
+        "政府机构"
+      ],
+      [
+        "Longnose Gar（西弗吉尼亚州自然资源部）",
+        "https://wvdnr.gov/plants-animals/sportfish/longnose-gar/",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3322",
+    "aid": "FIS-102",
+    "sys": "繁殖",
+    "f": "黏性卵粘在水底",
+    "d": "长吻雀鳝在春夏季产卵，常在约20°C时从4月上中旬开始；此时成鱼会短距离洄游到清澈的小急流中，并大量聚集。排卵时伴随剧烈颤动，卵排出后变得很黏，附着在底质上，3—9天孵化，仔鱼约8—10毫米。雌鱼每年产约3万粒卵，田纳西曾记录一尾雌鱼产7.7万粒。雌鱼比雄鱼生长更快、寿命更长。",
+    "h": "黏性卵固定在急流底部，不易被冲走。",
+    "m": "“鱼卵都漂浮在水中”——雀鳝的卵会粘在水底。",
+    "w": "资料不详",
+    "src": [
+      [
+        "长吻雀鳝（密歇根大学 BioKIDS）",
+        "https://www.biokids.umich.edu/critters/Lepisosteus_osseus",
+        "大学"
+      ],
+      [
+        "Longnose Gar（西弗吉尼亚州自然资源部）",
+        "https://wvdnr.gov/plants-animals/sportfish/longnose-gar/",
+        "政府机构"
+      ],
+      [
+        "Longnose Gar（佛罗里达自然历史博物馆）",
+        "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/longnose-gar/",
+        "博物馆"
+      ],
+      [
+        "Lepisosteus osseus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Lepisosteus_osseus/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3323",
+    "aid": "AMP-102",
+    "sys": "遗传",
+    "f": "二倍体的“孪生兄弟”",
+    "d": "科普灰树蛙与灰树蛙外形几乎无法区分，只能靠染色体数目和求偶鸣叫辨别：科普灰树蛙是二倍体，灰树蛙是四倍体。研究认为，四倍体灰树蛙起源于二倍体科普灰树蛙与已灭绝的其他二倍体蛙类的多次独立杂交，再经相互交配融合成单一物种——这是已知首例由至少三个二倍体祖先反复起源的单一四倍体物种。",
+    "h": "多倍化是少数能“瞬间”产生新物种的机制之一。",
+    "m": "“长得一样就是同一物种”——两种灰树蛙染色体数相差一倍。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Gray Treefrog Complex（伊利诺伊自然历史调查所）",
+        "https://herpetology.inhs.illinois.edu/resources/species-lists/ilspecies/gray-treefrog-complex/",
+        "科研机构"
+      ],
+      [
+        "不同起源的多倍体形成单一有性多倍体物种（The American Naturalist 2006）",
+        "https://www.journals.uchicago.edu/doi/10.1086/501079",
+        "论文"
+      ],
+      [
+        "两种灰树蛙的物候与鸣叫（美国林务局研究）",
+        "https://research.fs.usda.gov/treesearch/62417",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3324",
+    "aid": "AMP-102",
+    "sys": "沟通",
+    "f": "颤音更快",
+    "d": "雄性科普灰树蛙的求偶颤音每秒脉冲数比灰树蛙快约一倍：弗吉尼亚的样本中前者超过31次/秒，后者不到30次/秒，在任何温度下都不重叠。另一项研究按20°C校正后，二倍体的平均脉冲率约35.7次/秒，四倍体约22.9次/秒。两种蛙的繁殖物候几乎相同，另一物种的存在不会显著改变各自的脉冲率。",
+    "h": "雌蛙靠脉冲率识别同种雄蛙。",
+    "m": "“蛙叫都差不多”——脉冲率是区分两个物种的关键。",
+    "w": "资料不详",
+    "src": [
+      [
+        "弗吉尼亚州两种灰树蛙的鸣叫与分布（Virginia Journal of Science 2011）",
+        "https://digitalcommons.odu.edu/vjs/vol62/iss4/3",
+        "论文"
+      ],
+      [
+        "不同起源的多倍体形成单一有性多倍体物种（The American Naturalist 2006）",
+        "https://www.journals.uchicago.edu/doi/10.1086/501079",
+        "论文"
+      ],
+      [
+        "两种灰树蛙的物候与鸣叫（美国林务局研究）",
+        "https://research.fs.usda.gov/treesearch/62417",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3325",
+    "aid": "AMP-102",
+    "sys": "沟通",
+    "f": "吵闹中不提高音量",
+    "d": "研究者测试了科普灰树蛙雄蛙是否会随模拟蛙群的背景噪声提高鸣叫音量。结果噪声增强时，雄蛙的鸣叫时长和频率出现可预测的变化，但并没有调节鸣叫的响度。",
+    "h": "它通过改变鸣叫节奏而非音量来应对噪声。",
+    "m": "“动物在嘈杂环境中都会提高嗓门”——科普灰树蛙不会。",
+    "w": "资料不详",
+    "src": [
+      [
+        "噪声对科普灰树蛙鸣叫强度调节的实验（PMC2930265）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2930265",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3326",
+    "aid": "AMP-102",
+    "sys": "感官",
+    "f": "鸣叫频率对上雌蛙的耳朵",
+    "d": "两种灰树蛙求偶鸣叫的两个主要频谱成分在频率上大幅重叠，各自对应两种不同听觉器官的敏感范围。科普灰树蛙广布北美东半部，其种群分为东部和西部两个遗传谱系；研究者测定了西部谱系雌蛙对鸣叫频谱特征的偏好函数。",
+    "h": "叫声频率与听觉敏感度相匹配，提高了交流效率。",
+    "m": "“雌蛙对所有叫声一视同仁”——它们对频率有偏好。",
+    "w": "资料不详",
+    "src": [
+      [
+        "两种灰树蛙鸣叫频谱与听觉敏感度（PMC2559977）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2559977",
+        "论文"
+      ],
+      [
+        "科普灰树蛙西部谱系雌蛙对频谱的偏好（PMC3564599）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3564599",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3327",
+    "aid": "INS-104",
+    "sys": "代谢",
+    "f": "成虫没有嘴",
+    "d": "惜古比天蚕蛾的成虫没有功能性口器，不进食，只靠幼虫期积累的脂肪生存一到两周后死去。成虫阶段唯一的目的是交配和产卵。它一年只有一代：幼虫整个夏天取食叶片，夏末结茧，次年春夏羽化为成虫。",
+    "h": "把所有进食集中在幼虫期，成虫专心繁殖。",
+    "m": "“蛾子都要吸花蜜”——惜古比天蚕蛾成虫根本不吃东西。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Hyalophora cecropia（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Hyalophora_cecropia/",
+        "大学"
+      ],
+      [
+        "Cecropia moth（北卡罗来纳州立大学推广处）",
+        "https://content.ces.ncsu.edu/cecropia-moth",
+        "大学"
+      ],
+      [
+        "Cecropia Moth（美国国家野生动物联合会）",
+        "https://nwf.org/Educational-Resources/Wildlife-Guide/Invertebrates/Cecropia-Moth",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3328",
+    "aid": "INS-104",
+    "sys": "生存",
+    "f": "北美最大的本土蛾",
+    "d": "惜古比天蚕蛾是北美最大的本土蛾类，翼展13—18厘米，翅上有橙、黑、褐色斑纹以及眼斑和逗号形斑。美国国家公园管理局的资料称，其成虫翅形和花纹像蛇脸，可能让捕食者犹豫，从而争取逃跑时间。它的身体锈红色带白环，雌雄颜色相似。",
+    "h": "眼斑和蛇脸状花纹起到恐吓作用。",
+    "m": "“大蛾子容易被吃”——它的翅膀图案能吓退天敌。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Species Spotlight - Cecropia Moth（美国国家公园管理局）",
+        "https://www.nps.gov/articles/species-spotlight-cecropia-moth.htm",
+        "政府机构"
+      ],
+      [
+        "Hyalophora cecropia（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Hyalophora_cecropia/",
+        "大学"
+      ],
+      [
+        "Cecropia Moth（美国国家野生动物联合会）",
+        "https://nwf.org/Educational-Resources/Wildlife-Guide/Invertebrates/Cecropia-Moth",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3329",
+    "aid": "INS-104",
+    "sys": "繁殖",
+    "f": "蛹需要“过冬”才能羽化",
+    "d": "惜古比天蚕蛾的蛹需要在15°C以下经历8—10周，才能在正确的时间羽化；只有5%—20%的蛹在气温回暖后立即结束滞育开始发育，其余需要一个多月的温暖期。茧由坚韧的褐色丝织成。成虫雌蛾会与最先到达的雄蛾交配，而雄蛾会与多只雌蛾交配。",
+    "h": "低温计时确保成虫在合适的季节出现。",
+    "m": "“蛹天一暖就会羽化”——它要先经历足够长的低温。",
+    "w": "低温期作为“计时器”打破滞育。",
+    "src": [
+      [
+        "Hyalophora cecropia（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Hyalophora_cecropia/",
+        "大学"
+      ],
+      [
+        "Cecropia moth（北卡罗来纳州立大学推广处）",
+        "https://content.ces.ncsu.edu/cecropia-moth",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3330",
+    "aid": "INS-104",
+    "sys": "感官",
+    "f": "被灯光迷惑",
+    "d": "春末夏初的夜晚，惜古比天蚕蛾成虫有时会被灯光吸引。原因尚不确定，一种理论认为：月亮在光学上相当于无限远，光线平行进入蛾眼，是极好的导航参照；当蛾子接近路灯等近处的点光源时，会因试图保持直线飞行而绕着光源打转。",
+    "h": "人造光干扰了以月光导航的本能，为推测。",
+    "m": "“蛾子喜欢光”——它们可能只是被光源迷惑了方向。",
+    "w": "试图与光源保持固定角度飞行，结果绕圈。",
+    "src": [
+      [
+        "Cecropia Moth（佛罗里达大学食品与农业科学研究所）",
+        "https://ask.ifas.ufl.edu/publication/IN861",
+        "大学"
+      ],
+      [
+        "Species Spotlight - Cecropia Moth（美国国家公园管理局）",
+        "https://www.nps.gov/articles/species-spotlight-cecropia-moth.htm",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3331",
+    "aid": "HEN-001",
+    "sys": "代谢",
+    "f": "不用氧气呼吸的动物",
+    "d": "研究者通过深度测序发现，这种寄生于鲑鱼的粘孢子虫没有线粒体基因组，因而失去了有氧呼吸能力。有氧呼吸是真核生物的标志之一，此前只在几类适应低氧环境的单细胞生物中独立丢失过。研究者认为，这一发现表明有氧呼吸并非所有动物都具备。",
+    "h": "在宿主低氧环境中，有氧呼吸已不再必需。",
+    "m": "“所有动物都需要氧气呼吸”——它不进行有氧呼吸。",
+    "w": "它可能依靠无氧代谢获得能量。",
+    "src": [
+      [
+        "A cnidarian parasite of salmon lacks a mitochondrial genome（PNAS 2020，PMC7071853）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7071853",
+        "论文"
+      ],
+      [
+        "同上摘要（NASA ADS）",
+        "https://ui.adsabs.harvard.edu/abs/2020PNAS..117.5358Y",
+        "论文"
+      ],
+      [
+        "Animal lacking a mitochondrial genome（PNAS 新闻稿，EurekAlert）",
+        "https://www.eurekalert.org/news-releases/564123",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3332",
+    "aid": "HEN-001",
+    "sys": "遗传",
+    "f": "保留“线粒体残骸”",
+    "d": "这种粘孢子虫的细胞仍保留被认为是线粒体相关细胞器的结构，但与有氧呼吸和线粒体DNA复制相关的基因要么缺失，要么只剩假基因；参与其他线粒体代谢途径的许多基因仍然存在。研究者认为，它为研究从有氧代谢向完全无氧代谢的演化转变提供了机会。",
+    "h": "细胞器保留了与呼吸无关的其他功能。",
+    "m": "“没有线粒体基因组就没有线粒体”——它仍有线粒体相关细胞器。",
+    "w": "资料不详",
+    "src": [
+      [
+        "同上（PubMed）",
+        "https://www.pubmed.gov/32094163/",
+        "论文"
+      ],
+      [
+        "A cnidarian parasite of salmon lacks a mitochondrial genome（PNAS 2020，PMC7071853）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7071853",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3333",
+    "aid": "HEN-001",
+    "sys": "遗传",
+    "f": "近亲却有线粒体DNA",
+    "d": "作为对照，研究者用相同的测序和注释方法证明亲缘很近的另一种粘孢子虫 Myxobolus squamalis 拥有线粒体基因组。荧光显微照片也支持这一结果：M. squamalis 的大细胞核周围有许多小的线粒体核小体，而这种粘孢子虫只有大细胞核，没有线粒体DNA信号。粘孢子虫的线粒体基因组本就高度分化，结构为多个大的环状染色体，演化速率异常高。",
+    "h": "近缘种对照排除了技术误差。",
+    "m": "“近亲的基因组结构都差不多”——两种近亲在线粒体上差异巨大。",
+    "w": "资料不详",
+    "src": [
+      [
+        "A cnidarian parasite of salmon lacks a mitochondrial genome（PNAS 2020，PMC7071853）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7071853",
+        "论文"
+      ],
+      [
+        "同上摘要（NASA ADS）",
+        "https://ui.adsabs.harvard.edu/abs/2020PNAS..117.5358Y",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3334",
+    "aid": "HEN-001",
+    "sys": "生存",
+    "f": "水母的远亲",
+    "d": "资料称，这种微小寄生虫属于刺胞动物门（与水母和珊瑚同门）的粘孢子类，它的孢子仍保留刺细胞，这是它少数没有演化丢失的特征之一。它是鲑鱼的寄生虫；资料称宿主死亡后孢子被释放，再被蠕虫吃下，完成生活史。",
+    "h": "寄生生活让它极度简化，只保留了刺细胞等少数特征。",
+    "m": "“刺胞动物都像水母一样大”——它只是微小的寄生虫。",
+    "w": "资料不详",
+    "src": [
+      [
+        "A distant cousin of jellyfish may survive without working mitochondria（Science News）",
+        "https://www.sciencenews.org/article/jellyfish-cousin-may-survive-without-working-mitochondria",
+        "媒体"
+      ],
+      [
+        "Henneguya salminicola: Microscopic parasite has no mitochondrial DNA（phys.org）",
+        "https://phys.org/news/2020-02-henneguya-salminicola-microscopic-parasite-mitochondrial.amp",
+        "媒体"
+      ]
+    ],
+    "st": "待核实",
+    "note": "生活史和刺细胞的描述仅有媒体来源。",
+    "upd": "2026-12-23"
   }
 ]

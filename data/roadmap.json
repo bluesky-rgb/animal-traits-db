@@ -467,6 +467,10 @@
         [
           "第102批：新增 8 种（麝鼠、加拿大猞猁、哀鸽、木雕龟、北美狗鱼、北方双线螈、月形天蚕蛾、实体裂头绦虫；新增绦虫纲），32 条特点",
           true
+        ],
+        [
+          "第103批：新增 8 种（美洲红松鼠、长尾鼬、白胸䴓、地鼠蛇、长吻雀鳝、科普灰树蛙、惜古比天蚕蛾、鲑亨氏粘孢虫；新增粘孢子纲），32 条特点",
+          true
         ]
       ]
     },
@@ -540,7 +544,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 196,
+      "target": 198,
       "batch": 1,
       "candidates": [
         [
@@ -1326,6 +1330,14 @@
         [
           "加拿大猞猁",
           "Lynx canadensis"
+        ],
+        [
+          "美洲红松鼠",
+          "Tamiasciurus hudsonicus"
+        ],
+        [
+          "长尾鼬",
+          "Neogale frenata"
         ]
       ]
     },
@@ -1334,7 +1346,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 103,
+      "target": 104,
       "batch": 2,
       "candidates": [
         [
@@ -1744,6 +1756,10 @@
         [
           "哀鸽",
           "Zenaida macroura"
+        ],
+        [
+          "白胸䴓",
+          "Sitta carolinensis"
         ]
       ]
     },
@@ -1752,7 +1768,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 103,
+      "target": 104,
       "batch": 2,
       "candidates": [
         [
@@ -2162,6 +2178,10 @@
         [
           "木雕龟",
           "Glyptemys insculpta"
+        ],
+        [
+          "地鼠蛇",
+          "Pituophis catenifer"
         ]
       ]
     },
@@ -2175,7 +2195,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 101,
+      "target": 102,
       "batch": 3,
       "candidates": [
         [
@@ -2581,6 +2601,10 @@
         [
           "北美狗鱼",
           "Esox masquinongy"
+        ],
+        [
+          "长吻雀鳝",
+          "Lepisosteus osseus"
         ]
       ]
     },
@@ -2589,7 +2613,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 100,
+      "target": 101,
       "batch": 3,
       "candidates": [
         [
@@ -2991,6 +3015,10 @@
         [
           "北方双线螈（暂译）",
           "Eurycea bislineata"
+        ],
+        [
+          "科普灰树蛙",
+          "Dryophytes chrysoscelis"
         ]
       ]
     },
@@ -2999,7 +3027,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 103,
+      "target": 104,
       "batch": 4,
       "candidates": [
         [
@@ -3413,6 +3441,10 @@
         [
           "月形天蚕蛾",
           "Actias luna"
+        ],
+        [
+          "惜古比天蚕蛾",
+          "Hyalophora cecropia"
         ]
       ]
     },
@@ -3565,9 +3597,10 @@
         "始棘头虫纲",
         "单殖吸虫纲",
         "吸虫纲",
-        "绦虫纲"
+        "绦虫纲",
+        "粘孢子纲"
       ],
-      "target": 102,
+      "target": 103,
       "batch": 5,
       "candidates": [
         [
@@ -3973,6 +4006,10 @@
         [
           "实体裂头绦虫（暂译）",
           "Schistocephalus solidus"
+        ],
+        [
+          "鲑亨氏粘孢虫（暂译）",
+          "Henneguya salminicola"
         ]
       ]
     }

@@ -23494,5 +23494,229 @@
       ]
     ],
     "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-197",
+    "cn": "美洲红松鼠",
+    "alias": "",
+    "en": "American red squirrel",
+    "sci": "Tamiasciurus hudsonicus",
+    "cls": "哺乳纲",
+    "ord": "啮齿目",
+    "fam": "松鼠科",
+    "range": "从魁北克、安大略向西至阿拉斯加；沿阿巴拉契亚山脉南至田纳西，沿落基山脉南至新墨西哥",
+    "env": "云杉、冷杉、松林及针阔混交林",
+    "size": "头体长16.5—23厘米，尾长9—16厘米，体重141—312克",
+    "life": "资料不详",
+    "diet": "以针叶树种子为主，也吃芽、果实、蘑菇、枫树汁液，偶尔吃昆虫和鸟卵",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Tamiasciurus hudsonicus（美国林务局火灾影响信息系统）",
+        "https://www.fs.usda.gov/database/feis/animals/mammal/tahu/all.html"
+      ],
+      [
+        "Tamiasciurus hudsonicus - Red Squirrel（威斯康星大学史蒂文斯角分校）",
+        "https://www3.uwsp.edu/biology/VertebrateCollection/Pages/Vertebrates/Mammals%20of%20Wisconsin/Tamiasciurus%20hudsonicus/Tamiasciurus%20hudsonicus.aspx"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-198",
+    "cn": "长尾鼬",
+    "alias": "学名异名 Mustela frenata",
+    "en": "Long-tailed weasel",
+    "sci": "Neogale frenata",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "鼬科",
+    "range": "资料不详",
+    "env": "开阔林地、灌丛、篱笆带和水边灌木丛等猎物多、遮蔽好的地方",
+    "size": "全长30—45厘米，体重72—270克，雄性明显大于雌性",
+    "life": "资料不详",
+    "diet": "几乎全为活的动物，偏爱小鼠和田鼠，也吃鼹、鼩鼱、松鼠、花栗鼠和雪兔",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Long-tailed Weasel（纽约州立大学环境科学与林业学院）",
+        "https://www.esf.edu/aec/adks/mammals/longtailed_weasel.php"
+      ],
+      [
+        "Long-tailed weasel（纽约州环境保护部）",
+        "https://dec.ny.gov/nature/animals-fish-plants/long-tailed-weasel"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AVE-104",
+    "cn": "白胸䴓",
+    "alias": "",
+    "en": "White-breasted nuthatch",
+    "sci": "Sitta carolinensis",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "䴓科",
+    "range": "美国大部分地区、墨西哥部分地区和加拿大南部",
+    "env": "森林、林地、果园、河岸林，常见于庭院喂鸟器",
+    "size": "体长约15厘米，翼展约28厘米，体重约21克",
+    "life": "资料不详",
+    "diet": "杂食，夏季几乎只吃昆虫，冬季约三分之二为种子",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "White-breasted Nuthatch（田纳西州野生动物资源局）",
+        "https://www.tn.gov/content/tn/twra/wildlife/birds/forest-birds/white-breasted-nuthatch.html"
+      ],
+      [
+        "White-breasted Nuthatch（马里兰州自然资源部）",
+        "https://dnr.state.md.us/wildlife/Pages/plants_wildlife/White-breasted_Nuthatch.aspx"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "REP-104",
+    "cn": "地鼠蛇",
+    "alias": "",
+    "en": "Gopher snake",
+    "sci": "Pituophis catenifer",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "游蛇科",
+    "range": "北美",
+    "env": "资料不详",
+    "size": "大型无毒蛇，牛蛇亚种在蒙大拿和怀俄明可超过2.1米",
+    "life": "资料不详",
+    "diet": "以啮齿类等为食，通过缠绕杀死猎物",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Gopher Snake（美国国家公园管理局，大峡谷—帕拉山国家纪念地）",
+        "https://www.nps.gov/para/learn/nature/gopher-snake.htm"
+      ],
+      [
+        "Bull Snake（美国国家公园管理局，比格霍恩峡谷）",
+        "https://www.nps.gov/bica/learn/nature/bullsnake.htm"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "FIS-102",
+    "cn": "长吻雀鳝",
+    "alias": "",
+    "en": "Longnose gar",
+    "sci": "Lepisosteus osseus",
+    "cls": "辐鳍鱼纲",
+    "ord": "雀鳝目",
+    "fam": "雀鳝科",
+    "range": "美国东部广泛分布",
+    "env": "河流、水库和回水区，能栖息于温暖低氧的水域",
+    "size": "常见体长66—84厘米，最长可达1.8米",
+    "life": "资料不详",
+    "diet": "以鱼类为主",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Long-nosed Gar（美国国家公园管理局，密西西比河国家河流与游憩区）",
+        "https://www.nps.gov/miss/learn/nature/long-nosed-gar-lepisosteus-osseus.htm"
+      ],
+      [
+        "Lepisosteus osseus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Lepisosteus_osseus/"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AMP-102",
+    "cn": "科普灰树蛙",
+    "alias": "学名异名 Hyla chrysoscelis",
+    "en": "Cope's gray treefrog",
+    "sci": "Dryophytes chrysoscelis",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "雨蛙科",
+    "range": "北美东半部广泛分布",
+    "env": "资料不详",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "昆虫等，常被灯光附近聚集的昆虫吸引",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Gray Treefrog Complex（伊利诺伊自然历史调查所）",
+        "https://herpetology.inhs.illinois.edu/resources/species-lists/ilspecies/gray-treefrog-complex/"
+      ],
+      [
+        "弗吉尼亚州两种灰树蛙的鸣叫与分布（Virginia Journal of Science 2011）",
+        "https://digitalcommons.odu.edu/vjs/vol62/iss4/3"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "INS-104",
+    "cn": "惜古比天蚕蛾",
+    "alias": "",
+    "en": "Cecropia moth",
+    "sci": "Hyalophora cecropia",
+    "cls": "昆虫纲",
+    "ord": "鳞翅目",
+    "fam": "天蚕蛾科",
+    "range": "从加拿大新斯科舍和缅因南至佛罗里达，西至落基山脉",
+    "env": "落基山脉以东的阔叶林及周边",
+    "size": "翼展13—18厘米，北美最大的本土蛾类",
+    "life": "一年一代；成虫约活两周",
+    "diet": "幼虫主要取食桦、樱桃和枫树叶片；成虫不进食",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Cecropia Moth（佛罗里达大学食品与农业科学研究所）",
+        "https://ask.ifas.ufl.edu/publication/IN861"
+      ],
+      [
+        "Cecropia moth（北卡罗来纳州立大学推广处）",
+        "https://content.ces.ncsu.edu/cecropia-moth"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "HEN-001",
+    "cn": "鲑亨氏粘孢虫（暂译）",
+    "alias": "",
+    "en": "Henneguya salminicola",
+    "sci": "Henneguya salminicola",
+    "cls": "粘孢子纲",
+    "ord": "Bivalvulida（中文目名资料不详）",
+    "fam": "碘泡虫科",
+    "range": "资料不详",
+    "env": "寄生于鲑鱼体内的低氧环境",
+    "size": "微小",
+    "life": "资料不详",
+    "diet": "寄生",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "A cnidarian parasite of salmon lacks a mitochondrial genome（PNAS 2020，PMC7071853）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7071853"
+      ],
+      [
+        "同上（PubMed）",
+        "https://www.pubmed.gov/32094163/"
+      ]
+    ],
+    "upd": "2026-12-23"
   }
 ]
