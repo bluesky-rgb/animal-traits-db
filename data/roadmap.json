@@ -515,6 +515,10 @@
         [
           "第114批：新增 8 种（北美草甸田鼠、灰蓬毛蝠、东唧鹀、环颈蛇、斑纹小鲈、红色伪螈、日本弧丽金龟、北美医蛭），32 条特点",
           true
+        ],
+        [
+          "第115批：新增 8 种（道格拉斯松鼠、白尾杰克兔、白喉带鹀、东部蠕蛇、斑杜父鱼、长尾北美螈、普通真螽斯、平口袋蚌），32 条特点",
+          true
         ]
       ]
     },
@@ -588,7 +592,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 220,
+      "target": 222,
       "batch": 1,
       "candidates": [
         [
@@ -1470,6 +1474,14 @@
         [
           "灰蓬毛蝠",
           "Lasiurus cinereus"
+        ],
+        [
+          "道格拉斯松鼠",
+          "Tamiasciurus douglasii"
+        ],
+        [
+          "白尾杰克兔",
+          "Lepus townsendii"
         ]
       ]
     },
@@ -1478,7 +1490,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 115,
+      "target": 116,
       "batch": 2,
       "candidates": [
         [
@@ -1936,6 +1948,10 @@
         [
           "东唧鹀",
           "Pipilo erythrophthalmus"
+        ],
+        [
+          "白喉带鹀",
+          "Zonotrichia albicollis"
         ]
       ]
     },
@@ -1944,7 +1960,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 115,
+      "target": 116,
       "batch": 2,
       "candidates": [
         [
@@ -2402,6 +2418,10 @@
         [
           "环颈蛇",
           "Diadophis punctatus"
+        ],
+        [
+          "东部蠕蛇",
+          "Carphophis amoenus"
         ]
       ]
     },
@@ -2415,7 +2435,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 113,
+      "target": 114,
       "batch": 3,
       "candidates": [
         [
@@ -2869,6 +2889,10 @@
         [
           "斑纹小鲈",
           "Percina caprodes"
+        ],
+        [
+          "斑杜父鱼",
+          "Cottus bairdii"
         ]
       ]
     },
@@ -2877,7 +2901,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 112,
+      "target": 113,
       "batch": 3,
       "candidates": [
         [
@@ -3327,6 +3351,10 @@
         [
           "红色伪螈（暂译）",
           "Pseudotriton ruber"
+        ],
+        [
+          "长尾北美螈（暂译）",
+          "Eurycea longicauda"
         ]
       ]
     },
@@ -3335,7 +3363,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 115,
+      "target": 116,
       "batch": 4,
       "candidates": [
         [
@@ -3797,6 +3825,10 @@
         [
           "日本弧丽金龟",
           "Popillia japonica"
+        ],
+        [
+          "普通真螽斯（暂译）",
+          "Pterophylla camellifolia"
         ]
       ]
     },
@@ -3954,7 +3986,7 @@
         "多足水螅纲（暂译）",
         "游线虫纲（暂译）"
       ],
-      "target": 114,
+      "target": 115,
       "batch": 5,
       "candidates": [
         [
@@ -4408,6 +4440,10 @@
         [
           "北美医蛭",
           "Macrobdella decora"
+        ],
+        [
+          "平口袋蚌（暂译）",
+          "Lampsilis cardium"
         ]
       ]
     }

@@ -26182,5 +26182,229 @@
       ]
     ],
     "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-221",
+    "cn": "道格拉斯松鼠",
+    "alias": "",
+    "en": "Douglas squirrel",
+    "sci": "Tamiasciurus douglasii",
+    "cls": "哺乳纲",
+    "ord": "啮齿目",
+    "fam": "松鼠科",
+    "range": "北美太平洋西北地区（华盛顿、俄勒冈至加州中部、不列颠哥伦比亚西南海岸），下加利福尼亚北部有孤立亚种",
+    "env": "针叶林，偏爱老龄林或成熟次生林，也见于树木成熟的郊区和城市公园",
+    "size": "含尾长可达37厘米",
+    "life": "资料不详",
+    "diet": "以花旗松、西加云杉和松树等针叶树种子为主，也吃果实、浆果、橡子、真菌和小鸟的卵",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Douglas's Squirrel（美国国家公园管理局）",
+        "https://www.nps.gov/articles/000/douglas-s-squirrel.htm"
+      ],
+      [
+        "Tamiasciurus douglasii（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Tamiasciurus_douglasii/"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-222",
+    "cn": "白尾杰克兔",
+    "alias": "",
+    "en": "White-tailed jackrabbit",
+    "sci": "Lepus townsendii",
+    "cls": "哺乳纲",
+    "ord": "兔形目",
+    "fam": "兔科",
+    "range": "北美西部和中部",
+    "env": "开阔的短草草原、丘陵丛生禾草地、高山草甸；冬季常下到山谷的蒿草平地",
+    "size": "体长约46—56厘米，体重2.3—4.5千克，雌性略大",
+    "life": "野外约8年",
+    "diet": "植物，食量大",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "White-tailed Jackrabbit（艾奥瓦州自然资源部）",
+        "https://iowadnr.gov/media/6997/download"
+      ],
+      [
+        "Lepus townsendii（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Lepus_townsendii/"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AVE-116",
+    "cn": "白喉带鹀",
+    "alias": "",
+    "en": "White-throated sparrow",
+    "sci": "Zonotrichia albicollis",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "雀鹀科",
+    "range": "北美",
+    "env": "资料不详",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Divergence and functional degradation of a sex chromosome-like supergene（Current Biology 2016，PMC4747794）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/4747794"
+      ],
+      [
+        "Negative-assortative mating in the white-throated sparrow（Journal of Heredity 2017，PMC6307691）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6307691"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "REP-116",
+    "cn": "东部蠕蛇",
+    "alias": "",
+    "en": "Worm snake",
+    "sci": "Carphophis amoenus",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "游蛇科",
+    "range": "美国东部特有，密西西比河以东，从马萨诸塞西南部南至亚拉巴马南部",
+    "env": "排水良好、便于挖掘的沙质土壤，常在落叶林内或附近的潮湿生境，偶见于花园",
+    "size": "全长约19—37厘米",
+    "life": "资料不详",
+    "diet": "几乎完全以蚯蚓为食",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Eastern Wormsnake（康涅狄格州能源与环境保护部）",
+        "https://portal.ct.gov/deep/wildlife/fact-sheets/eastern-wormsnake"
+      ],
+      [
+        "Worm Snake（佐治亚大学萨凡纳河生态实验室）",
+        "https://srelherp.uga.edu/snakes/worm-snake/"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "FIS-114",
+    "cn": "斑杜父鱼",
+    "alias": "",
+    "en": "Mottled sculpin",
+    "sci": "Cottus bairdii",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲉形目",
+    "fam": "杜父鱼科",
+    "range": "北美广布，但分布高度不连续",
+    "env": "凉爽的湖泊和溪流，浅滩和深潭均有，偏爱粗石块和茂密沉水植物等遮蔽处",
+    "size": "约6—10厘米",
+    "life": "资料不详",
+    "diet": "主要吃水生昆虫幼虫，也吃甲壳类、环节动物、小鱼、鱼卵和植物",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Cottus bairdii（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Cottus_bairdii"
+      ],
+      [
+        "Mottled Sculpin（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/mottled-sculpin"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AMP-114",
+    "cn": "长尾北美螈（暂译）",
+    "alias": "",
+    "en": "Long-tailed salamander",
+    "sci": "Eurycea longicauda",
+    "cls": "两栖纲",
+    "ord": "有尾目",
+    "fam": "无肺螈科",
+    "range": "美国东部阿巴拉契亚地区",
+    "env": "遮阴的泉、溪流和渗流区附近的石块和原木下，常在喀斯特地区的洞穴和落水洞中或附近",
+    "size": "全长约10—20厘米",
+    "life": "资料不详",
+    "diet": "成虫和幼虫期的昆虫、节肢动物、蠕虫和其他陆生无脊椎动物",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Long-tailed Salamander（弗吉尼亚州野生动物资源部）",
+        "https://dwr.virginia.gov/wildlife/information/long-tailed-salamander/"
+      ],
+      [
+        "Long-tailed Salamander（佐治亚大学萨凡纳河生态实验室）",
+        "https://srelherp.uga.edu/salamanders/long-tailed-salamander"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "INS-116",
+    "cn": "普通真螽斯（暂译）",
+    "alias": "",
+    "en": "Common true katydid",
+    "sci": "Pterophylla camellifolia",
+    "cls": "昆虫纲",
+    "ord": "直翅目",
+    "fam": "螽斯科",
+    "range": "美国东部，从马萨诸塞南至佛罗里达北部，西至大平原边缘",
+    "env": "森林、林地和庭院中落叶树的树冠",
+    "size": "体长约3.8—6.4厘米",
+    "life": "资料不详",
+    "diet": "所栖落叶树的叶子",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "True katydid（阿肯色大学节肢动物博物馆）",
+        "https://arthropod.uark.edu/?p=27402"
+      ],
+      [
+        "Common True Katydid（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/common-true-katydid"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "MOL-012",
+    "cn": "平口袋蚌（暂译）",
+    "alias": "",
+    "en": "Plain pocketbook",
+    "sci": "Lampsilis cardium",
+    "cls": "双壳纲",
+    "ord": "蚌目",
+    "fam": "蚌科",
+    "range": "北美（包括五大湖区和密西西比河流域）",
+    "env": "河流、溪流和湖泊的沙、砾石或泥灰质浅滩",
+    "size": "壳长可达17.8厘米",
+    "life": "资料不详",
+    "diet": "滤食",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Lampsilis cardium（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Lampsilis_cardium"
+      ],
+      [
+        "Freshwater Mussels（明尼苏达州自然资源部）",
+        "https://dnr.state.mn.us/minnaqua/speciesprofile/freshwater_mussels.html"
+      ]
+    ],
+    "upd": "2026-12-23"
   }
 ]
