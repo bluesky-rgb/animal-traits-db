@@ -479,6 +479,10 @@
         [
           "第105批：新增 8 种（草甸跳鼠、面具鼩、北美黑啄木鸟、五线石龙子、彩虹镖鲈、四趾螈、东部大力士犀金龟、敏捷游线虫；新增游线虫纲），32 条特点",
           true
+        ],
+        [
+          "第106批：新增 8 种（北方鼯鼠、博塔囊鼠、卡罗苇鹪鹩、德凯褐蛇、溪鲦、北方暗螈、长尾大姬蜂、六斑狡蛛），32 条特点",
+          true
         ]
       ]
     },
@@ -552,7 +556,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 202,
+      "target": 204,
       "batch": 1,
       "candidates": [
         [
@@ -1362,6 +1366,14 @@
         [
           "面具鼩（暂译）",
           "Sorex cinereus"
+        ],
+        [
+          "北方鼯鼠",
+          "Glaucomys sabrinus"
+        ],
+        [
+          "博塔囊鼠",
+          "Thomomys bottae"
         ]
       ]
     },
@@ -1370,7 +1382,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 106,
+      "target": 107,
       "batch": 2,
       "candidates": [
         [
@@ -1792,6 +1804,10 @@
         [
           "北美黑啄木鸟",
           "Dryocopus pileatus"
+        ],
+        [
+          "卡罗苇鹪鹩",
+          "Thryothorus ludovicianus"
         ]
       ]
     },
@@ -1800,7 +1816,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 106,
+      "target": 107,
       "batch": 2,
       "candidates": [
         [
@@ -2222,6 +2238,10 @@
         [
           "五线石龙子",
           "Plestiodon fasciatus"
+        ],
+        [
+          "德凯褐蛇（暂译）",
+          "Storeria dekayi"
         ]
       ]
     },
@@ -2235,7 +2255,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 104,
+      "target": 105,
       "batch": 3,
       "candidates": [
         [
@@ -2653,6 +2673,10 @@
         [
           "彩虹镖鲈",
           "Etheostoma caeruleum"
+        ],
+        [
+          "溪鲦（暂译）",
+          "Semotilus atromaculatus"
         ]
       ]
     },
@@ -2661,7 +2685,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 103,
+      "target": 104,
       "batch": 3,
       "candidates": [
         [
@@ -3075,6 +3099,10 @@
         [
           "四趾螈",
           "Hemidactylium scutatum"
+        ],
+        [
+          "北方暗螈（暂译）",
+          "Desmognathus fuscus"
         ]
       ]
     },
@@ -3083,7 +3111,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 106,
+      "target": 107,
       "batch": 4,
       "candidates": [
         [
@@ -3509,6 +3537,10 @@
         [
           "东部大力士犀金龟（暂译）",
           "Dynastes tityus"
+        ],
+        [
+          "长尾大姬蜂（暂译）",
+          "Megarhyssa macrurus"
         ]
       ]
     },
@@ -3666,7 +3698,7 @@
         "多足水螅纲（暂译）",
         "游线虫纲（暂译）"
       ],
-      "target": 105,
+      "target": 106,
       "batch": 5,
       "candidates": [
         [
@@ -4084,6 +4116,10 @@
         [
           "敏捷游线虫（暂译）",
           "Nectonema agile"
+        ],
+        [
+          "六斑狡蛛（暂译）",
+          "Dolomedes triton"
         ]
       ]
     }

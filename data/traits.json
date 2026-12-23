@@ -84303,5 +84303,950 @@
     "st": "已核实",
     "note": "",
     "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3399",
+    "aid": "MAM-203",
+    "sys": "皮肤与体色",
+    "f": "紫外光下发粉光",
+    "d": "在紫外光照射下，鼯鼠的毛会发出明亮的粉色和蓝色荧光。这一发现源于偶然：威斯康星一位林学教授夜间用紫外手电扫描树冠时照到一只鼯鼠。研究发现北美三种鼯鼠都会发荧光，而白天活动的其他松鼠不会；研究者推测这可能与夜间感知和交流有关。",
+    "h": "荧光的功能尚不清楚。",
+    "m": "“哺乳动物不会发荧光”——鼯鼠的毛在紫外光下发粉光。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Flying Squirrels 专题（美国国家公园管理局）",
+        "https://home.nps.gov/articles/species-spotlight-flying-squirrels.htm",
+        "政府机构"
+      ],
+      [
+        "Flying squirrels secretly glow pink（National Geographic 2019）",
+        "https://www.nationalgeographic.com/animals/article/flying-squirrels-fluorescent-secretly-glow-pink",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3400",
+    "aid": "MAM-203",
+    "sys": "代谢",
+    "f": "吃块菌的森林“播种者”",
+    "d": "地下菌根真菌的子实体（块菌）是北方鼯鼠的主要食物；有研究发现其食物中90%是这类地下子实体。真菌孢子经过鼯鼠肠道后随粪便散布，形成菌根，与树根共生，有益于森林健康。阿拉斯加资料称，它有时还会偷吃红松鼠挂在树枝上晾干储存的真菌。",
+    "h": "鼯鼠与真菌、树木构成互惠网络。",
+    "m": "“松鼠只吃坚果”——北方鼯鼠主要吃地下真菌。",
+    "w": "孢子随粪便散布，帮助真菌扩散到新的树根。",
+    "src": [
+      [
+        "南阿巴拉契亚地下真菌生境与北方鼯鼠（美国林务局）",
+        "https://research.fs.usda.gov/treesearch/2056",
+        "政府机构"
+      ],
+      [
+        "Species Spotlight - Flying Squirrels（美国国家公园管理局）",
+        "https://www.nps.gov/articles/species-spotlight-flying-squirrels.htm",
+        "政府机构"
+      ],
+      [
+        "Northern Flying Squirrel（美国国家公园管理局，俄勒冈洞穴国家纪念地）",
+        "https://www.nps.gov/orca/learn/kidsyouth/upload/Flying-squirrel.pdf",
+        "政府机构"
+      ],
+      [
+        "Northern Flying Squirrel（阿拉斯加州渔猎部）",
+        "https://newsrelease.adfg.alaska.gov/static/education/wns/northern_flying_squirrel.pdf",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3401",
+    "aid": "MAM-203",
+    "sys": "运动",
+    "f": "能90度转弯的滑翔",
+    "d": "北方鼯鼠不能像鸟或蝙蝠那样真正飞行，而是靠前后肢之间的翼膜滑翔：从树顶以30—40度的角度滑向地面，滑翔中还能做90度转弯，扁平的尾巴充当方向舵。若及时发现猫头鹰，它会收起翼膜自由下落以躲避利爪。翼装飞行服的设计灵感就来自鼯鼠。",
+    "h": "灵活的滑翔帮助它躲避夜行猛禽。",
+    "m": "“飞鼠会飞”——它只会滑翔。",
+    "w": "翼膜提供升力，尾巴控制方向。",
+    "src": [
+      [
+        "Northern Flying Squirrel（美国国家公园管理局，俄勒冈洞穴国家纪念地）",
+        "https://www.nps.gov/orca/learn/kidsyouth/upload/Flying-squirrel.pdf",
+        "政府机构"
+      ],
+      [
+        "Species Spotlight - Flying Squirrels（美国国家公园管理局）",
+        "https://www.nps.gov/articles/species-spotlight-flying-squirrels.htm",
+        "政府机构"
+      ],
+      [
+        "Northern Flying Squirrel（阿拉斯加州渔猎部）",
+        "https://newsrelease.adfg.alaska.gov/static/education/wns/northern_flying_squirrel.pdf",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3402",
+    "aid": "MAM-203",
+    "sys": "生存",
+    "f": "南方山地的孤岛亚种",
+    "d": "北方鼯鼠在北美约有25个亚种。南阿巴拉契亚的两个亚种是濒危物种，主要分布在高海拔云杉—冷杉林与北方阔叶林的过渡带。美国林务局的研究调查了这些地方块菌的分布，以了解适合北方鼯鼠的生境。",
+    "h": "冰期后残留在高山上的种群十分脆弱。",
+    "m": "“北方物种只在北方”——它在南方高山上也有孤立种群。",
+    "w": "资料不详",
+    "src": [
+      [
+        "南阿巴拉契亚地下真菌生境与北方鼯鼠（美国林务局）",
+        "https://research.fs.usda.gov/treesearch/2056",
+        "政府机构"
+      ],
+      [
+        "Northern Flying Squirrel（阿拉斯加州渔猎部）",
+        "https://newsrelease.adfg.alaska.gov/static/education/wns/northern_flying_squirrel.pdf",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3403",
+    "aid": "MAM-204",
+    "sys": "代谢",
+    "f": "闭着嘴挖土",
+    "d": "囊鼠的嘴唇能在门齿后方合拢，因此门齿始终露在外面；它可以用门齿松土和咬断树根，而不会满嘴是土。科罗拉多大学的资料称，囊鼠门齿刚长出时会穿过上下唇，使嘴唇闭合在门齿后方。博塔囊鼠的上门齿前面没有明显的沟，这是它所在属的特征。",
+    "h": "门齿和爪子都是挖掘工具。",
+    "m": "“啃土会吃进土”——囊鼠挖土时嘴是闭着的。",
+    "w": "嘴唇在门齿后封住口腔。",
+    "src": [
+      [
+        "Pocket Gophers（亚利桑那—索诺拉沙漠博物馆）",
+        "https://desertmuseum.org/books/nhsd_gophers.php",
+        "博物馆"
+      ],
+      [
+        "Geomyidae 门齿与嘴唇（动物多样性网）",
+        "https://animaldiversity.org/accounts/geomyidae/",
+        "大学"
+      ],
+      [
+        "Pocket Gophers（科罗拉多大学博尔德分校）",
+        "https://www.colorado.edu/asmagazine-archive/node/509",
+        "大学"
+      ],
+      [
+        "Botta's Pocket Gopher（得克萨斯理工大学《得州哺乳动物》）",
+        "https://www.depts.ttu.edu/nsrl/mammals-of-texas-online-edition/Accounts_Rodentia/Thomomys_bottae.php",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3404",
+    "aid": "MAM-204",
+    "sys": "代谢",
+    "f": "脸颊外的毛皮口袋",
+    "d": "“囊鼠”这个名字来自它的颊囊：位于口腔外、内衬毛皮，从嘴边一直延伸到肩部。它在洞中把植物切碎，用前爪塞进颊囊，运到储藏处或进食处；颊囊只用来运送食物和巢材，不装土。颊囊可以翻出来清理，装满时头看起来几乎大了一倍。",
+    "h": "外置颊囊让它能大量搬运食物。",
+    "m": "“颊囊都在嘴里”——囊鼠的颊囊在嘴外。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Geomyidae（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Geomyidae",
+        "大学"
+      ],
+      [
+        "Thomomys bottae（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Thomomys_bottae/",
+        "大学"
+      ],
+      [
+        "Botta's Pocket Gopher（得克萨斯理工大学《得州哺乳动物》）",
+        "https://www.depts.ttu.edu/nsrl/mammals-of-texas-online-edition/Accounts_Rodentia/Thomomys_bottae.php",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3405",
+    "aid": "MAM-204",
+    "sys": "生存",
+    "f": "体色随土壤而变",
+    "d": "博塔囊鼠的体型和颜色变化极大，体长13—34厘米，颜色从近白、灰色、赤褐色到黑色，往往与所在地的土壤颜色相近。它的适应力很强，能在从松散沙地到紧实黏土、从干旱沙漠到高山草甸的各种土壤中挖洞。",
+    "h": "与土壤相近的毛色有助于在地面活动时隐蔽，为推测。",
+    "m": "“同一物种长得都差不多”——博塔囊鼠颜色差别极大。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Pocket Gophers（eXtension 野生动物损害管理）",
+        "https://wildlife-damage-management.extension.org/?p=523",
+        "大学"
+      ],
+      [
+        "Pocket Gophers（野生动物损害管理互联网中心）",
+        "https://icwdm.org/?p=2519",
+        "科研机构"
+      ],
+      [
+        "Pocket Gophers（亚利桑那—索诺拉沙漠博物馆）",
+        "https://desertmuseum.org/books/nhsd_gophers.php",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3406",
+    "aid": "MAM-204",
+    "sys": "生存",
+    "f": "雪下的“泥土管道”",
+    "d": "冬季，囊鼠会在雪中挖隧道觅食，并把挖出的土塞进雪隧道里；雪融化后，这些土条留在地面上，被称为“蛇形丘”，在高山草甸上随处可见。它废弃的隧道还为兔、地松鼠、鼠类、臭鼬、蛇、蜥蜴和蟾蜍等多种动物提供栖所。",
+    "h": "囊鼠的挖掘塑造了地表和土壤。",
+    "m": "“囊鼠冬天冬眠”——它在雪下照常挖掘。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Pocket Gophers（科罗拉多大学博尔德分校）",
+        "https://www.colorado.edu/asmagazine-archive/node/509",
+        "大学"
+      ],
+      [
+        "Pocket Gophers（亚利桑那—索诺拉沙漠博物馆）",
+        "https://desertmuseum.org/books/nhsd_gophers.php",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3407",
+    "aid": "AVE-107",
+    "sys": "沟通",
+    "f": "全年都在唱",
+    "d": "雄性卡罗苇鹪鹩的歌声是响亮的“茶壶—茶壶—茶壶”，一只雄鸟可有20—40种歌曲变体；它全年都在领地上，白天任何时候都能听到，曾有一只一天内唱了约3000次。大多数温带鸣禽只在繁殖季唱歌，而它是全年鸣唱的例外；研究者比较了它繁殖季和非繁殖季歌声的频谱与时间特征。",
+    "h": "全年鸣唱维护着全年领地。",
+    "m": "“鸟只在春天唱歌”——卡罗苇鹪鹩一年四季都唱。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Carolina Wren（佛罗里达大学食品与农业科学研究所）",
+        "https://ask.ifas.ufl.edu/publication/UW550/pdf",
+        "大学"
+      ],
+      [
+        "Carolina Wren（美国鸟类保护协会）",
+        "https://abcbirds.org/?p=21280",
+        "科研机构"
+      ],
+      [
+        "Seasonal song variation in male Carolina Wrens（Wilson Journal of Ornithology）",
+        "https://www.tandfonline.com/doi/full/10.1676/21-00054",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3408",
+    "aid": "AVE-107",
+    "sys": "沟通",
+    "f": "夫妻二重唱",
+    "d": "卡罗苇鹪鹩雌鸟不唱歌，但会在雄鸟唱“茶壶”歌时发出沙哑的“啾啾”声或响亮的颤音回应，形成二重唱，任何季节都可能出现。它们是一夫一妻制，配对后可多年相守，直到一方死亡或消失，全年共同守卫领地。",
+    "h": "二重唱可能有助于维系配对和宣示共同领地，为推测。",
+    "m": "“只有雄鸟发声”——雌鸟会与雄鸟“对唱”。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Carolina Wren（田纳西州野生动物资源局）",
+        "https://www.tn.gov/twra/wildlife/birds/carolina-wren.html",
+        "政府机构"
+      ],
+      [
+        "Carolina Wren（奥杜邦学会）",
+        "https://www.audubon.org/birds/carolina-wren",
+        "科研机构"
+      ],
+      [
+        "Thryothorus ludovicianus（动物多样性网，密歇根大学）",
+        "https://www.animaldiversity.org/accounts/Thryothorus_ludovicianus/",
+        "大学"
+      ],
+      [
+        "Carolina Wren（佛罗里达大学食品与农业科学研究所）",
+        "https://ask.ifas.ufl.edu/publication/UW550/pdf",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3409",
+    "aid": "AVE-107",
+    "sys": "生存",
+    "f": "被寒冬限制的北扩",
+    "d": "卡罗苇鹪鹩不迁徙，冰冷多雪的冬季会使局部种群骤减，但很快会恢复。随着过去一个多世纪冬季平均气温上升，它的分布一直向北推进。寒冷的北方冬季，它会躲进铺有干草的巢箱，尤其是开缝式而非开圆孔的巢箱。",
+    "h": "气候变暖正在改变留鸟的分布范围。",
+    "m": "“鸟的分布范围是固定的”——卡罗苇鹪鹩在向北扩张。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Carolina Wren 生活史（康奈尔鸟类学实验室）",
+        "https://allaboutbirds.org/guide/Carolina_Wren/lifehistory",
+        "大学"
+      ],
+      [
+        "Carolina Wren 冬季（康奈尔鸟类学实验室）",
+        "https://allaboutbirds.org/guide/carwre",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3410",
+    "aid": "AVE-107",
+    "sys": "沟通",
+    "f": "张翅示威",
+    "d": "卡罗苇鹪鹩用叫声和鸣唱全年保卫领地。遇到闯入领地的同类时，它会张开翅膀、展开尾巴，并把喙指向入侵者，同时常伴有叫声。它的叫声包括被比作牙齿刮金属梳子的嘈杂声、断续音和责骂般的“嘟噜”声。雌雄羽色相同，雄鸟通常稍大。",
+    "h": "以展示代替打斗，减少受伤风险。",
+    "m": "“小鸟不会示威”——它会摆出威胁姿态。",
+    "w": "资料不详",
+    "src": [
+      [
+        "卡罗苇鹪鹩（密歇根大学 BioKIDS）",
+        "https://www.biokids.umich.edu/critters/Thryothorus_ludovicianus",
+        "大学"
+      ],
+      [
+        "Thryothorus ludovicianus（动物多样性网，密歇根大学）",
+        "https://www.animaldiversity.org/accounts/Thryothorus_ludovicianus/",
+        "大学"
+      ],
+      [
+        "Carolina Wren（田纳西州野生动物资源局）",
+        "https://www.tn.gov/twra/wildlife/birds/carolina-wren.html",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3411",
+    "aid": "REP-107",
+    "sys": "代谢",
+    "f": "把蜗牛从壳里拽出来",
+    "d": "德凯褐蛇以蚯蚓、蛞蝓、陆生蜗牛和软体昆虫为食；一项研究发现其食物75%是蛞蝓，25%是蚯蚓。生物学家推测，它和近亲红腹蛇钝圆的头和较长的牙齿有助于咬住蜗牛身体并持续拉扯，直到蜗牛疲惫，被从壳中拽出。",
+    "h": "特化的取食方式让它能吃到带壳的猎物。",
+    "m": "“蛇吃不了有壳的猎物”——它能把蜗牛拽出壳。",
+    "w": "持续拉扯耗尽蜗牛的力气。",
+    "src": [
+      [
+        "Dekay's Brownsnake 食性（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/midland-brownsnake",
+        "政府机构"
+      ],
+      [
+        "Dekay's Brownsnake 生态（密苏里州保护局）",
+        "https://mdc.mo.gov/node/219264",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3412",
+    "aid": "REP-107",
+    "sys": "繁殖",
+    "f": "直接生下小蛇",
+    "d": "德凯褐蛇是胎生的，7月下旬至8月间产下活的幼蛇，每窝3—41条，较常见10—14条。幼蛇平均约9厘米长，体色黑或深灰，颈部有一圈浅灰白色的环，因此常被误认为环颈蛇。它两三岁时性成熟。",
+    "h": "胎生使幼体在母体内得到保护。",
+    "m": "“蛇都下蛋”——德凯褐蛇直接生小蛇。",
+    "w": "资料不详",
+    "src": [
+      [
+        "德凯褐蛇（密歇根大学 BioKIDS）",
+        "https://biokids.umich.edu/critters/Storeria_dekayi",
+        "大学"
+      ],
+      [
+        "Storeria dekayi（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Storeria_dekayi/",
+        "大学"
+      ],
+      [
+        "Dekay's Brownsnake（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/dekays-brownsnake",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3413",
+    "aid": "REP-107",
+    "sys": "生存",
+    "f": "城市里也常见",
+    "d": "德凯褐蛇是一种数量仍相当丰富的蛇，这主要归功于它体型小、对生境要求宽泛：它躲在野外和大城市的松散石块或扁石下，也见于城市公园、墓地和庭院。它大部分时间在地下，大雨时或往返冬眠地的季节才会出来；冬眠地有时与束带蛇、红腹蛇和光滑绿蛇共用。在缅因州，它却是州级特别关注物种。",
+    "h": "小体型和宽泛的生境需求使它能适应城市。",
+    "m": "“蛇都远离人类”——德凯褐蛇常住在城市里。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Storeria dekayi 栖息与冬眠（动物多样性网）",
+        "https://animaldiversity.org/site/accounts/information/Storeria_dekayi.html",
+        "大学"
+      ],
+      [
+        "Dekay's Brownsnake（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/dekays-brownsnake",
+        "政府机构"
+      ],
+      [
+        "DeKay's Brownsnake（缅因州内陆渔业与野生动物部）",
+        "https://www.maine.gov/ifw/fish-wildlife/wildlife/species-information/reptiles-amphibians/dekays-brownsnake.html",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3414",
+    "aid": "REP-107",
+    "sys": "防御",
+    "f": "很少咬人",
+    "d": "德凯褐蛇是无害的无毒蛇，被抓握时很少咬人，但会释放带麝香味的分泌物。它体背有一条浅褐色条纹，两侧各有一列小褐点，眼下和颈侧各有一个暗斑；成体体长通常23—33厘米。",
+    "h": "麝香分泌物让捕食者失去兴趣，为推测。",
+    "m": "“蛇见人就咬”——德凯褐蛇很少咬人。",
+    "w": "资料不详",
+    "src": [
+      [
+        "DeKay's Brownsnake（缅因州内陆渔业与野生动物部）",
+        "https://www.maine.gov/ifw/fish-wildlife/wildlife/species-information/reptiles-amphibians/dekays-brownsnake.html",
+        "政府机构"
+      ],
+      [
+        "Dekay's Brownsnake（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/dekays-brownsnake",
+        "政府机构"
+      ],
+      [
+        "Dekay's Brownsnake（内布拉斯加大学林肯分校）",
+        "https://herpneb.unl.edu/dekays-brownsnake",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3415",
+    "aid": "FIS-105",
+    "sys": "繁殖",
+    "f": "用嘴堆出砾石长垄",
+    "d": "春季水温接近14°C时，雄性溪鲦用嘴从溪底衔走砾石，挖出一个坑；雌鱼在坑中产卵25—50粒后离开，雄鱼用砾石把卵盖住，随即在紧邻的下游再挖新坑。如此反复，最终形成一条长约数米、宽约30厘米、含有成千上万粒卵的砾石垄。",
+    "h": "砾石覆盖保护卵免受冲刷和捕食。",
+    "m": "“小鱼不会筑巢”——雄性溪鲦能堆出几米长的巢垄。",
+    "w": "资料不详",
+    "src": [
+      [
+        "creek chub（伊利诺伊州自然资源部）",
+        "https://dnr.illinois.gov/education/wildaboutpages/wildaboutfishes/wafminnows/wafcreekchub.html",
+        "政府机构"
+      ],
+      [
+        "Creek Chub（新泽西州环境保护部）",
+        "https://www.nj.gov/dep/fgw/pdf/delriver/artdel_sp_creekchub.pdf",
+        "政府机构"
+      ],
+      [
+        "creek chub 资料（伊利诺伊州自然资源部）",
+        "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/education/cdindex/creekchub.pdf",
+        "政府机构"
+      ],
+      [
+        "Creek Chub（新罕布什尔州渔猎局）",
+        "https://www.wildlife.nh.gov/fishing-new-hampshire/fish-species-nh/creek-chub",
+        "政府机构"
+      ],
+      [
+        "溪鲦（密歇根大学 BioKIDS）",
+        "https://www.biokids.umich.edu/critters/Semotilus_atromaculatus",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3416",
+    "aid": "FIS-105",
+    "sys": "皮肤与体色",
+    "f": "繁殖期的“婚饰”",
+    "d": "繁殖期雄性溪鲦色彩艳丽：下部鳍橙色、背鳍基部橙色、头侧蓝色、头和身体下半部粉红色；头、吻、鳍和体侧长出角质的“珠星”。雄鱼也比雌鱼大。",
+    "h": "珠星和鲜艳体色帮助雄鱼争夺配偶。",
+    "m": "“小鱼颜色都很平淡”——繁殖期的雄溪鲦很鲜艳。",
+    "w": "资料不详",
+    "src": [
+      [
+        "creek chub 繁殖色（伊利诺伊州自然资源部）",
+        "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/education/cdindex/creekchubapdf.pdf",
+        "政府机构"
+      ],
+      [
+        "Semotilus atromaculatus（动物多样性网，密歇根大学）",
+        "https://www.animaldiversity.org/accounts/Semotilus_atromaculatus/",
+        "大学"
+      ],
+      [
+        "Creek Chub（新罕布什尔州渔猎局）",
+        "https://www.wildlife.nh.gov/fishing-new-hampshire/fish-species-nh/creek-chub",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3417",
+    "aid": "FIS-105",
+    "sys": "生存",
+    "f": "断流时躲进孤立水潭",
+    "d": "溪鲦常生活在炎热干旱时会断流的小溪中，此时它只能困在孤立的水潭里求生或死去；等溪水重新流动，它会从下游重新进入溪流。它需要流水来产卵，但不适应持续强流的溪流，因为那里有其他鱼与它竞争。",
+    "h": "耐受断流让它能占据其他鱼难以生存的小溪。",
+    "m": "“鱼离不开常流的河”——溪鲦能在断流的水潭中熬过旱季。",
+    "w": "资料不详",
+    "src": [
+      [
+        "creek chub 资料（伊利诺伊州自然资源部）",
+        "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/education/cdindex/creekchub.pdf",
+        "政府机构"
+      ],
+      [
+        "Creek Chub（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/creek-chub",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3418",
+    "aid": "FIS-105",
+    "sys": "代谢",
+    "f": "什么都吃的夜行者",
+    "d": "成年溪鲦白天躲在水中物体下面或之间，夜间活跃。它是肉食性的，能找到什么就吃什么，尤其是昆虫、小型鲦鱼和其他小鱼、螯虾、蠕虫和软体动物；幼鱼吃小型甲壳类和水蚤。它是明尼苏达最常见的三种本土鲦鱼之一。",
+    "h": "广泛的食性帮助它在多变的小溪中生存。",
+    "m": "“小鲦鱼只吃浮游生物”——溪鲦是凶猛的小捕食者。",
+    "w": "资料不详",
+    "src": [
+      [
+        "creek chub 资料（伊利诺伊州自然资源部）",
+        "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/education/cdindex/creekchub.pdf",
+        "政府机构"
+      ],
+      [
+        "Creek Chub（新泽西州环境保护部）",
+        "https://www.nj.gov/dep/fgw/pdf/delriver/artdel_sp_creekchub.pdf",
+        "政府机构"
+      ],
+      [
+        "Creek chub（明尼苏达大学）",
+        "https://academics.cehd.umn.edu/hatch/research/fish/fishes/creek_chub.html",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3419",
+    "aid": "AMP-105",
+    "sys": "繁殖",
+    "f": "雌螈盘身护卵",
+    "d": "北方暗螈把卵产在离溪流几英尺内的倒木、树皮或苔藓下，以及溪岸洞穴中，由雌螈守护到孵化。早期研究描述，雌螈总是守在卵旁，把身体伸入卵团或弯曲盘绕，使几乎所有卵都与身体接触。孵出的幼体通常是水生的。",
+    "h": "护卵帮助卵免受干燥、微生物感染和捕食。",
+    "m": "“两栖动物都把卵产在水里”——它把卵产在岸上并守护。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Northern Dusky Salamander（新罕布什尔州渔猎局）",
+        "https://www.wildlife.nh.gov/wildlife-and-habitat/species-occurring-nh/northern-dusky-salamander",
+        "政府机构"
+      ],
+      [
+        "On the breeding habits of Desmognathus fusca（Biological Bulletin，芝加哥大学出版社）",
+        "https://www.journals.uchicago.edu/doi/reader/10.2307/1536342",
+        "论文"
+      ],
+      [
+        "Northern Dusky Salamander（戴维森学院北卡罗来纳两栖爬行）",
+        "https://bio.davidson.edu/herpcons/herps_of_NC/salamanders/Descon, fus/Des_con, fus.html",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3420",
+    "aid": "AMP-105",
+    "sys": "运动",
+    "f": "粗壮的后腿",
+    "d": "北方暗螈的后腿明显比前腿粗壮，眼后到颌后有一条浅色斜线；尾巴上方有一条隆起的脊，帮助游泳。它是高度水生的“溪流蝾螈”，在溪流、泉水和渗流区边缘最为常见，遇到危险时可能钻入溪岸洞穴躲避。",
+    "h": "强壮的后腿适合在湿滑的溪石间活动，为推测。",
+    "m": "“蝾螈四肢一样粗”——它的后腿明显更粗。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Northern Dusky Salamander（缅因州内陆渔业与野生动物部）",
+        "https://www.maine.gov/IFW/fish-wildlife/wildlife/species-information/reptiles-amphibians/northern-dusky-salamander.html",
+        "政府机构"
+      ],
+      [
+        "Northern Dusky Salamander（新罕布什尔州渔猎局）",
+        "https://www.wildlife.nh.gov/wildlife-and-habitat/species-occurring-nh/northern-dusky-salamander",
+        "政府机构"
+      ],
+      [
+        "Northern Dusky Salamander（戴维森学院北卡罗来纳两栖爬行）",
+        "https://bio.davidson.edu/herpcons/herps_of_NC/salamanders/Descon, fus/Des_con, fus.html",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3421",
+    "aid": "AMP-105",
+    "sys": "生存",
+    "f": "城市化让它变少",
+    "d": "北方暗螈历史上广泛分布于康涅狄格州的溪流、泉水和渗流区，但在开发较多的地区已经变得稀少，尤其是费尔菲尔德、纽黑文和哈特福德县。它通常与郁闭的落叶林或针叶林相关；生境丧失和水污染是主要威胁。",
+    "h": "溪流蝾螈是水质和生境变化的指示者。",
+    "m": "“常见的蝾螈不会消失”——它在城市化地区已经少见。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Dusky Salamander 资料（康涅狄格州）",
+        "https://Portal.CT.gov/-/media/deep/wildlife/pdf_files/outreach/fact_sheets/duskysalpdf.pdf",
+        "政府机构"
+      ],
+      [
+        "Dusky Salamander（康涅狄格州能源与环境保护部）",
+        "https://portal.ct.gov/DEEP/Wildlife/Fact-Sheets/Dusky-Salamander",
+        "政府机构"
+      ],
+      [
+        "Northern Dusky Salamander（新罕布什尔州渔猎局）",
+        "https://www.wildlife.nh.gov/wildlife-and-habitat/species-occurring-nh/northern-dusky-salamander",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3422",
+    "aid": "AMP-105",
+    "sys": "生存",
+    "f": "在冻土线下越冬",
+    "d": "北方暗螈在溪流、泉水和渗流区附近的冻土线以下越冬，也会在较深水中的倒木和石头下冬眠。与许多蝾螈不同，它是晚繁殖者，求偶过程可能相当漫长。它是无肺螈科成员，主要吃小型无脊椎动物，偶尔也吃更小的蝾螈。",
+    "h": "选择不冻结的地点越冬。",
+    "m": "“蝾螈冬天会冻住”——它躲到冻土线以下。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Northern Dusky Salamander 季节（缅因州）",
+        "https://www.maine.gov/ifw/fish-wildlife/wildlife/species-information/reptiles-amphibians/northern-dusky-salamander.html",
+        "政府机构"
+      ],
+      [
+        "Northern Dusky Salamander（新罕布什尔州渔猎局）",
+        "https://www.wildlife.nh.gov/wildlife-and-habitat/species-occurring-nh/northern-dusky-salamander",
+        "政府机构"
+      ],
+      [
+        "Dusky Salamander（康涅狄格州能源与环境保护部）",
+        "https://portal.ct.gov/DEEP/Wildlife/Fact-Sheets/Dusky-Salamander",
+        "政府机构"
+      ],
+      [
+        "Northern Dusky Salamander（戴维森学院北卡罗来纳两栖爬行）",
+        "https://bio.davidson.edu/herpcons/herps_of_NC/salamanders/Descon, fus/Des_con, fus.html",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3423",
+    "aid": "INS-107",
+    "sys": "生存",
+    "f": "超长产卵器钻透木头",
+    "d": "雌性长尾大姬蜂用约10厘米长的产卵器钻穿腐木，把卵产在鸽树蜂的幼虫上。它常能穿透5厘米以上的木头到达树蜂幼虫。它究竟如何把细长的产卵器打进木头仍有许多谜团，许多科学家认为它会沿着木头的裂缝和缝隙插入。",
+    "h": "超长产卵器让它能到达深藏木中的寄主。",
+    "m": "“细长的产卵器钻不动木头”——它能钻透数厘米的木材。",
+    "w": "机制尚不完全清楚。",
+    "src": [
+      [
+        "Long-Tailed Giant Ichneumon Wasp（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/long-tailed-giant-ichneumon-wasp",
+        "政府机构"
+      ],
+      [
+        "The Amazing Ichneumon（密苏里州保护局 2002）",
+        "https://mdc.mo.gov/node/246080",
+        "政府机构"
+      ],
+      [
+        "Ichneumonid wasp（明尼苏达大学推广处）",
+        "https://extension.umn.edu/yard-and-garden-insects/ichneumonid-wasp",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3424",
+    "aid": "INS-107",
+    "sys": "感官",
+    "f": "用触角“听”木中的幼虫",
+    "d": "雌性长尾大姬蜂选择合适的树时，似乎会把长触角压在树皮上，探测深藏在木中的树蜂幼虫发出的振动。鸽树蜂把卵产在衰弱或刚死的栎、枫、桦、榆等阔叶树中，幼虫在木中取食可长达两年，因此大姬蜂常出现在这类树上。",
+    "h": "振动感知让它定位看不见的寄主。",
+    "m": "“寄生蜂靠眼睛找寄主”——它靠触角探测振动。",
+    "w": "资料不详",
+    "src": [
+      [
+        "The Amazing Ichneumon（密苏里州保护局 2002）",
+        "https://mdc.mo.gov/node/246080",
+        "政府机构"
+      ],
+      [
+        "Ichneumonid wasp 速览（明尼苏达大学推广处）",
+        "https://extension.umn.edu/node/10426",
+        "大学"
+      ],
+      [
+        "Pigeon Horntail（威斯康星大学密尔沃基分校野外站）",
+        "https://uwm.edu/field-station/?p=6973",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3425",
+    "aid": "INS-107",
+    "sys": "代谢",
+    "f": "幼虫慢慢吃掉寄主",
+    "d": "卵孵化后，大姬蜂幼虫慢慢取食树蜂幼虫，最终把它杀死；成熟后，成虫从树中钻出。姬蜂幼虫都以其他昆虫为食，许多种类能消灭对人类和农作物有害的昆虫，因此在经济和生态上都很重要。全世界的姬蜂估计有4万至10万种。",
+    "h": "寄生蜂帮助控制蛀木昆虫的数量。",
+    "m": "“寄生虫都是有害的”——姬蜂能帮助控制害虫。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Ichneumonid wasp（明尼苏达大学推广处）",
+        "https://extension.umn.edu/yard-and-garden-insects/ichneumonid-wasp",
+        "大学"
+      ],
+      [
+        "The Amazing Ichneumon（密苏里州保护局 2002）",
+        "https://mdc.mo.gov/node/246080",
+        "政府机构"
+      ],
+      [
+        "The Amazing Ichneumon（Missouri Conservationist 2002）",
+        "https://mdc.mo.gov/magazines/conservationist/2002-05/amazing-ichneumon",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3426",
+    "aid": "INS-107",
+    "sys": "防御",
+    "f": "看着吓人，其实无害",
+    "d": "长尾大姬蜂雌蜂体长约3.8厘米，加上5—7.6厘米的产卵器，总长约10厘米；两条保护鞘让它看起来像拖着三条“尾巴”，常被误认为蜉蝣或蜻蜓。它对人无害，会尽量避开人，只有被粗暴抓握时才可能蜇人自卫。它寄生的树蜂只出现在衰弱的树中，它本身也不伤害树木。",
+    "h": "醒目的长“尾巴”只是产卵工具。",
+    "m": "“长尾巴是毒刺”——那是产卵器，它对人无害。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Ichneumonid wasp 速览（明尼苏达大学推广处）",
+        "https://extension.umn.edu/node/10426",
+        "大学"
+      ],
+      [
+        "Long-Tailed Giant Ichneumon Wasp（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/long-tailed-giant-ichneumon-wasp",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3427",
+    "aid": "ARA-012",
+    "sys": "运动",
+    "f": "水面奔跑者",
+    "d": "六斑狡蛛能像水黾一样在水面上奔跑，也能在水下植物上行走，受惊时可能潜入水中。它是不织网捕猎的“游猎型”蜘蛛，在岸边、岸边植物的叶片和水面浮叶上同样活动自如。它常被误认为是近亲狼蛛。",
+    "h": "水面奔跑让它能利用陆地蜘蛛无法到达的猎场。",
+    "m": "“蜘蛛怕水”——它能在水面奔跑。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Spotted Fishing Spider（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/spotted-fishing-spider",
+        "政府机构"
+      ],
+      [
+        "6-Spotted Fishing Spider（威斯康星大学密尔沃基分校野外站）",
+        "https://uwm.edu/field-station/6-spotted-fishing-spider/",
+        "大学"
+      ],
+      [
+        "6-spotted Fishing Spider 食性（威斯康星大学密尔沃基分校）",
+        "https://uwm.edu/field-station/?p=17082",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3428",
+    "aid": "ARA-012",
+    "sys": "循环",
+    "f": "自带“氧气瓶”潜水",
+    "d": "六斑狡蛛身上覆盖着疏水的短毛，潜水时能在身体周围保持一层银色空气，靠这个“气瓶”可在水下停留30分钟以上；但这些空气浮力很大，它有时必须抓住植物或石头才不会浮上水面。密苏里资料称它潜水捕食时常在水下待几分钟。",
+    "h": "气泡层既供氧又让身体保持干燥。",
+    "m": "“蜘蛛不能潜水”——它能在水下待半小时。",
+    "w": "疏水毛把空气困在体表。",
+    "src": [
+      [
+        "6-spotted Fishing Spider（威斯康星大学密尔沃基分校野外站 2026）",
+        "https://uwm.edu/field-station/bug-of-the-week/6-spotted-fishing-spider-2/",
+        "大学"
+      ],
+      [
+        "Spotted Fishing Spider（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/spotted-fishing-spider",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3429",
+    "aid": "ARA-012",
+    "sys": "感官",
+    "f": "用前腿感知水面振动",
+    "d": "六斑狡蛛像水黾一样，用前腿的触觉感知掉进水面表膜中挣扎的昆虫。它能潜入水下约18厘米深处，捕捉小鱼和蝌蚪，强壮的腿让它能制服比自己大的猎物；但水生昆虫仍是它的主要食物。资料对它能否分辨落叶、昆虫和青蛙引起的振动说法不一。",
+    "h": "水面就像蜘蛛网一样传递猎物的信号。",
+    "m": "“蜘蛛只吃虫子”——它也能捕捉小鱼。",
+    "w": "资料不详",
+    "src": [
+      [
+        "6-Spotted Fishing Spider（威斯康星大学密尔沃基分校野外站）",
+        "https://uwm.edu/field-station/6-spotted-fishing-spider/",
+        "大学"
+      ],
+      [
+        "6-spotted Fishing Spider 食性（威斯康星大学密尔沃基分校）",
+        "https://uwm.edu/field-station/?p=17082",
+        "大学"
+      ],
+      [
+        "Spotted Fishing Spider（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/spotted-fishing-spider",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3430",
+    "aid": "ARA-012",
+    "sys": "繁殖",
+    "f": "为卵囊织“育儿网”",
+    "d": "六斑狡蛛属于盗蛛科（育儿网蛛科）：卵快孵化时，雌蛛会为卵囊织一个丝质的“育儿网”，小蛛在网中孵出，雌蛛守护约一周直到它们离开。在密苏里，秋季气温下降后它的代谢变慢，冰冻时成蛛通常死去，卵囊越冬，小蛛在春天孵出。它也是鲈、太阳鱼、鲶和鳟的食物。",
+    "h": "育儿网为刚孵出的小蛛提供庇护。",
+    "m": "“蜘蛛不照顾后代”——雌狡蛛会守护育儿网。",
+    "w": "资料不详",
+    "src": [
+      [
+        "6-Spotted Fishing Spider 育幼（威斯康星大学密尔沃基分校）",
+        "https://uwm.edu/field-station/?p=3962",
+        "大学"
+      ],
+      [
+        "Spotted Fishing Spider（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/spotted-fishing-spider",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
   }
 ]

@@ -24166,5 +24166,229 @@
       ]
     ],
     "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-203",
+    "cn": "北方鼯鼠",
+    "alias": "",
+    "en": "Northern flying squirrel",
+    "sci": "Glaucomys sabrinus",
+    "cls": "哺乳纲",
+    "ord": "啮齿目",
+    "fam": "松鼠科",
+    "range": "北美，北至阿拉斯加内陆，南沿山地至田纳西等地；共约25个亚种",
+    "env": "针叶林和针阔混交林",
+    "size": "略大于花栗鼠",
+    "life": "资料不详",
+    "diet": "以地下真菌子实体（块菌）为主，也吃地衣、浆果、坚果、种子、芽和昆虫",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Species Spotlight - Flying Squirrels（美国国家公园管理局）",
+        "https://www.nps.gov/articles/species-spotlight-flying-squirrels.htm"
+      ],
+      [
+        "Northern Flying Squirrel（阿拉斯加州渔猎部）",
+        "https://newsrelease.adfg.alaska.gov/static/education/wns/northern_flying_squirrel.pdf"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-204",
+    "cn": "博塔囊鼠",
+    "alias": "",
+    "en": "Botta's pocket gopher",
+    "sci": "Thomomys bottae",
+    "cls": "哺乳纲",
+    "ord": "啮齿目",
+    "fam": "囊鼠科",
+    "range": "北美西部：亚利桑那、犹他南部、加州大部、新墨西哥西部、内华达南部至墨西哥",
+    "env": "从松散沙地到紧实黏土、从干旱沙漠到高山草甸的多种土壤",
+    "size": "体长13—34厘米，个体差异很大",
+    "life": "资料不详",
+    "diet": "严格植食，主要吃植物根和块茎",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Botta's Pocket Gopher（得克萨斯理工大学《得州哺乳动物》）",
+        "https://www.depts.ttu.edu/nsrl/mammals-of-texas-online-edition/Accounts_Rodentia/Thomomys_bottae.php"
+      ],
+      [
+        "Thomomys bottae（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Thomomys_bottae/"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AVE-107",
+    "cn": "卡罗苇鹪鹩",
+    "alias": "",
+    "en": "Carolina wren",
+    "sci": "Thryothorus ludovicianus",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "鹪鹩科",
+    "range": "美国东半部、加拿大安大略最南部和墨西哥东北部",
+    "env": "森林与田野边缘的灌丛、沼泽和郊区庭院",
+    "size": "体长12—14厘米，体重约20克",
+    "life": "资料不详",
+    "diet": "以昆虫等为主，冬季也吃浆果、小果实和少量种子",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Carolina Wren（田纳西州野生动物资源局）",
+        "https://www.tn.gov/twra/wildlife/birds/carolina-wren.html"
+      ],
+      [
+        "Thryothorus ludovicianus（动物多样性网，密歇根大学）",
+        "https://www.animaldiversity.org/accounts/Thryothorus_ludovicianus/"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "REP-107",
+    "cn": "德凯褐蛇（暂译）",
+    "alias": "",
+    "en": "DeKay's brownsnake",
+    "sci": "Storeria dekayi",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "游蛇科",
+    "range": "加拿大南部、落基山脉以东的美国及墨西哥北部",
+    "env": "潮湿的森林和林地，也见于城市公园、墓地和庭院",
+    "size": "成体约23—33厘米，偶尔可达50厘米",
+    "life": "资料不详",
+    "diet": "蚯蚓、蛞蝓、陆生蜗牛和软体昆虫",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Dekay's Brownsnake（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/dekays-brownsnake"
+      ],
+      [
+        "Storeria dekayi（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Storeria_dekayi/"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "FIS-105",
+    "cn": "溪鲦（暂译）",
+    "alias": "",
+    "en": "Creek chub",
+    "sci": "Semotilus atromaculatus",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲤形目",
+    "fam": "雅罗鱼科",
+    "range": "北美东部，从纽芬兰经加拿大南部至落基山脉，南至佛罗里达",
+    "env": "小溪、小河和农田沟渠中的砾石和沙质水潭",
+    "size": "通常13—18厘米，最大约30厘米",
+    "life": "约4—5年，最长可达8年",
+    "diet": "肉食，吃昆虫、小鱼、螯虾、蠕虫和软体动物",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "creek chub（伊利诺伊州自然资源部）",
+        "https://dnr.illinois.gov/education/wildaboutpages/wildaboutfishes/wafminnows/wafcreekchub.html"
+      ],
+      [
+        "Semotilus atromaculatus（动物多样性网，密歇根大学）",
+        "https://www.animaldiversity.org/accounts/Semotilus_atromaculatus/"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AMP-105",
+    "cn": "北方暗螈（暂译）",
+    "alias": "",
+    "en": "Northern dusky salamander",
+    "sci": "Desmognathus fuscus",
+    "cls": "两栖纲",
+    "ord": "有尾目",
+    "fam": "无肺螈科",
+    "range": "魁北克南部和新不伦瑞克南部，沿阿巴拉契亚山脉至南卡罗来纳中部，西至印第安纳东部和肯塔基东半部",
+    "env": "溪流、泉水和渗流区，多在郁闭的森林中",
+    "size": "约6.4—11.4厘米",
+    "life": "资料不详",
+    "diet": "甲壳类、昆虫、蜘蛛、蠕虫、蜗牛、马陆等无脊椎动物，也可能捕食其他两栖类幼体",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Dusky Salamander（康涅狄格州能源与环境保护部）",
+        "https://portal.ct.gov/DEEP/Wildlife/Fact-Sheets/Dusky-Salamander"
+      ],
+      [
+        "Northern Dusky Salamander（新罕布什尔州渔猎局）",
+        "https://www.wildlife.nh.gov/wildlife-and-habitat/species-occurring-nh/northern-dusky-salamander"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "INS-107",
+    "cn": "长尾大姬蜂（暂译）",
+    "alias": "",
+    "en": "Long-tailed giant ichneumon wasp",
+    "sci": "Megarhyssa macrurus",
+    "cls": "昆虫纲",
+    "ord": "膜翅目",
+    "fam": "姬蜂科",
+    "range": "北美",
+    "env": "衰弱或新近死亡的阔叶树上，5—7月常见",
+    "size": "体长约3.8厘米，产卵器另长5—10厘米",
+    "life": "资料不详",
+    "diet": "幼虫寄生于鸽树蜂幼虫体外并将其吃掉",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Long-Tailed Giant Ichneumon Wasp（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/long-tailed-giant-ichneumon-wasp"
+      ],
+      [
+        "Ichneumonid wasp（明尼苏达大学推广处）",
+        "https://extension.umn.edu/yard-and-garden-insects/ichneumonid-wasp"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "ARA-012",
+    "cn": "六斑狡蛛（暂译）",
+    "alias": "",
+    "en": "Six-spotted fishing spider",
+    "sci": "Dolomedes triton",
+    "cls": "蛛形纲",
+    "ord": "蜘蛛目",
+    "fam": "盗蛛科",
+    "range": "北美",
+    "env": "池塘、缓流、沼泽等水边，尤其是植被茂密的湿地",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以水生昆虫为主，也吃蝌蚪和小鱼",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Spotted Fishing Spider（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/spotted-fishing-spider"
+      ],
+      [
+        "6-spotted Fishing Spider（威斯康星大学密尔沃基分校野外站）",
+        "https://uwm.edu/field-station/bug-of-the-week/6-spotted-fishing-spider-2/"
+      ]
+    ],
+    "upd": "2026-12-23"
   }
 ]
