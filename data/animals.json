@@ -23046,5 +23046,229 @@
       ]
     ],
     "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-193",
+    "cn": "白足鼠",
+    "alias": "",
+    "en": "White-footed mouse",
+    "sci": "Peromyscus leucopus",
+    "cls": "哺乳纲",
+    "ord": "啮齿目",
+    "fam": "仓鼠科",
+    "range": "北美，是美国东北部数量最多的啮齿动物之一",
+    "env": "资料不详",
+    "size": "体重约21克",
+    "life": "最长寿命约8年",
+    "diet": "资料不详",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "长寿的白足鼠与小家鼠的活性氧产生比较（PMC4116415）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4116415"
+      ],
+      [
+        "白足鼠的造血衰老标志物（PMC5469418）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5469418"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-194",
+    "cn": "东部鼹",
+    "alias": "",
+    "en": "Eastern mole",
+    "sci": "Scalopus aquaticus",
+    "cls": "哺乳纲",
+    "ord": "劳亚食虫目",
+    "fam": "鼹科",
+    "range": "美国中部和东部；得克萨斯西南部和墨西哥西北部有小的残存种群",
+    "env": "森林、草地、牧场、花园和草坪等土壤疏松湿润、排水良好的地方",
+    "size": "全长约14—20厘米，体重约28—142克",
+    "life": "野外最长约5—6年",
+    "diet": "以蚯蚓和蛴螬为主，也吃蜈蚣、甲虫、蚂蚁等，偶尔吃植物",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Eastern Mole（密苏里州保护局）",
+        "https://mdc.mo.gov/species/eastern-mole"
+      ],
+      [
+        "Scalopus aquaticus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Scalopus_aquaticus"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AVE-102",
+    "cn": "美洲金翅雀",
+    "alias": "",
+    "en": "American goldfinch",
+    "sci": "Spinus tristis",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "燕雀科",
+    "range": "北美；北方种群迁徙，南方繁殖种群为留鸟",
+    "env": "草地、草甸、草原、路边、湿地和庭院等开阔地",
+    "size": "与麻雀相近",
+    "life": "资料不详",
+    "diet": "几乎完全以种子为食，包括育雏期",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "美洲金翅雀的换羽（The Condor 1977，SORA 存档）",
+        "https://sora.unm.edu/sites/default/files/journals/condor/v079n04/p0440-p0444.pdf"
+      ],
+      [
+        "Spinus tristis（美国国家物候网络）",
+        "https://mynpn.usanpn.org/npnapps/species/Spinus/tristis"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "REP-102",
+    "cn": "玉米蛇",
+    "alias": "",
+    "en": "Corn snake",
+    "sci": "Pantherophis guttatus",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "游蛇科",
+    "range": "美国东南部",
+    "env": "资料不详",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "玉米蛇白化与 OCA2 基因中的逆转录转座子插入（Scientific Reports 2015，日内瓦大学）",
+        "https://access.archive-ouverte.unige.ch/access/metadata/1efb7477-3fb9-42fe-913b-583b6a03369a/download"
+      ],
+      [
+        "CLCN2 基因变异与玉米蛇皮肤花纹（Genome Biology 2025，PMC11948899）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11948899"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "FIS-100",
+    "cn": "大眼梭鲈",
+    "alias": "",
+    "en": "Walleye",
+    "sci": "Sander vitreus",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲈形目",
+    "fam": "鲈科",
+    "range": "加拿大大部分地区和美国北部",
+    "env": "湖泊和温水溪流",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以鱼类为主，大量捕食黄金鲈，也吃螯虾和蛭类",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Walleye biology（明尼苏达州自然资源部）",
+        "https://dnr.state.mn.us/fish/walleye/biology.html"
+      ],
+      [
+        "浊度对大眼梭鲈幼鱼摄食的影响（Transactions of the American Fisheries Society 1991）",
+        "https://informahealthcare.com/doi/abs/10.1577/1548-8659%281991%29120%3C0382%3ARBTPAD%3E2.3.CO%3B2"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AMP-100",
+    "cn": "北方豹蛙",
+    "alias": "",
+    "en": "Northern leopard frog",
+    "sci": "Lithobates pipiens",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "蛙科",
+    "range": "加拿大与美国北部落基山脉以东；落基山以西仅存少数孤立种群",
+    "env": "湿地、池塘、湖泊和缓流溪流；夏季也见于林地、草原和苔原",
+    "size": "成体约6.4—11.4厘米",
+    "life": "资料不详",
+    "diet": "昆虫、蜘蛛等小型无脊椎动物",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "北方豹蛙冰下越冬活动观察（IRCF Reptiles & Amphibians 2014，堪萨斯大学）",
+        "https://journals.ku.edu/reptilesandamphibians/article/download/13989/12914"
+      ],
+      [
+        "北方豹蛙落基山种群 COSEWIC 状态评估 2021（加拿大政府出版物）",
+        "https://publications.gc.ca/collections/collection_2023/eccc/CW69-14-572-2022-eng.pdf"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "INS-102",
+    "cn": "十二斑蜻（暂译）",
+    "alias": "",
+    "en": "Twelve-spotted skimmer",
+    "sci": "Libellula pulchella",
+    "cls": "昆虫纲",
+    "ord": "蜻蜓目",
+    "fam": "蜻科",
+    "range": "加拿大南部和美国本土全部48州",
+    "env": "有挺水植物的浅池塘、湖泊和缓流，也会远离水域觅食",
+    "size": "体长约5厘米",
+    "life": "资料不详",
+    "diet": "捕食飞行中的昆虫",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Twelve-spotted Skimmer（美国国家公园管理局，密西西比河国家河流与游憩区）",
+        "https://home.nps.gov/miss/learn/nature/twelvespotted.htm"
+      ],
+      [
+        "twelve-spotted skimmer（伊利诺伊州自然资源部）",
+        "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/education/cdindex/twelvespottedskimmer.pdf"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "LEU-001",
+    "cn": "绿带彩蚴吸虫（暂译）",
+    "alias": "",
+    "en": "Green-banded broodsac",
+    "sci": "Leucochloridium paradoxum",
+    "cls": "吸虫纲",
+    "ord": "Diplostomida（中文目名资料不详）",
+    "fam": "Leucochloridiidae（中文科名资料不详）",
+    "range": "随宿主琥珀螺分布于欧洲和北美",
+    "env": "幼虫寄生于陆生琥珀螺体内，成虫寄生于鸟类直肠",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "寄生，吸收宿主养分；成虫取食鸟肠中经过的消化物",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Leucochloridium paradoxum（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Leucochloridium_paradoxum"
+      ],
+      [
+        "彩蚴吸虫胞蚴是否操纵蜗牛宿主的行为？（Journal of Zoology 2014，弗罗茨瓦夫大学）",
+        "https://oikosistemata.yolasite.com/resources/jz-wesolowska-leucochloridiumsnail.pdf"
+      ]
+    ],
+    "upd": "2026-12-23"
   }
 ]

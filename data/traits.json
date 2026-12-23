@@ -79573,5 +79573,890 @@
     "st": "已核实",
     "note": "配子季节性的说法来自维基百科。",
     "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3239",
+    "aid": "MAM-193",
+    "sys": "代谢",
+    "f": "比实验鼠长寿一倍多",
+    "d": "白足鼠是北美最常见的啮齿动物之一。它的体重约21克，比实验室小家鼠（约28克）还轻，但最长寿命约8年，而小家鼠只有约3.5年；它的“长寿商”（实际最长寿命与按体重预期寿命之比）为1.5，小家鼠为0.6。研究发现，白足鼠细胞的抗氧化防御更强，产生的活性氧也比小家鼠少。",
+    "h": "体型小却长寿，是研究衰老机制的理想对象。",
+    "m": "“体型越小寿命越短”——白足鼠比更重的家鼠活得更久。",
+    "w": "更强的抗氧化能力可能减少了细胞损伤。",
+    "src": [
+      [
+        "长寿的白足鼠与小家鼠的活性氧产生比较（PMC4116415）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4116415",
+        "论文"
+      ],
+      [
+        "白足鼠与小家鼠的体重、最长寿命与长寿商（American Journal of Physiology 2009，PMC2670687）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2670687/table/t1",
+        "论文"
+      ],
+      [
+        "用长寿的白足鼠属检验衰老假说（Age 2008，Springer）",
+        "https://link.springer.com/doi/10.1007/s11357-008-9059-y",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3240",
+    "aid": "MAM-193",
+    "sys": "遗传",
+    "f": "端粒短却长寿",
+    "d": "实验室小家鼠的端粒比人类长得多，而白足鼠的端粒长度接近人类范围。端粒较短却寿命较长，这一组合使白足鼠成为衰老研究的潜在模型。白足鼠属是美国数量最多的哺乳动物属，与小家鼠亲缘关系较远。",
+    "h": "它为研究端粒与衰老的关系提供了不同于家鼠的模型。",
+    "m": "“端粒越长越长寿”——白足鼠端粒短却很长寿。",
+    "w": "资料不详",
+    "src": [
+      [
+        "白足鼠作为端粒研究模型（PMC4470739）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4470739/",
+        "论文"
+      ],
+      [
+        "白足鼠的造血衰老标志物（PMC5469418）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5469418",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3241",
+    "aid": "MAM-193",
+    "sys": "感官",
+    "f": "听力老化得更慢",
+    "d": "研究者记录了白足鼠和加州白足鼠一生中的听性脑干反应，结果表明白足鼠属的长寿可能与听觉系统的衰老延迟相关，使这些物种成为纵向听力研究的有前途的对象。白足鼠还以敏捷著称。",
+    "h": "感官衰老的延迟可能与整体长寿有关。",
+    "m": "“小鼠老了都会听力下降”——白足鼠的听力衰退来得晚。",
+    "w": "资料不详",
+    "src": [
+      [
+        "两种长寿白足鼠属物种听觉衰老延迟的生理证据（PMC9613845）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9613845",
+        "论文"
+      ],
+      [
+        "白足鼠的造血衰老标志物（PMC5469418）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5469418",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3242",
+    "aid": "MAM-193",
+    "sys": "运动",
+    "f": "肌肉与体质不同于实验鼠",
+    "d": "研究者用比较表型方法对比了6月龄的白足鼠与两个品系的小家鼠，发现白足鼠的身体组成和骨骼肌功能与近交和远交的小家鼠都显著不同。研究者也指出了饲养和表型分析白足鼠种群的固有挑战，认为还需在更广年龄范围和更大样本中验证它作为衰老模型的可靠性。",
+    "h": "野生来源的物种为研究提供了更接近自然的模型。",
+    "m": "“所有小鼠的身体都差不多”——白足鼠与实验鼠差异显著。",
+    "w": "资料不详",
+    "src": [
+      [
+        "评估白足鼠作为衰老研究模型（GeroScience 2024，PMC11335981）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11335981",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3243",
+    "aid": "MAM-194",
+    "sys": "运动",
+    "f": "在土里“游泳”",
+    "d": "东部鼹像人在水下游泳一样，用一双大手在土中前进；它的前脚短而像手掌，举在头上方、掌心朝外。肩带和上臂的骨骼为肌肉提供了宽阔的附着面，使前肢力量很大。它一小时能挖4.5米，有一只一天挖了31米浅层隧道。",
+    "h": "强大的前肢让它在地下高速穿行。",
+    "m": "“鼹鼠挖洞很慢”——它一天能挖30多米。",
+    "w": "宽大的掌和强壮的肌肉提供挖掘力量。",
+    "src": [
+      [
+        "Eastern Mole 习性（密苏里州保护局）",
+        "https://mdc.mo.gov/index%2Ephp/species/eastern-mole",
+        "政府机构"
+      ],
+      [
+        "Eastern Mole（密苏里州保护局）",
+        "https://mdc.mo.gov/species/eastern-mole",
+        "政府机构"
+      ],
+      [
+        "东部鼹（密歇根大学 BioKIDS）",
+        "https://biokids.umich.edu/critters/Scalopus_aquaticus",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3244",
+    "aid": "MAM-194",
+    "sys": "感官",
+    "f": "眼睛只辨明暗",
+    "d": "东部鼹的眼睛很小，被一层皮肤覆盖，只能分辨明暗；但它的听觉、触觉和嗅觉都很敏锐，几乎无毛的尾巴对触碰也高度敏感。它有灵活的猪鼻状长吻，耳朵隐藏不见。",
+    "h": "在黑暗的地下，触觉和嗅觉比视觉更有用。",
+    "m": "“鼹鼠完全瞎”——它能分辨明暗。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Eastern Mole（密苏里州保护局）",
+        "https://mdc.mo.gov/species/eastern-mole",
+        "政府机构"
+      ],
+      [
+        "Eastern Mole（马里兰州自然资源部）",
+        "https://dnr.maryland.gov/wildlife/Pages/plants_wildlife/Eastern_Mole.aspx",
+        "政府机构"
+      ],
+      [
+        "Eastern Mole（田纳西州野生动物资源局）",
+        "https://tn.gov/twra/wildlife/mammals/small/eastern-mole.html",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3245",
+    "aid": "MAM-194",
+    "sys": "生存",
+    "f": "名叫“水生”却躲着水",
+    "d": "东部鼹的学名种加词 aquaticus 意为“水生的”，但它通常避开靠近水体的饱和土壤。它在森林、草坪、牧场和花园等地挖掘分枝隧道，只要有壤质或稍湿润的土壤即可。它的隧道分两类：一类是深而较持久的通道，用作巢穴和通往觅食点的路线；另一类是用于觅食的浅层通道；冬季隧道比夏季更深。",
+    "h": "隧道系统兼顾居住与觅食。",
+    "m": "“名字叫水生就生活在水里”——东部鼹避开水湿的土壤。",
+    "w": "过湿的土壤不易维持隧道结构，为推测。",
+    "src": [
+      [
+        "Scalopus aquaticus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Scalopus_aquaticus",
+        "大学"
+      ],
+      [
+        "东部鼹（密歇根大学 BioKIDS）",
+        "https://biokids.umich.edu/critters/Scalopus_aquaticus",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3246",
+    "aid": "MAM-194",
+    "sys": "生存",
+    "f": "独居的地下工程师",
+    "d": "每只东部鼹都有自己的隧道系统，过着独居生活；它昼夜活动，休息约3小时后再活动约5小时。它的挖掘活动能让土壤更健康，取食昆虫也有助于控制其数量。在南卡罗来纳，野外最老的雄鼹为5.2岁，雌鼹为6.2岁，雌性通常比雄性长寿。",
+    "h": "鼹鼠的挖掘改善了土壤通气和排水。",
+    "m": "“鼹鼠对草坪只有害处”——它们也能改良土壤。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Eastern Mole 习性（密苏里州保护局）",
+        "https://mdc.mo.gov/index%2Ephp/species/eastern-mole",
+        "政府机构"
+      ],
+      [
+        "Scalopus aquaticus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Scalopus_aquaticus",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3247",
+    "aid": "AVE-102",
+    "sys": "繁殖",
+    "f": "最晚筑巢的鸣禽",
+    "d": "美洲金翅雀以晚繁殖著称，可一直筑巢到9月初，是明尼苏达每年最后一批筑巢的鸣禽。它们等待夏末菊科植物（尤其是蓟）、禾草和野花的种子大量成熟；有鸟类学家注意到，其求偶通常始于蓟开花之时，等到卵孵化时，蓟的种子已可供亲鸟和雏鸟食用。",
+    "h": "繁殖时机与种子成熟期同步。",
+    "m": "“鸟都在春天繁殖”——美洲金翅雀夏末才筑巢。",
+    "w": "种子丰盛时育雏，保证食物供应。",
+    "src": [
+      [
+        "美洲金翅雀的换羽（The Condor 1977，SORA 存档）",
+        "https://sora.unm.edu/sites/default/files/journals/condor/v079n04/p0440-p0444.pdf",
+        "论文"
+      ],
+      [
+        "American Goldfinch（明尼苏达州自然资源部 Conservation Volunteer 2021）",
+        "https://dnr.state.mn.us/mcvmagazine/issues/2021/mar-apr/profile.html",
+        "政府机构"
+      ],
+      [
+        "美洲金翅雀晚繁殖（科尔比学院缅因鸟类）",
+        "https://web.colby.edu/mainebirds/?p=321",
+        "大学"
+      ],
+      [
+        "美洲金翅雀秋季鸣唱（科尔比学院缅因鸟类）",
+        "https://web.colby.edu/mainebirds/2018/08/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3248",
+    "aid": "AVE-102",
+    "sys": "代谢",
+    "f": "雏鸟也吃种子",
+    "d": "大多数北美鸣禽在繁殖期用昆虫喂雏，但美洲金翅雀主要用种子喂雏鸟，亲鸟会把种子反吐成“糊”喂给雏鸟。研究发现，这种以种子为主的食谱不适合牛鹂幼鸟：褐头牛鹂把卵产在美洲金翅雀巢中时，牛鹂雏鸟很少能存活。",
+    "h": "素食育雏意外地防御了巢寄生。",
+    "m": "“雏鸟都需要吃虫子”——金翅雀的雏鸟吃种子。",
+    "w": "牛鹂雏鸟需要高蛋白的昆虫食物。",
+    "src": [
+      [
+        "Spinus tristis（美国国家物候网络）",
+        "https://mynpn.usanpn.org/npnapps/species/Spinus/tristis",
+        "科研机构"
+      ],
+      [
+        "American Goldfinch（明尼苏达州自然资源部 Conservation Volunteer 2021）",
+        "https://dnr.state.mn.us/mcvmagazine/issues/2021/mar-apr/profile.html",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3249",
+    "aid": "AVE-102",
+    "sys": "皮肤与体色",
+    "f": "一年换两次装",
+    "d": "在卡氏雀亚科中，美洲金翅雀是唯一已知通过换羽获得两性异色繁殖羽的物种。春季它们更换全部体羽，只保留翼羽和尾羽，雄鸟从暗橄榄色变成亮黄与黑色的繁殖羽；冬季雌雄都换成暗淡的橄榄灰色。雄鸟春季长出的黄色羽毛由类胡萝卜素着色，这种色素必须从植物中获得。",
+    "h": "季节性换装让雄鸟在繁殖季更显眼。",
+    "m": "“鸟的羽色全年不变”——美洲金翅雀一年换两次装。",
+    "w": "资料不详",
+    "src": [
+      [
+        "美洲金翅雀的换羽（The Condor 1977，SORA 存档）",
+        "https://sora.unm.edu/sites/default/files/journals/condor/v079n04/p0440-p0444.pdf",
+        "论文"
+      ],
+      [
+        "美洲金翅雀秋季鸣唱（科尔比学院缅因鸟类）",
+        "https://web.colby.edu/mainebirds/2018/08/",
+        "大学"
+      ],
+      [
+        "American Goldfinch（明尼苏达州自然资源部 Conservation Volunteer 2021）",
+        "https://dnr.state.mn.us/mcvmagazine/issues/2021/mar-apr/profile.html",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3250",
+    "aid": "AVE-102",
+    "sys": "繁殖",
+    "f": "春季换羽可能推迟了繁殖",
+    "d": "换羽是一项耗能很大的活动：更换全部体羽比只换部分羽毛的代价高得多，而家朱雀等其他燕雀科鸟类在春季并不进行完整的体羽换羽。一些鸟类学家认为，美洲金翅雀在初夏可能需要时间从换羽的消耗中恢复，这或许也是它晚繁殖的原因之一。飞行时，它有典型的波浪式飞行：扇几下翅膀升高，再把翅膀收紧滑行下降。",
+    "h": "多种因素共同决定了繁殖时间。",
+    "m": "“晚繁殖只是因为等种子”——换羽代价也可能是原因。",
+    "w": "能量需在换羽和繁殖之间分配，为推测。",
+    "src": [
+      [
+        "美洲金翅雀晚繁殖（科尔比学院缅因鸟类）",
+        "https://web.colby.edu/mainebirds/?p=321",
+        "大学"
+      ],
+      [
+        "美洲金翅雀的换羽（The Condor 1977，SORA 存档）",
+        "https://sora.unm.edu/sites/default/files/journals/condor/v079n04/p0440-p0444.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3251",
+    "aid": "REP-102",
+    "sys": "皮肤与体色",
+    "f": "野生型的花纹",
+    "d": "玉米蛇的皮肤颜色和花纹由色素细胞的排列和分布产生，这些细胞含有色素或反光晶体。野生型玉米蛇通常在浅橙色底色上有深橙色的背部鞍状斑和体侧斑块，鞍状斑以黑色镶边；资料称其腹部通常为黑白相间的棋盘格。",
+    "h": "色素细胞的排列决定了蛇皮的图案。",
+    "m": "“蛇的花纹是随机的”——它由色素细胞的有序排列产生。",
+    "w": "资料不详",
+    "src": [
+      [
+        "一个基因决定蛇皮的多种花纹（日内瓦大学新闻 2025）",
+        "https://www.unige.ch/medias/en/2025/un-seul-gene-definit-les-mille-motifs-de-la-peau-de-serpent",
+        "大学"
+      ],
+      [
+        "玉米蛇白化研究（Scientific Reports 2015，Springer）",
+        "https://link.springer.com/10.1038/srep17118",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3252",
+    "aid": "REP-102",
+    "sys": "遗传",
+    "f": "白化来自一段“跳跃基因”",
+    "d": "1953年，一条来自北卡罗来纳的白化（缺黑色素）玉米蛇被纳入一个小型人工繁育种群，后续杂交表明该性状由单个隐性基因决定。研究发现，白化与 OCA2 基因中插入的一段 LTR 逆转录转座子有关。白化蛇的橙色鞍状斑镶的是白边而非黑边，表明缺乏黑色素的黑色素细胞仍能参与正常花纹的形成。",
+    "h": "人工繁育的色型变异成为研究色素遗传的宝库。",
+    "m": "“白化就是全身发白”——白化玉米蛇仍有橙红色花纹。",
+    "w": "转座子插入破坏了黑色素合成所需的基因。",
+    "src": [
+      [
+        "玉米蛇白化研究（Scientific Reports 2015，Springer）",
+        "https://link.springer.com/10.1038/srep17118",
+        "论文"
+      ],
+      [
+        "玉米蛇白化与 OCA2 基因中的逆转录转座子插入（Scientific Reports 2015，日内瓦大学）",
+        "https://access.archive-ouverte.unige.ch/access/metadata/1efb7477-3fb9-42fe-913b-583b6a03369a/download",
+        "大学"
+      ],
+      [
+        "玉米蛇白化研究摘要（日内瓦大学）",
+        "https://genev.unige.ch/publication/2488",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3253",
+    "aid": "REP-102",
+    "sys": "遗传",
+    "f": "一个基因决定条纹",
+    "d": "玉米蛇的“斑驳型”背部斑点融合或断开成较线状的图案，“条纹型”则在背部形成连续的纵条纹；两者都有一个共同特征：腹部没有棋盘格。研究发现它们是同一基因座上的两个隐性等位基因，并确认离子通道基因 CLCN2 参与花纹形成：敲除该基因的蛇呈现类似条纹型的表型。研究还表明，一种活跃的 LTR 逆转录转座子可能是推动玉米蛇性状多样化的关键因素。",
+    "h": "一个离子通道基因能影响整体花纹模式。",
+    "m": "“花纹由很多基因共同决定”——一个基因就能改变整体图案。",
+    "w": "细胞间相互作用决定色素细胞的排列。",
+    "src": [
+      [
+        "CLCN2 基因变异与玉米蛇皮肤花纹（Genome Biology 2025，PMC11948899）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11948899",
+        "论文"
+      ],
+      [
+        "一个基因决定蛇皮的多种花纹（日内瓦大学新闻 2025）",
+        "https://www.unige.ch/medias/en/2025/un-seul-gene-definit-les-mille-motifs-de-la-peau-de-serpent",
+        "大学"
+      ],
+      [
+        "日内瓦大学新闻稿 PDF",
+        "https://www.unige.ch/medias/download_file/view/3493/2723",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3254",
+    "aid": "REP-102",
+    "sys": "遗传",
+    "f": "爬行动物的发育模式物种",
+    "d": "玉米蛇是美国东南部的一种游蛇科蛇类。过去50年间，人工繁育中已分离出大量颜色和花纹突变体，使它成为研究爬行动物色彩形成过程的新模式物种。研究者认为，结合斑马鱼的研究，玉米蛇的色彩与花纹变异可用于研究脊椎动物各大类群共有的皮肤花纹生成过程。",
+    "h": "宠物繁育的变异为科学研究提供了材料。",
+    "m": "“只有实验室动物才能做遗传研究”——宠物蛇也成了模式物种。",
+    "w": "资料不详",
+    "src": [
+      [
+        "玉米蛇白化研究（Scientific Reports 2015，Springer）",
+        "https://link.springer.com/10.1038/srep17118",
+        "论文"
+      ],
+      [
+        "玉米蛇白化研究摘要（日内瓦大学）",
+        "https://genev.unige.ch/publication/2488",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3255",
+    "aid": "FIS-100",
+    "sys": "感官",
+    "f": "会反光的“珍珠眼”",
+    "d": "大眼梭鲈的英文名 walleye 来自它珍珠般的眼睛，这是由视网膜后方的反光层——“照膜”造成的，能帮助它在夜间或浑水中看清并捕食。它在低光下视力好、对强光敏感，这在很大程度上决定了它的行为：通常在黎明和黄昏到浅水捕食；白天躲进悬崖、巨石、倒木甚至茂密水草的阴影中，没有遮蔽时就退到深水。",
+    "h": "暗光视觉让它在其他捕食者看不清时出击。",
+    "m": "“鱼都在白天觅食”——大眼梭鲈偏爱在昏暗时捕猎。",
+    "w": "照膜把未被吸收的光反射回感光细胞。",
+    "src": [
+      [
+        "Walleye biology（明尼苏达州自然资源部）",
+        "https://dnr.state.mn.us/fish/walleye/biology.html",
+        "政府机构"
+      ],
+      [
+        "Walleye（维基百科）",
+        "https://en.Wikipedia.com/wiki/Walleye",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3256",
+    "aid": "FIS-100",
+    "sys": "感官",
+    "f": "在昏暗中更胜一筹",
+    "d": "大眼梭鲈大量捕食黄金鲈，后者在低光下视力不如大眼梭鲈，因此夜间很容易被捕获。用视网膜电图测定的暗视觉灵敏度显示，白天它在清水中可探测到77米以上深处的光，在浑水中约13米。当浑浊度、风浪或云层降低亮度时，它白天也会保持更活跃。",
+    "h": "利用视觉优势捕食视力较差的猎物。",
+    "m": "“深水和浑水里鱼看不见”——大眼梭鲈的暗视觉很强。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Walleye biology（明尼苏达州自然资源部）",
+        "https://dnr.state.mn.us/fish/walleye/biology.html",
+        "政府机构"
+      ],
+      [
+        "大眼梭鲈暗视觉敏感性与觅食生境（PeerJ）",
+        "https://peerj.com/reviewer-match/128136",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3257",
+    "aid": "FIS-100",
+    "sys": "感官",
+    "f": "长到6厘米才有“夜视镜”",
+    "d": "研究发现，实验所用的大眼梭鲈视网膜中都有照膜；当鱼长到约60毫米时，感光细胞开始聚成20—30个一组的“大感受器”，被认为能提高暗光下的视觉敏锐度。在实验中，大感受器的发育与浑水中摄食效率的提高有关。研究者认为，早期发育的暗视觉让大眼梭鲈能利用其他捕食者无法利用的昏暗环境。",
+    "h": "感官发育与取食生态的变化同步。",
+    "m": "“鱼一出生视觉就定型了”——大眼梭鲈的暗视觉随成长而增强。",
+    "w": "感光细胞成组聚集，放大了微弱的光信号。",
+    "src": [
+      [
+        "浊度对大眼梭鲈幼鱼摄食的影响（Transactions of the American Fisheries Society 1991）",
+        "https://informahealthcare.com/doi/abs/10.1577/1548-8659%281991%29120%3C0382%3ARBTPAD%3E2.3.CO%3B2",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3258",
+    "aid": "FIS-100",
+    "sys": "感官",
+    "f": "怕藻类浑浊胜过泥沙浑浊",
+    "d": "研究者测试了大眼梭鲈和翡翠银汉鱼在沉积物浑浊和藻类浑浊下探测对比度的能力。两种鱼在沉积物浑浊中的探测阈值都明显高于藻类浑浊：大眼梭鲈在沉积物中约为100 NTU，在藻类中约为40 NTU。结果表明，水中悬浮藻类增多时，鱼的视觉受损比泥沙增多时更严重。",
+    "h": "富营养化引起的藻华可能影响捕食者的觅食。",
+    "m": "“水浑的原因不重要”——藻类浑浊比泥沙浑浊更影响鱼的视觉。",
+    "w": "藻类对光的吸收和散射特性不同于泥沙。",
+    "src": [
+      [
+        "沉积物与藻类浊度对鱼类视觉的影响（Conservation Physiology 2018，PMC6097597）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6097597",
+        "论文"
+      ],
+      [
+        "同上（美国国家海洋和大气管理局文献库）",
+        "https://repository.library.noaa.gov/view/noaa/24298/noaa_24298_DS1.pdf",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3259",
+    "aid": "AMP-100",
+    "sys": "代谢",
+    "f": "不耐冻，只能在水下过冬",
+    "d": "北方豹蛙不耐冻结，在水中越冬。它通常在浅水池塘中繁殖，在深水潭中冬眠，越冬时埋在池底泥中。资料称，它在不会完全冻透、富含氧气的水体底部越冬，越冬地与繁殖地往往不同，二者之间可能相距1.6公里。研究者在加拿大记录到它在冰下活动的情况。",
+    "h": "选对越冬水体是它熬过冬天的关键。",
+    "m": "“青蛙冬天都冻成冰块”——北方豹蛙不耐冻，只能在水下越冬。",
+    "w": "富氧、不冻结的水体保证冬季存活。",
+    "src": [
+      [
+        "北方豹蛙冰下越冬活动观察（IRCF Reptiles & Amphibians 2014，堪萨斯大学）",
+        "https://journals.ku.edu/reptilesandamphibians/article/download/13989/12914",
+        "论文"
+      ],
+      [
+        "Northern Leopard Frog（怀俄明州狩猎与渔业局）",
+        "https://wgfd.wyo.gov/media/1470/download",
+        "政府机构"
+      ],
+      [
+        "Northern Leopard Frog（加拿大百科全书）",
+        "https://prod-front.thecanadianencyclopedia.ca/en/article/northern-leopard-frog",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3260",
+    "aid": "AMP-100",
+    "sys": "繁殖",
+    "f": "一次产下数千枚卵",
+    "d": "北方豹蛙在水温超过约10°C后开始活动，繁殖季可从3月中旬持续到7月。雌蛙每次产卵600—7500枚；它的叫声像一声低沉的鼾声后接几声咕噜。在怀俄明，北方豹蛙被认为不以蝌蚪形态越冬。",
+    "h": "大量产卵弥补了卵和蝌蚪的高死亡率。",
+    "m": "“蛙一次只产几十枚卵”——北方豹蛙可产数千枚。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Northern Leopard Frog（怀俄明州狩猎与渔业局）",
+        "https://wgfd.wyo.gov/media/1470/download",
+        "政府机构"
+      ],
+      [
+        "Northern Leopard Frog（加拿大百科全书）",
+        "https://prod-front.thecanadianencyclopedia.ca/en/article/northern-leopard-frog",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3261",
+    "aid": "AMP-100",
+    "sys": "生存",
+    "f": "曾经最常见，如今在减少",
+    "d": "北方豹蛙历史上是美国分布最广、最常见的无尾类之一，但在科罗拉多等地已持续减少：博尔德县调查的40个地点中，起初只有4处有豹蛙踪迹，到2019年已全部没有。在加拿大，落基山种群自1998年起被列为濒危，并于2021年再次确认；该种群被落基山脉与其他豹蛙隔开，分布在不同的生态环境中，具有显著的演化意义。",
+    "h": "孤立种群的保护对维持遗传多样性很重要。",
+    "m": "“常见物种不会有危险”——北方豹蛙在许多地方明显减少。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Northern Leopard Frog（怀俄明州狩猎与渔业局）",
+        "https://wgfd.wyo.gov/media/1470/download",
+        "政府机构"
+      ],
+      [
+        "Northern leopard frog（博尔德县开放空间）",
+        "https://assets.bouldercounty.gov/wp-content/uploads/2024/05/northern-leopard-frog.pdf",
+        "政府机构"
+      ],
+      [
+        "北方豹蛙落基山种群 COSEWIC 状态评估 2021（加拿大政府出版物）",
+        "https://publications.gc.ca/collections/collection_2023/eccc/CW69-14-572-2022-eng.pdf",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3262",
+    "aid": "AMP-100",
+    "sys": "皮肤与体色",
+    "f": "豹纹与两条背褶",
+    "d": "北方豹蛙成体通常6.4—11.4厘米，体色为绿色、褐色或棕褐色，背上有大而清晰的深色斑点，并有两条从眼后延伸到下背部的平行背侧褶。它主要吃昆虫、蜘蛛等小型无脊椎动物，但几乎会尝试吃任何大小合适、会动的东西，偶尔还会吃小豹蛙甚至小鸟。",
+    "h": "斑点有助于在草丛中隐蔽。",
+    "m": "“豹蛙只吃小虫”——它偶尔连小鸟也吃。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Northern Leopard Frog 资料（科罗拉多州立大学推广处）",
+        "https://extension.colostate.edu/wp-content/uploads/2024/01/Northern-Leopard-Frog-Fact-Sheet-12-29-23.pdf",
+        "大学"
+      ],
+      [
+        "Northern leopard frog（博尔德县开放空间）",
+        "https://assets.bouldercounty.gov/wp-content/uploads/2024/05/northern-leopard-frog.pdf",
+        "政府机构"
+      ],
+      [
+        "Northern Leopard Frog（加拿大百科全书）",
+        "https://prod-front.thecanadianencyclopedia.ca/en/article/northern-leopard-frog",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "食性中吃小鸟等描述来自加拿大百科全书。",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3263",
+    "aid": "INS-102",
+    "sys": "沟通",
+    "f": "十二个黑斑，雄蜻再加白斑",
+    "d": "十二斑蜻的雌雄和未成熟个体翅上都有12个深褐色斑点，成熟雄蜻在其间另有8个（有时被算作10个）白斑。它的旧名是“十斑蜻”，因为人们曾数雄性的白斑，或把靠近身体中部横跨两翅的斑点算作一个。刚羽化的年轻雄蜻外形与雌蜻相似，成熟后身体会长出可擦掉的白色蜡粉，变老时可能泛蓝。",
+    "h": "翅斑是雌雄和年龄的识别标志。",
+    "m": "“十二斑就是十二个白点”——是十二个深色斑，白斑另算。",
+    "w": "白色蜡粉可能是雄性成熟的信号，为推测。",
+    "src": [
+      [
+        "Twelve-spotted Skimmer（密苏里州保护局）",
+        "https://mdc.mo.gov/node/253711",
+        "政府机构"
+      ],
+      [
+        "Twelve-spotted Skimmer 命名（美国国家公园管理局）",
+        "https://www.nps.gov/miss/learn/nature/twelvespotted.htm",
+        "政府机构"
+      ],
+      [
+        "Confusing Summer Dragonflies（威斯康星大学密尔沃基分校野外站）",
+        "https://uwm.edu/field-station/?p=5103",
+        "大学"
+      ],
+      [
+        "Seeing Spots（加州大学农业与自然资源部 Bug Squad）",
+        "https://ucanr.edu/node/156801",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3264",
+    "aid": "INS-102",
+    "sys": "生存",
+    "f": "霸道的领地守卫",
+    "d": "雄性十二斑蜻在水边保卫小块领地以寻找配偶，对所有其他雄性蜻蜓都很有攻击性。它常停在领地内一个显眼的栖枝上，即使受惊飞走，几分钟内也常会返回原处。王蜻属被称为“典型的蜻蜓”：飞行能力强、好斗、有领地性、身体粗壮。",
+    "h": "固定栖枝便于监视领地和发现猎物。",
+    "m": "“蜻蜓到处乱飞”——雄蜻会守住固定的领地。",
+    "w": "资料不详",
+    "src": [
+      [
+        "twelve-spotted skimmer（伊利诺伊州自然资源部）",
+        "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/education/cdindex/twelvespottedskimmer.pdf",
+        "政府机构"
+      ],
+      [
+        "Twelve-spotted Skimmer（美国国家公园管理局，密西西比河国家河流与游憩区）",
+        "https://home.nps.gov/miss/learn/nature/twelvespotted.htm",
+        "政府机构"
+      ],
+      [
+        "King Skimmers 与产卵方式（威斯康星大学密尔沃基分校野外站）",
+        "https://uwm.edu/field-station/confusing-summer-dragonflies/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3265",
+    "aid": "INS-102",
+    "sys": "繁殖",
+    "f": "拍打水面产卵",
+    "d": "十二斑蜻的交配很短暂，在飞行中进行。蜻科雌蜻没有其他蜻蜓那样的产卵器，因此不是把卵插入水中，而是在飞行中用腹部末端拍击水面把卵甩出；雄蜻通常在附近“悬停护卫”。它偏爱底部有大量有机淤泥的浅池塘、湖泊和极缓的溪流。",
+    "h": "护卫雌蜻可防止其他雄性干扰。",
+    "m": "“蜻蜓都把卵产在植物里”——十二斑蜻把卵拍进水里。",
+    "w": "资料不详",
+    "src": [
+      [
+        "twelve-spotted skimmer（伊利诺伊州自然资源部）",
+        "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/education/cdindex/twelvespottedskimmer.pdf",
+        "政府机构"
+      ],
+      [
+        "King Skimmers 与产卵方式（威斯康星大学密尔沃基分校野外站）",
+        "https://uwm.edu/field-station/confusing-summer-dragonflies/",
+        "大学"
+      ],
+      [
+        "Confusing Summer Dragonflies（威斯康星大学密尔沃基分校野外站）",
+        "https://uwm.edu/field-station/?p=5103",
+        "大学"
+      ],
+      [
+        "Twelve-spotted Skimmer（美国国家公园管理局，密西西比河国家河流与游憩区）",
+        "https://home.nps.gov/miss/learn/nature/twelvespotted.htm",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3266",
+    "aid": "INS-102",
+    "sys": "运动",
+    "f": "飞得远，有的还会迁徙",
+    "d": "十二斑蜻是北美常见的蜻蜓，体长约5厘米，分布于加拿大南部和美国本土全部48州。每天飞越大片区域，可见于离湖泊和池塘或近或远的开阔田野和草原。资料称，大西洋沿岸的一些十二斑蜻会在秋季迁徙。",
+    "h": "强大的飞行能力让它能远离水源觅食。",
+    "m": "“蜻蜓只在水边活动”——十二斑蜻常远离水域。",
+    "w": "资料不详",
+    "src": [
+      [
+        "twelve-spotted skimmer（伊利诺伊州自然资源部）",
+        "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/education/cdindex/twelvespottedskimmer.pdf",
+        "政府机构"
+      ],
+      [
+        "Confusing Summer Dragonflies（威斯康星大学密尔沃基分校野外站）",
+        "https://uwm.edu/field-station/?p=5103",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3267",
+    "aid": "LEU-001",
+    "sys": "生存",
+    "f": "把蜗牛眼柄变成“毛毛虫”",
+    "d": "这种吸虫的胞蚴在琥珀螺体内发育，并向螺的触角（眼柄）伸出膨大的育囊。被感染蜗牛的触角显著肿大，里面有节律地搏动着彩色带纹的突起，使触角看起来像叶上爬动的毛毛虫，从而吸引原本不吃蜗牛的食虫鸟类来啄食。资料称，每个育囊中通常有100—250个囊蚴。",
+    "h": "模仿鸟类的食物，帮助寄生虫进入终宿主。",
+    "m": "“寄生虫都隐藏起来”——它反而让宿主变得醒目。",
+    "w": "搏动的彩色育囊模仿了毛毛虫的外观和动作。",
+    "src": [
+      [
+        "Leucochloridium paradoxum（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Leucochloridium_paradoxum",
+        "大学"
+      ],
+      [
+        "Parasite exposes snail to bird attack（Science in Poland）",
+        "https://scienceinpoland.pl/en/node/16488",
+        "媒体"
+      ],
+      [
+        "Leucochloridium paradoxum（维基百科）",
+        "https://en.wikipedia.org/wiki/Leucochloridium_paradoxum",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3268",
+    "aid": "LEU-001",
+    "sys": "神经",
+    "f": "让蜗牛待在更显眼的地方",
+    "d": "受感染的触角常被视为寄生虫操纵宿主行为的教科书例子，但此前缺乏严格证据。研究者在波兰比亚沃维耶扎国家公园的野外，比较了同一生境中受感染和未受感染琥珀螺的行为，发现带有搏动育囊的蜗牛行为明显不同：它们更多待在更暴露、光照更好、植被更高的位置，这些改变有利于寄生虫的传播。",
+    "h": "改变宿主行为提高了被鸟发现的机会。",
+    "m": "“寄生虫只改变宿主外观”——它还改变了蜗牛的行为。",
+    "w": "暴露在光亮高处的蜗牛更容易被鸟看到。",
+    "src": [
+      [
+        "彩蚴吸虫胞蚴是否操纵蜗牛宿主的行为？（Journal of Zoology 2014，弗罗茨瓦夫大学）",
+        "https://oikosistemata.yolasite.com/resources/jz-wesolowska-leucochloridiumsnail.pdf",
+        "论文"
+      ],
+      [
+        "同上摘要（巴伐利亚图书馆联合目录）",
+        "https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_journals_1508226235",
+        "论文"
+      ],
+      [
+        "同上论文信息（Peeref）",
+        "https://peeref.com/works/13036299",
+        "论文"
+      ],
+      [
+        "Parasite exposes snail to bird attack（Science in Poland）",
+        "https://scienceinpoland.pl/en/node/16488",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3269",
+    "aid": "LEU-001",
+    "sys": "繁殖",
+    "f": "在鸟肠中完成生活史",
+    "d": "成虫寄生在鸟类直肠中，以经过的消化物为食；鸦、松鸦、麻雀和雀类等多种鸟都可作为宿主。虫卵随鸟粪排出，被琥珀螺吃下后孵化为毛蚴，再发育为胞蚴；胞蚴聚集在蜗牛的肝胰腺和头足部的育囊中，许多会进入触角。资料称，这种生活史比典型吸虫更短，因为蜗牛同时充当第一和第二中间宿主。",
+    "h": "简化的生活史只需两种宿主。",
+    "m": "“吸虫都需要很多宿主”——它只需要蜗牛和鸟。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Leucochloridium paradoxum（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Leucochloridium_paradoxum",
+        "大学"
+      ],
+      [
+        "Leucochloridium paradoxum（维基百科）",
+        "https://en.wikipedia.org/wiki/Leucochloridium_paradoxum",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3270",
+    "aid": "LEU-001",
+    "sys": "生存",
+    "f": "育囊会自己“跑出来”",
+    "d": "资料称，成熟的胞蚴由许多分枝构成，遍布蜗牛血腔，可占蜗牛体重的五分之一以上；各育囊发育不同步，通常同时只有两三个成熟。育囊有时会自行从触角中脱出，并持续搏动约一小时，鸟吃下它们也会被感染。研究者发现，育囊在光照下会开始搏动，通常侵占左侧触角。",
+    "h": "育囊轮流成熟，延长了传播窗口。",
+    "m": "“育囊离开宿主就没用了”——脱出的育囊仍能感染鸟类。",
+    "w": "光照下搏动更醒目，便于吸引白天觅食的鸟。",
+    "src": [
+      [
+        "Leucochloridium paradoxum（维基百科）",
+        "https://en.wikipedia.org/wiki/Leucochloridium_paradoxum",
+        "媒体"
+      ],
+      [
+        "New Study Upholds Reputation of Classic Parasite（National Geographic 2013）",
+        "https://www.nationalgeographic.com/science/phenomena/2013/12/02/new-study-upholds-reputation-of-classic-parasite/",
+        "媒体"
+      ]
+    ],
+    "st": "待核实",
+    "note": "仅有维基百科和媒体来源。",
+    "upd": "2026-12-23"
   }
 ]

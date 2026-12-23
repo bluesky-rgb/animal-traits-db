@@ -459,6 +459,10 @@
         [
           "第100批：新增 8 种（东部花栗鼠、黑尾长耳大野兔、家朱雀、侧斑犹他蜥、美洲西鲱、美洲绿树蛙、东部天幕毛虫、奇异双身虫），32 条特点",
           true
+        ],
+        [
+          "第101批：新增 8 种（白足鼠、东部鼹、美洲金翅雀、玉米蛇、大眼梭鲈、北方豹蛙、十二斑蜻、绿带彩蚴吸虫；新增吸虫纲），32 条特点",
+          true
         ]
       ]
     },
@@ -532,7 +536,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 192,
+      "target": 194,
       "batch": 1,
       "candidates": [
         [
@@ -1302,6 +1306,14 @@
         [
           "黑尾长耳大野兔",
           "Lepus californicus"
+        ],
+        [
+          "白足鼠",
+          "Peromyscus leucopus"
+        ],
+        [
+          "东部鼹",
+          "Scalopus aquaticus"
         ]
       ]
     },
@@ -1310,7 +1322,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 101,
+      "target": 102,
       "batch": 2,
       "candidates": [
         [
@@ -1712,6 +1724,10 @@
         [
           "家朱雀",
           "Haemorhous mexicanus"
+        ],
+        [
+          "美洲金翅雀",
+          "Spinus tristis"
         ]
       ]
     },
@@ -1720,7 +1736,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 101,
+      "target": 102,
       "batch": 2,
       "candidates": [
         [
@@ -2122,6 +2138,10 @@
         [
           "侧斑犹他蜥（暂译）",
           "Uta stansburiana"
+        ],
+        [
+          "玉米蛇",
+          "Pantherophis guttatus"
         ]
       ]
     },
@@ -2135,7 +2155,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 99,
+      "target": 100,
       "batch": 3,
       "candidates": [
         [
@@ -2533,6 +2553,10 @@
         [
           "美洲西鲱",
           "Alosa sapidissima"
+        ],
+        [
+          "大眼梭鲈",
+          "Sander vitreus"
         ]
       ]
     },
@@ -2541,7 +2565,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 98,
+      "target": 99,
       "batch": 3,
       "candidates": [
         [
@@ -2935,6 +2959,10 @@
         [
           "美洲绿树蛙",
           "Dryophytes cinereus"
+        ],
+        [
+          "北方豹蛙",
+          "Lithobates pipiens"
         ]
       ]
     },
@@ -2943,7 +2971,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 101,
+      "target": 102,
       "batch": 4,
       "candidates": [
         [
@@ -3349,6 +3377,10 @@
         [
           "东部天幕毛虫",
           "Malacosoma americanum"
+        ],
+        [
+          "十二斑蜻（暂译）",
+          "Libellula pulchella"
         ]
       ]
     },
@@ -3499,9 +3531,10 @@
         "链涡虫纲（暂译）",
         "古棘头虫纲",
         "始棘头虫纲",
-        "单殖吸虫纲"
+        "单殖吸虫纲",
+        "吸虫纲"
       ],
-      "target": 100,
+      "target": 101,
       "batch": 5,
       "candidates": [
         [
@@ -3899,6 +3932,10 @@
         [
           "奇异双身虫（暂译）",
           "Diplozoon paradoxum"
+        ],
+        [
+          "绿带彩蚴吸虫（暂译）",
+          "Leucochloridium paradoxum"
         ]
       ]
     }
