@@ -507,6 +507,10 @@
         [
           "第112批：新增 8 种（阿勒格尼林鼠、南方沼泽旅鼠、暗眼灯草鹀、平滑绿蛇、岩鲈、狗鱼蛙、伊利亚裳夜蛾、阿巴拉契亚溪螯虾），32 条特点",
           true
+        ],
+        [
+          "第113批：新增 8 种（美洲水鼩、新英格兰棉尾兔、歌带鹀、锦箱龟、江鳕、蓝斑钝口螈、寡妇蜻、普通水螅），32 条特点",
+          true
         ]
       ]
     },
@@ -580,7 +584,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 216,
+      "target": 218,
       "batch": 1,
       "candidates": [
         [
@@ -1446,6 +1450,14 @@
         [
           "南方沼泽旅鼠（暂译）",
           "Synaptomys cooperi"
+        ],
+        [
+          "美洲水鼩",
+          "Sorex palustris"
+        ],
+        [
+          "新英格兰棉尾兔",
+          "Sylvilagus transitionalis"
         ]
       ]
     },
@@ -1454,7 +1466,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 113,
+      "target": 114,
       "batch": 2,
       "candidates": [
         [
@@ -1904,6 +1916,10 @@
         [
           "暗眼灯草鹀",
           "Junco hyemalis"
+        ],
+        [
+          "歌带鹀",
+          "Melospiza melodia"
         ]
       ]
     },
@@ -1912,7 +1928,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 113,
+      "target": 114,
       "batch": 2,
       "candidates": [
         [
@@ -2362,6 +2378,10 @@
         [
           "平滑绿蛇",
           "Opheodrys vernalis"
+        ],
+        [
+          "锦箱龟",
+          "Terrapene ornata"
         ]
       ]
     },
@@ -2375,7 +2395,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 111,
+      "target": 112,
       "batch": 3,
       "candidates": [
         [
@@ -2821,6 +2841,10 @@
         [
           "岩鲈",
           "Ambloplites rupestris"
+        ],
+        [
+          "江鳕",
+          "Lota lota"
         ]
       ]
     },
@@ -2829,7 +2853,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 110,
+      "target": 111,
       "batch": 3,
       "candidates": [
         [
@@ -3271,6 +3295,10 @@
         [
           "狗鱼蛙（暂译）",
           "Lithobates palustris"
+        ],
+        [
+          "蓝斑钝口螈",
+          "Ambystoma laterale"
         ]
       ]
     },
@@ -3279,7 +3307,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 113,
+      "target": 114,
       "batch": 4,
       "candidates": [
         [
@@ -3733,6 +3761,10 @@
         [
           "伊利亚裳夜蛾（暂译）",
           "Catocala ilia"
+        ],
+        [
+          "寡妇蜻（暂译）",
+          "Libellula luctuosa"
         ]
       ]
     },
@@ -3890,7 +3922,7 @@
         "多足水螅纲（暂译）",
         "游线虫纲（暂译）"
       ],
-      "target": 112,
+      "target": 113,
       "batch": 5,
       "candidates": [
         [
@@ -4336,6 +4368,10 @@
         [
           "阿巴拉契亚溪螯虾（暂译）",
           "Cambarus bartonii"
+        ],
+        [
+          "普通水螅",
+          "Hydra vulgaris"
         ]
       ]
     }

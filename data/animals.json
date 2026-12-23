@@ -25734,5 +25734,229 @@
       ]
     ],
     "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-217",
+    "cn": "美洲水鼩",
+    "alias": "",
+    "en": "American water shrew",
+    "sci": "Sorex palustris",
+    "cls": "哺乳纲",
+    "ord": "真盲缺目",
+    "fam": "鼩鼱科",
+    "range": "阿拉斯加和加拿大，南至美国北部山区；美国东部沿阿巴拉契亚山脉分布",
+    "env": "泉、湖泊和有静水潭的湍急溪流等半水生生境，很少远离水体",
+    "size": "全长约15厘米，体重12—18克",
+    "life": "资料不详",
+    "diet": "以水生昆虫为主，也吃其他无脊椎动物、小鱼和两栖动物",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Sorex palustris（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Sorex_palustris/"
+      ],
+      [
+        "Water Shrews（范德堡大学 Catania 实验室）",
+        "https://as.vanderbilt.edu/catanialab/?p=96"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-218",
+    "cn": "新英格兰棉尾兔",
+    "alias": "",
+    "en": "New England cottontail",
+    "sci": "Sylvilagus transitionalis",
+    "cls": "哺乳纲",
+    "ord": "兔形目",
+    "fam": "兔科",
+    "range": "美国新英格兰地区（已在佛蒙特州消失）",
+    "env": "早期演替的灌丛、幼林和灌木湿地等茂密灌丛生境",
+    "size": "体重约0.7—1.3千克，体长约36—48厘米",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "易危（VU）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "New England Cottontail（美国鱼类及野生动物管理局）",
+        "https://www.fws.gov/species/new-england-cottontail-sylvilagus-transitionalis"
+      ],
+      [
+        "New England Cottontail SGCN Report（缅因州内陆渔业与野生动物部）",
+        "https://www.maine.gov/ifw/wildlife/reports/pdfs/SGCN_Reports/SGCN/New%20England%20Cottontail__Sylvilagus%20transitionalis.pdf"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AVE-114",
+    "cn": "歌带鹀",
+    "alias": "",
+    "en": "Song sparrow",
+    "sci": "Melospiza melodia",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "雀鹀科",
+    "range": "北美",
+    "env": "资料不详",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Fitness correlates of song repertoire size in free-living song sparrows（American Naturalist 2005，斯沃斯莫尔学院存档）",
+        "https://core.ac.uk/download/73341546.pdf"
+      ],
+      [
+        "Song variation and learning in island populations of song sparrows（英属哥伦比亚大学学位论文）",
+        "https://open.library.ubc.ca/cIRcle/collections/831/items/1.0088012"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "REP-114",
+    "cn": "锦箱龟",
+    "alias": "",
+    "en": "Ornate box turtle",
+    "sci": "Terrapene ornata",
+    "cls": "爬行纲",
+    "ord": "龟鳖目",
+    "fam": "泽龟科",
+    "range": "美国大平原：从印第安纳西部和怀俄明东部，南至路易斯安那西南部和新墨西哥东部",
+    "env": "草原，以草本和低矮灌丛为主的开阔平原，也见于疏林、石质林间空地和原草原区的农田",
+    "size": "背甲约10—14厘米",
+    "life": "资料不详",
+    "diet": "以昆虫为主，尤其是蜣螂，也吃蚱蜢、蟋蟀、毛虫、蚯蚓、腐肉、浆果和其他果实",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Ornate Box Turtle（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/ornate-box-turtle"
+      ],
+      [
+        "Terrapene ornata（Turtles of the World，荷兰自然生物多样性中心）",
+        "https://turtles.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=8100"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "FIS-112",
+    "cn": "江鳕",
+    "alias": "",
+    "en": "Burbot",
+    "sci": "Lota lota",
+    "cls": "辐鳍鱼纲",
+    "ord": "鳕形目",
+    "fam": "江鳕科",
+    "range": "北半球亚北极地区；北美从阿拉斯加南至俄勒冈，东至新英格兰、魁北克和拉布拉多",
+    "env": "冷水的深水湖泊湖底和大河涡流处",
+    "size": "40—100厘米，1—9千克",
+    "life": "在阿拉斯加超过20岁的个体并不少见",
+    "diet": "小鱼（包括同类幼鱼）、水生昆虫，甚至小型啮齿类",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详",
+    "src": [
+      [
+        "Burbot（育空政府）",
+        "https://yukon.ca/en/burbot"
+      ],
+      [
+        "Burbot Species Profile（阿拉斯加州渔猎部）",
+        "https://www.adfg.alaska.gov/index.cfm?adfg=burbot.main"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AMP-112",
+    "cn": "蓝斑钝口螈",
+    "alias": "",
+    "en": "Blue-spotted salamander",
+    "sci": "Ambystoma laterale",
+    "cls": "两栖纲",
+    "ord": "有尾目",
+    "fam": "钝口螈科",
+    "range": "加拿大沿海诸省至新泽西北部，魁北克东南部至伊利诺伊北部和印第安纳；长岛有孤立种群",
+    "env": "林地中的临时水塘（春季水塘）和泛滥平原",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Blue-spotted Salamander（康涅狄格州能源与环境保护部）",
+        "https://portal.ct.gov/DEEP/Wildlife/Fact-Sheets/Blue-spotted-Salamander"
+      ],
+      [
+        "Blue-spotted Salamander（马萨诸塞州渔业与野生动物局）",
+        "https://www.mass.gov/info-details/blue-spotted-salamander"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "INS-114",
+    "cn": "寡妇蜻（暂译）",
+    "alias": "",
+    "en": "Widow skimmer",
+    "sci": "Libellula luctuosa",
+    "cls": "昆虫纲",
+    "ord": "蜻蜓目",
+    "fam": "蜻科",
+    "range": "北美东部，西至大平原",
+    "env": "池塘、湖泊和缓流溪流，也常远离水体出现在草地和路边",
+    "size": "体长42—50毫米",
+    "life": "资料不详",
+    "diet": "其他昆虫和多种小型动物",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Widow Skimmer（伊利诺伊州自然资源部）",
+        "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/education/cdindex/widowskimmerapdf.pdf"
+      ],
+      [
+        "Widow Skimmer（内布拉斯加大学州立博物馆）",
+        "https://unsm-ento.unl.edu/Odonata/lilu.html"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "HYD-003",
+    "cn": "普通水螅",
+    "alias": "",
+    "en": "Hydra",
+    "sci": "Hydra vulgaris",
+    "cls": "水螅纲",
+    "ord": "花裸螅目",
+    "fam": "水螅科",
+    "range": "资料不详",
+    "env": "淡水",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详",
+    "src": [
+      [
+        "Hydra: a model for stem cells, regeneration and aging（PMC4463768）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4463768"
+      ],
+      [
+        "Negligible and inducible senescence in Hydra（Int. J. Dev. Biol.）",
+        "https://ijdb.ehu.eus/article/pdf/113461dm"
+      ]
+    ],
+    "upd": "2026-12-23"
   }
 ]
