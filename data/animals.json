@@ -23718,5 +23718,229 @@
       ]
     ],
     "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-199",
+    "cn": "东部斑臭鼬",
+    "alias": "",
+    "en": "Eastern spotted skunk",
+    "sci": "Spilogale putorius",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "臭鼬科",
+    "range": "美国东部和中部，北至明尼苏达，西至怀俄明东部和科罗拉多，沿阿巴拉契亚山脉至宾夕法尼亚",
+    "env": "林地、高草草原，常偏爱多岩石的生境",
+    "size": "体型很小，不比大型树松鼠大",
+    "life": "资料不详",
+    "diet": "善于捕捉啮齿类，也会掀翻蜂巢取食蜂巢",
+    "iucn": "易危（VU）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Eastern Spotted Skunk（弗吉尼亚州野生动物资源部）",
+        "https://dwr.virginia.gov/wildlife/information/eastern-spotted-skunk/"
+      ],
+      [
+        "Spilogale putorius（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Spilogale_putorius"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-200",
+    "cn": "东部红蝠",
+    "alias": "",
+    "en": "Eastern red bat",
+    "sci": "Lasiurus borealis",
+    "cls": "哺乳纲",
+    "ord": "翼手目",
+    "fam": "蝙蝠科",
+    "range": "北美东部，秋季南迁越冬",
+    "env": "树冠枝叶间独栖",
+    "size": "全长约9.5—12.6厘米，体重约7—16克，翼展29—33厘米",
+    "life": "资料不详",
+    "diet": "昆虫，大型蛾类是重要食物",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Eastern Red Bat（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/eastern-red-bat"
+      ],
+      [
+        "Red Bat（纽约州立大学环境科学与林业学院）",
+        "https://www.esf.edu/aec/adks/mammals/red_bat.php"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AVE-105",
+    "cn": "绒啄木鸟",
+    "alias": "学名异名 Picoides pubescens",
+    "en": "Downy woodpecker",
+    "sci": "Dryobates pubescens",
+    "cls": "鸟纲",
+    "ord": "啄木鸟目",
+    "fam": "啄木鸟科",
+    "range": "从阿拉斯加和加拿大大部分地区南至墨西哥湾沿岸，避开干旱的西南部",
+    "env": "疏林、果园、公园和庭院",
+    "size": "体长约15—18厘米，北美最小的啄木鸟",
+    "life": "资料不详",
+    "diet": "以甲虫、蚂蚁、瘿蜂、毛虫等昆虫为主，浆果和种子约占四分之一",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Downy Woodpecker（马里兰州自然资源部）",
+        "https://dnr.maryland.gov/wildlife/Pages/plants_wildlife/DownyWoodpecker.aspx"
+      ],
+      [
+        "Downy Woodpecker（田纳西州野生动物资源局）",
+        "https://www.tn.gov/content/tn/twra/wildlife/birds/forest-birds/downy-woodpecker.html"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "REP-105",
+    "cn": "六线鞭尾蜥",
+    "alias": "学名异名 Cnemidophorus sexlineatus",
+    "en": "Six-lined racerunner",
+    "sci": "Aspidoscelis sexlineatus",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "美洲蜥科",
+    "range": "美国东南部和中南部，北至威斯康星和明尼苏达，并至墨西哥北部",
+    "env": "草地、沙丘、灌丛、河岸砂砾地、林缘等阳光充足的开阔地",
+    "size": "全长约15—27厘米",
+    "life": "资料不详",
+    "diet": "昆虫",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Aspidoscelis sexlineatus（美国国家物候网络）",
+        "https://mynpn.usanpn.org/npnapps/species/Aspidoscelis/sexlineatus"
+      ],
+      [
+        "Six-lined Racerunner（佐治亚大学萨凡纳河生态实验室）",
+        "https://srelherp.uga.edu/lizards/six-lined-racerunner/"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "FIS-103",
+    "cn": "黑斑刺盖太阳鱼",
+    "alias": "",
+    "en": "Black crappie",
+    "sci": "Pomoxis nigromaculatus",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲈形目",
+    "fam": "太阳鱼科",
+    "range": "美国东部大部分地区，包括圣劳伦斯河、五大湖和密西西比河流域",
+    "env": "安静、温暖、清澈的水体，多水草，底质为沙或泥",
+    "size": "常见体长约27厘米，最大约49厘米",
+    "life": "资料不详",
+    "diet": "小个体吃水生无脊椎动物，大个体主要吃小鱼",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Black crappie（美国鱼类及野生动物管理局）",
+        "https://www.fws.gov/species/black-crappie-pomoxis-nigromaculatus"
+      ],
+      [
+        "Pomoxis nigromaculatus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Pomoxis_nigromaculatus"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AMP-103",
+    "cn": "西部合唱蛙",
+    "alias": "",
+    "en": "Western chorus frog",
+    "sci": "Pseudacris triseriata",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "雨蛙科",
+    "range": "加拿大和美国",
+    "env": "林间池塘周边、湿草甸、沼泽、洼地沼泽和临时水塘",
+    "size": "体长约2.5厘米",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Western Chorus Frog（安大略自然协会）",
+        "https://ontarionature.org/programs/citizen-science/reptile-amphibian-atlas/western-chorus-frog/"
+      ],
+      [
+        "COSEWIC 西部合唱蛙评估报告 2008（加拿大政府）",
+        "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/western-chorus-frog-2008.html"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "INS-105",
+    "cn": "六斑虎甲",
+    "alias": "",
+    "en": "Six-spotted tiger beetle",
+    "sci": "Cicindela sexguttata",
+    "cls": "昆虫纲",
+    "ord": "鞘翅目",
+    "fam": "虎甲科",
+    "range": "北美东部",
+    "env": "林间小道和森林边缘",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "成虫和幼虫都捕食小型节肢动物",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Six-Spotted Tiger Beetle（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/six-spotted-tiger-beetle"
+      ],
+      [
+        "Six-Spotted Tiger Beetles（俄亥俄州立大学 BYGL）",
+        "https://bygl.osu.edu/node/1014"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "POL-001",
+    "cn": "鲟卵多足虫（暂译）",
+    "alias": "",
+    "en": "Polypodium hydriforme",
+    "sci": "Polypodium hydriforme",
+    "cls": "多足水螅纲（暂译）",
+    "ord": "Polypodiidea（中文目名资料不详）",
+    "fam": "Polypodiidae（中文科名资料不详）",
+    "range": "随宿主鲟形目鱼类分布",
+    "env": "寄生阶段生活在鲟、鳇、匙吻鲟等鱼类的卵母细胞内；自由生活阶段在淡水中",
+    "size": "资料不详",
+    "life": "卵内发育持续数年",
+    "diet": "寄生阶段吸收宿主卵黄；自由生活阶段能运动和取食",
+    "iucn": "未评估（NE）",
+    "cn_protect": "资料不详",
+    "src": [
+      [
+        "Life cycle and systematic position of Polypodium hydriforme（Raikova 1973，京都大学存档）",
+        "https://repository.kulib.kyoto-u.ac.jp/dspace/bitstream/2433/175780/1/fia020_165.pdf"
+      ],
+      [
+        "Cytomorphological peculiarities of Polypodium hydriforme（JMBA 2008）",
+        "https://doi.org/10.1017%2FS0025315408002737"
+      ]
+    ],
+    "upd": "2026-12-23"
   }
 ]

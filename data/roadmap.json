@@ -471,6 +471,10 @@
         [
           "第103批：新增 8 种（美洲红松鼠、长尾鼬、白胸䴓、地鼠蛇、长吻雀鳝、科普灰树蛙、惜古比天蚕蛾、鲑亨氏粘孢虫；新增粘孢子纲），32 条特点",
           true
+        ],
+        [
+          "第104批：新增 8 种（东部斑臭鼬、东部红蝠、绒啄木鸟、六线鞭尾蜥、黑斑刺盖太阳鱼、西部合唱蛙、六斑虎甲、鲟卵多足虫；新增多足水螅纲），32 条特点",
+          true
         ]
       ]
     },
@@ -544,7 +548,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 198,
+      "target": 200,
       "batch": 1,
       "candidates": [
         [
@@ -1338,6 +1342,14 @@
         [
           "长尾鼬",
           "Neogale frenata"
+        ],
+        [
+          "东部斑臭鼬",
+          "Spilogale putorius"
+        ],
+        [
+          "东部红蝠",
+          "Lasiurus borealis"
         ]
       ]
     },
@@ -1346,7 +1358,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 104,
+      "target": 105,
       "batch": 2,
       "candidates": [
         [
@@ -1760,6 +1772,10 @@
         [
           "白胸䴓",
           "Sitta carolinensis"
+        ],
+        [
+          "绒啄木鸟",
+          "Dryobates pubescens"
         ]
       ]
     },
@@ -1768,7 +1784,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 104,
+      "target": 105,
       "batch": 2,
       "candidates": [
         [
@@ -2182,6 +2198,10 @@
         [
           "地鼠蛇",
           "Pituophis catenifer"
+        ],
+        [
+          "六线鞭尾蜥",
+          "Aspidoscelis sexlineatus"
         ]
       ]
     },
@@ -2195,7 +2215,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 102,
+      "target": 103,
       "batch": 3,
       "candidates": [
         [
@@ -2605,6 +2625,10 @@
         [
           "长吻雀鳝",
           "Lepisosteus osseus"
+        ],
+        [
+          "黑斑刺盖太阳鱼",
+          "Pomoxis nigromaculatus"
         ]
       ]
     },
@@ -2613,7 +2637,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 101,
+      "target": 102,
       "batch": 3,
       "candidates": [
         [
@@ -3019,6 +3043,10 @@
         [
           "科普灰树蛙",
           "Dryophytes chrysoscelis"
+        ],
+        [
+          "西部合唱蛙",
+          "Pseudacris triseriata"
         ]
       ]
     },
@@ -3027,7 +3055,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 104,
+      "target": 105,
       "batch": 4,
       "candidates": [
         [
@@ -3445,6 +3473,10 @@
         [
           "惜古比天蚕蛾",
           "Hyalophora cecropia"
+        ],
+        [
+          "六斑虎甲",
+          "Cicindela sexguttata"
         ]
       ]
     },
@@ -3598,9 +3630,10 @@
         "单殖吸虫纲",
         "吸虫纲",
         "绦虫纲",
-        "粘孢子纲"
+        "粘孢子纲",
+        "多足水螅纲（暂译）"
       ],
-      "target": 103,
+      "target": 104,
       "batch": 5,
       "candidates": [
         [
@@ -4010,6 +4043,10 @@
         [
           "鲑亨氏粘孢虫（暂译）",
           "Henneguya salminicola"
+        ],
+        [
+          "鲟卵多足虫（暂译）",
+          "Polypodium hydriforme"
         ]
       ]
     }
