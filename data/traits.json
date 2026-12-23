@@ -95413,5 +95413,885 @@
     "st": "已核实",
     "note": "",
     "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3783",
+    "aid": "MAM-227",
+    "sys": "运动",
+    "f": "雪下的土“香肠”",
+    "d": "北方囊鼠不冬眠，冬季在积雪中挖隧道，并用挖出的土填满这些雪洞。春天雪化后，这些蠕虫状的土柱——称为“蛇形丘”——留在地面，纵横交错地遍布山地草甸，成为囊鼠活动的普遍证据。动物多样性网资料称，它也会在雪洞内衬上泥土。",
+    "h": "把土塞进雪洞，省去把土运到地面的力气，为推测。",
+    "m": "“小型啮齿类冬天都冬眠”——北方囊鼠在雪下挖洞。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Pocket Gopher（美国国家公园管理局，黄石）",
+        "https://www.nps.gov/yell/learn/nature/pocket-gopher.htm",
+        "政府机构"
+      ],
+      [
+        "Northern pocket gopher（科罗拉多大学博尔德分校）",
+        "https://www.colorado.edu/asmagazine-archive/node/509",
+        "大学"
+      ],
+      [
+        "Thomomys talpoides（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Thomomys_talpoides/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3784",
+    "aid": "MAM-227",
+    "sys": "运动",
+    "f": "两层的地下迷宫",
+    "d": "北方囊鼠构筑复杂的隧道网络，一只个体可挖出长达150米的隧道。隧道分两层：上层离地面20—45厘米，主要用于堆放粪便；下层可深达2米，用作巢和储粮处。隧道平时用土堵住，天气好时才打开通风。",
+    "h": "封闭的隧道帮助保持温湿度并阻挡捕食者，为推测。",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Thomomys talpoides（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Thomomys_talpoides/",
+        "大学"
+      ],
+      [
+        "Northern pocket gopher（科罗拉多大学博尔德分校）",
+        "https://www.colorado.edu/asmagazine-archive/node/509",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3785",
+    "aid": "MAM-227",
+    "sys": "代谢",
+    "f": "脸颊外的“口袋”",
+    "d": "囊鼠因脸颊外侧带毛衬里的颊囊而得名，用颊囊把食物和巢材运进洞穴。关于颊囊是否也用来运土，资料说法不一：明尼苏达资料称只运食物不运土。它们把食物运到地下储藏处；黄石的灰熊有时会挖开这些储藏处，连同不知情的囊鼠一起吃掉。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Northern Pocket Gopher（蒙大拿野外指南）",
+        "https://fieldguide.mt.gov/detail_AMAFC01040.aspx",
+        "政府机构"
+      ],
+      [
+        "Pocket gophers fact sheet（明尼苏达大学，1981）",
+        "https://conservancy.umn.edu/server/api/core/bitstreams/f91357f1-b272-443e-b017-da8f138f88c1/content",
+        "大学"
+      ],
+      [
+        "Pocket Gopher 储粮（美国国家公园管理局，黄石）",
+        "https://home.nps.gov/yell/learn/nature/pocket-gopher.htm",
+        "政府机构"
+      ],
+      [
+        "Pocket gophers（华盛顿州鱼类与野生动物部）",
+        "https://wdfw.wa.gov/node/85607",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3786",
+    "aid": "MAM-227",
+    "sys": "运动",
+    "f": "能在隧道里掉头",
+    "d": "北方囊鼠颌、颈、前臂和肩部的肌肉发达，看起来很结实；狭窄的臀部和松弛的皮肤让它能在隧道中掉头180度。它的眼睛和耳朵很小，前爪长而锋利，用于挖掘。它是分布范围最广、栖息生境最多样的囊鼠。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Northern Pocket Gopher（蒙大拿野外指南）",
+        "https://fieldguide.mt.gov/detail_AMAFC01040.aspx",
+        "政府机构"
+      ],
+      [
+        "Pocket Gopher（美国国家公园管理局，黄石）",
+        "https://www.nps.gov/yell/learn/nature/pocket-gopher.htm",
+        "政府机构"
+      ],
+      [
+        "Thomomys talpoides（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Thomomys_talpoides/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3787",
+    "aid": "MAM-228",
+    "sys": "遗传",
+    "f": "白令陆桥的孑遗",
+    "d": "领鼠兔是阿拉斯加唯一的鼠兔。它是“白令孑遗”物种，在未被冰川覆盖的白令陆桥地区演化而来，在末次冰盛期期间存活于育空和阿拉斯加。鼠兔祖先在中新世经白令陆桥到达北美，阿拉斯加多地发现过鼠兔化石和粪便化石。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Pikas（阿拉斯加州渔猎部）",
+        "https://newsrelease.adfg.alaska.gov/static/education/wns/pikas.pdf",
+        "政府机构"
+      ],
+      [
+        "Collared Pika COSEWIC 评估 2011（加拿大政府）",
+        "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/collared-pika-ochotona-collaris-2011.html",
+        "政府机构"
+      ],
+      [
+        "Results of the 2009–2025 Field Surveys for Collared Pika in the Yukon（育空政府）",
+        "https://open.yukon.ca/information/833cbbbd-9e9c-4723-9069-29249275c35d/resource/95d135ce-d035-4710-a1bf-7c64b50b6e4e/download/env-results-2009-2025-field-surveys-collared-pika-yukon-summary.pdf",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3788",
+    "aid": "MAM-228",
+    "sys": "代谢",
+    "f": "两套菜单：现吃与过冬",
+    "d": "领鼠兔生活在林线以上却不冬眠。夏季它收集两种食物：一种立即吃掉，另一种储存在碎石间的“干草堆”中供冬季食用。",
+    "h": "储存干草让它在漫长冬季也能进食。",
+    "m": "“高山小兽都冬眠”——领鼠兔靠干草过冬。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Collared Pika（育空保护数据中心，iNaturalist）",
+        "https://inaturalist.ca/guide_taxa/517763",
+        "媒体"
+      ]
+    ],
+    "st": "待核实",
+    "note": "来源为育空保护数据中心在 iNaturalist 上的文本，待补充原始来源。",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3789",
+    "aid": "MAM-228",
+    "sys": "生存",
+    "f": "气候变化的“晴雨表”",
+    "d": "领鼠兔是适应寒冷的高山哺乳动物，对气候变化高度敏感，在加拿大《濒危物种法》中被列为“特别关注”物种，主要威胁是气候变化。它依赖稳定的积雪，同时对深厚积雪和晚融雪敏感；树木和灌木向高山侵占也可能减少适宜生境。约一半的全球种群在加拿大，主要在育空。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Results of the 2009–2025 Field Surveys for Collared Pika in the Yukon（育空政府）",
+        "https://open.yukon.ca/information/833cbbbd-9e9c-4723-9069-29249275c35d/resource/95d135ce-d035-4710-a1bf-7c64b50b6e4e/download/env-results-2009-2025-field-surveys-collared-pika-yukon-summary.pdf",
+        "政府机构"
+      ],
+      [
+        "Pikas（阿拉斯加州渔猎部）",
+        "https://newsrelease.adfg.alaska.gov/static/education/wns/pikas.pdf",
+        "政府机构"
+      ],
+      [
+        "Collared Pika（育空政府）",
+        "https://yukon.ca/en/collared-pika",
+        "政府机构"
+      ],
+      [
+        "Collared Pika management plan 2023（加拿大政府）",
+        "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/management-plans/collared-pika-2023.html",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3790",
+    "aid": "MAM-228",
+    "sys": "沟通",
+    "f": "碎石坡上的“咩咩”叫",
+    "d": "领鼠兔是兔类的小型近亲，其咩咩般的叫声为前往育空岩石高山地区的徒步者所熟知。爱达荷大学的研究在阿拉斯加三个气候梯度不同的地区，于鼠兔洞穴中放置温度记录器，考察气候如何影响鼠兔的分布和行为。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Collared Pika（育空保护数据中心，iNaturalist）",
+        "https://inaturalist.ca/guide_taxa/517763",
+        "媒体"
+      ],
+      [
+        "How climate influences occupancy and behavior of pikas in Alaska（爱达荷大学学位论文）",
+        "https://objects.lib.uidaho.edu/etd/pdf/Harrison_idaho_0089N_12729.pdf",
+        "大学"
+      ]
+    ],
+    "st": "待核实",
+    "note": "叫声描述来源为 iNaturalist 文本，待补充原始来源。",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3791",
+    "aid": "AVE-119",
+    "sys": "运动",
+    "f": "在溪底行走的鸣禽",
+    "d": "美洲河乌是北美唯一真正水生的鸣禽。它最惊人的本领是游泳、潜水，甚至沿溪底在水下行走来觅食，通常在水下停留5—15秒，在卵石、落叶和木屑下寻找水生昆虫。1959年有研究者把河乌放进水力实验室的水槽中，专门研究它的水下运动。",
+    "h": "资料不详",
+    "m": "“鸣禽不会潜水”——河乌能在溪底行走。",
+    "w": "资料不详",
+    "src": [
+      [
+        "American Dipper（美国国家公园管理局，克拉马斯监测网络）",
+        "https://www.nps.gov/articles/000/klmn_american-dipper.htm",
+        "政府机构"
+      ],
+      [
+        "American Dipper 生活史（康奈尔鸟类学实验室）",
+        "https://www.allaboutbirds.org/guide/American_Dipper/food",
+        "大学"
+      ],
+      [
+        "Locomotion and other behavior of the dipper（Condor 1959）",
+        "https://sora.unm.edu/sites/default/files/journals/condor/v061n01/p0004-p0017.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3792",
+    "aid": "AVE-119",
+    "sys": "感官",
+    "f": "白色的“第三眼睑”",
+    "d": "美洲河乌的瞬膜（第三眼睑）呈白色，眨眼时从远处就能看见；它可能在水下工作时覆盖眼球，也被认为能在对抗强劲水流时保护眼睛。它的羽毛比鸫和鹪鹩更厚更密，是适应水生生活的特征之一。",
+    "h": "瞬膜既保护眼睛，也可能是视觉信号。",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Animal Life in the Yosemite: American Dipper（美国国家公园管理局历史出版物）",
+        "https://npshistory.com/publications/yose/grinnell-storer/birds174.htm",
+        "政府机构"
+      ],
+      [
+        "Animal Life in the Yosemite（美国国家公园管理局）",
+        "https://www.nps.gov/parkhistory/online_books/grpo/birds174.htm",
+        "政府机构"
+      ],
+      [
+        "American Dipper（加州大学欧文分校 Avise 鸟类图集）",
+        "https://avise-birds.bio.uci.edu/passeriformes/cinclidae/cinclus_mexicanus/index.html",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3793",
+    "aid": "AVE-119",
+    "sys": "沟通",
+    "f": "不停地“蹲起”",
+    "d": "美洲河乌最显著的行为之一是身体频繁地上下蹲起，它的英文名“dipper”正由此而来。它全年都会唱歌，在冬季可能比夏季唱得更频繁，即使在内华达山脉严冬也能在有开阔水面的地方生活。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Animal Life in the Yosemite（美国国家公园管理局）",
+        "https://www.nps.gov/parkhistory/online_books/grpo/birds174.htm",
+        "政府机构"
+      ],
+      [
+        "Animal Life in the Yosemite: American Dipper（美国国家公园管理局历史出版物）",
+        "https://npshistory.com/publications/yose/grinnell-storer/birds174.htm",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3794",
+    "aid": "AVE-119",
+    "sys": "繁殖",
+    "f": "入口朝向水面的苔藓巢",
+    "d": "美洲河乌在难以接近、几乎垂直的表面筑巢，常在湍急的水流上方，典型巢址是瀑布后的岩架。巢是两层结构的圆顶或球形，入口总是朝向水面；外壳主要由溪边苔藓构成。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "American Dipper 生活史（康奈尔鸟类学实验室）",
+        "https://www.allaboutbirds.org/guide/American_Dipper/food",
+        "大学"
+      ],
+      [
+        "American Dipper（加州大学欧文分校 Avise 鸟类图集）",
+        "https://avise-birds.bio.uci.edu/passeriformes/cinclidae/cinclus_mexicanus/index.html",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3795",
+    "aid": "REP-119",
+    "sys": "防御",
+    "f": "断尾的代价",
+    "d": "南方鳄蜥被攻击或抓住时会迅速断尾，扭动的断尾能分散捕食者注意力。断尾会再生，但通常不如原来完美；断尾和再生耗能很大，研究显示再生期间繁殖适合度和存活率都会下降，甚至可能错过一个繁殖季。受威胁时它还会张大嘴露出牙齿，被抓住时用力咬并排泄。",
+    "h": "断尾是用能量换性命的交易。",
+    "m": "“断尾对蜥蜴没影响”——再生期间繁殖和存活都会下降。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Southern Alligator Lizard: Behavior（圣地亚哥动物园野生动物联盟）",
+        "https://ielc.libguides.com/sdzg/factsheets/southernalligatorlizard/behavior",
+        "动物园/水族馆"
+      ],
+      [
+        "Southern Alligator Lizard（美国国家公园管理局，海峡群岛）",
+        "https://www.nps.gov/places/southern-alligator-lizard.htm",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3796",
+    "aid": "REP-119",
+    "sys": "运动",
+    "f": "会缠握的尾巴",
+    "d": "南方鳄蜥的尾巴约为身体的两倍长，略具缠握能力，帮助它在攀爬时抓住树枝，因此常能在树干下部和灌丛中看到它。它也善于游泳，以蛇形摆动而非“狗刨”的方式游动。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Southern Alligator Lizard: Behavior（圣地亚哥动物园野生动物联盟）",
+        "https://ielc.libguides.com/sdzg/factsheets/southernalligatorlizard/behavior",
+        "动物园/水族馆"
+      ],
+      [
+        "Elgaria multicarinata（华盛顿州鱼类与野生动物部）",
+        "https://wdfw.wa.gov/species-habitats/species/elgaria-multicarinata",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3797",
+    "aid": "REP-119",
+    "sys": "繁殖",
+    "f": "一季产多窝",
+    "d": "南方鳄蜥在早春交配，雌蜥每窝产5—20枚卵，每季约产3窝，卵约50—55天孵化。有报道称多只雌蜥共用产卵地点。不同地区的种群在产卵窝数上差异显著。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Southern Alligator Lizard: Reproduction（圣地亚哥动物园野生动物联盟）",
+        "https://ielc.libguides.com/sdzg/factsheets/southernalligatorlizard/reproduction",
+        "动物园/水族馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3798",
+    "aid": "REP-119",
+    "sys": "感官",
+    "f": "黄眼与分叉的舌",
+    "d": "南方鳄蜥有黄色的眼睛（北方鳄蜥为深色眼睛），舌尖略分叉，有助于收集空气中的气味，并把气味送到口腔顶部的嗅觉器官。在华盛顿州，北方和南方鳄蜥是仅有的具有方形鳞片和体侧皮褶的蜥蜴。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Southern Alligator Lizard: Characteristics（圣地亚哥动物园野生动物联盟）",
+        "https://ielc.libguides.com/sdzg/factsheets/southernalligatorlizard/characteristics",
+        "动物园/水族馆"
+      ],
+      [
+        "Elgaria multicarinata（华盛顿州鱼类与野生动物部）",
+        "https://wdfw.wa.gov/species-habitats/species/elgaria-multicarinata",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3799",
+    "aid": "FIS-117",
+    "sys": "感官",
+    "f": "眼睛像月亮一样反光",
+    "d": "月眼鱼的眼睛很大，在人工光照下，眼睛背部的反光层（照膜）会反射出银白色的光，“mooneye”（月亮眼）之名由此而来。它的眼睛比近亲金眼鱼相对更大，虹膜银色，只带一丝金色。它常在傍晚和夜间于水面捕食落水的飞虫。",
+    "h": "反光层可能帮助它在弱光下捕食，为推测。",
+    "m": "资料不详",
+    "w": "照膜把穿过视网膜的光再反射回去一次。",
+    "src": [
+      [
+        "Hiodon tergisus（荷兰自然生物多样性中心 Mormyridae 数据库）",
+        "https://mormyridae.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=113208",
+        "科研机构"
+      ],
+      [
+        "Mooneye（密苏里州保护局）",
+        "https://mdc.mo.gov/index%2Ephp/node/219067",
+        "政府机构"
+      ],
+      [
+        "Hiodon tergisus（生命之树网 Tree of Life）",
+        "https://tolweb.org/Hiodon_tergisus",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3800",
+    "aid": "FIS-117",
+    "sys": "代谢",
+    "f": "嘴里到处是牙",
+    "d": "月眼鱼和近亲金眼鱼都是银色、侧扁的鱼，颌、口腔顶部和舌头上都有明显的牙齿，腹部中线有一条肉质的棱。属名 Hiodon 在希腊语中意为“有齿的舌骨”。成鱼主要吃陆生和水生昆虫，尤其是蜉蝣；幼鱼吃桡足类、水蚤和小型昆虫幼虫。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Mooneye（密苏里州保护局）",
+        "https://mdc.mo.gov/index%2Ephp/node/219067",
+        "政府机构"
+      ],
+      [
+        "Mooneye（明尼苏达大学）",
+        "https://academics.cehd.umn.edu/hatch/research/fish/fishes/mooneye.html",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3801",
+    "aid": "FIS-117",
+    "sys": "生存",
+    "f": "只爱清水",
+    "d": "月眼鱼偏爱清澈的湖泊、池塘和河流，对淤泥和浑浊水体耐受性低，因此农业、城市化和工业化可能对它不利，污染加剧也被认为是种群下降的原因之一。在五大湖，它多在离岸约1.6公里以内、深度不超过10米的水域。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Mooneye（密歇根州立大学密歇根自然特征清单）",
+        "https://mnfi.anr.msu.edu/species/description/11278/mooneye",
+        "大学"
+      ],
+      [
+        "Hiodon tergisus（生命之树网 Tree of Life）",
+        "https://tolweb.org/Hiodon_tergisus",
+        "科研机构"
+      ],
+      [
+        "Mooneye（安大略省政府）",
+        "https://ontario.ca/page/mooneye",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3802",
+    "aid": "FIS-117",
+    "sys": "遗传",
+    "f": "古老的骨舌鱼类",
+    "d": "月眼鱼属于骨舌鱼总目，是该类群中体形最像鲱鱼的种类之一。月眼鱼属现存只有两个种，都分布在北美内陆淡水中。它可活到11岁，3—5岁性成熟。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Hiodon tergisus（荷兰自然生物多样性中心 Mormyridae 数据库）",
+        "https://mormyridae.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=113208",
+        "科研机构"
+      ],
+      [
+        "Hiodon tergisus（生命之树网 Tree of Life）",
+        "https://tolweb.org/Hiodon_tergisus",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3803",
+    "aid": "AMP-117",
+    "sys": "皮肤与体色",
+    "f": "小头小嘴",
+    "d": "小口钝口螈头部和嘴都很小，吻短而窄，下颌突出。体色通常为深灰至黑色或深褐色，身体、四肢和尾巴可能带有不规则的褐色、灰蓝色或灰色小斑，体侧有像地衣一样的灰色斑纹。与伊利诺伊其他钝口螈只有一排上颌齿不同，它有2—3排上颌齿。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Small-Mouthed Salamander（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/small-mouthed-salamander",
+        "政府机构"
+      ],
+      [
+        "Small-mouthed Salamander（伊利诺伊自然历史调查所）",
+        "https://herpetology.inhs.illinois.edu/resources/species-lists/ilspecies/small-mouthed-salamander/",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3804",
+    "aid": "AMP-117",
+    "sys": "繁殖",
+    "f": "把卵分成小团",
+    "d": "雌螈每年产卵约300—900枚，以每团3—30枚的松散小团形式附着在水中的树枝或植物上；它甚至被发现在蓄水池中产卵。有些个体也在溪流中繁殖。卵3—8周孵化，幼螈第二年长到繁殖大小。它比许多其他蝾螈能利用更多样的繁殖水体，只要水中没有鱼。",
+    "h": "分散的小卵团降低了整窝被吃掉的风险，为推测。",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Ambystoma texanum（AmphibiaWeb，加州大学伯克利分校）",
+        "https://amphibiaweb.org/species/3849",
+        "大学"
+      ],
+      [
+        "小口钝口螈（密歇根大学 BioKIDS）",
+        "https://www.biokids.umich.edu/critters/Ambystoma_texanum",
+        "大学"
+      ],
+      [
+        "Small-mouthed Salamander（伊利诺伊自然历史调查所）",
+        "https://herpetology.inhs.illinois.edu/resources/species-lists/ilspecies/small-mouthed-salamander/",
+        "科研机构"
+      ],
+      [
+        "small-mouthed salamander（伊利诺伊州自然资源部）",
+        "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/education/cdindex/smallmouthedsalamander.pdf",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3805",
+    "aid": "AMP-117",
+    "sys": "防御",
+    "f": "尾巴上的腺体",
+    "d": "小口钝口螈尾巴上方有腺体，能分泌味道不好或有毒的物质。它生性隐秘，常躲在石块、腐木、落叶堆下或土洞里，有时住在鼹鼠和螯虾的洞穴中，因此虽然可能很常见却很少被看到。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "小口钝口螈（密歇根大学 BioKIDS）",
+        "https://www.biokids.umich.edu/critters/Ambystoma_texanum",
+        "大学"
+      ],
+      [
+        "Small-Mouthed Salamander 习性（密苏里州保护局）",
+        "https://mdc.mo.gov/node/219687",
+        "政府机构"
+      ],
+      [
+        "Small-Mouthed Salamander（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/small-mouthed-salamander",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3806",
+    "aid": "AMP-117",
+    "sys": "遗传",
+    "f": "与近亲杂交",
+    "d": "小口钝口螈会与其他钝口螈杂交，在密歇根以与蓝斑钝口螈的杂交最常见，也有与杰斐逊钝口螈等的组合。它在密歇根被列为州濒危物种。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Ambystoma texanum（密歇根州立大学密歇根自然特征清单）",
+        "https://mnfi.anr.msu.edu/abstracts/zoology/Ambystoma_texanum.pdf",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3807",
+    "aid": "INS-119",
+    "sys": "繁殖",
+    "f": "像鹿角一样的大颚",
+    "d": "雄性麋鹿锹甲的上颚巨大如鹿角，可能与头部和胸部加起来一样长，内缘有小的分叉齿；雌虫头部较窄、上颚小得多。种加词 elaphus 来自希腊语的“鹿”，而不是“象”。雄虫在初夏的腐木上用大颚互相搏斗，争夺最佳交配地点——雌虫取食或产卵的地方。",
+    "h": "大颚是雄性竞争交配权的武器。",
+    "m": "“锹甲的大颚是用来夹人的”——主要用来和其他雄虫打斗。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Lucanus elaphus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Lucanus_elaphus",
+        "大学"
+      ],
+      [
+        "Giant Stag Beetle（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/giant-stag-beetle-elk-stag-beetle",
+        "政府机构"
+      ],
+      [
+        "Giant stag beetle 习性（密苏里州保护局）",
+        "https://mdc.mo.gov/node/253741",
+        "政府机构"
+      ],
+      [
+        "Stag Beetles（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/stag-beetles",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3808",
+    "aid": "INS-119",
+    "sys": "代谢",
+    "f": "在腐木里长大",
+    "d": "雌虫把卵产在潮湿腐烂倒木的裂缝中。幼虫是C形的白色蛴螬，吃腐朽的木材和其中的汁液，至少要一年才能发育成熟；克莱姆森资料称，锹甲一生的大部分时间（3—5年）都以幼虫形态在腐木中度过。幼虫是重要的枯木分解者，帮助清理森林、改良土壤。",
+    "h": "分解枯木让养分回到森林土壤中。",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Giant Stag Beetle（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/giant-stag-beetle-elk-stag-beetle",
+        "政府机构"
+      ],
+      [
+        "Stag Beetles（克莱姆森大学家庭与园艺信息中心）",
+        "https://hgic.clemson.edu/stag-beetles/",
+        "大学"
+      ],
+      [
+        "Stag Beetles（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/stag-beetles",
+        "政府机构"
+      ],
+      [
+        "Stag Beetles（肯塔基大学昆虫系）",
+        "https://www.uky.edu/Ag/CritterFiles/casefile/insects/beetles/stag/stag.htm",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3809",
+    "aid": "INS-119",
+    "sys": "生存",
+    "f": "成虫只活几个月",
+    "d": "麋鹿锹甲的成虫只活几个月，靠吸食植物汁液、腐烂水果，或许还有蚜虫蜜露维持生命。成虫有时会被夜间灯光吸引。虽然它看起来又大又笨重，但能够飞行。",
+    "h": "资料不详",
+    "m": "“这么大的甲虫不会飞”——它能飞。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Giant stag beetle 习性（密苏里州保护局）",
+        "https://mdc.mo.gov/node/253741",
+        "政府机构"
+      ],
+      [
+        "Stag beetle（得州农工大学常见昆虫野外指南）",
+        "https://texasinsects.tamu.edu/stag-beetle/",
+        "大学"
+      ],
+      [
+        "Stag Beetles（克莱姆森大学家庭与园艺信息中心）",
+        "https://hgic.clemson.edu/stag-beetles/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3810",
+    "aid": "INS-119",
+    "sys": "生存",
+    "f": "无害的益虫",
+    "d": "锹甲雄虫的大颚主要用于与其他雄虫打斗，一般不咬人；它们不被视为害虫，而是帮助分解森林枯木的益虫。浣熊和啄木鸟会在腐木中翻找锹甲幼虫来吃。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Stag Beetles（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/stag-beetles",
+        "政府机构"
+      ],
+      [
+        "Stag Beetles（肯塔基大学昆虫系）",
+        "https://www.uky.edu/Ag/CritterFiles/casefile/insects/beetles/stag/stag.htm",
+        "大学"
+      ],
+      [
+        "Stag Beetles (Lucanids)（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/stag-beetles-lucanids",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3811",
+    "aid": "ANN-005",
+    "sys": "运动",
+    "f": "头尾互换与螺旋逃跑",
+    "d": "夹杂带丝蚓有两种特殊的逃跑行为：触碰前端时，它通过一套固定的弯曲动作把头尾位置对调，新孵出的幼体约需0.4秒、幼体和成体约0.6秒；触碰尾部时，它会以螺旋（开瓶器式）方式快速游走。这两种行为都是在缺乏摩擦或遮蔽的光滑表面上对触碰的反应。",
+    "h": "根据被碰的部位选择不同的逃跑方式。",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Helical swimming and body reversal behaviors in Lumbriculus variegatus（Drewes 1999，日本国立环境研究所文献库）",
+        "https://www.nies.go.jp/chiiki1/protoz/refere/id6999/6669.htm",
+        "科研机构"
+      ],
+      [
+        "Bioassays with the annelid Lumbriculus variegatus（缅因大学普雷斯克岛分校）",
+        "https://docs.google.com/document/d/10HmL3eAG_QL1uxXYft8bOlW1GiMKnjJ5caCfmMazUAA/export?format=pdf",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3812",
+    "aid": "ANN-005",
+    "sys": "再生",
+    "f": "每一节都能长成新个体",
+    "d": "夹杂带丝蚓是一种无性繁殖、能再生的碎屑食性蠕虫。资料称成体约有150—250个体节，每一节分离后都有可能再生成新个体；在许多种群中这是主要的繁殖方式，性成熟个体极为罕见。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Lumbriculus variegatus as an in vivo model for education（斯旺西大学）",
+        "https://cronfa.swansea.ac.uk/Record/cronfa70318/Download/70318__35419__34da53eaa7e44c47ba5b5ee56383dcbe.pdf",
+        "大学"
+      ],
+      [
+        "Lumbriculus variegatus（Earthpedia）",
+        "https://earthpedia.earth.com/animal-encyclopedia/annelida/lumbriculidae/lumbriculus-variegatus",
+        "媒体"
+      ]
+    ],
+    "st": "待核实",
+    "note": "“每节都能再生”的细节仅见于媒体来源，待补充原始文献。",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3813",
+    "aid": "ANN-005",
+    "sys": "神经",
+    "f": "教学与毒理学的模型",
+    "d": "由于其头尾互换和螺旋游泳行为刻板且容易计数，夹杂带丝蚓被用作替代脊椎动物的教学模型，让学生观察药物对行为的影响。它也被广泛用于评估有毒污染物的影响：缅因大学的实验发现，随着硫酸铜浓度升高，蠕虫的逃跑行为次数减少。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Lumbriculus variegatus as an in vivo model for education（斯旺西大学）",
+        "https://cronfa.swansea.ac.uk/Record/cronfa70318/Download/70318__35419__34da53eaa7e44c47ba5b5ee56383dcbe.pdf",
+        "大学"
+      ],
+      [
+        "Bioassays with the annelid Lumbriculus variegatus（缅因大学普雷斯克岛分校）",
+        "https://docs.google.com/document/d/10HmL3eAG_QL1uxXYft8bOlW1GiMKnjJ5caCfmMazUAA/export?format=pdf",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3814",
+    "aid": "ANN-005",
+    "sys": "生存",
+    "f": "结成“蠕虫团”",
+    "d": "夹杂带丝蚓能缠结成大型的“蠕虫团”。一项研究考察了淡水扁蛭如何在黑蠕虫具备超快螺旋逃跑反射、又能结成大团的情况下，仍然成功捕食它们。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Helobdella leeches and Lumbriculus variegatus blackworms（PMC11118295）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11118295",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
   }
 ]

@@ -527,6 +527,10 @@
         [
           "第117批：新增 8 种（灰白旱獭、奥德更格卢鼠、山蓝鸲、橡胶蚺、黑鼻鲦、海岸巨螈、加州大石蝇、蚤状溞），32 条特点",
           true
+        ],
+        [
+          "第118批：新增 8 种（北方囊鼠、领鼠兔、美洲河乌、南方鳄蜥、月眼鱼、小口钝口螈、麋鹿锹甲、夹杂带丝蚓），32 条特点",
+          true
         ]
       ]
     },
@@ -600,7 +604,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 226,
+      "target": 228,
       "batch": 1,
       "candidates": [
         [
@@ -1506,6 +1510,14 @@
         [
           "奥德更格卢鼠",
           "Dipodomys ordii"
+        ],
+        [
+          "北方囊鼠",
+          "Thomomys talpoides"
+        ],
+        [
+          "领鼠兔",
+          "Ochotona collaris"
         ]
       ]
     },
@@ -1514,7 +1526,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 118,
+      "target": 119,
       "batch": 2,
       "candidates": [
         [
@@ -1984,6 +1996,10 @@
         [
           "山蓝鸲",
           "Sialia currucoides"
+        ],
+        [
+          "美洲河乌",
+          "Cinclus mexicanus"
         ]
       ]
     },
@@ -1992,7 +2008,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 118,
+      "target": 119,
       "batch": 2,
       "candidates": [
         [
@@ -2462,6 +2478,10 @@
         [
           "橡胶蚺",
           "Charina bottae"
+        ],
+        [
+          "南方鳄蜥（暂译）",
+          "Elgaria multicarinata"
         ]
       ]
     },
@@ -2475,7 +2495,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 116,
+      "target": 117,
       "batch": 3,
       "candidates": [
         [
@@ -2941,6 +2961,10 @@
         [
           "黑鼻鲦（暂译）",
           "Rhinichthys atratulus"
+        ],
+        [
+          "月眼鱼",
+          "Hiodon tergisus"
         ]
       ]
     },
@@ -2949,7 +2973,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 115,
+      "target": 116,
       "batch": 3,
       "candidates": [
         [
@@ -3411,6 +3435,10 @@
         [
           "海岸巨螈",
           "Dicamptodon tenebrosus"
+        ],
+        [
+          "小口钝口螈",
+          "Ambystoma texanum"
         ]
       ]
     },
@@ -3419,7 +3447,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 118,
+      "target": 119,
       "batch": 4,
       "candidates": [
         [
@@ -3893,6 +3921,10 @@
         [
           "加州大石蝇（暂译）",
           "Pteronarcys californica"
+        ],
+        [
+          "麋鹿锹甲（暂译）",
+          "Lucanus elaphus"
         ]
       ]
     },
@@ -4050,7 +4082,7 @@
         "多足水螅纲（暂译）",
         "游线虫纲（暂译）"
       ],
-      "target": 117,
+      "target": 118,
       "batch": 5,
       "candidates": [
         [
@@ -4516,6 +4548,10 @@
         [
           "蚤状溞",
           "Daphnia pulex"
+        ],
+        [
+          "夹杂带丝蚓",
+          "Lumbriculus variegatus"
         ]
       ]
     }

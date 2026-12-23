@@ -26854,5 +26854,229 @@
       ]
     ],
     "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-227",
+    "cn": "北方囊鼠",
+    "alias": "",
+    "en": "Northern pocket gopher",
+    "sci": "Thomomys talpoides",
+    "cls": "哺乳纲",
+    "ord": "啮齿目",
+    "fam": "囊鼠科",
+    "range": "北美西部：从新墨西哥至马尼托巴、从加州北部至北达科他东部",
+    "env": "草甸、溪边、蒿草地和干燥短草草原等多种有良好土壤的生境，多在山区",
+    "size": "全长15—25厘米，体重约74—179克",
+    "life": "资料不详",
+    "diet": "植物，用颊囊运送食物到地下储藏处",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Thomomys talpoides（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Thomomys_talpoides/"
+      ],
+      [
+        "Pocket Gopher（美国国家公园管理局，黄石）",
+        "https://www.nps.gov/yell/learn/nature/pocket-gopher.htm"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-228",
+    "cn": "领鼠兔",
+    "alias": "",
+    "en": "Collared pika",
+    "sci": "Ochotona collaris",
+    "cls": "哺乳纲",
+    "ord": "兔形目",
+    "fam": "鼠兔科",
+    "range": "北美西北部：阿拉斯加、育空、西北地区和不列颠哥伦比亚西北部；约一半全球种群在加拿大（主要在育空）",
+    "env": "高山区的碎石坡",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "植物，夏季把一部分储存成“干草堆”过冬",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Collared Pika COSEWIC 评估 2011（加拿大政府）",
+        "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/collared-pika-ochotona-collaris-2011.html"
+      ],
+      [
+        "Pikas（阿拉斯加州渔猎部）",
+        "https://newsrelease.adfg.alaska.gov/static/education/wns/pikas.pdf"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AVE-119",
+    "cn": "美洲河乌",
+    "alias": "",
+    "en": "American dipper",
+    "sci": "Cinclus mexicanus",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "河乌科",
+    "range": "北美西部（阿拉斯加至新墨西哥南部）以及墨西哥和中美洲",
+    "env": "北美西部和中美洲水流湍急的山溪和寒冷的沿海溪流，从海平面到3650米以上",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以水生昆虫及其幼虫为主（石蛾、蜉蝣、石蝇、摇蚊和蚊的幼虫），偶尔吃小鱼和鱼卵",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "American Dipper（美国国家公园管理局，克拉马斯监测网络）",
+        "https://www.nps.gov/articles/000/klmn_american-dipper.htm"
+      ],
+      [
+        "American Dipper 生活史（康奈尔鸟类学实验室 All About Birds）",
+        "https://www.allaboutbirds.org/guide/American_Dipper/food"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "REP-119",
+    "cn": "南方鳄蜥（暂译）",
+    "alias": "学名异名 Gerrhonotus multicarinatus",
+    "en": "Southern alligator lizard",
+    "sci": "Elgaria multicarinata",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "蛇蜥科",
+    "range": "北美太平洋沿岸，包括加利福尼亚大部分地区（多数荒漠和极高海拔除外）、俄勒冈和华盛顿",
+    "env": "开阔森林中的石质、草地或灌丛空地，也常见于郊区庭院和车库",
+    "size": "吻肛长7.3—17.8厘米，尾长约为身体的两倍",
+    "life": "可达15年",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Southern Alligator Lizard Fact Sheet（圣地亚哥动物园野生动物联盟）",
+        "https://ielc.libguides.com/sdzg/factsheets/southernalligatorlizard/behavior"
+      ],
+      [
+        "Southern Alligator Lizard（美国国家公园管理局，海峡群岛）",
+        "https://www.nps.gov/places/southern-alligator-lizard.htm"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "FIS-117",
+    "cn": "月眼鱼",
+    "alias": "",
+    "en": "Mooneye",
+    "sci": "Hiodon tergisus",
+    "cls": "辐鳍鱼纲",
+    "ord": "月眼鱼目",
+    "fam": "月眼鱼科",
+    "range": "北美内陆淡水：北至艾伯塔、萨斯喀彻温、马尼托巴南部和詹姆斯湾低地及五大湖，南至亚拉巴马和阿肯色",
+    "env": "清澈的大河深潭、湖泊浅水和水库开阔水域",
+    "size": "通常约30厘米，最大约45厘米",
+    "life": "可达11年",
+    "diet": "水生无脊椎动物、昆虫（尤其是蜉蝣）和小鱼；幼鱼吃桡足类和水蚤",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Hiodon tergisus（生命之树网 Tree of Life）",
+        "https://tolweb.org/Hiodon_tergisus"
+      ],
+      [
+        "Mooneye（密苏里州保护局）",
+        "https://mdc.mo.gov/index%2Ephp/node/219067"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AMP-117",
+    "cn": "小口钝口螈",
+    "alias": "",
+    "en": "Small-mouthed salamander",
+    "sci": "Ambystoma texanum",
+    "cls": "两栖纲",
+    "ord": "有尾目",
+    "fam": "钝口螈科",
+    "range": "北美中东部",
+    "env": "洼地和泛滥平原森林，也见于石质山坡、林地、草原甚至农田，在石块、腐木下或土洞中",
+    "size": "全长11—19厘米",
+    "life": "资料不详",
+    "diet": "蚯蚓、蛞蝓、蛾、蜈蚣、甲虫等节肢动物",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Small-Mouthed Salamander（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/small-mouthed-salamander"
+      ],
+      [
+        "Ambystoma texanum（AmphibiaWeb，加州大学伯克利分校）",
+        "https://amphibiaweb.org/species/3849"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "INS-119",
+    "cn": "麋鹿锹甲（暂译）",
+    "alias": "",
+    "en": "Giant stag beetle",
+    "sci": "Lucanus elaphus",
+    "cls": "昆虫纲",
+    "ord": "鞘翅目",
+    "fam": "锹甲科",
+    "range": "北美东部林地，从弗吉尼亚、北卡罗来纳至美国东北部",
+    "env": "落叶林中潮湿腐烂的倒木和树桩",
+    "size": "雄虫45—60毫米（含上颚），雌虫30—35毫米",
+    "life": "成虫只活几个月",
+    "diet": "幼虫吃腐烂木材及其汁液；成虫吸食植物汁液、腐烂水果，可能还有蚜虫蜜露",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Lucanus elaphus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Lucanus_elaphus"
+      ],
+      [
+        "Giant Stag Beetle（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/giant-stag-beetle-elk-stag-beetle"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "ANN-005",
+    "cn": "夹杂带丝蚓",
+    "alias": "",
+    "en": "California blackworm",
+    "sci": "Lumbriculus variegatus",
+    "cls": "寡毛纲",
+    "ord": "带丝蚓目",
+    "fam": "带丝蚓科",
+    "range": "北美、欧洲和澳大利亚",
+    "env": "浅水沼泽、池塘、湖泊和湿地",
+    "size": "最长约10厘米，实验室个体4—6厘米",
+    "life": "资料不详",
+    "diet": "碎屑和微生物",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详",
+    "src": [
+      [
+        "Helical swimming and body reversal behaviors in Lumbriculus variegatus（Drewes 1999，Hydrobiologia，日本国立环境研究所文献库）",
+        "https://www.nies.go.jp/chiiki1/protoz/refere/id6999/6669.htm"
+      ],
+      [
+        "Lumbriculus variegatus as an in vivo model for education（斯旺西大学）",
+        "https://cronfa.swansea.ac.uk/Record/cronfa70318/Download/70318__35419__34da53eaa7e44c47ba5b5ee56383dcbe.pdf"
+      ]
+    ],
+    "upd": "2026-12-23"
   }
 ]
