@@ -523,6 +523,10 @@
         [
           "第116批：新增 8 种（山河狸、北方蝗鼠、黑嘴喜鹊、灰锦蛇、扇尾镖鲈、平原锄足蟾、犬日蝉、豹纹蛞蝓），32 条特点",
           true
+        ],
+        [
+          "第117批：新增 8 种（灰白旱獭、奥德更格卢鼠、山蓝鸲、橡胶蚺、黑鼻鲦、海岸巨螈、加州大石蝇、蚤状溞），32 条特点",
+          true
         ]
       ]
     },
@@ -596,7 +600,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 224,
+      "target": 226,
       "batch": 1,
       "candidates": [
         [
@@ -1494,6 +1498,14 @@
         [
           "北方蝗鼠",
           "Onychomys leucogaster"
+        ],
+        [
+          "灰白旱獭",
+          "Marmota caligata"
+        ],
+        [
+          "奥德更格卢鼠",
+          "Dipodomys ordii"
         ]
       ]
     },
@@ -1502,7 +1514,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 117,
+      "target": 118,
       "batch": 2,
       "candidates": [
         [
@@ -1968,6 +1980,10 @@
         [
           "黑嘴喜鹊",
           "Pica hudsonia"
+        ],
+        [
+          "山蓝鸲",
+          "Sialia currucoides"
         ]
       ]
     },
@@ -1976,7 +1992,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 117,
+      "target": 118,
       "batch": 2,
       "candidates": [
         [
@@ -2442,6 +2458,10 @@
         [
           "灰锦蛇",
           "Pantherophis spiloides"
+        ],
+        [
+          "橡胶蚺",
+          "Charina bottae"
         ]
       ]
     },
@@ -2455,7 +2475,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 115,
+      "target": 116,
       "batch": 3,
       "candidates": [
         [
@@ -2917,6 +2937,10 @@
         [
           "扇尾镖鲈",
           "Etheostoma flabellare"
+        ],
+        [
+          "黑鼻鲦（暂译）",
+          "Rhinichthys atratulus"
         ]
       ]
     },
@@ -2925,7 +2949,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 114,
+      "target": 115,
       "batch": 3,
       "candidates": [
         [
@@ -3383,6 +3407,10 @@
         [
           "平原锄足蟾",
           "Spea bombifrons"
+        ],
+        [
+          "海岸巨螈",
+          "Dicamptodon tenebrosus"
         ]
       ]
     },
@@ -3391,7 +3419,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 117,
+      "target": 118,
       "batch": 4,
       "candidates": [
         [
@@ -3861,6 +3889,10 @@
         [
           "犬日蝉（暂译）",
           "Neotibicen canicularis"
+        ],
+        [
+          "加州大石蝇（暂译）",
+          "Pteronarcys californica"
         ]
       ]
     },
@@ -4018,7 +4050,7 @@
         "多足水螅纲（暂译）",
         "游线虫纲（暂译）"
       ],
-      "target": 116,
+      "target": 117,
       "batch": 5,
       "candidates": [
         [
@@ -4480,6 +4512,10 @@
         [
           "豹纹蛞蝓",
           "Limax maximus"
+        ],
+        [
+          "蚤状溞",
+          "Daphnia pulex"
         ]
       ]
     }

@@ -26630,5 +26630,229 @@
       ]
     ],
     "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-225",
+    "cn": "灰白旱獭",
+    "alias": "",
+    "en": "Hoary marmot",
+    "sci": "Marmota caligata",
+    "cls": "哺乳纲",
+    "ord": "啮齿目",
+    "fam": "松鼠科",
+    "range": "北美西北部山区：从喀斯喀特山脉和落基山脉北部至阿拉斯加",
+    "env": "林线附近有禾草和杂草可食、有岩石可藏身的山坡",
+    "size": "全长61—81厘米（含尾15—23厘米），体重4.5—9千克",
+    "life": "资料不详",
+    "diet": "禾草和杂类草",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Hoary Marmot（华盛顿州鱼类与野生动物部）",
+        "https://wdfw.wa.gov/species-habitats/species/marmota-caligata"
+      ],
+      [
+        "Hoary Marmot Alarm Calling Factsheet（加州大学洛杉矶分校 Blumstein 实验室）",
+        "https://www.marmotburrow.ucla.edu/HMAC.html"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-226",
+    "cn": "奥德更格卢鼠",
+    "alias": "",
+    "en": "Ord's kangaroo rat",
+    "sci": "Dipodomys ordii",
+    "cls": "哺乳纲",
+    "ord": "啮齿目",
+    "fam": "异鼠科",
+    "range": "北美西部：从加拿大艾伯塔和萨斯喀彻温南部至墨西哥中部，西至俄勒冈中部和加州东部，东至堪萨斯中部和俄克拉何马",
+    "env": "植被稀疏、土壤沙质的草地和开阔灌丛，常见于沙丘和沙蒿草原",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以种子为主，夏季也吃蚱蜢和蛾",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Dipodomys ordii（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Dipodomys_ordii"
+      ],
+      [
+        "Dipodomys ordii（美国林务局火灾影响信息系统）",
+        "https://www.fs.usda.gov/database/feis/animals/mammal/dior/all.html"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AVE-118",
+    "cn": "山蓝鸲",
+    "alias": "",
+    "en": "Mountain bluebird",
+    "sci": "Sialia currucoides",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "鸫科",
+    "range": "北美西部：繁殖于北至阿拉斯加的山地草甸和林地，经加拿大西部和美国西部",
+    "env": "有零散树木的开阔地，如高山草甸、有枯立木的火烧迹地、低地草原和蒿草平地",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "昆虫，冬季浆果尤为重要",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Mountain Bluebird（奥杜邦学会）",
+        "https://www.audubon.org/field-guide/bird/mountain-bluebird?nid=4151&site=az"
+      ],
+      [
+        "Mountain Bluebird 生活史（康奈尔鸟类学实验室 All About Birds）",
+        "https://www.allaboutbirds.org/guide/Mountain_Bluebird/food"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "REP-118",
+    "cn": "橡胶蚺",
+    "alias": "",
+    "en": "Rubber boa",
+    "sci": "Charina bottae",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "蚺科",
+    "range": "北美西部，北至加拿大不列颠哥伦比亚；是分布最靠北的蚺",
+    "env": "山麓和山地，较凉爽、有足够遮蔽、湿度和猎物的地方",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "小型啮齿类、鼩鼱、鸟、蝾螈、蛇及其他小动物",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Charina bottae（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Charina_bottae/"
+      ],
+      [
+        "Rubber Boa（不列颠哥伦比亚省环境部）",
+        "https://www.env.gov.bc.ca/okanagan/esd/atlas/species/boa.html"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "FIS-116",
+    "cn": "黑鼻鲦（暂译）",
+    "alias": "",
+    "en": "Blacknose dace",
+    "sci": "Rhinichthys atratulus",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲤形目",
+    "fam": "雅罗鱼科",
+    "range": "北美东部：密西西比河上游流域（明尼苏达至宾夕法尼亚），加拿大从新斯科舍至马尼托巴",
+    "env": "清澈、流速快、石质底的凉爽小溪和泉水溪流的浅滩",
+    "size": "常见约5.7厘米，最大12.4厘米",
+    "life": "最长约3年",
+    "diet": "底栖无脊椎动物",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Rhinichthys atratulus（FishBase）",
+        "https://fishbase.org/summary/2943"
+      ],
+      [
+        "Blacknose Dace（马萨诸塞州渔业与野生动物局）",
+        "https://www.mass.gov/info-details/blacknose-dace"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AMP-116",
+    "cn": "海岸巨螈",
+    "alias": "",
+    "en": "Coastal giant salamander",
+    "sci": "Dicamptodon tenebrosus",
+    "cls": "两栖纲",
+    "ord": "有尾目",
+    "fam": "Dicamptodontidae（中文科名资料不详）",
+    "range": "北美西海岸：从不列颠哥伦比亚西南部经华盛顿、俄勒冈至加州北部",
+    "env": "潮湿茂密的森林（尤其是海岸红杉和花旗松林），通常靠近溪流或渗流区",
+    "size": "变态成体全长17—33厘米，幼态成体可达35厘米",
+    "life": "资料不详",
+    "diet": "水生和陆生脊椎动物及水生无脊椎动物",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Dicamptodon tenebrosus（AmphibiaWeb，加州大学伯克利分校）",
+        "https://amphibiaweb.org/species/3867"
+      ],
+      [
+        "Coastal Giant Salamander（不列颠哥伦比亚省环境部）",
+        "https://www.env.gov.bc.ca/wld/frpa/iwms/documents/Amphibians/a_coastalgiantsalamander.pdf"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "INS-118",
+    "cn": "加州大石蝇（暂译）",
+    "alias": "",
+    "en": "Giant salmonfly",
+    "sci": "Pteronarcys californica",
+    "cls": "昆虫纲",
+    "ord": "襀翅目",
+    "fam": "大襀科",
+    "range": "北美西部，从不列颠哥伦比亚至加州",
+    "env": "流速较高的溪流和河流中、中至大块松散底质上",
+    "size": "体长30—50毫米，翼展50—84毫米",
+    "life": "若虫在水中生活2—4年",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Pteronarcys californica（美国国家物候网络）",
+        "https://mynpn.usanpn.org/npnapps/species/Pteronarcys/californica"
+      ],
+      [
+        "Decline of the giant salmonfly in the Provo River（Illiesia 2019）",
+        "https://www.zobodat.at/pdf/Illiesia_15_0083-0097.pdf"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "BRA-002",
+    "cn": "蚤状溞",
+    "alias": "",
+    "en": "Water flea",
+    "sci": "Daphnia pulex",
+    "cls": "鳃足纲",
+    "ord": "双甲目",
+    "fam": "溞科",
+    "range": "资料不详",
+    "env": "淡水",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详",
+    "src": [
+      [
+        "Gene up-regulation in response to predator kairomones in Daphnia pulex（BMC Dev Biol 2010，PMC2888767）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2888767"
+      ],
+      [
+        "Daphnia pulex inducible defences transcriptomics（PMC4514973）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4514973"
+      ]
+    ],
+    "upd": "2026-12-23"
   }
 ]

@@ -94508,5 +94508,910 @@
     "st": "已核实",
     "note": "",
     "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3751",
+    "aid": "MAM-225",
+    "sys": "沟通",
+    "f": "“吹口哨的猪”",
+    "d": "灰白旱獭因哨声般的警报叫声被昵称为“吹口哨的猪”。它们看到郊狼、狐，有时还有鹰雕等大型鸟类时会发出警报；雌雄都会报警，所有个体都会对警报做出反应。在人类常见的国家公园和森林里，旱獭可能不报警，甚至把人当作食物来源。",
+    "h": "警报让整个群落及时躲回洞中。",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Hoary Marmot（美国国家公园管理局）",
+        "https://www.nps.gov/articles/hoary-marmot.htm",
+        "政府机构"
+      ],
+      [
+        "Hoary Marmot Alarm Calling Factsheet（加州大学洛杉矶分校）",
+        "https://www.marmotburrow.ucla.edu/HMAC.html",
+        "大学"
+      ],
+      [
+        "Marmot（阿拉斯加州渔猎部）",
+        "https://adfg.alaska.gov/static/education/wns/marmot.pdf",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3752",
+    "aid": "MAM-225",
+    "sys": "沟通",
+    "f": "警报不分“鹰”和“狼”",
+    "d": "有些地松鼠对鹰和郊狼发出不同的叫声，但灰白旱獭没有区分不同捕食者的“词汇”：它们的警报叫声可按起止频率分为上升、下降或较平的类型，还有颤音。对三种旱獭的研究表明，它们各有四种大致相似的响亮警报，听者的反应是分等级的，叫声结构与捕食者类型没有明显对应。",
+    "h": "叫声更多传达危险程度而非捕食者种类。",
+    "m": "“动物警报都能指明是哪种敌人”——灰白旱獭不区分。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Hoary Marmot Alarm Calling Factsheet（加州大学洛杉矶分校）",
+        "https://www.marmotburrow.ucla.edu/HMAC.html",
+        "大学"
+      ],
+      [
+        "Hoary marmot（加州大学洛杉矶分校 Marmot Burrow）",
+        "https://www.marmotburrow.ucla.edu/hoary.html",
+        "大学"
+      ],
+      [
+        "Blumstein 1999, Alarm calling in three species of marmots（Behaviour）",
+        "https://blumsteinlab.eeb.ucla.edu/wp-content/uploads/sites/104/2017/05/Blumstein1999_Behaviour.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3753",
+    "aid": "MAM-225",
+    "sys": "代谢",
+    "f": "冬眠前储脂",
+    "d": "灰白旱獭是大型啮齿类，大小与家猫相当，可以说是高山版的土拨鼠。它体重4.5—9千克，冬眠前体内储存脂肪时会更重。在与黄腹旱獭分布重叠的地方（如蒙大拿），灰白旱獭生活在更高海拔。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Hoary Marmot（美国国家公园管理局）",
+        "https://www.nps.gov/articles/hoary-marmot.htm",
+        "政府机构"
+      ],
+      [
+        "Hoary Marmot（New Hampshire PBS NatureWorks）",
+        "https://natureworks.nhpbs.org/?p=14470",
+        "媒体"
+      ],
+      [
+        "Hoary marmot（加州大学洛杉矶分校 Marmot Burrow）",
+        "https://www.marmotburrow.ucla.edu/hoary.html",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3754",
+    "aid": "MAM-225",
+    "sys": "皮肤与体色",
+    "f": "“穿靴子”的旱獭",
+    "d": "阿拉斯加资料称，灰白旱獭的种加词 caligata 意为“穿着靴子的”。阿拉斯加资料称，它除了口哨般的警报，还会发出嘶嘶、尖叫、咆哮和短吠声。它最近的亲戚是地松鼠和草原犬鼠。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Marmot（阿拉斯加州渔猎部）",
+        "https://adfg.alaska.gov/static/education/wns/marmot.pdf",
+        "政府机构"
+      ],
+      [
+        "Hoary Marmot Alarm Calling Factsheet（加州大学洛杉矶分校）",
+        "https://www.marmotburrow.ucla.edu/HMAC.html",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3755",
+    "aid": "MAM-226",
+    "sys": "代谢",
+    "f": "几乎不用喝水",
+    "d": "奥德更格卢鼠保水效率极高，主要利用代谢产生的水满足身体需要，因此几乎不需要饮水，只在万不得已时才喝。加拿大评估报告指出，更格卢鼠可以完全不靠外来水源生存，靠吃种子满足代谢需求。它们还会用沙子封住洞口，让洞内保持凉爽湿润。",
+    "h": "代谢水和封闭洞穴共同帮助它在干旱中节水。",
+    "m": "“动物都要喝水”——它几乎一生不喝水。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Dipodomys ordii（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Dipodomys_ordii",
+        "大学"
+      ],
+      [
+        "Ord's kangaroo rat COSEWIC 报告第8章（加拿大政府）",
+        "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/ord-kangaroo-rat/chapter-8.html",
+        "政府机构"
+      ],
+      [
+        "Kangaroo Rats（美国国家公园管理局，白沙）",
+        "https://home.nps.gov/whsa/learn/nature/kangaroo-rats.htm",
+        "政府机构"
+      ],
+      [
+        "Ord's Kangaroo Rat（西德克萨斯农工大学）",
+        "https://www.wtamu.edu/~rmatlack/Mammalogy/Species_accounts_2003/Dipodomys_ordii_account.htm",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3756",
+    "aid": "MAM-226",
+    "sys": "运动",
+    "f": "用大后脚跳跃",
+    "d": "更格卢鼠因巨大的后脚而得名，能跳起约46厘米高、跳出约1.8米远；前爪则很纤小。遇到危险的捕食者靠近时，它会转身把沙子踢到对方脸上再逃走。它的天敌包括猫头鹰、蛇和獾等。",
+    "h": "强壮的后腿让它能突然变向逃脱。",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Ord's Kangaroo Rat（科罗拉多州公园与野生动物局）",
+        "https://cpw.state.co.us/species/ords-kangaroo-rat",
+        "政府机构"
+      ],
+      [
+        "Ord's Kangaroo Rat（艾伯塔省物种风险情况说明 2002）",
+        "https://open.alberta.ca/dataset/c67db636-9ea5-4e47-ae48-17ebee453344/resource/1648526a-1396-4121-8262-6577ed564a32/download/sar-ordskangaroorat-factsheet-july2002.pdf",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3757",
+    "aid": "MAM-226",
+    "sys": "代谢",
+    "f": "带毛的颊囊",
+    "d": "奥德更格卢鼠以种子为主食，把种子装进脸颊外侧带毛衬里的颊囊里运回洞穴储存，慢慢享用；颊囊也用来搬运巢材。资料称，更格卢鼠一次装满颊囊的种子就能满足一天的能量需求。研究者在它的颊囊中没有发现昆虫，可能是活虫装进去会逃走。",
+    "h": "外置颊囊让它能快速搬运大量食物，减少暴露时间。",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Dipodomys ordii（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Dipodomys_ordii",
+        "大学"
+      ],
+      [
+        "Ord's Kangaroo Rat（德克萨斯理工大学）",
+        "https://www.depts.ttu.edu/nsrl/mammals-of-texas-online-edition/Accounts_Rodentia/Dipodomys_ordii.php",
+        "大学"
+      ],
+      [
+        "Ord's Kangaroo Rat（西德克萨斯农工大学）",
+        "https://www.wtamu.edu/~rmatlack/Mammalogy/Species_accounts_2003/Dipodomys_ordii_account.htm",
+        "大学"
+      ],
+      [
+        "Ord's Kangaroo Rat（科罗拉多州公园与野生动物局）",
+        "https://cpw.state.co.us/species/ords-kangaroo-rat",
+        "政府机构"
+      ],
+      [
+        "Ord's Kangaroo Rat（加拿大图书档案馆数字馆藏）",
+        "https://epe.lac-bac.gc.ca/100/205/301/ic/cdc/abnature/speciesatrisk/rat_intro.htm",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3758",
+    "aid": "MAM-226",
+    "sys": "沟通",
+    "f": "跺脚警告蛇",
+    "d": "奥德更格卢鼠可能会用后脚跺地发出声响；研究认为这能让捕食性的蛇知道自己已被发现，从而离开而不是继续搜寻。它们在沙浴地点通过气味交流。在加拿大，它只分布在艾伯塔东南部和萨斯喀彻温西南部的沙丘中，与美国的分布区相隔300多公里，在艾伯塔被列为濒危。",
+    "h": "让捕食者知道“我看见你了”，比逃跑更省力。",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Ord's kangaroo rat COSEWIC 报告第8章（加拿大政府）",
+        "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/ord-kangaroo-rat/chapter-8.html",
+        "政府机构"
+      ],
+      [
+        "Heteromyid rodents（biostor）",
+        "https://archive.org/download/biostor-239413/biostor-239413.pdf",
+        "论文"
+      ],
+      [
+        "Ord's Kangaroo Rat（艾伯塔省物种风险情况说明 2002）",
+        "https://open.alberta.ca/dataset/c67db636-9ea5-4e47-ae48-17ebee453344/resource/1648526a-1396-4121-8262-6577ed564a32/download/sar-ordskangaroorat-factsheet-july2002.pdf",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3759",
+    "aid": "AVE-118",
+    "sys": "运动",
+    "f": "像隼一样悬停",
+    "d": "山蓝鸲常在开阔田野上空悬停，发现猎物后再落到地面捕捉；它比其他蓝鸲更常悬停。它也会从岩石或低枝上飞出捕捉飞虫。康奈尔资料指出，悬停和冲刺飞行消耗的能量是停栖捕猎的4—8倍。",
+    "h": "开阔地缺少栖枝，悬停让它能在空中搜寻猎物。",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Mountain Bluebird（奥杜邦学会）",
+        "https://www.audubon.org/field-guide/bird/mountain-bluebird?nid=4151&site=az",
+        "科研机构"
+      ],
+      [
+        "Mountain Bluebird 生活史（康奈尔鸟类学实验室）",
+        "https://www.allaboutbirds.org/guide/Mountain_Bluebird/food",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3760",
+    "aid": "AVE-118",
+    "sys": "繁殖",
+    "f": "“假装”筑巢的雄鸟",
+    "d": "山蓝鸲是次级洞巢鸟，利用天然树洞、旧啄木鸟洞或砂岩崖和黏土岸上的洞，也乐于使用巢箱。雌鸟选择巢址并用粗干草茎铺满洞底；雄鸟有时会进行象征性的“筑巢”——假装把巢材叼进洞里，实际却什么也没带，或者半路丢掉。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Mountain Bluebird（美国鸟类保护协会）",
+        "https://abcbirds.org/bird/mountain-bluebird/",
+        "科研机构"
+      ],
+      [
+        "Mountain Bluebird 生活史（康奈尔鸟类学实验室）",
+        "https://www.allaboutbirds.org/guide/Mountain_Bluebird/food",
+        "大学"
+      ],
+      [
+        "Mountain Bluebird（奥杜邦学会）",
+        "https://www.audubon.org/field-guide/bird/mountain-bluebird?nid=4151&site=az",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3761",
+    "aid": "AVE-118",
+    "sys": "生存",
+    "f": "被采矿桩“困死”的鸟",
+    "d": "作为洞巢鸟，山蓝鸲特别受到美国西部数以百万计的PVC管采矿权标桩的影响，美国鸟类保护协会把这类竖立的空心管称为“立管陷阱”。它整体被认为是安全的，但种群在下降；巢箱计划帮助了一些衰退地区的种群。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Mountain Bluebird（美国鸟类保护协会）",
+        "https://abcbirds.org/bird/mountain-bluebird/",
+        "科研机构"
+      ],
+      [
+        "Mountain Bluebird 概况（美国鸟类保护协会）",
+        "https://abcbirds.org/bird/mountain-bl",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3762",
+    "aid": "AVE-118",
+    "sys": "生存",
+    "f": "不只住在山里",
+    "d": "山蓝鸲的繁殖地并不总在山中，也见于低地草原、蒿草平地和林线以上的高山带。它生活的地方比其他两种蓝鸲更开阔，树洞不足时会在崖壁或土岸的洞中筑巢。由于常在偏远地区筑巢，它较少受到椋鸟等入侵物种争夺巢址的影响。",
+    "h": "资料不详",
+    "m": "“山蓝鸲只住在山里”——它也住在平原。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Mountain Bluebird（奥杜邦学会）",
+        "https://www.audubon.org/field-guide/bird/mountain-bluebird?nid=4151&site=az",
+        "科研机构"
+      ],
+      [
+        "Mountain Bluebird 简介（奥杜邦学会）",
+        "https://Audubon.Org/field-guide/bird/mountain-bluebird",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3763",
+    "aid": "REP-118",
+    "sys": "防御",
+    "f": "“双头蛇”的假头尾巴",
+    "d": "橡胶蚺的尾巴短而钝，内有一团厚实的骨质，外形很像头部，因此被叫作“双头蛇”。受到威胁时，它会卷成一个球把头藏在中间，伸出并晃动尾巴冒充头部，让捕食者攻击坚韧的尾巴而不是头，所以它的尾巴常常带疤。尾巴还能缠握。",
+    "h": "把攻击引向不致命的部位。",
+    "m": "“蛇的头只有一个”——橡胶蚺的尾巴看起来像第二个头。",
+    "w": "尾端骨质膨大，经得起啃咬。",
+    "src": [
+      [
+        "Charina bottae（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Charina_bottae/",
+        "大学"
+      ],
+      [
+        "Rubber Boa（不列颠哥伦比亚省环境部）",
+        "https://www.env.gov.bc.ca/okanagan/esd/atlas/species/boa.html",
+        "政府机构"
+      ],
+      [
+        "Rubber Boa（爱达荷州渔猎部）",
+        "https://idfg.idaho.gov/sites/default/files/we_mar19_rubberboa_web.pdf",
+        "政府机构"
+      ],
+      [
+        "Northern Rubber Boa（美国国防部 PARC）",
+        "https://www.denix.osd.mil/dodparc/denix-files/sites/36/2018/04/Northern_Rubber_Boa_Fact_Sheet.pdf",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3764",
+    "aid": "REP-118",
+    "sys": "生存",
+    "f": "耐寒的蚺",
+    "d": "橡胶蚺是分布最靠北的蚺，也是加拿大唯一的蚺科成员；它与玫瑰蚺是热带以北仅有的两种蚺。它对高温的耐受性不如其他蛇，常被称为加拿大最耐寒的蛇之一，但加拿大评估报告提醒这一说法需谨慎看待。动物多样性网资料称它偏爱凉爽的地方，善于适应寒冷。",
+    "h": "资料不详",
+    "m": "“蚺都生活在热带”——橡胶蚺能生活在寒冷地区。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Rubber boa COSEWIC 报告第3章（加拿大政府）",
+        "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/rubber-boa/chapter-3.html",
+        "政府机构"
+      ],
+      [
+        "Rubber boa COSEWIC 报告第6章（加拿大政府）",
+        "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/rubber-boa/chapter-6.html",
+        "政府机构"
+      ],
+      [
+        "Charina bottae（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Charina_bottae/",
+        "大学"
+      ],
+      [
+        "Rubber Boa（不列颠哥伦比亚省环境部）",
+        "https://www.env.gov.bc.ca/okanagan/esd/atlas/species/boa.html",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3765",
+    "aid": "REP-118",
+    "sys": "皮肤与体色",
+    "f": "像橡胶一样的皮肤",
+    "d": "橡胶蚺的鳞片光滑发亮，看起来、摸起来都像橡胶，由此得名。它的头部短而钝，几乎与身体一样宽，很难一眼分清哪头是头、哪头是尾。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Northern Rubber Boa（美国国防部 PARC）",
+        "https://www.denix.osd.mil/dodparc/denix-files/sites/36/2018/04/Northern_Rubber_Boa_Fact_Sheet.pdf",
+        "政府机构"
+      ],
+      [
+        "Rubber Boa（爱达荷州渔猎部）",
+        "https://idfg.idaho.gov/sites/default/files/we_mar19_rubberboa_web.pdf",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3766",
+    "aid": "REP-118",
+    "sys": "代谢",
+    "f": "绞杀小型猎物",
+    "d": "橡胶蚺捕食小型啮齿类、鼩鼱、鸟类、蝾螈、蛇和其他小动物，用身体缠绕令其窒息。它在加拿大被评估为“特别关注”物种，2003年首次列入，2016年复审确认。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Rubber Boa（不列颠哥伦比亚省环境部）",
+        "https://www.env.gov.bc.ca/okanagan/esd/atlas/species/boa.html",
+        "政府机构"
+      ],
+      [
+        "Northern rubber boa COSEWIC 评估 2016（加拿大政府）",
+        "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/northern-rubber-boa-2016.html",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3767",
+    "aid": "FIS-116",
+    "sys": "皮肤与体色",
+    "f": "从吻端贯穿到尾的黑纹",
+    "d": "黑鼻鲦身体纺锤形，鳞片极小、摸起来光滑。一条深色条纹绕过吻端、穿过眼睛、沿侧线延伸，把橄榄褐色的背部与银白色的腹部分开，这也是它与其他小型米诺鱼的主要区别。种加词 atratulus 意为“身着黑衣”。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Blacknose Dace（马萨诸塞州渔业与野生动物局）",
+        "https://www.mass.gov/info-details/blacknose-dace",
+        "政府机构"
+      ],
+      [
+        "Rhinichthys atratulus（FishBase）",
+        "https://fishbase.org/summary/2943",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3768",
+    "aid": "FIS-116",
+    "sys": "繁殖",
+    "f": "衔石盖巢的雄鱼",
+    "d": "黑鼻鲦在4月下旬至7月于浅而湍急的水中产卵；雄鱼会守卫一片明确的领地，几天内与多条雌鱼产卵。伊利诺伊资料称，产卵后雄鱼会用嘴衔起小石子放到巢上。繁殖期雄鱼胸鳍上长出垫状结构，黑色侧纹下方出现白色或红色条纹。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "eastern blacknose dace（伊利诺伊州自然资源部）",
+        "https://dnr.illinois.gov/education/wildaboutpages/wildaboutfishes/wafminnows/wafeasternblacknosedace.html",
+        "政府机构"
+      ],
+      [
+        "Blacknose Dace（艾奥瓦州自然资源部）",
+        "https://iowadnr.gov/idnr/Fishing/Iowa-Fish-Species/Fish-Details/SpeciesCode/BKD",
+        "政府机构"
+      ],
+      [
+        "eastern blacknose dace 习性（伊利诺伊州自然资源部）",
+        "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/education/cdindex/easternblacknosedaceapdf.pdf",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3769",
+    "aid": "FIS-116",
+    "sys": "生存",
+    "f": "“浅滩鲦”与冷水溪流",
+    "d": "黑鼻鲦有时被称为“浅滩鲦”，因为它偏爱水流湍急、石质底的清澈水域，这也解释了它为何在艾奥瓦的鳟鱼溪中繁盛。它不耐淤泥和高温，在马萨诸塞是最常见、分布最广的冷水溪流鱼类之一。",
+    "h": "对淤泥和高温敏感，可反映溪流状况，为推测。",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Blacknose Dace 生境（艾奥瓦州自然资源部）",
+        "https://programs.iowadnr.gov/lakemanagement/FishIowa/FishDetails/BKD",
+        "政府机构"
+      ],
+      [
+        "eastern blacknose dace 习性（伊利诺伊州自然资源部）",
+        "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/education/cdindex/easternblacknosedaceapdf.pdf",
+        "政府机构"
+      ],
+      [
+        "Blacknose Dace（马萨诸塞州渔业与野生动物局）",
+        "https://www.mass.gov/info-details/blacknose-dace",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3770",
+    "aid": "FIS-116",
+    "sys": "遗传",
+    "f": "亚种与分类变动",
+    "d": "亚拉巴马资料记载了黑鼻鲦的三个亚种；艾奥瓦资料则指出，当地的黑鼻鲦最初被列为西部黑鼻鲦。它最多活约3年，最大体长约12.4厘米。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Blacknose Dace（亚拉巴马州保护与自然资源部）",
+        "https://outdooralabama.com/dace/blacknose",
+        "政府机构"
+      ],
+      [
+        "Blacknose Dace（艾奥瓦州自然资源部）",
+        "https://iowadnr.gov/idnr/Fishing/Iowa-Fish-Species/Fish-Details/SpeciesCode/BKD",
+        "政府机构"
+      ],
+      [
+        "Rhinichthys atratulus（FishBase）",
+        "https://fishbase.org/summary/2943",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3771",
+    "aid": "AMP-116",
+    "sys": "沟通",
+    "f": "会“吠叫”的蝾螈",
+    "d": "海岸巨螈是少数能真正发声的蝾螈之一，成体受到打扰时会发出类似吠叫的叫声。面对捕食者时，它会强烈拱起身体、甩动尾巴示威，也会咬、分泌皮肤分泌物。",
+    "h": "资料不详",
+    "m": "“蝾螈都不会叫”——海岸巨螈会吠叫。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Coastal Giant Salamander（不列颠哥伦比亚省环境部）",
+        "https://www.env.gov.bc.ca/wld/frpa/iwms/documents/Amphibians/a_coastalgiantsalamander.pdf",
+        "政府机构"
+      ],
+      [
+        "Dicamptodon tenebrosus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/dicamptodon_tenebrosus",
+        "大学"
+      ],
+      [
+        "Dicamptodon tenebrosus 防御（动物多样性网）",
+        "https://animaldiversity.org/accounts/Dicamptodon%20tenebrosus",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3772",
+    "aid": "AMP-116",
+    "sys": "代谢",
+    "f": "太平洋西北最大的陆生蝾螈",
+    "d": "海岸巨螈是北美太平洋西北地区最大的陆生蝾螈，也是世界上最大的陆生蝾螈之一。它的捕食可能影响水生和陆生脊椎动物以及水生无脊椎动物的种群。它黑褐色的大理石纹在陆地和水中都能起到伪装作用。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Dicamptodon tenebrosus（AmphibiaWeb，加州大学伯克利分校）",
+        "https://amphibiaweb.org/species/3867",
+        "大学"
+      ],
+      [
+        "Dicamptodon tenebrosus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/dicamptodon_tenebrosus",
+        "大学"
+      ],
+      [
+        "Dicamptodon tenebrosus 防御（动物多样性网）",
+        "https://animaldiversity.org/accounts/Dicamptodon%20tenebrosus",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3773",
+    "aid": "AMP-116",
+    "sys": "繁殖",
+    "f": "保留鳃的成体",
+    "d": "部分种群中有保留鳃、终生生活在水中的“幼态成体”，在较靠海岸的种群中更普遍；动物多样性网资料称，不列颠哥伦比亚的个体几乎都是幼态成体。幼体约5—6年才达到性成熟，可能是长寿的物种。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Dicamptodon tenebrosus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/dicamptodon_tenebrosus",
+        "大学"
+      ],
+      [
+        "Dicamptodon tenebrosus（AmphibiaWeb，加州大学伯克利分校）",
+        "https://amphibiaweb.org/species/3867",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3774",
+    "aid": "AMP-116",
+    "sys": "遗传",
+    "f": "从一个种分出的四个种",
+    "d": "根据等位酶分析，巨螈属被分为四个物种；在此之前，海岸巨螈与加州巨螈被视为同一个种。两者外形和生活史相似，但地理上不相连。海岸巨螈在加拿大于2014年被评估为受威胁物种。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Coastal Giant Salamander（不列颠哥伦比亚省环境部）",
+        "https://www.env.gov.bc.ca/wld/frpa/iwms/documents/Amphibians/a_coastalgiantsalamander.pdf",
+        "政府机构"
+      ],
+      [
+        "Coastal giant salamander COSEWIC 评估 2014（加拿大政府）",
+        "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/coastal-giant-salamander-2014.html",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3775",
+    "aid": "INS-118",
+    "sys": "生存",
+    "f": "水质的“哨兵”",
+    "d": "石蝇是最好的水质指示生物之一，因为它们是最敏感的水生昆虫幼虫之一，污染物进入生态系统时往往最先消失。2016—2017年在犹他州普罗沃河的300多份采样中，加州大石蝇极为稀少；研究者认为这一下降表明水质出了问题。蒙大拿资料也记录了石蝇种群的显著变化。",
+    "h": "对氧气和污染的敏感使它成为河流健康的指标。",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Stoneflies（俄勒冈州立大学出版社，JHU MUSE）",
+        "https://muse.jhu.edu/books/9780870716430/9780870716430-8.pdf",
+        "大学"
+      ],
+      [
+        "Decline of the giant salmonfly in the Provo River（Illiesia 2019）",
+        "https://www.zobodat.at/pdf/Illiesia_15_0083-0097.pdf",
+        "论文"
+      ],
+      [
+        "Salmonflies in decline（蒙大拿州立大学，Stagliano 2010）",
+        "https://www.montana.edu/alindsey/Stagliano 2010 Salmonflies in decline.pdf",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3776",
+    "aid": "INS-118",
+    "sys": "繁殖",
+    "f": "在水下生活多年",
+    "d": "加州大石蝇的若虫需要2—4年才完成发育，因此全年都能找到不同大小的若虫。若虫偏爱含氧量高的水，常见于浅滩和急流中。羽化前，末龄若虫从河道中央移到岸边，爬上岸边的石头或植物完成最后一次蜕皮。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Pteronarcys californica（美国国家物候网络）",
+        "https://mynpn.usanpn.org/npnapps/species/Pteronarcys/californica",
+        "科研机构"
+      ],
+      [
+        "Stoneflies（俄勒冈州立大学出版社，JHU MUSE）",
+        "https://muse.jhu.edu/books/9780870716430/9780870716430-8.pdf",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3777",
+    "aid": "INS-118",
+    "sys": "代谢",
+    "f": "鳟鱼的重要食物",
+    "d": "加州大石蝇是一种体型特别大的石蝇，体长30—50毫米、翼展50—84毫米。它是本地鳟鱼的重要食物来源，若虫和成虫都被飞钓者仿制成人工鳟鱼饵。石蝇若虫是最大的水生昆虫之一。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Pteronarcys californica（美国国家物候网络）",
+        "https://mynpn.usanpn.org/npnapps/species/Pteronarcys/californica",
+        "科研机构"
+      ],
+      [
+        "Stoneflies（俄勒冈州立大学出版社，JHU MUSE）",
+        "https://muse.jhu.edu/books/9780870716430/9780870716430-8.pdf",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3778",
+    "aid": "INS-118",
+    "sys": "生存",
+    "f": "气候变化改变羽化时间",
+    "d": "蒙大拿州立大学的一项学位研究以实验调控水温，考察气候变化如何影响加州大石蝇的羽化时间、羽化成功率和成虫寿命。蒙大拿的河流中有三种“鲑蝇”，其中较小的一种比加州大石蝇更能耐受较高水温。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Climate change affects giant salmonfly emergence timing and adult lifespan（蒙大拿州立大学学位论文）",
+        "https://scholarworks.montana.edu/server/api/core/bitstreams/48054d67-5da7-46e4-8ddc-3916ed63449c/content",
+        "大学"
+      ],
+      [
+        "Salmonflies in decline（蒙大拿州立大学，Stagliano 2010）",
+        "https://www.montana.edu/alindsey/Stagliano 2010 Salmonflies in decline.pdf",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3779",
+    "aid": "BRA-002",
+    "sys": "防御",
+    "f": "闻到天敌就长“颈齿”",
+    "d": "蚤状溞的幼体在嗅到幻蚊幼虫释放的化学信号（利它素）后，会在颈部长出齿状突起“颈齿”，同时整体外壳变硬。长了颈齿的幼体更难被幻蚊幼虫捕获，从而降低被捕食的风险。这种根据环境改变发育的能力称为“诱导防御”或“捕食者诱导的多型现象”。",
+    "h": "只在有天敌时才“穿盔甲”，避免平时浪费资源。",
+    "m": "“动物的形态生来固定”——蚤状溞会根据天敌改变形态。",
+    "w": "利它素被感知后改变胚胎和幼体的发育程序。",
+    "src": [
+      [
+        "Gene up-regulation in response to predator kairomones in Daphnia pulex（PMC2888767）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2888767",
+        "论文"
+      ],
+      [
+        "Daphnia pulex transcriptomics of inducible defences（PMC4514973）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4514973",
+        "论文"
+      ],
+      [
+        "Kairomone-sensitive periods for neckteeth in Daphnia pulex（Hydrobiologia 2016）",
+        "https://link.springer.com/10.1007/s10750-016-2809-4",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3780",
+    "aid": "BRA-002",
+    "sys": "神经",
+    "f": "两套神经信号对应两种天敌",
+    "d": "蚤状溞对无脊椎和脊椎捕食者表现出不同的适应：面对幻蚊幼虫会长出颈齿。研究发现，它对幻蚊幼虫和三刺鱼的防御反应分别由独立的胆碱能和γ-氨基丁酸能神经信号介导；另一项研究发现离子型谷氨酸受体参与了颈齿形成。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Chaoborus and Gasterosteus anti-predator responses in Daphnia pulex（PLOS One 2012）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3348892",
+        "论文"
+      ],
+      [
+        "Ionotropic glutamate receptors mediate inducible defense in Daphnia pulex（PLOS One 2015）",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4370714/",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3781",
+    "aid": "BRA-002",
+    "sys": "生存",
+    "f": "防御有代价",
+    "d": "颈齿诱导常被报道伴有代价，这些代价以生活史性状来衡量；正因为持续表达防御会在没有捕食者时降低适合度，防御才是“诱导”的。不过有研究发现，在食物充足时减少颈齿诱导似乎并不符合“诱导防御有代价”的概念。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Neckteeth induction and food quantity in Daphnia（Aquatic Ecology 2020）",
+        "https://link.springer.com/article/10.1007/s10452-020-09809-2",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3782",
+    "aid": "BRA-002",
+    "sys": "遗传",
+    "f": "生态基因组学的模式生物",
+    "d": "蚤状溞是研究捕食者诱导防御的模式物种，形态变化明显，是生态基因组学的便利模型。研究者确定了第1和第2龄幼体对利它素敏感的时期，并比较了有无天敌信号时胚胎和第1龄幼体的基因表达差异。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Daphnia pulex transcriptomics of inducible defences（PMC4514973）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4514973",
+        "论文"
+      ],
+      [
+        "Kairomone-sensitive periods for neckteeth in Daphnia pulex（Hydrobiologia 2016）",
+        "https://link.springer.com/10.1007/s10750-016-2809-4",
+        "论文"
+      ],
+      [
+        "Gene up-regulation in response to predator kairomones in Daphnia pulex（PMC2888767）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2888767",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
   }
 ]
