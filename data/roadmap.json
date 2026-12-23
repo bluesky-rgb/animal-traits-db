@@ -535,6 +535,10 @@
         [
           "第119批：新增 8 种（金背地松鼠、白尾羚松鼠、蓝头鸦、西部石龙子、割喉鳟、北方红腿蛙、黄带熊蜂、欧洲珍珠蚌），32 条特点",
           true
+        ],
+        [
+          "第120批：新增 8 种（侏兔、小花栗鼠、侏䴓、尖尾蛇、科罗拉多叶唇鱼、西部红背无肺螈、蓝蜻、信号螯虾），32 条特点",
+          true
         ]
       ]
     },
@@ -608,7 +612,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 230,
+      "target": 232,
       "batch": 1,
       "candidates": [
         [
@@ -1530,6 +1534,14 @@
         [
           "白尾羚松鼠",
           "Ammospermophilus leucurus"
+        ],
+        [
+          "侏兔",
+          "Brachylagus idahoensis"
+        ],
+        [
+          "小花栗鼠",
+          "Tamias minimus"
         ]
       ]
     },
@@ -1538,7 +1550,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 120,
+      "target": 121,
       "batch": 2,
       "candidates": [
         [
@@ -2016,6 +2028,10 @@
         [
           "蓝头鸦",
           "Gymnorhinus cyanocephalus"
+        ],
+        [
+          "侏䴓",
+          "Sitta pygmaea"
         ]
       ]
     },
@@ -2024,7 +2040,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 120,
+      "target": 121,
       "batch": 2,
       "candidates": [
         [
@@ -2502,6 +2518,10 @@
         [
           "西部石龙子",
           "Plestiodon skiltonianus"
+        ],
+        [
+          "尖尾蛇",
+          "Contia tenuis"
         ]
       ]
     },
@@ -2515,7 +2535,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 118,
+      "target": 119,
       "batch": 3,
       "candidates": [
         [
@@ -2989,6 +3009,10 @@
         [
           "割喉鳟",
           "Oncorhynchus clarkii"
+        ],
+        [
+          "科罗拉多叶唇鱼",
+          "Ptychocheilus lucius"
         ]
       ]
     },
@@ -2997,7 +3021,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 117,
+      "target": 118,
       "batch": 3,
       "candidates": [
         [
@@ -3467,6 +3491,10 @@
         [
           "北方红腿蛙",
           "Rana aurora"
+        ],
+        [
+          "西部红背无肺螈",
+          "Plethodon vehiculum"
         ]
       ]
     },
@@ -3475,7 +3503,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 120,
+      "target": 121,
       "batch": 4,
       "candidates": [
         [
@@ -3957,6 +3985,10 @@
         [
           "黄带熊蜂",
           "Bombus terricola"
+        ],
+        [
+          "蓝蜻（暂译）",
+          "Pachydiplax longipennis"
         ]
       ]
     },
@@ -4114,7 +4146,7 @@
         "多足水螅纲（暂译）",
         "游线虫纲（暂译）"
       ],
-      "target": 119,
+      "target": 120,
       "batch": 5,
       "candidates": [
         [
@@ -4588,6 +4620,10 @@
         [
           "欧洲珍珠蚌",
           "Margaritifera margaritifera"
+        ],
+        [
+          "信号螯虾",
+          "Pacifastacus leniusculus"
         ]
       ]
     }

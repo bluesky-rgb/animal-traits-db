@@ -97148,5 +97148,890 @@
     "st": "已核实",
     "note": "",
     "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3847",
+    "aid": "MAM-231",
+    "sys": "代谢",
+    "f": "冬天几乎只吃蒿草",
+    "d": "侏兔是依赖蒿草的“蒿草专性物种”：冬季大蒿可占其食物的99%，夏季也占约一半，其余为禾草和杂类草。犹他东北部的研究发现，它全年食物中蒿草占80.7%，而且挑选的蒿草粗蛋白更高、纤维更低。蒿草原对这种小兔子来说就像一片“迷你森林”，既提供食物也提供庇护。",
+    "h": "能消化富含化学防御物质的蒿草，为推测。",
+    "m": "“兔子主要吃草”——侏兔冬天几乎只吃蒿。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Species spotlight: Pygmy Rabbit（怀俄明州渔猎部）",
+        "https://wgfd.wyo.gov/es/node/5338",
+        "政府机构"
+      ],
+      [
+        "Pygmy Rabbit（蒙大拿野外指南）",
+        "https://fieldguide.mt.gov/detail_amaeb04010.aspx",
+        "政府机构"
+      ],
+      [
+        "Habitat selection by the pygmy rabbit in northeastern Utah（Western North American Naturalist）",
+        "https://scholarsarchive.byu.edu/wnan/vol74/iss4/10",
+        "论文"
+      ],
+      [
+        "Pygmy Rabbit（美国鱼类及野生动物管理局）",
+        "https://www.fws.gov/species/pygmy-rabbit-brachylagus-idahoensis?%24skip=0",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3848",
+    "aid": "MAM-231",
+    "sys": "运动",
+    "f": "会自己挖洞的兔子",
+    "d": "侏兔是美国唯一自己挖洞的兔子；美国地质调查局资料称，它是北美仅有的两种自己挖洞的兔科动物之一。它的洞通常挖在深厚松软的土壤中，用来躲避捕食者和恶劣天气。寻找它的线索是大蒿丛基部入口约7.5厘米宽的多个洞口。",
+    "h": "资料不详",
+    "m": "“兔子都住在地面上”——侏兔会挖洞。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Species spotlight: Pygmy Rabbit（怀俄明州渔猎部）",
+        "https://wgfd.wyo.gov/es/node/5338",
+        "政府机构"
+      ],
+      [
+        "Pygmy rabbit（美国地质调查局 2015）",
+        "https://pubs.usgs.gov/of/2015/1155/pdf/section4/chapter27.pdf",
+        "政府机构"
+      ],
+      [
+        "Pygmy Rabbit（美国鱼类及野生动物管理局）",
+        "https://www.fws.gov/species/pygmy-rabbit-brachylagus-idahoensis?%24skip=0",
+        "政府机构"
+      ],
+      [
+        "Pygmy Rabbit（LandPKS 栖息地指南）",
+        "https://landpotential.org/habitat-hub/pygmy-rabbit/",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3849",
+    "aid": "MAM-231",
+    "sys": "沟通",
+    "f": "少见的兔子警报声",
+    "d": "侏兔能发出尖叫、吱吱声和咯咯笑般的声音，受惊时会尖叫；这种用叫声报警的行为在兔类中并不常见。雄性还会通过身体信号表达优势地位。",
+    "h": "资料不详",
+    "m": "“兔子不会叫”——侏兔会发出警报声。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Brachylagus idahoensis（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Brachylagus_idahoensis/",
+        "大学"
+      ],
+      [
+        "Pygmy Rabbit（LandPKS 栖息地指南）",
+        "https://landpotential.org/habitat-hub/pygmy-rabbit/",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3850",
+    "aid": "MAM-231",
+    "sys": "生存",
+    "f": "北美最小的兔子",
+    "d": "侏兔是北美最小的兔子，成体体重不到约450克，可以轻松放在手掌上；雌性通常比雄性大。它全年活动、不迁徙。它的繁殖潜力在兔科中相对较低。2003年它曾被申请列入《濒危物种法》，2010年申请被驳回；哥伦比亚盆地的孤立种群则在开展恢复工作。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Brachylagus idahoensis（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Brachylagus_idahoensis/",
+        "大学"
+      ],
+      [
+        "Pygmy Rabbit Species Account（怀俄明州渔猎部）",
+        "https://wgfd.wyo.gov/media/1422/download",
+        "政府机构"
+      ],
+      [
+        "Pygmy rabbit（美国地质调查局 2015）",
+        "https://pubs.usgs.gov/of/2015/1155/pdf/section4/chapter27.pdf",
+        "政府机构"
+      ],
+      [
+        "Pygmy Rabbit（美国鱼类及野生动物管理局）",
+        "https://www.fws.gov/species/pygmy-rabbit-brachylagus-idahoensis?%24skip=0",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3851",
+    "aid": "MAM-232",
+    "sys": "代谢",
+    "f": "不真冬眠，靠“蛰伏”过冬",
+    "d": "小花栗鼠并不真正冬眠，而是进入“蛰伏”——一种在整个冬季持续的深度睡眠，期间会偶尔醒来进食储存的食物。天气转冷后，它退入可深达1米的地下洞穴，靠储粮度过冬天直到春季。",
+    "h": "靠储粮而不是体脂过冬。",
+    "m": "“花栗鼠冬天一直睡”——它会定期醒来吃储粮。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Least Chipmunk（美国国家公园管理局，宝石洞）",
+        "https://www.nps.gov/jeca/learn/nature/least-chimpmunk-tamias-minimus.htm",
+        "政府机构"
+      ],
+      [
+        "Tamias minimus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Tamias_minimus",
+        "大学"
+      ],
+      [
+        "Tamias minimus（威斯康星大学史蒂文斯角分校）",
+        "https://www3.uwsp.edu/biology/VertebrateCollection/Pages/Vertebrates/Mammals%20of%20Wisconsin/Tamias%20minimus/Tamias%20minimus.aspx",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3852",
+    "aid": "MAM-232",
+    "sys": "代谢",
+    "f": "“储藏者”之名",
+    "d": "属名 Tamias 在拉丁语中意为“储藏者”，因为花栗鼠家族有把食物储存在堆中的习惯；种加词 minimus 表示它是同类中最小的。发现食物时，它会把颊囊塞满带回储藏处。它在地面和高达9米的树上觅食。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Least Chipmunk（美国国家公园管理局，宝石洞）",
+        "https://www.nps.gov/jeca/learn/nature/least-chimpmunk-tamias-minimus.htm",
+        "政府机构"
+      ],
+      [
+        "Tamias minimus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Tamias_minimus",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3853",
+    "aid": "MAM-232",
+    "sys": "皮肤与体色",
+    "f": "贯穿全身的五条纹",
+    "d": "小花栗鼠背上有五条深褐或黑色条纹，中间一条从头顶一直延伸到尾基。它与东部花栗鼠相似，但后者更大、臀部有明显的红褐色斑块、背纹不延伸到尾基，且每侧上颊齿只有4颗（小花栗鼠有5颗）。它是五大湖区最小的松鼠。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Tamias minimus（威斯康星大学史蒂文斯角分校）",
+        "https://www3.uwsp.edu/biology/VertebrateCollection/Pages/Vertebrates/Mammals%20of%20Wisconsin/Tamias%20minimus/Tamias%20minimus.aspx",
+        "大学"
+      ],
+      [
+        "小花栗鼠（密歇根大学 BioKIDS）",
+        "https://www.biokids.umich.edu/critters/Tamias_minimus",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3854",
+    "aid": "MAM-232",
+    "sys": "神经",
+    "f": "与近亲共存时脑更小",
+    "d": "美国国家物候网络资料称，在与其他花栗鼠共存的地方，小花栗鼠的脑更小，在地面以外活动的时间也更少。它平均是北美最小的花栗鼠，但体型与其他种有重叠。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Tamias minimus（美国国家物候网络）",
+        "https://mynpn.usanpn.org/npnapps/species/Tamias/minimus",
+        "科研机构"
+      ],
+      [
+        "Least Chipmunk（美国国家公园管理局，黄石）",
+        "https://www.nps.gov/yell/learn/nature/least-chipmunk.htm",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3855",
+    "aid": "AVE-121",
+    "sys": "代谢",
+    "f": "抱团取暖加“主动降温”",
+    "d": "侏䴓用受控的低体温来抵御寒冷的冬夜，同时在树洞中集体栖息；北美鸟类中只有沃氏雨燕也同时使用这两种策略。它们常选一棵老松树过冬栖息，有记录多达170只挤在一起，以减少热量散失。",
+    "h": "集体栖息和降低体温共同减少能量消耗。",
+    "m": "资料不详",
+    "w": "降低夜间体温以减少维持体温所需的能量。",
+    "src": [
+      [
+        "Pygmy Nuthatch（美国国家公园管理局，落基山）",
+        "https://www.nps.gov/romo/learn/nature/pygmy_nuthatch.htm",
+        "政府机构"
+      ],
+      [
+        "Pygmy Nuthatch 生活史（康奈尔鸟类学实验室）",
+        "https://www.allaboutbirds.org/guide/Pygmy_Nuthatch/food",
+        "大学"
+      ],
+      [
+        "Sitta pygmaea（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/site/accounts/information/Sitta_pygmaea.html",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3856",
+    "aid": "AVE-121",
+    "sys": "繁殖",
+    "f": "儿子留下来当帮手",
+    "d": "侏䴓是合作繁殖鸟：约三分之一的繁殖对有1—3只雄性亲属帮忙育雏，帮手通常是这对亲鸟往年的儿子，它们帮忙保卫巢、给孵卵的雌鸟和雏鸟喂食。亚利桑那北部的研究发现，有帮手的繁殖单元比没有帮手的产出更多幼鸟；帮手还可能通过共享集体领地上的栖息树洞提高越冬存活率。",
+    "h": "帮助亲属育雏可获得间接适合度收益。",
+    "m": "“鸟只养自己的孩子”——侏䴓会帮父母养弟妹。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Pygmy Nuthatch 繁殖（美国国家公园管理局，落基山）",
+        "https://home.nps.gov/romo/learn/nature/pygmy_nuthatch.htm",
+        "政府机构"
+      ],
+      [
+        "Annual reproductive yield in the cooperative Pygmy Nuthatch（Auk 1988）",
+        "https://sora.unm.edu/sites/default/files/journals/auk/v105n01/p0070-p0077.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3857",
+    "aid": "AVE-121",
+    "sys": "繁殖",
+    "f": "帮手多不等于喂得多",
+    "d": "1983—1984年的研究发现，在喂养雏鸟方面，母鸟和帮手的贡献相当，但都明显少于父鸟；有帮手的繁殖单元繁殖成功率更高，却与雏鸟获得的喂食频率增加无关。帮手还协助筑巢和维护巢。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Nestling care in the cooperative Pygmy Nuthatch（Condor 1989）",
+        "https://sora.unm.edu/sites/default/files/journals/condor/v091n01/p0147-p0155.pdf",
+        "论文"
+      ],
+      [
+        "Pygmy Nuthatch（斯坦福大学鸟类）",
+        "https://stanford.edu/group/stanfordbirds/text/species/Pygmy_Nuthatch.html",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3858",
+    "aid": "AVE-121",
+    "sys": "生存",
+    "f": "离不开老松与枯立木",
+    "d": "侏䴓几乎只生活在长针松林中，尤其与西黄松关系密切。由于依赖老树（枯立木）中的树洞栖息和筑巢，它在未经大量砍伐和清除枯立木的森林中最多；成熟松树和枯立木的减少被认为导致了其数量下降。“飞行伙伴”估计其全球繁殖种群约330万只。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Pygmy Nuthatch 繁殖（美国国家公园管理局，落基山）",
+        "https://home.nps.gov/romo/learn/nature/pygmy_nuthatch.htm",
+        "政府机构"
+      ],
+      [
+        "Pygmy Nuthatch 生活史（康奈尔鸟类学实验室）",
+        "https://www.allaboutbirds.org/guide/Pygmy_Nuthatch/food",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3859",
+    "aid": "REP-121",
+    "sys": "代谢",
+    "f": "专吃蛞蝓的蛇",
+    "d": "尖尾蛇几乎只吃蛞蝓，包括外来的阿勇蛞蝓属；它异常长的牙齿可能帮助它咬住并吞下滑溜的猎物。加州资料称它似乎专门以蛞蝓为食，某些种群可能只吃外来的阿勇蛞蝓。",
+    "h": "长牙帮助抓牢黏滑的蛞蝓。",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Sharp-tailed snake（加里栎生态系统恢复团队）",
+        "https://goert.ca/wp/wp-content/uploads/SAR-factsheet-contia-tenuis.pdf",
+        "科研机构"
+      ],
+      [
+        "Common Sharp-tailed Snake（加州鱼类与野生动物部）",
+        "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=2749",
+        "政府机构"
+      ],
+      [
+        "Sharp-tailed Snake（伯克博物馆，华盛顿大学）",
+        "https://www.burkemuseum.org/collections-and-research/biology/herpetology/amphibians-reptiles-washington/sharp-tailed-snake",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3860",
+    "aid": "REP-121",
+    "sys": "运动",
+    "f": "尾尖的“刺”",
+    "d": "尖尾蛇最显著的特征是尾巴末端一枚尖锐的刺状鳞片。伯克博物馆资料称，一些科学家认为它用尖尾帮助固定蛞蝓以便捕食。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Contia tenuis（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Contia_tenuis/",
+        "大学"
+      ],
+      [
+        "Sharp-tailed Snake（伯克博物馆，华盛顿大学）",
+        "https://www.burkemuseum.org/collections-and-research/biology/herpetology/amphibians-reptiles-washington/sharp-tailed-snake",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3861",
+    "aid": "REP-121",
+    "sys": "生存",
+    "f": "喜欢凉爽的季节",
+    "d": "与大多数蛇不同，尖尾蛇偏爱较低的温度和较高的湿度，在凉爽的秋冬雨季活动，因此活动时间和小生境都与多数蛇不同。不列颠哥伦比亚资料称它最活跃于2月下旬至6月，干燥时会躲到地下；它很少被看到，即使在已知有分布的地方。",
+    "h": "活动期与猎物蛞蝓的活跃期重合，为推测。",
+    "m": "“蛇都喜欢热”——尖尾蛇偏爱凉爽湿润。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Contia tenuis（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Contia_tenuis/",
+        "大学"
+      ],
+      [
+        "Sharp-tailed Snake Identification Guide（不列颠哥伦比亚省环境部）",
+        "https://www.env.gov.bc.ca/wld/documents/shtsnake_IDguide_web.pdf",
+        "政府机构"
+      ],
+      [
+        "Sharp-tailed snake（加里栎生态系统恢复团队）",
+        "https://goert.ca/wp/wp-content/uploads/SAR-factsheet-contia-tenuis.pdf",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3862",
+    "aid": "REP-121",
+    "sys": "皮肤与体色",
+    "f": "腹部的黑白横纹",
+    "d": "尖尾蛇细小、似蚯蚓，背部红褐或灰褐色，幼蛇常比成体更红、像蚯蚓；腹面有明显的黑白相间横纹，可据此与幼年束带蛇区分。它在加拿大被评估为濒危，在不列颠哥伦比亚列入红色名录。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Sharp-tailed Snake Identification Guide（不列颠哥伦比亚省环境部）",
+        "https://www.env.gov.bc.ca/wld/documents/shtsnake_IDguide_web.pdf",
+        "政府机构"
+      ],
+      [
+        "Sharp-tailed snake COSEWIC 评估 2009（加拿大政府）",
+        "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/sharp-tailed-snake-2009.html",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3863",
+    "aid": "FIS-119",
+    "sys": "代谢",
+    "f": "北美最大的“米诺鱼”",
+    "d": "科罗拉多叶唇鱼是北美最大的原生米诺鱼（雅罗鱼科），历史上可能长到约1.8米；近年捕获最长的个体约1.24米。它可活到40年，雄鱼5岁、雌鱼7岁才繁殖。它用喉部的咽齿处理食物。",
+    "h": "大体型让它成为科罗拉多河的顶级捕食鱼。",
+    "m": "“米诺鱼都是小鱼”——它可长到近两米。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Colorado pikeminnow（美国鱼类及野生动物管理局）",
+        "https://www.fws.gov/species/colorado-pikeminnow-ptychocheilus-lucius",
+        "政府机构"
+      ],
+      [
+        "Fish Need to Move: Colorado pikeminnow（美国鱼类及野生动物管理局）",
+        "https://www.fws.gov/sites/default/files/documents/Fish-Need-to-Move-Colorado-pikeminnow.pdf",
+        "政府机构"
+      ],
+      [
+        "Colorado Pikeminnow（科罗拉多州公园与野生动物局）",
+        "https://cpw.state.co.us/species/colorado-pikeminnow",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3864",
+    "aid": "FIS-119",
+    "sys": "运动",
+    "f": "洄游到产卵场",
+    "d": "科罗拉多叶唇鱼在晚春向上游或下游洄游产卵，卵随机撒落在河底，通常不到一周孵化。美国鱼类及野生动物管理局资料指出，它需要春季高流量来维持栖息地并刺激产卵洄游，其余时间则需要较低而稳定的流量来维持幼鱼的育幼生境。",
+    "h": "季节性流量变化是它生命周期的信号。",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Fish Need to Move: Colorado pikeminnow（美国鱼类及野生动物管理局）",
+        "https://www.fws.gov/sites/default/files/documents/Fish-Need-to-Move-Colorado-pikeminnow.pdf",
+        "政府机构"
+      ],
+      [
+        "Colorado Pikeminnow（科罗拉多州公园与野生动物局）",
+        "https://cpw.state.co.us/species/colorado-pikeminnow",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3865",
+    "aid": "FIS-119",
+    "sys": "生存",
+    "f": "最早列入濒危的鱼之一",
+    "d": "科罗拉多叶唇鱼于1967年首次被列为濒危，1973年获得《濒危物种法》的全面保护。大坝削弱了春季洪峰、形成迁移障碍，非本地运动鱼类被引入整个流域，导致它衰退；它已从大峡谷国家公园消失。现存野生种群只剩格林河和科罗拉多河上游的残余种群，圣胡安河则通过放流孵化场鱼重新引入。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Upper Colorado River Endangered Fish Recovery Program: species（美国鱼类及野生动物管理局）",
+        "https://www.fws.gov/program/upper-colorado-river-endangered-fish-recovery/species",
+        "政府机构"
+      ],
+      [
+        "Colorado pikeminnow Species Status Assessment（美国鱼类及野生动物管理局）",
+        "https://iris.fws.gov/APPS/ServCat/DownloadFile/273728",
+        "政府机构"
+      ],
+      [
+        "Grand Canyon's Extirpated Fish Species（美国国家公园管理局）",
+        "https://www.nps.gov/grca/learn/nature/fish-extirpated-species.htm",
+        "政府机构"
+      ],
+      [
+        "Colorado squawfish（美国鱼类及野生动物管理局）",
+        "https://www.fws.gov/species/colorado-squawfish-ptychocheilus-lucius",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3866",
+    "aid": "FIS-119",
+    "sys": "遗传",
+    "f": "三百万年前的古老鱼种",
+    "d": "科罗拉多叶唇鱼被认为在300多万年前就已演化出来，是科罗拉多河流域特有的鱼类，只分布在该河系。它与弓背鲦、骨尾鲦和剃刀背亚口鱼一起，在科罗拉多河流域演化，世界其他地方都没有。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Colorado Pikeminnow（科罗拉多州公园与野生动物局）",
+        "https://cpw.state.co.us/species/colorado-pikeminnow",
+        "政府机构"
+      ],
+      [
+        "Endangered Fish（美国国家公园管理局，格伦峡谷）",
+        "https://home.nps.gov/glca/learn/nature/endangeredfish.htm",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3867",
+    "aid": "AMP-119",
+    "sys": "繁殖",
+    "f": "一生都在陆地上",
+    "d": "和无肺螈属其他成员一样，西部红背无肺螈的整个生活史都在陆地上完成：求偶、交配和产卵都在陆地进行。它直接发育，没有自由生活的幼体阶段，孵出时已是完全变态的小蝾螈。雌螈很可能全程守护卵，每窝约6—19枚。",
+    "h": "直接发育使它摆脱了对水体的依赖。",
+    "m": "“蝾螈都要在水里产卵”——它一生不下水。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Plethodon vehiculum（AmphibiaWeb，加州大学伯克利分校）",
+        "https://amphibiaweb.org/species/4158",
+        "大学"
+      ],
+      [
+        "Plethodon vehiculum（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Plethodon_vehiculum",
+        "大学"
+      ],
+      [
+        "Western Red-backed Salamander 展板（普吉特湾大学自然历史博物馆）",
+        "https://www.pugetsound.edu/puget-sound-museum-natural-history/exhibits/terrestrial-panel/western-red-backed-salamander",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3868",
+    "aid": "AMP-119",
+    "sys": "代谢",
+    "f": "用皮肤呼吸",
+    "d": "西部红背无肺螈没有肺，靠皮肤呼吸，因此皮肤呼吸对生存至关重要。在干燥时期，如仲夏，大多数个体会转入地下。它白天躲在腐木下，夜间觅食和活动，推测是为了躲避鸟类捕食并获得更高的湿度。",
+    "h": "保持皮肤湿润是呼吸的前提。",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Western Red-backed Salamander 展板（普吉特湾大学自然历史博物馆）",
+        "https://www.pugetsound.edu/puget-sound-museum-natural-history/exhibits/terrestrial-panel/western-red-backed-salamander",
+        "大学"
+      ],
+      [
+        "Western Red-backed Salamander（普吉特湾大学自然历史博物馆）",
+        "https://www.pugetsound.edu/western-red-backed-salamander",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3869",
+    "aid": "AMP-119",
+    "sys": "皮肤与体色",
+    "f": "红、黄或无纹的背",
+    "d": "大多数个体背部有一条红色、黄色或黄褐色的纵纹，一直延伸到尾尖；也有一些个体没有条纹，背部均匀深色。黑化或弱黑化的个体在沿海种群中相对常见。雄性有增大的前齿和泄殖腔瓣。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Western Red-backed Salamander（普吉特湾大学自然历史博物馆）",
+        "https://www.pugetsound.edu/western-red-backed-salamander",
+        "大学"
+      ],
+      [
+        "Plethodon vehiculum（华盛顿州鱼类与野生动物部）",
+        "https://www.dfw.wa.gov/species-habitats/species/plethodon-vehiculum",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3870",
+    "aid": "AMP-119",
+    "sys": "生存",
+    "f": "华盛顿最常见的无肺螈",
+    "d": "西部红背无肺螈是华盛顿州最常遇到的无肺螈，在其历史分布区内分布广泛，州内保护状态为“安全”。伯克博物馆资料称它可见于海拔1250米的陡峭岩坡，比同科其他种更高。成体的家域很小，雄性平均约2.47米。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Plethodon vehiculum（华盛顿州鱼类与野生动物部）",
+        "https://www.dfw.wa.gov/species-habitats/species/plethodon-vehiculum",
+        "政府机构"
+      ],
+      [
+        "Western Redback Salamander（伯克博物馆博客，华盛顿大学）",
+        "https://www.burkemuseum.org/blog/western-redback-salamander",
+        "博物馆"
+      ],
+      [
+        "Plethodon vehiculum（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Plethodon_vehiculum",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3871",
+    "aid": "INS-121",
+    "sys": "沟通",
+    "f": "高举蓝色尾巴示威",
+    "d": "雄性蓝蜻领地性很强，会把蓝色的腹部高高翘起并冲向其他蜻蜓，以此保卫领地。伊利诺伊资料称，雌雄都会守卫觅食领地；雌性多在下午晚些时候、雄性活动减少后才来到繁殖地。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Skimmers Three（威斯康星大学密尔沃基分校野外站）",
+        "https://uwm.edu/field-station/bug-of-the-week/skimmers-three/",
+        "大学"
+      ],
+      [
+        "Blue Dasher（密西西比昆虫博物馆）",
+        "https://mem.org.msstate.edu/MIMS/FactSheets/29_BlueDasher.pdf",
+        "博物馆"
+      ],
+      [
+        "blue dasher（伊利诺伊州自然资源部）",
+        "https://dnr.illinois.gov/education/wildaboutpages/wildaboutinvertebrates/wildaboutdragonflies/family-libellulidae/wadfbluedasher.html",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3872",
+    "aid": "INS-121",
+    "sys": "代谢",
+    "f": "每天吃掉体重10%的猎物",
+    "d": "蓝蜻从栖枝上发现小型飞虫并在空中抓住它们，据说每天吃掉相当于体重10%的猎物。它是其属中唯一的物种；种加词 longipennis 意为“长翅”，但其实它的翅并不特别长。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Blue Dasher Dragonflies（威斯康星大学密尔沃基分校野外站）",
+        "https://uwm.edu/field-station/?p=333",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3873",
+    "aid": "INS-121",
+    "sys": "皮肤与体色",
+    "f": "绿眼与粉蓝腹",
+    "d": "雄性蓝蜻有白色和金属蓝的面部、绿色的眼睛和带黄色条纹的胸部，成熟雄性腹部呈粉霜般的蓝色。雌性腹部较短，带黄色条纹，有些雌性也会出现粉霜。它的体型随季节变化：春季较大，秋季较小。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "blue dasher 特征（伊利诺伊州自然资源部）",
+        "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/education/cdindex/bluedasher.pdf",
+        "政府机构"
+      ],
+      [
+        "Blue Dasher Dragonflies（威斯康星大学密尔沃基分校野外站）",
+        "https://uwm.edu/field-station/?p=333",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3874",
+    "aid": "INS-121",
+    "sys": "繁殖",
+    "f": "雄性追逐至15米高空",
+    "d": "1974年在马萨诸塞池塘的观察记录了蓝蜻的繁殖行为，包括雄性之间的追逐：一只雄性可追着另一只升到约15米高空。交配非常短暂，不到一分钟。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Observations on breeding behavior of Pachydiplax longipennis（Psyche 1975）",
+        "https://archive.org/download/biostor-173452/biostor-173452.pdf",
+        "论文"
+      ],
+      [
+        "blue dasher 特征（伊利诺伊州自然资源部）",
+        "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/education/cdindex/bluedasher.pdf",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3875",
+    "aid": "CRU-008",
+    "sys": "皮肤与体色",
+    "f": "螯上的“信号旗”",
+    "d": "信号螯虾整体呈深褐或红褐色，螯的下面是鲜红色，在螯的活动关节处上方有一块白色或青绿色的斑块，像铁路信号员挥动的白旗，由此得名。爱尔兰资料指出，它可长到约15厘米，比本地白爪螯虾（约11厘米）更大。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Pacifastacus leniusculus（史密森环境研究中心 NEMESIS）",
+        "https://invasions.si.edu/nemesis/calnemo/species_summary/97326",
+        "科研机构"
+      ],
+      [
+        "Pacifastacus leniusculus（阿拉斯加保护科学中心，阿拉斯加大学安克雷奇分校）",
+        "https://accs.uaa.alaska.edu/wp-content/uploads/Pacifastacus_leniusculus_BIO.pdf",
+        "大学"
+      ],
+      [
+        "Signal Crayfish（爱尔兰国家生物多样性数据中心）",
+        "https://invasives.ie/app/uploads/2022/01/Signal-Crayfish.pdf",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3876",
+    "aid": "CRU-008",
+    "sys": "生存",
+    "f": "被引入欧洲的“替代者”",
+    "d": "信号螯虾原产北美西北部，从俄勒冈至不列颠哥伦比亚。史密森环境研究中心的入侵记录指出，它在瑞典和芬兰已取代了本地的贵族螯虾。生命百科全书称，其引入范围包括英国、西欧大部分地区、东欧、俄罗斯西部和日本部分岛屿。",
+    "h": "资料不详",
+    "m": "“引入相似物种可以替代本地种”——结果反而挤掉了本地种。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Pacifastacus leniusculus（史密森环境研究中心 NEMESIS）",
+        "https://invasions.si.edu/nemesis/calnemo/species_summary/97326",
+        "科研机构"
+      ],
+      [
+        "Pacifastacus leniusculus 入侵影响（史密森环境研究中心）",
+        "https://invasions.si.edu/nemesis/species_summary/97326",
+        "科研机构"
+      ],
+      [
+        "Pacifastacus leniusculus（生命百科全书）",
+        "https://api.eol.org/pages/1021882/articles",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3877",
+    "aid": "CRU-008",
+    "sys": "运动",
+    "f": "在欧洲挖得更多",
+    "d": "生命百科全书称，在欧洲，由于河岸形态不同、有时缺少原产地常见的天然洞穴缝隙，信号螯虾的挖洞行为比在原产地广泛得多。阿拉斯加保护科学中心的资料列出了一项2011年研究，评估了它作为河流细颗粒泥沙问题驱动因素的作用。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Pacifastacus leniusculus（生命百科全书）",
+        "https://api.eol.org/pages/1021882/articles",
+        "媒体"
+      ],
+      [
+        "Pacifastacus leniusculus（阿拉斯加保护科学中心，阿拉斯加大学安克雷奇分校）",
+        "https://accs.uaa.alaska.edu/wp-content/uploads/Pacifastacus_leniusculus_BIO.pdf",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3878",
+    "aid": "CRU-008",
+    "sys": "生存",
+    "f": "让近亲走向灭绝",
+    "d": "生命百科全书称，生活在美国西部的近亲 Pacifastacus nigrescens 已经灭绝，部分原因是人类把信号螯虾引入其分布区后造成的种间竞争。全球入侵物种数据库资料提到，信号螯虾成年雄性的螯和体型都很粗壮。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Pacifastacus leniusculus（生命百科全书）",
+        "https://api.eol.org/pages/1021882/articles",
+        "媒体"
+      ],
+      [
+        "Pacifastacus leniusculus（全球入侵物种数据库，IUCN）",
+        "https://www.iucngisd.org/gisd/pdf.php?sc=725",
+        "科研机构"
+      ]
+    ],
+    "st": "待核实",
+    "note": "近亲灭绝原因仅见于生命百科全书，待补充原始文献。",
+    "upd": "2026-12-23"
   }
 ]
