@@ -88048,5 +88048,930 @@
     "st": "待核实",
     "note": "食性和寿命的具体说法主要来自杂志和维基百科。",
     "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3527",
+    "aid": "MAM-211",
+    "sys": "代谢",
+    "f": "专吃豪猪的猎手",
+    "d": "渔貂是唯一经常捕食豪猪的捕食者；它反复攻击豪猪没有棘刺的面部来制服它。冬季，一只豪猪可以维持一只雄性渔貂约20天的食物。尽管渔貂是强壮敏捷的攀爬者，它的大部分食物仍是在地面上获得的，主要吃雪兔、豪猪、鹿的腐肉和小型哺乳动物。",
+    "h": "能够克服豪猪的棘刺防御，让它独享这一食物来源。",
+    "m": "“豪猪没有天敌”——渔貂专门捕食豪猪。",
+    "w": "攻击无刺的面部，避开棘刺。",
+    "src": [
+      [
+        "Fishers（新斯科舍省自然资源部）",
+        "https://novascotia.ca/natr/wildlife/conserva/fishers.asp",
+        "政府机构"
+      ],
+      [
+        "Fisher（缅因州内陆渔业与野生动物部）",
+        "https://www.maine.gov/ifw/fish-wildlife/wildlife/species-information/mammals/fisher.html",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3528",
+    "aid": "MAM-211",
+    "sys": "生存",
+    "f": "被请回来对付豪猪",
+    "d": "20世纪中期，许多资源管理机构和林业公司因豪猪数量异常多而损失了大量树木，并把原因归于渔貂的缺失；于是许多野生动物和森林管理机构重新引入渔貂，以恢复这种有效的豪猪捕食者，同时也是一种有价值的毛皮兽。新斯科舍的资料称，一些研究者注意到重引入后豪猪数量下降。",
+    "h": "恢复捕食者有助于控制被捕食者的数量。",
+    "m": "“捕食者只会造成损失”——渔貂被请回来保护森林。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Carnivore translocations and conservation: fishers（PLOS ONE 2012，PMC3314015）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3314015",
+        "论文"
+      ],
+      [
+        "Fishers（新斯科舍省自然资源部）",
+        "https://novascotia.ca/natr/wildlife/conserva/fishers.asp",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3529",
+    "aid": "MAM-211",
+    "sys": "生存",
+    "f": "华盛顿州的回归",
+    "d": "渔貂因过度捕猎和生境丧失而从华盛顿州消失，20世纪90年代的大规模调查都没有发现它，1998年被列为州濒危物种。2008—2010年，研究者从不列颠哥伦比亚活捕渔貂并在奥林匹克半岛释放，之后又于2015—2020年在喀斯喀特山脉重引入；放归的渔貂已在半岛上广泛扩散，在经营林和荒野林中都建立了家域。",
+    "h": "重引入让一个地方性灭绝的物种重新回归。",
+    "m": "“消失的物种无法恢复”——渔貂通过重引入回到了华盛顿。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Pekania pennanti（华盛顿州鱼类与野生动物部）",
+        "https://wdfw.wa.gov/species-habitats/species/pekania-pennanti",
+        "政府机构"
+      ],
+      [
+        "Fisher Reintroduction（美国国家公园管理局，奥林匹克国家公园）",
+        "https://www.nps.gov/olym/learn/nature/fisher-reintroduction.htm",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3530",
+    "aid": "MAM-211",
+    "sys": "生存",
+    "f": "名叫“渔”却不吃鱼",
+    "d": "渔貂并不吃鱼。它的名字可能源于欧洲移民觉得它像欧洲鸡貂，后者的法语名是“fichet”或“fitche”。它约有大型家猫大小，与水貂、水獭和貂同属鼬科，有鼬科典型的高代谢。19世纪，由于森林砍伐、开垦农田和过度利用，它在许多地区变得稀少；随着森林恢复，缅因州的渔貂表现出比以往认为的更强的适应力。",
+    "h": "名字反映的是历史上的误解，而非真实食性。",
+    "m": "“渔貂吃鱼”——它几乎不吃鱼。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Fisher Reintroduction（美国国家公园管理局，奥林匹克国家公园）",
+        "https://www.nps.gov/olym/learn/nature/fisher-reintroduction.htm",
+        "政府机构"
+      ],
+      [
+        "Fishers（新斯科舍省自然资源部）",
+        "https://novascotia.ca/natr/wildlife/conserva/fishers.asp",
+        "政府机构"
+      ],
+      [
+        "Fisher Reintroduction 体型（美国国家公园管理局）",
+        "https://home.nps.gov/olym/learn/nature/fisher-reintroduction.htm",
+        "政府机构"
+      ],
+      [
+        "Fisher（康涅狄格州能源与环境保护部网页）",
+        "https://portal.ct.gov/DEEP/Wildlife/Fact-Sheets/Fisher",
+        "政府机构"
+      ],
+      [
+        "Fisher（缅因州内陆渔业与野生动物部）",
+        "https://www.maine.gov/ifw/fish-wildlife/wildlife/species-information/mammals/fisher.html",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3531",
+    "aid": "MAM-212",
+    "sys": "运动",
+    "f": "像鼹鼠一样的田鼠",
+    "d": "松田鼠部分营地下生活，因此眼睛、耳朵和尾巴都很小，耳朵几乎藏在毛中，吻部钝圆，前爪增大便于挖掘。它用前脚挖土，用后脚把土推开；它不使用地面跑道，而是建造大面积的地下隧道系统，推出的土在地面形成小锥形土堆。它偏爱在紧贴地表下挖洞，很像鼹鼠。",
+    "h": "地下生活让它避开了许多地面捕食者。",
+    "m": "“田鼠都在地面跑”——松田鼠几乎一直在地下。",
+    "w": "资料不详",
+    "src": [
+      [
+        "松田鼠（密歇根大学 BioKIDS）",
+        "https://biokids.umich.edu/critters/Microtus_pinetorum",
+        "大学"
+      ],
+      [
+        "Woodland vole（安大略省政府）",
+        "https://www.ontario.ca/page/woodland-vole",
+        "政府机构"
+      ],
+      [
+        "woodland vole（伊利诺伊州自然资源部）",
+        "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/education/cdindex/woodlandvoleapdf.pdf",
+        "政府机构"
+      ],
+      [
+        "Voles（宾夕法尼亚州立大学推广处，缅因州转载）",
+        "https://www.maine.gov/DACF/php/gotpests/othercritters/factsheets/voles-psu.pdf",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3532",
+    "aid": "MAM-212",
+    "sys": "感官",
+    "f": "靠触觉和嗅觉生活",
+    "d": "松田鼠眼睛很小，可能不太依赖视觉，而是靠触觉、嗅觉和听觉寻找同伴和食物。雌鼠在地下洞穴、浅凹地或石块和原木下筑球形巢，直径约15厘米，内衬撕碎的植物。",
+    "h": "地下环境中，视觉之外的感官更重要。",
+    "m": "“啮齿动物都靠眼睛找食物”——它主要靠触觉和嗅觉。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Microtus pinetorum（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/site/accounts/information/Microtus_pinetorum.html",
+        "大学"
+      ],
+      [
+        "Microtus pinetorum 巢（动物多样性网）",
+        "https://animaldiversity.org/accounts/Microtus_pinetorum",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3533",
+    "aid": "MAM-212",
+    "sys": "沟通",
+    "f": "以家族群居",
+    "d": "松田鼠以群体形式生活，家域通常约0.1—0.2公顷。它的英文别名“松鼠田鼠”指的是第一个标本采集地的生境，并不一定是它偏爱的生境；纽约州资料也指出，“pinetorum”所指的松林生境只在东南部才是它的栖息地。它的交配关系和社会组织尚不清楚。",
+    "h": "群居的地下生活方式与大多数田鼠不同。",
+    "m": "“名字就代表栖息地”——它并不偏爱松林。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Woodland Vole（田纳西州野生动物资源局）",
+        "https://www.tn.gov/twra/wildlife/mammals/small/woodland-vole.html",
+        "政府机构"
+      ],
+      [
+        "Woodland Vole（纽约州立大学环境科学与林业学院）",
+        "https://www.esf.edu/aec/adks/mammals/woodland_vole.htm",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3534",
+    "aid": "MAM-212",
+    "sys": "生存",
+    "f": "加拿大的特别关注物种",
+    "d": "松田鼠的冬季食物包括木本植物的内层树皮和细根，以及秋季储存在地下的植物部分和种子。由于营地下生活难以被发现，它的分布可能比实际更显零散。在加拿大，它仅见于安大略，被评为“特别关注”物种。",
+    "h": "隐秘的生活方式给调查和保护带来困难。",
+    "m": "“没发现就说明不存在”——松田鼠很难被发现。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Woodland Vole（纽约州立大学环境科学与林业学院）",
+        "https://www.esf.edu/aec/adks/mammals/woodland_vole.htm",
+        "大学"
+      ],
+      [
+        "COSEWIC 松田鼠评估报告 2010（加拿大政府）",
+        "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/woodland-vole-2010.html",
+        "政府机构"
+      ],
+      [
+        "Woodland vole（安大略省政府）",
+        "https://www.ontario.ca/page/woodland-vole",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3535",
+    "aid": "AVE-111",
+    "sys": "防御",
+    "f": "在巢口涂树脂",
+    "d": "红胸䴓通常自己在枯树上凿洞筑巢，洞口通常涂满树液；资料认为，这些树脂能把昆虫、小型哺乳动物和其他鸟挡在巢外。早期鸟类学文献就记录了它经常在巢口涂抹树脂，而白胸䴓则会用压碎的昆虫擦拭巢口，这两种行为都是新大陆䴓类对巢口的改造。",
+    "h": "黏稠的树脂成为巢口的“防盗门”。",
+    "m": "“鸟巢只靠隐蔽来防御”——红胸䴓给巢口涂了“胶”。",
+    "w": "树脂粘住或阻止试图进入的动物。",
+    "src": [
+      [
+        "Red-breasted Nuthatch 筑巢（田纳西州）",
+        "https://www.tn.gov/twra/wildlife/birds/forest-birds/red-breasted-nuthatch.html",
+        "政府机构"
+      ],
+      [
+        "红胸䴓（密歇根大学 BioKIDS）",
+        "https://biokids.umich.edu/critters/Sitta_canadensis",
+        "大学"
+      ],
+      [
+        "New World nuthatches 巢口修饰（The Auk 1972，SORA 存档）",
+        "https://sora.unm.edu/sites/default/files/journals/auk/v089n02/p0450-p0451.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3536",
+    "aid": "AVE-111",
+    "sys": "生存",
+    "f": "树脂也可能是陷阱",
+    "d": "加拿大的一份报告记录了一只雌性红胸䴓被巢箱入口的树脂粘住而死；这是此类死亡的第二次报道，也是首次发生在巢箱上。作者推测，这只雌鸟当时可能体内有即将产出的卵，腹部变粗可能是导致它被困的原因之一。",
+    "h": "防御手段也可能带来风险。",
+    "m": "“自己涂的树脂不会伤到自己”——它偶尔会被自己的树脂粘住。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Red-breasted Nuthatch dies stuck in resin at entrance to a nest-box（Canadian Field-Naturalist 2007）",
+        "https://core.ac.uk/download/386369404.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3537",
+    "aid": "AVE-111",
+    "sys": "运动",
+    "f": "周期性南下“入侵”",
+    "d": "与北美其他䴓类不同，红胸䴓会周期性地大规模南迁，这种“入侵”似乎与繁殖地针叶树种子歉收同时出现。入侵年份，北方繁殖的鸟大量南下，常加入混合鸟群并造访喂鸟器，最南可到墨西哥湾沿岸。在密苏里，它在某些冬季很常见，在另一些冬季则完全不见。",
+    "h": "南迁追随食物资源的丰歉。",
+    "m": "“候鸟每年都按时迁徙”——红胸䴓只在种子歉收年大举南下。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Red-breasted Nuthatch（田纳西州野生动物资源局）",
+        "https://www.tn.gov/content/tn/twra/wildlife/birds/forest-birds/red-breasted-nuthatch.html",
+        "政府机构"
+      ],
+      [
+        "Red-breasted Nuthatch 筑巢（田纳西州）",
+        "https://www.tn.gov/twra/wildlife/birds/forest-birds/red-breasted-nuthatch.html",
+        "政府机构"
+      ],
+      [
+        "Red-Breasted Nuthatch（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/red-breasted-nuthatch",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3538",
+    "aid": "AVE-111",
+    "sys": "运动",
+    "f": "头朝下的觅食者",
+    "d": "红胸䴓和白胸䴓一样，常头朝下沿树干移动，在树皮中探寻昆虫；它比分布更广的白胸䴓更依赖针叶林。它有白色眉纹和穿过眼睛的黑纹，雄鸟头顶黑色，雌鸟头顶蓝灰色且下体较淡。已知最长寿的个体至少活了7年6个月。",
+    "h": "头朝下移动能发现其他鸟看不到的猎物。",
+    "m": "“只有白胸䴓会头朝下走”——红胸䴓也会。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Red-breasted Nuthatch 筑巢（田纳西州）",
+        "https://www.tn.gov/twra/wildlife/birds/forest-birds/red-breasted-nuthatch.html",
+        "政府机构"
+      ],
+      [
+        "Red-breasted Nuthatch（田纳西州野生动物资源局）",
+        "https://www.tn.gov/content/tn/twra/wildlife/birds/forest-birds/red-breasted-nuthatch.html",
+        "政府机构"
+      ],
+      [
+        "红胸䴓（密歇根大学 BioKIDS）",
+        "https://biokids.umich.edu/critters/Sitta_canadensis",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3539",
+    "aid": "REP-111",
+    "sys": "防御",
+    "f": "两道铰链的腹甲",
+    "d": "东部泥龟的腹甲大而有两道铰链，分别位于腹盾的前后，可以把头、四肢更好地收进壳内。它的背甲光滑、无龙骨、没有花纹，颜色从橄榄色到深褐近黑；它只有11对缘盾，而大多数龟有12对。幼龟常被误认为拟鳄龟，但泥龟的腹甲大而有铰链，拟鳄龟幼体的腹甲很小且尾巴很长。",
+    "h": "铰链让腹甲能部分闭合保护身体。",
+    "m": "“只有箱龟能关上壳”——泥龟的腹甲也有铰链。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Eastern Mud Turtle（戴维森学院北卡罗来纳两栖爬行）",
+        "https://www.bio.davidson.edu/herpcons/herps_of_NC/turtles/Kinsub/kinsub.html",
+        "大学"
+      ],
+      [
+        "Eastern Mud Turtle（伊利诺伊自然历史调查所）",
+        "https://herpetology.inhs.illinois.edu/resources/species-lists/ilspecies/eastern-mud-turtle/",
+        "科研机构"
+      ],
+      [
+        "Eastern Mud Turtle（纽约州环境保护部）",
+        "https://www.dec.ny.gov/animals/7152.html",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3540",
+    "aid": "REP-111",
+    "sys": "皮肤与体色",
+    "f": "“腹下红”的名字",
+    "d": "种加词 subrubrum 意为“下面红色”，指的是幼龟红橙色的腹甲。成龟腹甲则为黄褐色带深色斑纹。东部泥龟是小型龟，背甲长约8.5—12厘米，且不常晒背。",
+    "h": "幼体与成体的腹甲颜色不同。",
+    "m": "“泥龟一生都是灰褐色”——幼龟的腹甲是红橙色的。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Eastern Mud Turtle 小知识（田纳西州）",
+        "https://www.tn.gov/twra/wildlife/reptiles/turtle/eastern-mud-turtle/",
+        "政府机构"
+      ],
+      [
+        "Eastern Mud Turtle（田纳西州野生动物资源局）",
+        "https://www.tn.gov/content/tn/twra/wildlife/reptiles/turtle/eastern-mud-turtle.html",
+        "政府机构"
+      ],
+      [
+        "Kinosternon subrubrum（IUCN 淡水龟鳖专家组，2017）",
+        "https://iucn-tftsg.org/wp-content/uploads/file/Accounts/crm_5_101_subrubrum_v1_2017.pdf",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3541",
+    "aid": "REP-111",
+    "sys": "生存",
+    "f": "在陆地上度过大半年",
+    "d": "东部泥龟相当陆栖：它在初夏离开水体，在陆地上短暂觅食，然后钻入地下避暑，许多个体在地下一直待到次年春天。它也在陆地生境中挖洞越冬，常在湿地边缘埋入地下。",
+    "h": "在陆地上躲避干旱和寒冷。",
+    "m": "“水龟总在水里”——东部泥龟一年中大部分时间在陆地上。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Kinosternon subrubrum（荷兰自然生物多样性中心《世界龟类》）",
+        "https://turtles.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=8012",
+        "科研机构"
+      ],
+      [
+        "Kinosternon subrubrum（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Kinosternon_subrubrum",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3542",
+    "aid": "REP-111",
+    "sys": "生存",
+    "f": "分布北缘的珍稀种群",
+    "d": "东部泥龟在全球范围内被视为安全物种，但在分布北缘却很稀少：纽约州将其列为濒危物种，宾夕法尼亚州将其评为“极危”。淡水及周边陆地生境的丧失和道路致死是主要威胁。",
+    "h": "边缘种群对生境变化更敏感。",
+    "m": "“全球常见的物种处处安全”——它在一些州已濒危。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Eastern Mud Turtle（纽约州环境保护部）",
+        "https://www.dec.ny.gov/animals/7152.html",
+        "政府机构"
+      ],
+      [
+        "Eastern Mud Turtle（宾夕法尼亚自然遗产计划）",
+        "https://www.naturalheritage.state.pa.us/factsheets/21721.pdf",
+        "政府机构"
+      ],
+      [
+        "Kinosternon subrubrum（IUCN 淡水龟鳖专家组，2017）",
+        "https://iucn-tftsg.org/wp-content/uploads/file/Accounts/crm_5_101_subrubrum_v1_2017.pdf",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3543",
+    "aid": "FIS-109",
+    "sys": "繁殖",
+    "f": "雄鱼在木头下“护巢”",
+    "d": "繁殖期，雄性胖头鲦长出婚饰珠星，积极照料巢穴：它在一块木头等物体的下面搅动水流、梳理粘在底面的卵，雌鱼则在一旁等待把卵加到巢中。雄鱼会竞争巢址和雌鱼，建立新领地并回应入侵。",
+    "h": "雄鱼护巢提高了卵的存活率。",
+    "m": "“小鱼不会照顾卵”——雄胖头鲦会精心护卵。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Acute toxicity data on organic chemicals 第4卷前言（CORE）",
+        "https://core.ac.uk/works/109503019",
+        "论文"
+      ],
+      [
+        "Environmental estrogens suppress behavior in male fathead minnows（Environ Toxicol Chem 2007，明尼苏达大学）",
+        "https://www.waterboards.ca.gov/waterrights/water_issues/programs/bay_delta/docs/cmnt081712/sldmwa/martinovicetal2007.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3544",
+    "aid": "FIS-109",
+    "sys": "代谢",
+    "f": "水生毒理学的“标准鱼”",
+    "d": "胖头鲦被选为实验室研究的标准鱼种，原因包括易于养殖、分布广、生长快、生态上重要，以及对环境污染物的耐受性在淡水生物中处于中等水平。美国环保署建议在鱼类短期繁殖试验中使用胖头鲦；加拿大环境部也制定了用胖头鲦幼鱼进行7天生长和存活毒性测试的方法。",
+    "h": "一个物种成了评估水体污染的“度量衡”。",
+    "m": "“只有小白鼠才是实验动物”——胖头鲦是重要的水生实验动物。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Acute toxicity data on organic chemicals 第4卷前言（CORE）",
+        "https://core.ac.uk/works/109503019",
+        "论文"
+      ],
+      [
+        "The fathead minnow in aquatic toxicology（Aquatic Toxicology 2006）",
+        "https://groups.google.com/a/soe.ucsc.edu/group/genome/attach/b3665a33556d7/Ankley%20and%20Villeneuve%202006%20FHM%20past%20present%20future.pdf?part=0.1",
+        "论文"
+      ],
+      [
+        "Fish short-term reproduction assay 协议（美国环保署）",
+        "https://19january2021snapshot.epa.gov/sites/static/files/2015-11/documents/att-f_fish_assay_protocol.pdf",
+        "政府机构"
+      ],
+      [
+        "Larval growth and survival using fathead minnows（加拿大环境与气候变化部）",
+        "https://www.canada.ca/en/environment-climate-change/services/wildlife-research-landscape-science/biological-test-method-publications/larval-growth-survival-fathead-minnows.html",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3545",
+    "aid": "FIS-109",
+    "sys": "皮肤与体色",
+    "f": "可测量的第二性征",
+    "d": "在美国环保署的鱼类短期繁殖试验中，胖头鲦的第二性征被用作评估化学物质影响的指标，包括体色和竖条纹、背部脂肪垫的重量与评分、珠星的数量与评分，以及雌鱼产卵器的大小。试验通常将四条雌鱼和两条雄鱼放在一起，观察21天内的繁殖表现。",
+    "h": "外部特征的变化可以反映内分泌是否受到干扰。",
+    "m": "“鱼的外形和化学污染无关”——污染物会改变胖头鲦的第二性征。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Fish short-term reproduction assay（美国环保署）",
+        "https://19january2021snapshot.epa.gov/sites/static/files/2015-11/documents/fish_fs.pdf",
+        "政府机构"
+      ],
+      [
+        "Fish short-term reproduction assay 协议（美国环保署）",
+        "https://19january2021snapshot.epa.gov/sites/static/files/2015-11/documents/att-f_fish_assay_protocol.pdf",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3546",
+    "aid": "FIS-109",
+    "sys": "繁殖",
+    "f": "雌激素让雄鱼失去竞争力",
+    "d": "明尼苏达大学的研究者把雄性胖头鲦分别暴露于污水处理厂排放的废水、水中的雌二醇或一种合成雄激素中三周，然后让它们与正常雄鱼竞争巢穴和雌鱼。结果表明，环境中的雌激素会抑制成年雄鱼的激素水平和繁殖行为，包括争夺巢穴和配偶的能力，从而降低其繁殖适合度。",
+    "h": "微量的激素污染就能影响野生鱼类的繁殖。",
+    "m": "“污染只会毒死鱼”——它还会悄悄改变鱼的行为。",
+    "w": "雌激素干扰了雄性的激素信号。",
+    "src": [
+      [
+        "Environmental estrogens suppress behavior in male fathead minnows（Environ Toxicol Chem 2007，明尼苏达大学）",
+        "https://www.waterboards.ca.gov/waterrights/water_issues/programs/bay_delta/docs/cmnt081712/sldmwa/martinovicetal2007.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3547",
+    "aid": "AMP-109",
+    "sys": "防御",
+    "f": "像胶水一样的皮肤分泌物",
+    "d": "北方黏螈的名字来自它受到威胁或打扰时从皮肤腺体分泌的胶状物，这种物质很难从手上或衣服上去掉；种加词 glutinosus 在拉丁语中意为“充满胶的”。受威胁时它会甩尾并分泌黏胶，接触到黏胶的捕食者可能被粘住下颌，难以咀嚼。",
+    "h": "黏胶让捕食者“粘嘴”而放弃。",
+    "m": "“蝾螈只会逃跑”——它会用胶水反击。",
+    "w": "皮肤腺体，尤其是尾部的腺体分泌黏性物质。",
+    "src": [
+      [
+        "Northern Slimy Salamander（康涅狄格州能源与环境保护部）",
+        "https://portal.ct.gov/DEEP/Wildlife/Fact-Sheets/Northern-Slimy-Salamander",
+        "政府机构"
+      ],
+      [
+        "Northern Slimy Salamander（弗吉尼亚爬行动物学会）",
+        "https://virginiaherpetologicalsociety.com/amphibians/salamanders/northern-slimy-salamander/index.php",
+        "科研机构"
+      ],
+      [
+        "Northern Slimy Salamander（史密森尼国家动物园）",
+        "https://nationalzoo.si.edu/animals/northern-slimy-salamander",
+        "动物园/水族馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3548",
+    "aid": "AMP-109",
+    "sys": "沟通",
+    "f": "被攻击时会尖叫",
+    "d": "北方黏螈受到威胁时可能发出叫声，被攻击时甚至会发出吱吱声。它也可能翻动身体或甩尾抽打捕食者。它通常在夜间更活跃，尤其是在雨后或潮湿时；干旱、酷热或严寒时它不在地表活动。",
+    "h": "声音可能惊吓捕食者，为推测。",
+    "m": "“蝾螈不会发声”——北方黏螈会吱吱叫。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Northern Slimy Salamander（康涅狄格州能源与环境保护部）",
+        "https://portal.ct.gov/DEEP/Wildlife/Fact-Sheets/Northern-Slimy-Salamander",
+        "政府机构"
+      ],
+      [
+        "Slimy Salamander（美国国家公园管理局，查塔胡奇河国家游憩区）",
+        "https://www.nps.gov/chat/learn/nature/slimy-salamander.htm",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3549",
+    "aid": "AMP-109",
+    "sys": "生存",
+    "f": "黑底银斑",
+    "d": "北方黏螈通身黑色或蓝黑色，背部和体侧点缀着许多银白色或黄铜色的斑点。它有鼻唇沟，这可以把它与分布区内其他深色蝾螈区分开。它是无肺螈科的中大型成员，体长约11.4—20.7厘米。",
+    "h": "斑点图案是辨认它的依据。",
+    "m": "“黑色蝾螈都长得一样”——鼻唇沟能把它区分出来。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Plethodon glutinosus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/plethodon_glutinosus",
+        "大学"
+      ],
+      [
+        "Slimy Salamander（美国国家公园管理局，查塔胡奇河国家游憩区）",
+        "https://www.nps.gov/chat/learn/nature/slimy-salamander.htm",
+        "政府机构"
+      ],
+      [
+        "Northern Slimy Salamander（布法罗大学土壤生态维基）",
+        "https://soil.evs.buffalo.edu/index.php/Northern_Slimy_Salamander",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3550",
+    "aid": "AMP-109",
+    "sys": "遗传",
+    "f": "相似物种的复合群",
+    "d": "北方黏螈如今被定义为一个遗传复合群的一员，该复合群的物种外形非常相似，最好按地理分布在野外区分。它在美国大部分分布区内既不受威胁也不濒危，但在康涅狄格州只有很少的种群，被列为州级受威胁物种。它在11月至次年3月于地下冬眠。",
+    "h": "外形相似的物种需要靠遗传和分布区分。",
+    "m": "“长得像就是同一种”——它属于多个相似物种组成的复合群。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Plethodon glutinosus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/plethodon_glutinosus",
+        "大学"
+      ],
+      [
+        "Slimy Salamander（美国国家公园管理局，查塔胡奇河国家游憩区）",
+        "https://www.nps.gov/chat/learn/nature/slimy-salamander.htm",
+        "政府机构"
+      ],
+      [
+        "Northern Slimy Salamander（康涅狄格州 PDF）",
+        "https://Portal.CT.gov/-/media/deep/wildlife/pdf_files/outreach/fact_sheets/slimysalpdf.pdf",
+        "政府机构"
+      ],
+      [
+        "Northern Slimy Salamander（康涅狄格州能源与环境保护部）",
+        "https://portal.ct.gov/DEEP/Wildlife/Fact-Sheets/Northern-Slimy-Salamander",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3551",
+    "aid": "INS-111",
+    "sys": "运动",
+    "f": "“震动”采粉",
+    "d": "番茄等作物的花不容易释放花粉，需要“震动授粉”：熊蜂以特定频率振动飞行肌摇晃花朵，让花粉落到身上。蜜蜂做不到这一点。由于群体规模大（300—500只）且容易饲养，美东熊蜂被商业出售，用于温室番茄等作物的授粉。",
+    "h": "震动授粉让它能为特殊的花授粉。",
+    "m": "“蜜蜂是最好的传粉者”——有些花只有熊蜂能有效授粉。",
+    "w": "振动频率使花药释放花粉。",
+    "src": [
+      [
+        "Common Eastern Bumble Bee（宾夕法尼亚州立大学传粉者研究中心）",
+        "https://pollinators.psu.edu/assets/uploads/documents/Bug-of-the-Month-Bombus-impatiens.pdf",
+        "大学"
+      ],
+      [
+        "Eastern Bumble Bee（普渡大学推广处）",
+        "https://ag.purdue.edu/department/extension/nature/publications/be-smart-about-habitat/eastern-bumble-bee.html",
+        "大学"
+      ],
+      [
+        "Bumble bees in tomato production（俄亥俄州立大学推广处）",
+        "https://ohioline.osu.edu/factsheet/ent-0092",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3552",
+    "aid": "INS-111",
+    "sys": "生存",
+    "f": "比蜜蜂更耐冷",
+    "d": "熊蜂在较低温度下也能飞行，工作时间比蜜蜂开始得早、结束得晚。它们在温室等封闭空间中比蜜蜂更善于找到回家的路；密歇根州立大学的资料称，在蓝莓授粉上，按工蜂计，熊蜂的效率约为蜜蜂的24倍。美东熊蜂是北美东部数量最多的熊蜂，也是宾夕法尼亚和佐治亚最常见的熊蜂。",
+    "h": "耐寒和归巢能力使它成为理想的温室传粉者。",
+    "m": "“蜂只在暖和时工作”——熊蜂在凉爽天气也能飞。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Pollinators: Bumble Bees（密歇根州立大学）",
+        "https://www.canr.msu.edu/uploads/files/pollinators-bumblebee.pdf",
+        "大学"
+      ],
+      [
+        "Common Eastern Bumble Bee（宾夕法尼亚州立大学传粉者研究中心）",
+        "https://pollinators.psu.edu/assets/uploads/documents/Bug-of-the-Month-Bombus-impatiens.pdf",
+        "大学"
+      ],
+      [
+        "Bumblebees（佐治亚大学推广处）",
+        "https://secure.caes.uga.edu/extension/publications/files/pdf/C 1290_2.PDF",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3553",
+    "aid": "INS-111",
+    "sys": "繁殖",
+    "f": "一只蜂后建起一年的王国",
+    "d": "美东熊蜂的蜂群是一年生的，由一只蜂后独自创建。交配后的蜂后在冬季休眠，春天出来寻找巢址，常利用啮齿动物废弃的地下洞穴。第一批工蜂羽化后，由它们照顾幼虫；年长的个体白天外出采粉，年轻的个体照顾幼虫。夏末，工蜂和雄蜂死去，只有新交配的蜂后越冬。",
+    "h": "只有蜂后越冬，来年重建蜂群。",
+    "m": "“蜂群可以存在很多年”——熊蜂群每年都要重建。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Bombus impatiens（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Bombus_impatiens",
+        "大学"
+      ],
+      [
+        "美东熊蜂（密歇根大学 BioKIDS）",
+        "https://biokids.umich.edu/critters/Bombus_impatiens/",
+        "大学"
+      ],
+      [
+        "Common Eastern Bumble Bee（宾夕法尼亚州立大学传粉者研究中心）",
+        "https://pollinators.psu.edu/assets/uploads/documents/Bug-of-the-Month-Bombus-impatiens.pdf",
+        "大学"
+      ],
+      [
+        "Bumblebees（佐治亚大学推广处）",
+        "https://secure.caes.uga.edu/extension/publications/files/pdf/C 1290_2.PDF",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3554",
+    "aid": "INS-111",
+    "sys": "感官",
+    "f": "能看见紫外光",
+    "d": "和其他蜜蜂一样，美东熊蜂能看到紫外光。雄蜂脸是黄色的，雌蜂脸是黑色的；胸部有浅黄色短毛，头、腹和腿上是黑毛，舌长中等。它常被误认为弗吉尼亚木蜂。由于温室产业的商业使用，它已扩散到原分布区以外，例如在加州和墨西哥被用于温室授粉。",
+    "h": "紫外视觉帮助它识别花上的图案。",
+    "m": "“昆虫和人看到的颜色一样”——熊蜂能看到紫外光。",
+    "w": "资料不详",
+    "src": [
+      [
+        "美东熊蜂（密歇根大学 BioKIDS）",
+        "https://biokids.umich.edu/critters/Bombus_impatiens/",
+        "大学"
+      ],
+      [
+        "美东熊蜂外形（密歇根大学 BioKIDS）",
+        "https://biokids.umich.edu/critters/Bombus_impatiens/index.html",
+        "大学"
+      ],
+      [
+        "Bombus impatiens（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Bombus_impatiens",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3555",
+    "aid": "PHY-002",
+    "sys": "生存",
+    "f": "池塘里的“果冻团”",
+    "d": "壮观羽苔虫形成圆形的果冻状群体，常被误认为蛙卵、藻类或苔藓。我们看到的“团块”由数百到数千个微小的个体（个虫）组成，它们分泌出主要由水构成的胶状保护基质。群体表面分成每组12—18个个虫的玫瑰花结；一个巨大的群体可含多达200万个个虫，直径可超过60厘米，但通常不到30厘米。",
+    "h": "成千上万的个虫共同构成一个“超级个体”。",
+    "m": "“池塘里的胶团是蛙卵”——它是由微小动物组成的群体。",
+    "w": "资料不详",
+    "src": [
+      [
+        "The Wonders of Bryozoans（宾夕法尼亚州立大学推广处）",
+        "https://extension.psu.edu/the-wonders-of-bryozoans",
+        "大学"
+      ],
+      [
+        "Freshwater Bryozoan（克莱姆森大学家庭与园艺信息中心）",
+        "https://hgic.clemson.edu/factsheet/freshwater-bryozoan/",
+        "大学"
+      ],
+      [
+        "Pectinatella（佛罗里达州立大学国家强磁场实验室显微图库）",
+        "https://micro.magnet.fsu.edu/optics/olympusmicd/galleries/oblique/pectinatella1.html",
+        "大学"
+      ],
+      [
+        "Bryozoans (Moss Animals)（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/bryozoans-moss-animals",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3556",
+    "aid": "PHY-002",
+    "sys": "代谢",
+    "f": "每个个虫都是滤水器",
+    "d": "每个个虫用马蹄形的触手冠捕食，触手上的纤毛把水中的微小颗粒送入口中。一个个虫每天可过滤约8毫升水，而一个群体中有成百上千个个虫。宾夕法尼亚资料称，它们有助于提高水体透明度，其出现通常表明水质良好。",
+    "h": "群体滤食净化了池塘水体。",
+    "m": "“胶团会污染水”——它们其实在帮忙净化水。",
+    "w": "纤毛摆动产生水流。",
+    "src": [
+      [
+        "Colonial Blobs Appear in Summer Pond（美国鱼类及野生动物管理局）",
+        "https://fws.gov/story/bryozoans",
+        "政府机构"
+      ],
+      [
+        "The Wonders of Bryozoans（宾夕法尼亚州立大学推广处）",
+        "https://extension.psu.edu/the-wonders-of-bryozoans",
+        "大学"
+      ],
+      [
+        "Freshwater Bryozoan（克莱姆森大学家庭与园艺信息中心）",
+        "https://hgic.clemson.edu/factsheet/freshwater-bryozoan/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3557",
+    "aid": "PHY-002",
+    "sys": "繁殖",
+    "f": "像种子一样的休眠芽",
+    "d": "淡水苔藓虫在体内形成坚硬的圆形“休眠芽”，作用就像种子：冬季或干旱时群体死亡，死去的个虫分解后释放出休眠芽，它们可以广泛传播，等到条件适宜时再生长，每个休眠芽都能长出一个新群体。壮观羽苔虫的休眠芽带有双钩刺。",
+    "h": "休眠芽让群体熬过冬季并扩散到新水域。",
+    "m": "“群体冬天死了就消失了”——休眠芽来年会长出新群体。",
+    "w": "坚硬的外壳保护内部细胞度过恶劣环境。",
+    "src": [
+      [
+        "Bryozoans 休眠芽（密苏里州保护局）",
+        "https://mdc.mo.gov/node/219231",
+        "政府机构"
+      ],
+      [
+        "Bryozoans (Moss Animals)（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/bryozoans-moss-animals",
+        "政府机构"
+      ],
+      [
+        "Pectinatellidae（维基百科）",
+        "https://en.wikipedia.org/wiki/Pectinatellidae",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3558",
+    "aid": "PHY-002",
+    "sys": "生存",
+    "f": "搭鸟肚子旅行",
+    "d": "壮观羽苔虫偏爱池塘和湖泊的静水，附着在水下的岩石或枝条上，随着夏季推进长成像海绵花束或半透明“幽灵花”一样的大团块。它于1998年首次在太平洋西北地区被发现，可以通过水禽的消化道，或随引进的鱼类、水生植物传播。它对人无害，但偶尔会堵塞水管和污水处理设备。",
+    "h": "休眠芽能搭乘水鸟传播到遥远的水域。",
+    "m": "“没有腿的动物无法远行”——它能随水鸟传播。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Colonial Blobs Appear in Summer Pond（美国鱼类及野生动物管理局）",
+        "https://fws.gov/story/bryozoans",
+        "政府机构"
+      ],
+      [
+        "Bryozoans (Moss Animals)（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/bryozoans-moss-animals",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
   }
 ]

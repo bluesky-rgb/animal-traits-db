@@ -495,6 +495,10 @@
         [
           "第109批：新增 8 种（加氏红背鮃、美洲侏鼩、金冠戴菊、东部奶蛇、金体美鳊、杰斐逊钝口螈、弗吉尼亚木蜂、美洲巨马陆），32 条特点",
           true
+        ],
+        [
+          "第110批：新增 8 种（渔貂、松田鼠、红胸䴓、东部泥龟、胖头鲦、北方黏螈、美东熊蜂、壮观羽苔虫），32 条特点",
+          true
         ]
       ]
     },
@@ -568,7 +572,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 210,
+      "target": 212,
       "batch": 1,
       "candidates": [
         [
@@ -1410,6 +1414,14 @@
         [
           "美洲侏鼩（暂译）",
           "Sorex hoyi"
+        ],
+        [
+          "渔貂",
+          "Pekania pennanti"
+        ],
+        [
+          "松田鼠",
+          "Microtus pinetorum"
         ]
       ]
     },
@@ -1418,7 +1430,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 110,
+      "target": 111,
       "batch": 2,
       "candidates": [
         [
@@ -1856,6 +1868,10 @@
         [
           "金冠戴菊",
           "Regulus satrapa"
+        ],
+        [
+          "红胸䴓",
+          "Sitta canadensis"
         ]
       ]
     },
@@ -1864,7 +1880,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 110,
+      "target": 111,
       "batch": 2,
       "candidates": [
         [
@@ -2302,6 +2318,10 @@
         [
           "东部奶蛇",
           "Lampropeltis triangulum"
+        ],
+        [
+          "东部泥龟",
+          "Kinosternon subrubrum"
         ]
       ]
     },
@@ -2315,7 +2335,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 108,
+      "target": 109,
       "batch": 3,
       "candidates": [
         [
@@ -2749,6 +2769,10 @@
         [
           "金体美鳊",
           "Notemigonus crysoleucas"
+        ],
+        [
+          "胖头鲦",
+          "Pimephales promelas"
         ]
       ]
     },
@@ -2757,7 +2781,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 107,
+      "target": 108,
       "batch": 3,
       "candidates": [
         [
@@ -3187,6 +3211,10 @@
         [
           "杰斐逊钝口螈",
           "Ambystoma jeffersonianum"
+        ],
+        [
+          "北方黏螈（暂译）",
+          "Plethodon glutinosus"
         ]
       ]
     },
@@ -3195,7 +3223,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 110,
+      "target": 111,
       "batch": 4,
       "candidates": [
         [
@@ -3637,6 +3665,10 @@
         [
           "弗吉尼亚木蜂",
           "Xylocopa virginica"
+        ],
+        [
+          "美东熊蜂（暂译）",
+          "Bombus impatiens"
         ]
       ]
     },
@@ -3794,7 +3826,7 @@
         "多足水螅纲（暂译）",
         "游线虫纲（暂译）"
       ],
-      "target": 109,
+      "target": 110,
       "batch": 5,
       "candidates": [
         [
@@ -4228,6 +4260,10 @@
         [
           "美洲巨马陆（暂译）",
           "Narceus americanus"
+        ],
+        [
+          "壮观羽苔虫（暂译）",
+          "Pectinatella magnifica"
         ]
       ]
     }

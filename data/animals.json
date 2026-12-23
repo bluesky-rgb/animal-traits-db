@@ -25062,5 +25062,229 @@
       ]
     ],
     "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-211",
+    "cn": "渔貂",
+    "alias": "学名异名 Martes pennanti",
+    "en": "Fisher",
+    "sci": "Pekania pennanti",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "鼬科",
+    "range": "北美：阿拉斯加东南部至哈得孙湾，南至美国北部；华盛顿州通过重引入恢复",
+    "env": "各类森林，尤其是茂密的再生林",
+    "size": "约家猫大小，身体细长、腿短、尾长而蓬松",
+    "life": "资料不详",
+    "diet": "雪兔、豪猪、小型啮齿类、陆禽，以及鹿、驼鹿和河狸的腐肉",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Fisher（康涅狄格州能源与环境保护部）",
+        "https://Portal.CT.gov/-/media/deep/wildlife/pdf_files/outreach/fact_sheets/fisherpdf.pdf"
+      ],
+      [
+        "Fisher Reintroduction（美国国家公园管理局，奥林匹克国家公园）",
+        "https://www.nps.gov/olym/learn/nature/fisher-reintroduction.htm"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-212",
+    "cn": "松田鼠",
+    "alias": "",
+    "en": "Woodland vole",
+    "sci": "Microtus pinetorum",
+    "cls": "哺乳纲",
+    "ord": "啮齿目",
+    "fam": "仓鼠科",
+    "range": "北美东部：得克萨斯中部至威斯康星，东至大西洋沿岸（佛罗里达除外）；加拿大仅见于安大略",
+    "env": "林地落叶层下的地下隧道，也见于果园",
+    "size": "头体长83—120毫米，尾长15—40毫米，体重14—37克",
+    "life": "资料不详",
+    "diet": "浆果、根、坚果、种子、野葱和各种绿色植物；冬季吃树皮内层、细根和储存的食物",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Woodland Vole（纽约州立大学环境科学与林业学院）",
+        "https://www.esf.edu/aec/adks/mammals/woodland_vole.htm"
+      ],
+      [
+        "Microtus pinetorum（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/site/accounts/information/Microtus_pinetorum.html"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AVE-111",
+    "cn": "红胸䴓",
+    "alias": "",
+    "en": "Red-breasted nuthatch",
+    "sci": "Sitta canadensis",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "䴓科",
+    "range": "阿拉斯加南部经加拿大，南沿西部山地和阿巴拉契亚山脉至佐治亚北部；入侵年份可南至墨西哥湾沿岸",
+    "env": "繁殖期多在冷杉和云杉林中",
+    "size": "体长约11厘米",
+    "life": "已知最长寿命至少7年6个月",
+    "diet": "主要吃昆虫和种子，尤其是针叶树种子",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Red-breasted Nuthatch（田纳西州野生动物资源局）",
+        "https://www.tn.gov/content/tn/twra/wildlife/birds/forest-birds/red-breasted-nuthatch.html"
+      ],
+      [
+        "Red-Breasted Nuthatch（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/red-breasted-nuthatch"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "REP-111",
+    "cn": "东部泥龟",
+    "alias": "",
+    "en": "Eastern mud turtle",
+    "sci": "Kinosternon subrubrum",
+    "cls": "爬行纲",
+    "ord": "龟鳖目",
+    "fam": "动胸龟科",
+    "range": "美国东部和中部：东部沿海平原从纽约至墨西哥湾，西北经肯塔基至印第安纳南部和伊利诺伊",
+    "env": "淡水及周边陆地生境",
+    "size": "背甲长约8.5—12厘米",
+    "life": "资料不详",
+    "diet": "杂食，吃昆虫、甲壳类、软体动物、两栖类、腐肉和水生植物",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Kinosternon subrubrum（IUCN 淡水龟鳖专家组，2017）",
+        "https://iucn-tftsg.org/wp-content/uploads/file/Accounts/crm_5_101_subrubrum_v1_2017.pdf"
+      ],
+      [
+        "Eastern Mud Turtle（田纳西州野生动物资源局）",
+        "https://www.tn.gov/content/tn/twra/wildlife/reptiles/turtle/eastern-mud-turtle.html"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "FIS-109",
+    "cn": "胖头鲦",
+    "alias": "",
+    "en": "Fathead minnow",
+    "sci": "Pimephales promelas",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲤形目",
+    "fam": "雅罗鱼科",
+    "range": "北美，分布广泛",
+    "env": "资料不详",
+    "size": "小型鱼类",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "The fathead minnow in aquatic toxicology: past, present and future（Aquatic Toxicology 2006）",
+        "https://groups.google.com/a/soe.ucsc.edu/group/genome/attach/b3665a33556d7/Ankley%20and%20Villeneuve%202006%20FHM%20past%20present%20future.pdf?part=0.1"
+      ],
+      [
+        "Acute toxicity data on organic chemicals 第4卷前言（CORE）",
+        "https://core.ac.uk/works/109503019"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AMP-109",
+    "cn": "北方黏螈（暂译）",
+    "alias": "",
+    "en": "Northern slimy salamander",
+    "sci": "Plethodon glutinosus",
+    "cls": "两栖纲",
+    "ord": "有尾目",
+    "fam": "无肺螈科",
+    "range": "美国东部三分之二的大部分地区",
+    "env": "陡峭多岩的老龄次生落叶林或铁杉林",
+    "size": "11.4—20.7厘米",
+    "life": "资料不详",
+    "diet": "主要吃蚂蚁、甲虫、潮虫和蚯蚓",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Northern Slimy Salamander（康涅狄格州能源与环境保护部）",
+        "https://portal.ct.gov/DEEP/Wildlife/Fact-Sheets/Northern-Slimy-Salamander"
+      ],
+      [
+        "Slimy Salamander（美国国家公园管理局，查塔胡奇河国家游憩区）",
+        "https://www.nps.gov/chat/learn/nature/slimy-salamander.htm"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "INS-111",
+    "cn": "美东熊蜂（暂译）",
+    "alias": "",
+    "en": "Common eastern bumble bee",
+    "sci": "Bombus impatiens",
+    "cls": "昆虫纲",
+    "ord": "膜翅目",
+    "fam": "蜜蜂科",
+    "range": "北美东部：安大略至佛罗里达，西至北达科他和得克萨斯东部",
+    "env": "城市、郊区、农田、草地、森林和湿地",
+    "size": "蜂后17—21毫米，雄蜂12—17毫米，工蜂8.5—16毫米",
+    "life": "蜂群为一年生",
+    "diet": "多种植物的花蜜和花粉",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Bombus impatiens（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Bombus_impatiens"
+      ],
+      [
+        "Common Eastern Bumble Bee（宾夕法尼亚州立大学传粉者研究中心）",
+        "https://pollinators.psu.edu/assets/uploads/documents/Bug-of-the-Month-Bombus-impatiens.pdf"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "PHY-002",
+    "cn": "壮观羽苔虫（暂译）",
+    "alias": "",
+    "en": "Magnificent bryozoan",
+    "sci": "Pectinatella magnifica",
+    "cls": "被唇纲",
+    "ord": "羽苔虫目",
+    "fam": "Pectinatellidae（中文科名资料不详）",
+    "range": "原产北美密西西比河以东，现见于北美、欧洲和亚洲",
+    "env": "池塘和湖泊等静水，附着在岩石或枝条上",
+    "size": "群体通常不超过30厘米，最大超过60厘米",
+    "life": "群体春季形成，冬季死亡",
+    "diet": "用触手冠上的纤毛滤食水中的微小有机颗粒",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Bryozoans (Moss Animals)（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/bryozoans-moss-animals"
+      ],
+      [
+        "The Wonders of Bryozoans（宾夕法尼亚州立大学推广处）",
+        "https://extension.psu.edu/the-wonders-of-bryozoans"
+      ]
+    ],
+    "upd": "2026-12-23"
   }
 ]
