@@ -23270,5 +23270,229 @@
       ]
     ],
     "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-195",
+    "cn": "麝鼠",
+    "alias": "",
+    "en": "Muskrat",
+    "sci": "Ondatra zibethicus",
+    "cls": "哺乳纲",
+    "ord": "啮齿目",
+    "fam": "仓鼠科",
+    "range": "北美湿地和水道",
+    "env": "湿地、池塘、河流等水域",
+    "size": "从鼻尖到尾尖约50厘米",
+    "life": "资料不详",
+    "diet": "以香蒲、芦苇、藨草等水生植物为主",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Muskrat（康涅狄格州能源与环境保护部）",
+        "https://portal.ct.gov/deep/wildlife/fact-sheets/muskrat"
+      ],
+      [
+        "Ondatra zibethicus（威斯康星大学史蒂文斯角分校脊椎动物馆藏）",
+        "https://www3.uwsp.edu/biology/VertebrateCollection/Pages/Vertebrates/Mammals%20of%20Wisconsin/Ondatra%20zibethicus/Ondatra%20ziebethicus.aspx"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-196",
+    "cn": "加拿大猞猁",
+    "alias": "",
+    "en": "Canada lynx",
+    "sci": "Lynx canadensis",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "猫科",
+    "range": "加拿大和阿拉斯加的北方森林，美国本土北部和高山地区少量分布",
+    "env": "冬季寒冷多雪、雪兔密度高的湿润北方森林",
+    "size": "中型猫科动物",
+    "life": "资料不详",
+    "diet": "以雪兔为主（占食物75%以上），也吃松鸡、小型哺乳动物和松鼠，冬季兼食腐肉",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Canada lynx（美国鱼类及野生动物管理局）",
+        "https://www.fws.gov/species/canada-lynx-lynx-canadensis"
+      ],
+      [
+        "Ecology of Lynx in Northern Canada and Alaska（Mowat 等 2000）",
+        "https://www.lrl.mn.gov/docs/2015\\other\\150681\\PFEISref_2\\Mowat et al. 2000.pdf"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AVE-103",
+    "cn": "哀鸽",
+    "alias": "",
+    "en": "Mourning dove",
+    "sci": "Zenaida macroura",
+    "cls": "鸟纲",
+    "ord": "鸽形目",
+    "fam": "鸠鸽科",
+    "range": "加拿大南部经美国至中美洲和加勒比地区",
+    "env": "农田、城镇、疏林、路边和草地",
+    "size": "全长约25—33厘米，体重约99—142克",
+    "life": "资料不详",
+    "diet": "几乎全为种子（占食物98%以上）",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Mourning Dove（宾夕法尼亚州狩猎委员会）",
+        "https://www.pa.gov/en/agencies/pgc/wildlife/discover-pa-wildlife/mourning-dove.html"
+      ],
+      [
+        "Mourning Dove（斯坦福大学鸟类）",
+        "https://stanford.edu/group/stanfordbirds/text/species/Mourning_Dove.html"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "REP-103",
+    "cn": "木雕龟",
+    "alias": "",
+    "en": "Wood turtle",
+    "sci": "Glyptemys insculpta",
+    "cls": "爬行纲",
+    "ord": "龟鳖目",
+    "fam": "泽龟科",
+    "range": "北美东北部：新斯科舍至弗吉尼亚北部，西至明尼苏达东部",
+    "env": "清凉清澈的溪流及其周边的湿草甸、沼泽和森林",
+    "size": "背甲长16—25厘米",
+    "life": "资料不详",
+    "diet": "杂食，在陆上和水中取食植物和动物",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Wood Turtle（弗吉尼亚州野生动物资源部）",
+        "https://dwr.virginia.gov/wildlife/information/wood-turtle/"
+      ],
+      [
+        "Glyptemys insculpta（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Glyptemys_insculpta"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "FIS-101",
+    "cn": "北美狗鱼",
+    "alias": "",
+    "en": "Muskellunge",
+    "sci": "Esox masquinongy",
+    "cls": "辐鳍鱼纲",
+    "ord": "狗鱼目",
+    "fam": "狗鱼科",
+    "range": "北美",
+    "env": "凉水性湖泊和河流，常在水草和沉木附近",
+    "size": "常见体长约94厘米，成体可达76—127厘米、18公斤以上",
+    "life": "可活20—30年",
+    "diet": "以鱼类为主，大个体也吃两栖类、小型啮齿类、水禽和麝鼠",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Muskellunge（美国鱼类及野生动物管理局）",
+        "https://www.fws.gov/species/muskellunge-esox-masquinongy"
+      ],
+      [
+        "Muskellunge（西弗吉尼亚州自然资源部）",
+        "https://wvdnr.gov/plants-animals/sportfish/muskellunge/"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AMP-101",
+    "cn": "北方双线螈（暂译）",
+    "alias": "",
+    "en": "Northern two-lined salamander",
+    "sci": "Eurycea bislineata",
+    "cls": "两栖纲",
+    "ord": "有尾目",
+    "fam": "无肺螈科",
+    "range": "美国东北部至加拿大",
+    "env": "多岩石的溪流、泉水渗流及其岸边",
+    "size": "成体约7—11.4厘米",
+    "life": "资料不详",
+    "diet": "昆虫、环节动物、蛛形类、潮虫等小型无脊椎动物",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Eurycea bislineata（AmphibiaWeb，加州大学伯克利分校）",
+        "https://amphibiaweb.org/species/4049"
+      ],
+      [
+        "Northern Two-lined Salamander（康涅狄格州能源与环境保护部）",
+        "https://portal.ct.gov/deep/wildlife/fact-sheets/northern-two-lined-salamander"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "INS-103",
+    "cn": "月形天蚕蛾",
+    "alias": "",
+    "en": "Luna moth",
+    "sci": "Actias luna",
+    "cls": "昆虫纲",
+    "ord": "鳞翅目",
+    "fam": "天蚕蛾科",
+    "range": "美国中部和东部",
+    "env": "资料不详",
+    "size": "北美最大的蛾类之一",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Moth tails divert bat attack（PNAS 2015，PMC4352808）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4352808"
+      ],
+      [
+        "Luna moth's long tail could confuse bat sonar（华盛顿大学新闻 2016）",
+        "https://www.washington.edu/news/2016/08/15/luna-moths-long-tail-could-confuse-bat-sonar-through-its-twist/"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "SCH-001",
+    "cn": "实体裂头绦虫（暂译）",
+    "alias": "",
+    "en": "Schistocephalus solidus",
+    "sci": "Schistocephalus solidus",
+    "cls": "绦虫纲",
+    "ord": "Diphyllobothriidea（中文目名资料不详）",
+    "fam": "裂头科",
+    "range": "欧洲和北美",
+    "env": "依次寄生于剑水蚤、三刺鱼和食鱼鸟类",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "寄生，吸收宿主养分",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "三刺鱼被实体裂头绦虫感染后的反捕食行为（PMC8993785）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8993785"
+      ],
+      [
+        "多重感染对剑水蚤宿主操纵的影响（PMC4409835）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4409835"
+      ]
+    ],
+    "upd": "2026-12-23"
   }
 ]

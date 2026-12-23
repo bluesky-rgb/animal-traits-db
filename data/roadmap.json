@@ -463,6 +463,10 @@
         [
           "第101批：新增 8 种（白足鼠、东部鼹、美洲金翅雀、玉米蛇、大眼梭鲈、北方豹蛙、十二斑蜻、绿带彩蚴吸虫；新增吸虫纲），32 条特点",
           true
+        ],
+        [
+          "第102批：新增 8 种（麝鼠、加拿大猞猁、哀鸽、木雕龟、北美狗鱼、北方双线螈、月形天蚕蛾、实体裂头绦虫；新增绦虫纲），32 条特点",
+          true
         ]
       ]
     },
@@ -536,7 +540,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 194,
+      "target": 196,
       "batch": 1,
       "candidates": [
         [
@@ -1314,6 +1318,14 @@
         [
           "东部鼹",
           "Scalopus aquaticus"
+        ],
+        [
+          "麝鼠",
+          "Ondatra zibethicus"
+        ],
+        [
+          "加拿大猞猁",
+          "Lynx canadensis"
         ]
       ]
     },
@@ -1322,7 +1334,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 102,
+      "target": 103,
       "batch": 2,
       "candidates": [
         [
@@ -1728,6 +1740,10 @@
         [
           "美洲金翅雀",
           "Spinus tristis"
+        ],
+        [
+          "哀鸽",
+          "Zenaida macroura"
         ]
       ]
     },
@@ -1736,7 +1752,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 102,
+      "target": 103,
       "batch": 2,
       "candidates": [
         [
@@ -2142,6 +2158,10 @@
         [
           "玉米蛇",
           "Pantherophis guttatus"
+        ],
+        [
+          "木雕龟",
+          "Glyptemys insculpta"
         ]
       ]
     },
@@ -2155,7 +2175,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 100,
+      "target": 101,
       "batch": 3,
       "candidates": [
         [
@@ -2557,6 +2577,10 @@
         [
           "大眼梭鲈",
           "Sander vitreus"
+        ],
+        [
+          "北美狗鱼",
+          "Esox masquinongy"
         ]
       ]
     },
@@ -2565,7 +2589,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 99,
+      "target": 100,
       "batch": 3,
       "candidates": [
         [
@@ -2963,6 +2987,10 @@
         [
           "北方豹蛙",
           "Lithobates pipiens"
+        ],
+        [
+          "北方双线螈（暂译）",
+          "Eurycea bislineata"
         ]
       ]
     },
@@ -2971,7 +2999,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 102,
+      "target": 103,
       "batch": 4,
       "candidates": [
         [
@@ -3381,6 +3409,10 @@
         [
           "十二斑蜻（暂译）",
           "Libellula pulchella"
+        ],
+        [
+          "月形天蚕蛾",
+          "Actias luna"
         ]
       ]
     },
@@ -3532,9 +3564,10 @@
         "古棘头虫纲",
         "始棘头虫纲",
         "单殖吸虫纲",
-        "吸虫纲"
+        "吸虫纲",
+        "绦虫纲"
       ],
-      "target": 101,
+      "target": 102,
       "batch": 5,
       "candidates": [
         [
@@ -3936,6 +3969,10 @@
         [
           "绿带彩蚴吸虫（暂译）",
           "Leucochloridium paradoxum"
+        ],
+        [
+          "实体裂头绦虫（暂译）",
+          "Schistocephalus solidus"
         ]
       ]
     }
