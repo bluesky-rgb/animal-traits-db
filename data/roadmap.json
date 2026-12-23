@@ -447,6 +447,10 @@
         [
           "第97批：新增 8 种（黑足鼬、短尾猫、山齿鹑、北美游蛇、驼背太阳鱼、绿蛙、东方虎纹凤蝶、白眼窄口涡虫），32 条特点",
           true
+        ],
+        [
+          "第98批：新增 8 种（美洲水貂、美洲旱獭、红翅黑鹂、粗鳞绿蛇、小口黑鲈、大理石钝口螈、美洲覆葬甲、光滑泡吻棘头虫），32 条特点",
+          true
         ]
       ]
     },
@@ -520,7 +524,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 186,
+      "target": 188,
       "batch": 1,
       "candidates": [
         [
@@ -1266,6 +1270,14 @@
         [
           "短尾猫",
           "Lynx rufus"
+        ],
+        [
+          "美洲水貂",
+          "Neogale vison"
+        ],
+        [
+          "美洲旱獭",
+          "Marmota monax"
         ]
       ]
     },
@@ -1274,7 +1286,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 98,
+      "target": 99,
       "batch": 2,
       "candidates": [
         [
@@ -1664,6 +1676,10 @@
         [
           "山齿鹑",
           "Colinus virginianus"
+        ],
+        [
+          "红翅黑鹂",
+          "Agelaius phoeniceus"
         ]
       ]
     },
@@ -1672,7 +1688,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 98,
+      "target": 99,
       "batch": 2,
       "candidates": [
         [
@@ -2062,6 +2078,10 @@
         [
           "北美游蛇",
           "Coluber constrictor"
+        ],
+        [
+          "粗鳞绿蛇（暂译）",
+          "Opheodrys aestivus"
         ]
       ]
     },
@@ -2075,7 +2095,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 96,
+      "target": 97,
       "batch": 3,
       "candidates": [
         [
@@ -2461,6 +2481,10 @@
         [
           "驼背太阳鱼",
           "Lepomis gibbosus"
+        ],
+        [
+          "小口黑鲈",
+          "Micropterus dolomieu"
         ]
       ]
     },
@@ -2469,7 +2493,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 95,
+      "target": 96,
       "batch": 3,
       "candidates": [
         [
@@ -2851,6 +2875,10 @@
         [
           "绿蛙",
           "Lithobates clamitans"
+        ],
+        [
+          "大理石钝口螈",
+          "Ambystoma opacum"
         ]
       ]
     },
@@ -2859,7 +2887,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 98,
+      "target": 99,
       "batch": 4,
       "candidates": [
         [
@@ -3253,6 +3281,10 @@
         [
           "东方虎纹凤蝶",
           "Papilio glaucus"
+        ],
+        [
+          "美洲覆葬甲",
+          "Nicrophorus americanus"
         ]
       ]
     },
@@ -3400,9 +3432,10 @@
         "沟腹纲",
         "刺嘴纲（暂译）",
         "纽皮虫纲（暂译）",
-        "链涡虫纲（暂译）"
+        "链涡虫纲（暂译）",
+        "古棘头虫纲"
       ],
-      "target": 97,
+      "target": 98,
       "batch": 5,
       "candidates": [
         [
@@ -3788,6 +3821,10 @@
         [
           "白眼窄口涡虫（暂译）",
           "Stenostomum leucops"
+        ],
+        [
+          "光滑泡吻棘头虫（暂译）",
+          "Pomphorhynchus laevis"
         ]
       ]
     }

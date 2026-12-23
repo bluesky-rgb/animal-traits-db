@@ -76918,5 +76918,865 @@
     "st": "已核实",
     "note": "研究对象为同属近缘种 S. brevipharyngium，为属级特征。",
     "upd": "2026-12-20"
+  },
+  {
+    "tid": "T-3143",
+    "aid": "MAM-187",
+    "sys": "运动",
+    "f": "浅水短潜的“业余潜水员”",
+    "d": "半水生哺乳动物通常游泳效率低、潜水能力差，因为它们的储氧量、节氧机制、保温和附肢都不如完全水生动物那样适应水下生活。研究者给英国南部低地河流中9只雌性和5只雄性野生美洲水貂佩戴时间—深度记录器，发现其潜水通常很浅，平均深约0.45米，时间也很短。",
+    "h": "兼顾水陆两栖的身体使它在水下表现有限。",
+    "m": "“会游泳的动物都擅长潜水”——水貂只是浅潜。",
+    "w": "身体没有为水下生活高度特化。",
+    "src": [
+      [
+        "英国低地河流中野生美洲水貂的潜水表现（Journal of Mammalogy 2012，牛津大学）",
+        "https://www.neuroscience.ox.ac.uk/publications/316960",
+        "大学"
+      ],
+      [
+        "半水生美洲水貂的生物记录：水陆转换与性别差异（Animal Biotelemetry 2015，雷丁大学存档）",
+        "https://centaur.reading.ac.uk/40845/1/s40317-015-0057-4.pdf",
+        "大学"
+      ],
+      [
+        "美洲水貂潜水行为与活动模式（牛津大学学位论文记录）",
+        "https://libmast.utm.my/Record/oxford-uuid:8307169d-fa7e-4f99-a7a6-e7c16528bce4",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3144",
+    "aid": "MAM-187",
+    "sys": "代谢",
+    "f": "冬天也下水捕食",
+    "d": "研究发现，一些美洲水貂在最寒冷的月份仍保持很高的潜水频率，这表明冬季在水中觅食的收益超过了散热的代价。它体重约1千克，兼食陆生和水生猎物。",
+    "h": "冬季水中猎物可能比陆地更容易获得，为推测。",
+    "m": "“小型哺乳动物冬天会避开冷水”——水貂冬天照样潜水。",
+    "w": "水中猎物的回报抵消了体温流失的代价。",
+    "src": [
+      [
+        "英国低地河流中野生美洲水貂的潜水表现（Journal of Mammalogy 2012，牛津大学）",
+        "https://www.neuroscience.ox.ac.uk/publications/316960",
+        "大学"
+      ],
+      [
+        "半水生美洲水貂的生物记录：水陆转换与性别差异（Animal Biotelemetry 2015，雷丁大学存档）",
+        "https://centaur.reading.ac.uk/40845/1/s40317-015-0057-4.pdf",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3145",
+    "aid": "MAM-187",
+    "sys": "生存",
+    "f": "随季节调整菜单",
+    "d": "美洲水貂是原产北美的鼬科食肉动物，因毛皮养殖被引入欧洲，如今分布很广。研究预测并发现，它在欧洲的营养生态位很宽，且采样时间越长越宽，说明它会根据猎物的季节可得性调整食性；它的活动节律也有时间上的可塑性。在希腊，研究者用121个漂浮筏收集足迹数据研究其占域动态。",
+    "h": "食性与活动的灵活性帮助它在新环境中扩散。",
+    "m": "“外来物种只能吃特定食物”——美洲水貂几乎什么都吃。",
+    "w": "泛化的食性让它适应不同地区的猎物。",
+    "src": [
+      [
+        "美洲水貂在欧洲的食性可塑性与活动节律（Acta Oecologica 2021，意大利国家研究委员会存档）",
+        "https://iris.cnr.it/retrieve/d591353b-1d44-4e2f-b380-d6a9296bea8f/Feeding%20plasticity.pdf",
+        "科研机构"
+      ],
+      [
+        "希腊野生美洲水貂的占域动态（Scientific Reports 2024）",
+        "https://www.nature.com/articles/s41598-024-60542-4.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3146",
+    "aid": "MAM-187",
+    "sys": "生存",
+    "f": "压垮欧洲水貂的最后一根稻草",
+    "d": "美洲水貂和欧洲水貂外形和生态相似，但亲缘关系并不近，二者都利用半水生生境。研究者指出，在多重因素导致欧洲水貂减少之后，美洲水貂的入侵给了它致命一击；在入侵过程中，欧洲水貂的食性变窄，而美洲水貂的食性变宽，水生猎物明显增加，推测是逐步排挤欧洲水貂的结果。",
+    "h": "外来物种可通过竞争把本地近缘物种推向灭绝边缘。",
+    "m": "“长得像就是近亲”——美洲水貂和欧洲水貂亲缘并不近。",
+    "w": "生态位重叠导致激烈竞争。",
+    "src": [
+      [
+        "欧洲水貂保护（牛津大学研究存档）",
+        "https://ora.ox.ac.uk/objects/uuid:0eafaff6-5c80-420b-aaf6-e10b9fb408cd/files/me0f2eee150dc2a1a46d5818add385caf",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3147",
+    "aid": "MAM-188",
+    "sys": "代谢",
+    "f": "入眠前的“试降温”",
+    "d": "美洲旱獭的冬眠从10月初开始，持续到次年3月或4月；开始冬眠时，体温会先出现一系列2—4°C的“试探性下降”。它进入深度冬眠，代谢率大幅降低，体温只比环境高几度；由于冬眠的最深处位于冻土线以下，体温也不会过低。许多个体在2月第二周前后结束冬眠。",
+    "h": "逐步降温可能帮助身体适应低温状态。",
+    "m": "“冬眠就是睡一大觉”——旱獭的体温会大幅下降。",
+    "w": "冬眠室位于冻土线以下，温度稳定。",
+    "src": [
+      [
+        "Marmota monax - Woodchuck（威斯康星大学史蒂文斯角分校脊椎动物标本馆）",
+        "https://www3.uwsp.edu/biology/VertebrateCollection/Pages/Vertebrates/Mammals%20of%20Wisconsin/Marmota%20monax/Marmota%20monax.aspx",
+        "大学"
+      ],
+      [
+        "Groundhog Day facts and factoids（康奈尔大学新闻 1996）",
+        "https://news.cornell.edu/index%2Ephp/stories/1996/02/groundhog-day-facts-and-factoids",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3148",
+    "aid": "MAM-188",
+    "sys": "防御",
+    "f": "垂直的逃生洞",
+    "d": "美洲旱獭的洞穴系统有一种“垂直入口”：洞口被一层植被或灌木遮掩，向下垂直落差约60厘米直通洞穴，让它在洞外遇险时能迅速逃脱。资料称，它的洞穴长约2.4—20米，有多个出口和房间，还会被臭鼬、狐、鼬、负鼠和兔等其他动物使用。",
+    "h": "隐蔽的垂直洞口是紧急避难通道。",
+    "m": "“地洞只有一个入口”——旱獭的洞穴有多个出口。",
+    "w": "垂直下落可快速脱离捕食者视野。",
+    "src": [
+      [
+        "Marmota monax - Woodchuck（威斯康星大学史蒂文斯角分校脊椎动物标本馆）",
+        "https://www3.uwsp.edu/biology/VertebrateCollection/Pages/Vertebrates/Mammals%20of%20Wisconsin/Marmota%20monax/Marmota%20monax.aspx",
+        "大学"
+      ],
+      [
+        "Groundhog（National Geographic）",
+        "https://www.nationalgeographic.com/animals/mammals/facts/groundhog",
+        "媒体"
+      ],
+      [
+        "Groundhogs Day 动物知识（National Geographic）",
+        "https://www.nationalgeographic.com/animals/article/groundhogs-day-animals-wildlife",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "洞穴长度和其他动物利用的说法来自 National Geographic。",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3149",
+    "aid": "MAM-188",
+    "sys": "运动",
+    "f": "会爬树也会游泳",
+    "d": "美洲旱獭是一种与松鼠关系最近的啮齿动物，“woodchuck”和“groundhog”指的都是它。它虽然以挖掘深而复杂的洞穴系统著称，但也能爬树和游泳，可以爬上高大的灌木和树木。",
+    "h": "多样的运动能力帮助它躲避危险。",
+    "m": "“地鼠类动物只会挖洞”——旱獭也能爬树游泳。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Groundhog Day facts and factoids（康奈尔大学新闻 1996）",
+        "https://news.cornell.edu/index%2Ephp/stories/1996/02/groundhog-day-facts-and-factoids",
+        "大学"
+      ],
+      [
+        "Groundhog Fact Sheet（PBS Nature）",
+        "https://www.pbs.org/wnet/nature/blog/groundhogs-facts",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3150",
+    "aid": "MAM-188",
+    "sys": "生存",
+    "f": "威斯康星最大的松鼠",
+    "d": "美洲旱獭是威斯康星州最大的松鼠科动物，成体全长约42—82厘米，体重约2—6.4千克；它也是所有北美旱獭中分布最广的，在其广阔分布区内有9个亚种。它在夏季大量进食，积累大量脂肪供冬眠消耗。资料称，“woodchuck”一名与木头无关，可能源自北美原住民的词语。",
+    "h": "大量储存脂肪是长时间冬眠的前提。",
+    "m": "“woodchuck 会啃木头”——这个名字与木头无关。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Marmota monax - Woodchuck（威斯康星大学史蒂文斯角分校脊椎动物标本馆）",
+        "https://www3.uwsp.edu/biology/VertebrateCollection/Pages/Vertebrates/Mammals%20of%20Wisconsin/Marmota%20monax/Marmota%20monax.aspx",
+        "大学"
+      ],
+      [
+        "Groundhog Fact Sheet（PBS Nature）",
+        "https://www.pbs.org/wnet/nature/blog/groundhogs-facts",
+        "媒体"
+      ],
+      [
+        "Groundhogs Day 动物知识（National Geographic）",
+        "https://www.nationalgeographic.com/animals/article/groundhogs-day-animals-wildlife",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "名称来源来自 National Geographic。",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3151",
+    "aid": "AVE-099",
+    "sys": "繁殖",
+    "f": "一只雄鸟，多只雌鸟",
+    "d": "红翅黑鹂是强烈的一雄多雌鸟类：雄鸟保卫领地、守护多只配偶。一项研究中，所有占有领地的雄鸟都是成鸟，种群中雌雄比约为3：1，每只雄鸟配偶数为0—6只；雄鸟和雌鸟的出飞幼鸟数都随“妻妾群”增大而增加。“妻妾群”大小与领地内植被的类型和密度有关，而与领地面积或食物供应无关。",
+    "h": "领地质量决定了雄鸟能吸引多少雌鸟。",
+    "m": "“鸟类都是一夫一妻”——红翅黑鹂是典型的一雄多雌。",
+    "w": "植被好的领地提供更安全的筑巢地点。",
+    "src": [
+      [
+        "红翅黑鹂雄鸟的类固醇激素与一雄多雌（The Auk 1989，SORA 存档）",
+        "https://sora.unm.edu/sites/default/files/journals/auk/v106n01/p0107-p0117.pdf",
+        "论文"
+      ],
+      [
+        "红翅黑鹂的繁殖性比、领域性与繁殖成功（Ecology 1973，联合国粮农组织 AGRIS）",
+        "https://agris.fao.org/search/en/records/65df08914c5aef494fdf3945",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3152",
+    "aid": "AVE-099",
+    "sys": "繁殖",
+    "f": "雌鸟看领地，不看雄鸟",
+    "d": "在华盛顿州种群中，雌鸟主要根据领地质量而非雄鸟本身的质量选择繁殖地点。一雄多雌阈值模型认为，雌鸟只有在获得更好的领地或雄鸟作为补偿时，才愿意承担一雄多雌的代价。在安大略的首个野外实验中，雌鸟原本偏好未配对的雄鸟，但当已配对雄鸟的领地明显更好时，雌鸟压倒性地选择了已配对的雄鸟。",
+    "h": "领地质量可以逆转雌鸟对“单身”雄鸟的偏好。",
+    "m": "“雌鸟总是选择最帅的雄鸟”——红翅黑鹂雌鸟更看重领地。",
+    "w": "在水面上方筑巢可提高繁殖成功率。",
+    "src": [
+      [
+        "红翅黑鹂雄鸟特征与配对成功（The Auk 1979，SORA 存档）",
+        "https://sora.unm.edu/sites/default/files/journals/auk/v096n02/p0353-p0363.pdf",
+        "论文"
+      ],
+      [
+        "红翅黑鹂一雄多雌阈值模型的实验验证（PMC1088789）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1088789",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3153",
+    "aid": "AVE-099",
+    "sys": "皮肤与体色",
+    "f": "红肩章并非求偶关键",
+    "d": "红翅黑鹂雄鸟的红色肩章常被视为同时用于吸引配偶和保卫领地的羽饰经典例子。但研究发现，经实验遮暗肩章的雄鸟在性选择中并无劣势，包括配对内和配对外的父权以及实际繁殖成功。早期实验还把23只领地雄鸟手术致哑，研究鸣唱对保持领地的作用。",
+    "h": "肩章的作用可能主要在雄鸟之间，而非吸引雌鸟。",
+    "m": "“鲜艳的装饰一定用来吸引异性”——遮暗肩章不影响红翅黑鹂繁殖。",
+    "w": "资料不详",
+    "src": [
+      [
+        "实验性遮暗肩章的红翅黑鹂雄鸟在性选择中并无劣势（Journal of Field Ornithology 2010，东田纳西州立大学）",
+        "https://faculty.etsu.edu/jonestc/pdfs/yasukawa_etal_2010_jfo.pdf",
+        "大学"
+      ],
+      [
+        "红翅黑鹂雄鸟繁殖行为的季节变化（Wilson Bulletin 1971，SORA 存档）",
+        "https://sora.unm.edu/sites/default/files/journals/wilson/v083n04/p0383-p0395.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3154",
+    "aid": "AVE-099",
+    "sys": "代谢",
+    "f": "领主的激素更高",
+    "d": "研究者从占有领地和没有领地的雄性红翅黑鹂身上采集了354份血样。繁殖季中，领地主人的睾酮水平高于成年“流浪者”，亚成体流浪者最低；领地主人的睾酮会长时间维持在较高水平，与持续的护偶行为在时间上相关。",
+    "h": "激素水平与社会地位和繁殖行为密切相关。",
+    "m": "“激素水平只取决于季节”——社会地位也影响激素。",
+    "w": "高睾酮支持领地防御和护偶行为。",
+    "src": [
+      [
+        "红翅黑鹂雄鸟的类固醇激素与一雄多雌（The Auk 1989，SORA 存档）",
+        "https://sora.unm.edu/sites/default/files/journals/auk/v106n01/p0107-p0117.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3155",
+    "aid": "REP-099",
+    "sys": "防御",
+    "f": "树叶间的绿色隐身者",
+    "d": "粗鳞绿蛇是一种细长的浅绿色树栖蛇，白天活动，大部分时间在离地约1—4米的枝叶间休息，一动不动地藏身其中，叶绿色的体色起到伪装作用。它是出色的攀爬者，在茂密的绿色灌丛和藤蔓中几乎隐形。细长的身体和长尾能把体重均匀分散在枝叶上。",
+    "h": "静止加绿色让捕食者难以发现它。",
+    "m": "“蛇都生活在地面”——粗鳞绿蛇主要生活在树上。",
+    "w": "体色与叶片颜色相近。",
+    "src": [
+      [
+        "Northern Rough Greensnake（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/rough-greensnake",
+        "政府机构"
+      ],
+      [
+        "Rough Greensnake（田纳西州野生动物资源局）",
+        "https://tn.gov/twra/wildlife/reptiles/snakes/rough-greensnake.html",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3156",
+    "aid": "REP-099",
+    "sys": "代谢",
+    "f": "吃虫的蛇要吃得更勤",
+    "d": "像这种细长、树栖、以昆虫为食的蛇，与吃脊椎动物的蛇相比，必须吃更多猎物、更频繁地进食才能维持生存和繁殖。资料称，直翅目昆虫约占其食物体积的16.9%，节肢动物合计约占98%；它也会从叶片上吮吸露珠饮水。",
+    "h": "小猎物能量少，需要频繁进食。",
+    "m": "“蛇吃一顿能管很久”——吃虫的蛇需要经常进食。",
+    "w": "昆虫个体小，单次获得的能量有限。",
+    "src": [
+      [
+        "Northern Rough Greensnake 食性（密苏里州保护局）",
+        "https://mdc.mo.gov/node/218883",
+        "政府机构"
+      ],
+      [
+        "Opheodrys aestivus（维基百科）",
+        "https://en.wikipedia.org/wiki/Opheodrys_aestivus",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "食物比例和饮露的说法来自维基百科。",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3157",
+    "aid": "REP-099",
+    "sys": "繁殖",
+    "f": "下地产卵，孵化期短",
+    "d": "临近产卵时，雌蛇会离开平常的树上生境，在地面上远离岸线，寻找空洞等产卵地点。与其他蛇相比，粗鳞绿蛇的胚胎在产卵时已发育得相当完善，因此孵化期较短。它的生长符合冯·贝塔朗菲模型，可据此较准确地推算年龄，对年轻个体尤其准确。",
+    "h": "提前发育缩短了卵暴露在外的时间。",
+    "m": "“树栖的蛇在树上产卵”——粗鳞绿蛇下到地面产卵。",
+    "w": "母体内的发育可降低卵被捕食的风险，为推测。",
+    "src": [
+      [
+        "Opheodrys aestivus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Opheodrys_aestivus/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3158",
+    "aid": "REP-099",
+    "sys": "皮肤与体色",
+    "f": "死后变成蓝色",
+    "d": "粗鳞绿蛇背部为纯浅绿色，腹部黄色或乳白色，背鳞具弱棱，摸起来粗糙；幼蛇呈灰绿色。资料称，绿蛇死后会变成淡蓝色。近缘的光滑绿蛇被捕时会挣扎逃跑，但很少咬人，它会随风吹动的草轻轻摇摆来加强伪装。",
+    "h": "绿色由黄色和蓝色成分共同构成，为推测。",
+    "m": "“蛇的颜色死后不变”——绿蛇死后会变蓝。",
+    "w": "黄色色素降解后只剩蓝色结构色，为推测。",
+    "src": [
+      [
+        "Northern Rough Greensnake（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/rough-greensnake",
+        "政府机构"
+      ],
+      [
+        "Rough Greensnake（田纳西州野生动物资源局）",
+        "https://tn.gov/twra/wildlife/reptiles/snakes/rough-greensnake.html",
+        "政府机构"
+      ],
+      [
+        "Smooth Greensnake（密苏里州保护局）",
+        "https://huntfish.mdc.Mo.gov/discover-nature/field-guide/smooth-greensnake",
+        "政府机构"
+      ],
+      [
+        "Rough Greensnake（佛罗里达自然历史博物馆）",
+        "https://www.floridamuseum.ufl.edu/florida-snake-id/snake/rough-greensnake/",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3159",
+    "aid": "FIS-097",
+    "sys": "繁殖",
+    "f": "雄鱼护巢又护苗",
+    "d": "雄性小口黑鲈在湖泊和河流浅水的岩石底上筑巢；在明尼苏达，水温超过约15.5°C时开始产卵；雄鱼用尾巴扫出直径可达1米的巢。产卵为多配制，每次不到一分钟，但求偶可持续数小时。雄鱼坚决守护卵和后代，孵出的仔鱼在雄鱼的注视下聚成一团黑云般在巢上方游几天后才分散。巢总是靠近深水或掩体，便于雄鱼受惊时躲避。",
+    "h": "雄鱼护巢提高了后代存活率。",
+    "m": "“鱼产卵后就不管了”——小口黑鲈雄鱼会守护后代。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Smallmouth bass（美国鱼类和野生动物管理局）",
+        "https://fws.gov/species/smallmouth-bass-micropterus-dolomieui",
+        "政府机构"
+      ],
+      [
+        "smallmouth bass（密歇根州自然资源部）",
+        "https://www.michigan.gov/dnr/education/michigan-species/fish/smallmouth-bass",
+        "政府机构"
+      ],
+      [
+        "Smallmouth Bass（明尼苏达大学 Hatch 实验室）",
+        "https://academics.cehd.umn.edu/hatch/research/fish/fishes/smallmouth_bass.html",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3160",
+    "aid": "FIS-097",
+    "sys": "繁殖",
+    "f": "个头大的父亲更成功",
+    "d": "在俄克拉何马州 Baron Fork 溪的研究中，雄鱼选择中等水深、低流速、靠近掩体的巢址。上游巢的成功与巢处流速负相关，与守巢雄鱼的体长正相关；下游巢的成功与雄鱼体长和积温正相关。在水流稳定时，巢失败主要由人为干扰、垂钓和长耳太阳鱼捕食造成。",
+    "h": "体型大的雄鱼可能更能保护巢穴。",
+    "m": "“护巢成功只看运气”——雄鱼体长是重要因素。",
+    "w": "大雄鱼更能驱赶捕食者，为推测。",
+    "src": [
+      [
+        "溪流稳定时小口黑鲈的产卵时序、巢址选择与成功率（美国地质调查局）",
+        "https://www.usgs.gov/publications/spawning-chronology-nest-site-selection-and-nest-success-smallmouth-bass-during-benign",
+        "政府机构"
+      ],
+      [
+        "同上摘要（美国地质调查局出版物）",
+        "https://pubs.usgs.gov/publication/70029806",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3161",
+    "aid": "FIS-097",
+    "sys": "繁殖",
+    "f": "大雄鱼先繁殖",
+    "d": "研究者利用长达十年的护巢雄鱼行为数据研究繁殖时间。在个体水平，雄鱼繁殖前积累的积温在每一年都与其体型和身体状况相关，体型越大的雄鱼所需积温越少，即繁殖越早。研究认为，小口黑鲈繁殖的开始取决于个体弥补冬季能量损失的能力。",
+    "h": "能量储备决定了繁殖的时机。",
+    "m": "“同一种群的鱼同时产卵”——个体之间繁殖时间不同。",
+    "w": "大个体越冬后恢复能量更快。",
+    "src": [
+      [
+        "小口黑鲈繁殖时间的能量异速关系（美国国家科学基金会公共访问库）",
+        "https://par.nsf.gov/servlets/purl/10479613",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3162",
+    "aid": "FIS-097",
+    "sys": "生存",
+    "f": "小溪也很重要",
+    "d": "对 Neosho 小口黑鲈（分布于欧扎克高地西南部的亚种）的研究记录到“巢群聚”行为，即相邻巢彼此相距不到2米，在22个河段中共发现66个巢群；研究认为，通常不被渔业重视的小溪流其实贡献了相当一部分种群生产力。在明尼苏达，小口黑鲈原本不分布于红河和雷尼河水系，是后来被引入的。",
+    "h": "保护种群需要关注小型支流。",
+    "m": "“只有大河才是鱼的主要繁殖地”——小溪同样重要。",
+    "w": "小溪提供了适宜的产卵和育幼生境。",
+    "src": [
+      [
+        "Neosho 小口黑鲈的产卵移动与栖息地需求（美国地质调查局 2020）",
+        "https://www.usgs.gov/publications/assessing-spawning-movement-and-habitat-needs-riverine-neosho-smallmouth-bass",
+        "政府机构"
+      ],
+      [
+        "Smallmouth Bass（明尼苏达大学 Hatch 实验室）",
+        "https://academics.cehd.umn.edu/hatch/research/fish/fishes/smallmouth_bass.html",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3163",
+    "aid": "AMP-097",
+    "sys": "繁殖",
+    "f": "秋天在干池底产卵",
+    "d": "大理石钝口螈是北美少数在夏末和秋季产卵的两栖动物之一，而且与多数蝾螈不同，它在陆地而非水中繁殖。雌螈把卵产在林中洼地，如春季池塘的池底、永久池塘或缓流的边缘；这些地方在夏末秋初没有积水，但秋雨来临后会被淹没，并通常一直保持积水到次年初夏。卵在秋雨灌满洼地后孵化。",
+    "h": "抢先在池塘蓄水前产卵，让幼体获得先发优势。",
+    "m": "“蝾螈都在春天水中产卵”——大理石钝口螈秋天在干地上产卵。",
+    "w": "秋季孵化的幼体可在春季繁殖的物种到来前长大，为推测。",
+    "src": [
+      [
+        "Ambystoma opacum（美国国家物候网络）",
+        "https://mynpn.usanpn.org/npnapps/species/Ambystoma/opacum",
+        "科研机构"
+      ],
+      [
+        "Marbled Salamander（田纳西州野生动物资源局）",
+        "https://www.tn.gov/twra/wildlife/amphibians/salamanders/marbled.html",
+        "政府机构"
+      ],
+      [
+        "Marbled Salamander（新罕布什尔州渔业与狩猎局）",
+        "https://www.wildlife.nh.gov/wildlife-and-habitat/species-occurring-nh/marbled-salamander",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3164",
+    "aid": "AMP-097",
+    "sys": "繁殖",
+    "f": "雌螈守护卵",
+    "d": "在弗吉尼亚的钝口螈中，大理石钝口螈的独特之处在于秋季繁殖并守护陆地上的卵。1929年，研究者在华盛顿特区附近干涸的池底或池岸落叶层下，发现了大量正在孵卵的雌螈；雌螈通常躺在卵块旁边，很少用尾巴盖住卵块。资料称，雌螈对卵的依恋程度很低，受到干扰后会弃巢。",
+    "h": "守卵可能降低卵被捕食或干燥的风险。",
+    "m": "“两栖动物不照顾卵”——大理石钝口螈雌螈会守卵。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Marbled Salamander（弗吉尼亚州野生动物资源部）",
+        "https://dwr.virginia.gov/wildlife/information/marbled-salamander/",
+        "政府机构"
+      ],
+      [
+        "大理石钝口螈生活史（Noble 与 Brady，BioStor 存档）",
+        "https://archive.org/download/biostor-194472/biostor-194472.pdf",
+        "论文"
+      ],
+      [
+        "Marbled salamander（维基百科）",
+        "https://Www.Wikipedia.org/wiki/Ambystoma_opacum",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "受扰弃巢的说法来自维基百科。",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3165",
+    "aid": "AMP-097",
+    "sys": "繁殖",
+    "f": "在陆地上求偶",
+    "d": "求偶发生在陆地上，可能在湿地盆地干涸的部分，也可能在湿地以外的地点；研究表明雄螈有时会在雌螈到达繁殖地前就拦截它们。雌雄跳起“求偶舞”，雄螈常绕着雌螈转圈，最后在地上放下一个胶质精荚，雌螈用泄殖腔拾起精荚，在体内完成受精。",
+    "h": "陆地求偶与其陆地产卵的习性相配合。",
+    "m": "“蝾螈都在水里交配”——大理石钝口螈在陆地上求偶。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Marbled Salamander（马萨诸塞州政府）",
+        "https://www.mass.gov/info-details/marbled-salamander",
+        "政府机构"
+      ],
+      [
+        "大理石钝口螈（密歇根大学 BioKIDS）",
+        "https://biokids.umich.edu/critters/Ambystoma_opacum",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3166",
+    "aid": "AMP-097",
+    "sys": "皮肤与体色",
+    "f": "黑底银白横纹",
+    "d": "大理石钝口螈身体黑色，背部有金属光泽的银白到灰色横带，像刚从电镀车间出来。幼体没有成体那种骨头状的花纹。成体完全陆栖，大部分时间藏在地表物体下或地下，比多数蝾螈更耐干燥，可在岩石或沙质森林中找到，通常只在秋季繁殖期才容易见到。它食量很大，吃小型蠕虫、昆虫、蛞蝓甚至螺。",
+    "h": "醒目的花纹可能有警示作用，为推测。",
+    "m": "“蝾螈都离不开潮湿环境”——大理石钝口螈相对耐干。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Marbled Salamander（田纳西州野生动物资源局）",
+        "https://www.tn.gov/twra/wildlife/amphibians/salamanders/marbled.html",
+        "政府机构"
+      ],
+      [
+        "Marbled Salamander（弗吉尼亚州野生动物资源部）",
+        "https://dwr.virginia.gov/wildlife/information/marbled-salamander/",
+        "政府机构"
+      ],
+      [
+        "Ambystoma opacum（美国国家物候网络）",
+        "https://mynpn.usanpn.org/npnapps/species/Ambystoma/opacum",
+        "科研机构"
+      ],
+      [
+        "Marbled Salamander（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/marbled-salamander",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3167",
+    "aid": "INS-099",
+    "sys": "繁殖",
+    "f": "父母一起埋尸育儿",
+    "d": "美洲覆葬甲是北美最大的葬甲，体长2.5—4.6厘米。找到合适的动物尸体后，雌雄双亲一起处理腐肉、照顾幼虫：它们钻到尸体下方，翻身仰面朝天，测试能否抬起尸体，如果土质合适就把尸体埋起来。幼虫孵出后，双亲留下守护，并用反吐的腐肉喂养它们。",
+    "h": "双亲合作育幼在非社会性昆虫中很少见。",
+    "m": "“昆虫父母不照顾后代”——覆葬甲夫妻共同育儿。",
+    "w": "埋藏尸体可避开其他食腐动物的争夺。",
+    "src": [
+      [
+        "American burying beetle 概况（美国鱼类和野生动物管理局中西部区）",
+        "https://www.fws.gov/midwest/endangered/insects/ambb/abb_fact.html",
+        "政府机构"
+      ],
+      [
+        "American burying beetle（阿肯色大学节肢动物博物馆）",
+        "https://arthropod.uark.edu/?p=27500",
+        "博物馆"
+      ],
+      [
+        "American Burying Beetle（密苏里州保护局物种页）",
+        "https://mdc.mo.gov/index%2Ephp/species/american-burying-beetle",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3168",
+    "aid": "INS-099",
+    "sys": "繁殖",
+    "f": "挑剔尸体的大小",
+    "d": "美洲覆葬甲是夜行性昆虫，寿命只有约一年。结束冬季蛰伏后，它们立即开始寻找配偶和大小合适的尸体用于繁殖。通常认为，只要尸体在有利于最大化繁殖力的重量范围内，它们就会使用，但这仍需进一步研究。夜间气温持续高于约15°C时它们才出蛰，繁殖通常始于5月或6月，多数地区在8月中旬结束。",
+    "h": "尸体大小决定了能养活多少幼虫。",
+    "m": "“任何尸体都能用来繁殖”——覆葬甲偏好特定重量范围。",
+    "w": "合适大小的尸体足够养育一窝幼虫又便于掩埋。",
+    "src": [
+      [
+        "American burying beetle（美国鱼类和野生动物管理局）",
+        "https://www.fws.gov/species/american-burying-beetle-nicrophorus-americanus",
+        "政府机构"
+      ],
+      [
+        "American burying beetle 生活史（美国鱼类和野生动物管理局中西部区）",
+        "https://www.fws.gov/Midwest/endangered/insects/ambb/abb_fact.html",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3169",
+    "aid": "INS-099",
+    "sys": "生存",
+    "f": "从35个州到少数几地",
+    "d": "美洲覆葬甲曾分布于美国温带东部大部分地区的至少35个州以及加拿大东部三省南缘，1923年时已在减少；1989年被列入美国濒危物种名录时，已从除4个州以外的地方消失，世界自然保护联盟早在1983年就已将其列为濒危。罗得岛外的布洛克岛上有一个研究充分的种群。",
+    "h": "大型食腐昆虫的消失反映了生态系统的变化。",
+    "m": "“昆虫数量多，不会灭绝”——美洲覆葬甲几乎消失。",
+    "w": "栖息地丧失和合适尸体减少可能是主因。",
+    "src": [
+      [
+        "American burying beetle 概况（美国鱼类和野生动物管理局中西部区）",
+        "https://www.fws.gov/midwest/endangered/insects/ambb/abb_fact.html",
+        "政府机构"
+      ],
+      [
+        "American Burying Beetle 野外指南（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/american-burying-beetle",
+        "政府机构"
+      ],
+      [
+        "American burying beetle（阿肯色大学节肢动物博物馆）",
+        "https://arthropod.uark.edu/?p=27500",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3170",
+    "aid": "INS-099",
+    "sys": "生存",
+    "f": "人工繁育与重新引入",
+    "d": "科学家在人工条件下繁育美洲覆葬甲，并作为“实验种群”重新引入野外，在密苏里取得了一定成功，州级状态由“区域灭绝”改为“濒危”。由于全国保护行动的成效，2020年其联邦状态从“濒危”下调为“受威胁”。俄亥俄州也在开展重引入，并在2019年记录到重引入个体成功越冬。资料指出，人工照明等因素影响多数种群。",
+    "h": "人工繁育帮助濒危昆虫重返自然。",
+    "m": "“昆虫保护没有办法”——覆葬甲的重引入取得了成效。",
+    "w": "灯光可能干扰这种夜行昆虫的活动，为推测。",
+    "src": [
+      [
+        "American Burying Beetle（密苏里州保护局物种页）",
+        "https://mdc.mo.gov/index%2Ephp/species/american-burying-beetle",
+        "政府机构"
+      ],
+      [
+        "American burying beetle 生活史（美国鱼类和野生动物管理局中西部区）",
+        "https://www.fws.gov/Midwest/endangered/insects/ambb/abb_fact.html",
+        "政府机构"
+      ],
+      [
+        "American burying beetle 概况（美国鱼类和野生动物管理局中西部区）",
+        "https://www.fws.gov/midwest/endangered/insects/ambb/abb_fact.html",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3171",
+    "aid": "POM-001",
+    "sys": "生存",
+    "f": "让钩虾不再怕光",
+    "d": "光滑泡吻棘头虫以钩虾等端足类为中间宿主、以鱼类为终宿主。未感染的钩虾通常怕光，会回避捕食者；被感染后，钩虾的趋光行为发生反转，从而更容易被鱼吃掉，帮助寄生虫进入终宿主。研究还发现，被感染的钩虾会偏好终宿主鱼类的气味，而未感染的钩虾会回避鱼的气味。",
+    "h": "操纵宿主行为提高了寄生虫的传播效率。",
+    "m": "“寄生虫只是被动搭车”——它能改变宿主的行为。",
+    "w": "让中间宿主更容易被终宿主捕食。",
+    "src": [
+      [
+        "光滑泡吻棘头虫对钩虾行为操纵的个体差异（HAL 开放存档）",
+        "https://hal.archives-ouvertes.fr/hal-00285836",
+        "论文"
+      ],
+      [
+        "寄生虫操纵钩虾行为与活动的个体差异（core.ac.uk）",
+        "https://core.ac.uk/download/305110614.pdf",
+        "论文"
+      ],
+      [
+        "寄生虫引起的中间宿主体色改变增加适宜终宿主的捕食（Behaviour，伯尔尼大学存档）",
+        "https://boris.unibe.ch/140919/7/%5B1568539X%20-%20Behaviour%5D%20Parasite-induced%20colour%20alteration%20of%20intermediate%20hosts%20increases%20ingestion%20by%20suitable%20final%20host%20species.pdf",
+        "大学"
+      ],
+      [
+        "光滑泡吻棘头虫行为操纵的个体差异（International Journal for Parasitology 2008）",
+        "https://biogeosciences.ube.fr/documents/articles_pdf/2008_franceschi_IntJParasitol.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3172",
+    "aid": "POM-001",
+    "sys": "皮肤与体色",
+    "f": "透过外壳的橙色信号",
+    "d": "光滑泡吻棘头虫的感染性幼虫（棘头体）呈明亮的黄橙色，透过钩虾半透明的外壳清晰可见，改变了宿主原本的隐蔽外观。实验显示，这种体色改变对不同鱼类（鲃、河鲈、梅花鲈、褐鳟和三刺鱼）的捕食影响不同，取决于鱼的种类。研究者也重新检验了“棘头虫的类胡萝卜素体色是适应性的”这一证据，认为支持证据主要来自一项研究。",
+    "h": "醒目的颜色可能帮助寄生虫被鱼发现。",
+    "m": "“寄生虫都隐蔽无形”——这种棘头虫的幼虫在宿主体内十分醒目。",
+    "w": "橙色来自类胡萝卜素，其适应意义仍有争议。",
+    "src": [
+      [
+        "受棘头虫感染钩虾的血清素活性与行为改变（PMC1679890）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1679890",
+        "论文"
+      ],
+      [
+        "寄生虫引起的中间宿主体色改变增加适宜终宿主的捕食（Behaviour，伯尔尼大学存档）",
+        "https://boris.unibe.ch/140919/7/%5B1568539X%20-%20Behaviour%5D%20Parasite-induced%20colour%20alteration%20of%20intermediate%20hosts%20increases%20ingestion%20by%20suitable%20final%20host%20species.pdf",
+        "大学"
+      ],
+      [
+        "棘头虫适应性体色的再检验（PMC2614247）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2614247",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3173",
+    "aid": "POM-001",
+    "sys": "神经",
+    "f": "越老的幼虫越会操纵",
+    "d": "重复测量证实，这种寄生虫只有发育到对终宿主具有感染性的棘头体阶段时才改变宿主行为；研究者首次发现，棘头体越老，对宿主的操纵越强。另一项研究显示，钩虾特定行为的改变与其血清素活性的变化在功能上相关：光滑泡吻棘头虫改变的是趋光性而非趋地性，而另一种棘头虫则正好相反。",
+    "h": "寄生虫在“准备好”之后才启动操纵。",
+    "m": "“寄生虫一感染就开始操纵宿主”——要等到幼虫成熟。",
+    "w": "过早操纵会让宿主在寄生虫具备感染力前被吃掉。",
+    "src": [
+      [
+        "光滑泡吻棘头虫对钩虾行为操纵的个体差异（HAL 开放存档）",
+        "https://hal.archives-ouvertes.fr/hal-00285836",
+        "论文"
+      ],
+      [
+        "受棘头虫感染钩虾的血清素活性与行为改变（PMC1679890）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1679890",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3174",
+    "aid": "POM-001",
+    "sys": "生存",
+    "f": "宿主体内的竞争",
+    "d": "实验感染发现，同一宿主体内的竞争会降低棘头体的平均大小，但体内最大的个体总能长到相同的大小；在只有一只寄生虫的宿主中，幼虫越大，宿主的趋光性越强。发育慢的幼虫最终会引起更强的操纵。研究者还发现，即使在盐污染的环境中，这种寄生虫仍能操纵钩虾的行为。",
+    "h": "寄生虫之间的竞争影响操纵强度。",
+    "m": "“寄生虫越多操纵越强”——同宿主内的竞争反而削弱个体。",
+    "w": "资源有限时，幼虫生长和操纵能力受限。",
+    "src": [
+      [
+        "棘头虫幼体大小与宿主行为操纵（Parasites & Vectors 2012，PMC3433308）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3433308",
+        "论文"
+      ],
+      [
+        "盐污染下光滑泡吻棘头虫仍能操纵钩虾行为（Freshwater Biology 2020，HAL INRAE）",
+        "https://hal.inrae.fr/hal-02953021v1/document",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
   }
 ]
