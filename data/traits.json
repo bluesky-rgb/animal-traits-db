@@ -87163,5 +87163,890 @@
     "st": "已核实",
     "note": "",
     "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3495",
+    "aid": "MAM-209",
+    "sys": "代谢",
+    "f": "挖真菌吃的田鼠",
+    "d": "加氏红背鮃主要是植食性的，吃果实、多汁植物，尤其是从林地中挖出的真菌，偶尔才吃小型无脊椎动物；在科罗拉多及美国西部大部分地区，它夏季的食物几乎全是真菌。南阿巴拉契亚的研究通过粪便分析认为它是“真菌泛食者”，分析它的食物可帮助评估北方鼯鼠等更专一的食菌动物的食物供应。",
+    "h": "取食地下真菌，可能帮助真菌孢子扩散，为推测。",
+    "m": "“田鼠只吃草”——红背鮃很爱吃真菌。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Southern Red-backed Vole（纽约州立大学环境科学与林业学院）",
+        "https://www.esf.edu/aec/adks/mammals/rbvole.htm",
+        "大学"
+      ],
+      [
+        "Myodes gapperi（普吉特海湾百科）",
+        "https://www.eopugetsound.org/species/myodes-gapperi",
+        "科研机构"
+      ],
+      [
+        "南阿巴拉契亚加氏红背鮃的真菌取食（American Midland Naturalist 2002，威斯康星大学存档）",
+        "https://orrocklab.zoology.wisc.edu/wp-content/uploads/sites/1134/2020/01/orrock-and-pagels-amn_2002.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3496",
+    "aid": "MAM-209",
+    "sys": "运动",
+    "f": "会爬树的田鼠",
+    "d": "加氏红背鮃能跳过15—20厘米高的障碍，但平时多以小跳、走或跑的方式移动；它善于游泳和攀爬，可在离地2—3米的树上觅食。冬季它在白天活动。它常在原木、树桩和树根下筑巢；在美国东北部常与废弃石墙相伴。",
+    "h": "多样的移动方式让它能利用森林各层的食物。",
+    "m": "“田鼠只在地面活动”——它也会上树觅食。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Southern Red-backed Vole（纽约州立大学环境科学与林业学院）",
+        "https://www.esf.edu/aec/adks/mammals/rbvole.htm",
+        "大学"
+      ],
+      [
+        "Myodes gapperi（不列颠哥伦比亚省物种与生态系统探索器）",
+        "https://a100.gov.bc.ca/pub/eswp/speciesSummary.do?id=18857",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3497",
+    "aid": "MAM-209",
+    "sys": "沟通",
+    "f": "独来独往的领地主人",
+    "d": "加氏红背鮃独居，不让其他个体靠近自己的住处，也会与其他物种打斗；唯一友好的互动发生在母鼠和幼崽之间。触觉交流在打斗和亲子关系中都很重要。暖季它约每1.5个月繁殖一次，繁殖季从3月到11月，每窝1—11只。",
+    "h": "频繁繁殖弥补了短寿和高被捕食率。",
+    "m": "“鼠类都群居”——红背鮃喜欢独居。",
+    "w": "资料不详",
+    "src": [
+      [
+        "加氏红背鮃（密歇根大学 BioKIDS）",
+        "https://biokids.umich.edu/critters/Myodes_gapperi",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3498",
+    "aid": "MAM-209",
+    "sys": "生存",
+    "f": "名为“南方”，实居北方",
+    "d": "加氏红背鮃虽然英文名叫“南方红背鮃”，但主要分布在加拿大；“南方”是相对于主要生活在加拿大北部和阿拉斯加的北方红背鮃而言的。它的属名过去叫 Clethrionomys，许多文献沿用此名。西部近缘种对外生菌根真菌的依赖，可能是它们从砍伐地消失的原因。",
+    "h": "依赖森林真菌，使它对伐木敏感。",
+    "m": "“南方种分布在南方”——它主要生活在加拿大。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Myodes gapperi（俄勒冈州立大学鱼类与野生动物系）",
+        "https://courses.ecampus.oregonstate.edu/wildlife/species.php?id=307",
+        "大学"
+      ],
+      [
+        "红背鮃以地下菌根真菌为食（安德鲁斯实验林）",
+        "https://andrewsforest.oregonstate.edu/pubs/pdf/pub2050.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3499",
+    "aid": "MAM-210",
+    "sys": "代谢",
+    "f": "比一枚硬币还轻",
+    "d": "美洲侏鼩按体重计是美洲最小的哺乳动物，仅重2—4克，比一枚10美分硬币还轻；全长约8—9厘米，其中尾巴约占三分之一。它全年活动，昼夜都活跃，但在夜间最活跃。",
+    "h": "体型极小，需要不停进食维持能量。",
+    "m": "“老鼠就是最小的哺乳动物”——美洲侏鼩更小。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Sorex hoyi（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Sorex_hoyi",
+        "大学"
+      ],
+      [
+        "Pygmy shrew（弗吉尼亚州野生动物资源部）",
+        "https://dwr.virginia.gov/wildlife/information/pygmy-shrew/",
+        "政府机构"
+      ],
+      [
+        "American Pygmy Shrew（田纳西州野生动物资源局）",
+        "https://tn.gov/twra/wildlife/mammals/small/american-pygmy-shrew.html",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3500",
+    "aid": "MAM-210",
+    "sys": "运动",
+    "f": "像袋鼠一样站立",
+    "d": "美洲侏鼩常像袋鼠一样用后腿站立；它非常敏捷，能跳起约10厘米高。它善于在松软的土壤和落叶层中挖掘。它的毛夏季为褐色、冬季偏灰，腹部浅灰色。",
+    "h": "灵活的身体便于在落叶层中穿梭。",
+    "m": "“鼩鼱只会爬”——美洲侏鼩还能跳。",
+    "w": "资料不详",
+    "src": [
+      [
+        "American Pygmy Shrew（田纳西州野生动物资源局）",
+        "https://tn.gov/twra/wildlife/mammals/small/american-pygmy-shrew.html",
+        "政府机构"
+      ],
+      [
+        "American Pygmy Shrew 描述（田纳西州）",
+        "https://www.tn.gov/content/tn/twra/wildlife/mammals/small/american-pygmy-shrew.html",
+        "政府机构"
+      ],
+      [
+        "美洲侏鼩（密歇根大学 BioKIDS）",
+        "https://www.biokids.umich.edu/critters/Sorex_hoyi",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3501",
+    "aid": "MAM-210",
+    "sys": "感官",
+    "f": "靠嗅觉和听觉觅食",
+    "d": "美洲侏鼩视力很差，可能很少使用视觉信号交流；它靠嗅觉和听觉寻找食物，主要吃昆虫及其幼虫、蜘蛛、甲虫和蚂蚁。受惊时，它会从体侧的腺体释放有气味的分泌物，这似乎能让大多数捕食者却步。",
+    "h": "气味防御弥补了体型小的劣势。",
+    "m": "“小动物没有防御手段”——侏鼩用气味劝退捕食者。",
+    "w": "资料不详",
+    "src": [
+      [
+        "美洲侏鼩（密歇根大学 BioKIDS）",
+        "https://www.biokids.umich.edu/critters/Sorex_hoyi",
+        "大学"
+      ],
+      [
+        "American pygmy shrew（伊利诺伊州自然资源部）",
+        "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/education/cdindex/americanpygmyshrewapdf.pdf",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3502",
+    "aid": "MAM-210",
+    "sys": "生存",
+    "f": "稀少却分布广",
+    "d": "美洲侏鼩分布于北美北方地区，从阿拉斯加到加拿大东海岸，南至科罗拉多的落基山脉和美国东北部的阿巴拉契亚山脉。它虽然在当地很少见，却能利用泥炭藓、湿润土壤、哺乳动物和昆虫的隧道、落叶层、根系和树桩等多种微生境。它在田纳西州被列为“需要管理”的物种；资料认为其实际数量可能比记录显示的多。",
+    "h": "隐蔽的生活方式使它难以被发现。",
+    "m": "“很少见到就一定很稀有”——它可能只是太难发现。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Sorex hoyi（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Sorex_hoyi",
+        "大学"
+      ],
+      [
+        "American Pygmy Shrew（田纳西州野生动物资源局）",
+        "https://tn.gov/twra/wildlife/mammals/small/american-pygmy-shrew.html",
+        "政府机构"
+      ],
+      [
+        "Pygmy shrew（弗吉尼亚州野生动物资源部）",
+        "https://dwr.virginia.gov/wildlife/information/pygmy-shrew/",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3503",
+    "aid": "AVE-110",
+    "sys": "代谢",
+    "f": "5克的小鸟熬过-40°C",
+    "d": "金冠戴菊是在北美北方森林越冬的最小食虫鸟，重约5克；那里的冬夜可长达16小时，夜间气温可低于-40°C。它只比蜂鸟稍大，却能熬过-40°C的夜晚。它的小喙不适合吃种子或芽，只能吃小昆虫，如何在冬季找到足够的昆虫仍是一个谜。",
+    "h": "极小体型与极寒环境的组合是生理学难题。",
+    "m": "“小鸟冬天一定要南迁”——金冠戴菊留在北方森林越冬。",
+    "w": "资料不详",
+    "src": [
+      [
+        "同上全文页（BioOne）",
+        "https://bioone.org/journals/the-wilson-bulletin/volume-115/issue-2/03-035/OVERNIGHTING-OF-GOLDEN-CROWNED-KINGLETS-DURING-WINTER/10.1676/03-035.full",
+        "论文"
+      ],
+      [
+        "Golden-crowned Kinglet（康奈尔鸟类学实验室 All About Birds）",
+        "https://allaboutbirds.org/guide/Golden-crowned_Kinglet",
+        "大学"
+      ],
+      [
+        "Golden-Crowned Kinglet（汉密尔顿学院冬季物种）",
+        "https://courses.hamilton.edu/winter-species/golden-crowned-kinglet",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3504",
+    "aid": "AVE-110",
+    "sys": "生存",
+    "f": "挤在一起过夜",
+    "d": "研究者首次在野外记录到金冠戴菊冬季在开放的枝条上挤成一团过夜。它们觅食到天黑，不一定每晚回到同一地点；结群旅行并在天黑时就地挤在一起，弥补了体型小和觅食时间不足的劣势。戴菊科成员都不在树洞中筑巢。",
+    "h": "群体取暖降低了每只鸟的散热。",
+    "m": "“鸟都各自栖息”——金冠戴菊会抱团过夜。",
+    "w": "挤在一起减少了每只鸟暴露于冷空气的表面积。",
+    "src": [
+      [
+        "Overnighting of Golden-crowned Kinglets during winter（Wilson Bulletin 2003）",
+        "https://bioone.org/journals/the-wilson-bulletin/volume-115/issue-2/03-035/OVERNIGHTING-OF-GOLDEN-CROWNED-KINGLETS-DURING-WINTER/10.1676/03-035.short",
+        "论文"
+      ],
+      [
+        "Golden-crowned Kinglet（康奈尔鸟类学实验室 All About Birds）",
+        "https://allaboutbirds.org/guide/Golden-crowned_Kinglet",
+        "大学"
+      ],
+      [
+        "Ruby-crowned Kinglet 夜栖（Western Birds）",
+        "https://journal.westernfieldornithologists.org/index.php/westernbirds/article/download/777/737/1461",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3505",
+    "aid": "AVE-110",
+    "sys": "繁殖",
+    "f": "多生以抵冬季损失",
+    "d": "汉密尔顿学院的资料指出，金冠戴菊为越冬所做的准备出奇地少，最重要的是它的繁殖策略：产下大量后代，以弥补冬季的高死亡率。它们在北方和西部山地的茂密云杉、冷杉林中繁殖，冬季可见于北美大部分地区。",
+    "h": "以数量弥补冬季损失。",
+    "m": "“动物都靠储存食物过冬”——金冠戴菊靠多生后代应对冬季损失。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Golden-Crowned Kinglet（汉密尔顿学院冬季物种）",
+        "https://courses.hamilton.edu/winter-species/golden-crowned-kinglet",
+        "大学"
+      ],
+      [
+        "Golden-crowned Kinglet（康奈尔鸟类学实验室 All About Birds）",
+        "https://allaboutbirds.org/guide/Golden-crowned_Kinglet",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3506",
+    "aid": "AVE-110",
+    "sys": "代谢",
+    "f": "高体温和厚羽绒",
+    "d": "资料称，金冠戴菊的体温高达43—44°C，比大多数鸟高约2°C；它的羽绒保暖性很好，可蓬松到约2.5厘米厚，用于保温的羽毛质量约为用于飞行的羽毛的四倍。它必须不停进食，有人记录到它在寒冷的白天平均每分钟跳飞45次。它们能吃昆虫和蜘蛛的卵，也能悬停取食。",
+    "h": "高体温需要持续的能量输入。",
+    "m": "“体温越高越容易冻死”——它用厚羽绒保住了高体温。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Golden-crowned kinglets: Hardly a life of royalty（Daily Inter Lake / 弗拉特黑德奥杜邦 2023）",
+        "https://dailyinterlake.com/news/2023/feb/02/golden-crowned-kinglets-hardly-life-royalty/?q=%40",
+        "媒体"
+      ],
+      [
+        "Kinglets（北亚利桑那大学后院鸟类）",
+        "https://ac.nau.edu/omeka-s/s/backyard-birds/page/kinglets",
+        "大学"
+      ]
+    ],
+    "st": "待核实",
+    "note": "体温和羽毛质量的数据来自地方报纸转述 Heinrich 的观察。",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3507",
+    "aid": "REP-110",
+    "sys": "生存",
+    "f": "“偷牛奶”的冤名",
+    "d": "东部奶蛇常出现在鼠患严重的谷仓里，早期欧洲移民以为它夜里来吸牛奶，因此得名“奶蛇”。这是一个误解：它来谷仓是为了捕食大量的小型哺乳动物。肯塔基大学的资料还指出，蛇和所有爬行动物都无法消化乳糖。",
+    "h": "名字反映的是人们对它出现地点的误解。",
+    "m": "“奶蛇会偷喝牛奶”——它是来抓老鼠的。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Eastern Milksnake（康涅狄格州能源与环境保护部）",
+        "https://portal.ct.gov/-/media/deep/wildlife/pdf_files/outreach/fact_sheets/milksnakepdf.pdf",
+        "政府机构"
+      ],
+      [
+        "Eastern Milksnake（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/eastern-milksnake",
+        "政府机构"
+      ],
+      [
+        "Eastern Milksnake（肯塔基大学蛇类识别）",
+        "https://kysnakes.mgcafe.uky.edu/snake/lampropeltis-triangulum",
+        "大学"
+      ],
+      [
+        "Eastern Milksnake（缅因州内陆渔业与野生动物部）",
+        "https://www.maine.gov/ifw/fish-wildlife/wildlife/species-information/reptiles-amphibians/eastern-milksnake.html",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3508",
+    "aid": "REP-110",
+    "sys": "防御",
+    "f": "振尾假扮响尾蛇",
+    "d": "东部奶蛇受惊时会振动尾巴，模仿响尾蛇，常被误认为响尾蛇；它还常被误认为铜头蝮而遭打死。实际上它是无害的无毒缠绕型蛇类，所有蛇只要有机会都会避开人类。",
+    "h": "拟态危险蛇类有助于吓退捕食者，却也招来人类误杀。",
+    "m": "“花纹醒目的蛇都很危险”——奶蛇对人无害。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Eastern Milksnake（缅因州内陆渔业与野生动物部）",
+        "https://www.maine.gov/ifw/fish-wildlife/wildlife/species-information/reptiles-amphibians/eastern-milksnake.html",
+        "政府机构"
+      ],
+      [
+        "Learn about milksnakes（马萨诸塞州）",
+        "https://www.mass.gov/info-details/learn-about-milksnakes",
+        "政府机构"
+      ],
+      [
+        "Eastern Milksnake（康涅狄格州能源与环境保护部）",
+        "https://portal.ct.gov/-/media/deep/wildlife/pdf_files/outreach/fact_sheets/milksnakepdf.pdf",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3509",
+    "aid": "REP-110",
+    "sys": "代谢",
+    "f": "也吃其他蛇",
+    "d": "东部奶蛇偏爱小鼠、鼩鼱和田鼠，但也吃蜥蜴、蛇、鸟和卵。资料称，成蛇主要吃小型哺乳动物，而幼蛇主要吃其他蛇的幼体；它们靠视觉和嗅觉寻找猎物。",
+    "h": "幼蛇和成蛇的食性随体型变化。",
+    "m": "“蛇不吃同类”——奶蛇会吃其他蛇。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Milksnake（田纳西州野生动物资源局）",
+        "https://www.tn.gov/content/tn/twra/wildlife/reptiles/snakes/milksnake.html",
+        "政府机构"
+      ],
+      [
+        "Eastern Milksnake（加拿大百科全书）",
+        "https://thecanadianencyclopedia.ca/en/article/eastern-milksnake",
+        "媒体"
+      ],
+      [
+        "Eastern Milksnake（缅因州内陆渔业与野生动物部）",
+        "https://www.maine.gov/ifw/fish-wildlife/wildlife/species-information/reptiles-amphibians/eastern-milksnake.html",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3510",
+    "aid": "REP-110",
+    "sys": "遗传",
+    "f": "一个物种被拆成几个",
+    "d": "奶蛇曾被分为许多亚种。资料称，2014年的遗传分析把奶蛇拆分成几个不同物种，东部奶蛇是其中之一。密苏里州资料提到，对奶蛇复合群众多亚种的研究表明，西部奶蛇（Lampropeltis gentilis）可能也分布在密苏里西部，两者在当地可能只能靠基因区分。它与王蛇同属，但外形相差很大。",
+    "h": "遗传研究重新划定了物种界限。",
+    "m": "“同名的蛇就是同一种”——奶蛇实际包含多个物种。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Eastern Milksnake（加拿大百科全书）",
+        "https://thecanadianencyclopedia.ca/en/article/eastern-milksnake",
+        "媒体"
+      ],
+      [
+        "Eastern Milksnake 近缘种（密苏里州保护局）",
+        "https://mdc.mo.gov/node/219566",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3511",
+    "aid": "FIS-108",
+    "sys": "感官",
+    "f": "个体看不见，群体能找到",
+    "d": "研究者研究了金体美鳊鱼群在动态光场中的导航：单条金体美鳊无法感知环境中的明暗梯度，但整个鱼群却能集体游向较暗的水域。这种“涌现感知”来自一个简单的社会互动规则：金体美鳊在明亮处游得更快。另一项研究比较了金体美鳊和红鼻剪刀鱼，发现后者因个体本身能感知梯度而表现更好。",
+    "h": "群体智慧可以弥补个体感知的不足。",
+    "m": "“群体只是个体的简单相加”——鱼群能做到个体做不到的事。",
+    "w": "亮处游得快、暗处游得慢，鱼群自然在暗处聚集。",
+    "src": [
+      [
+        "同上（Springer）",
+        "https://link.springer.com/10.1038/s41598-018-26037-9",
+        "论文"
+      ],
+      [
+        "Collective gradient sensing in fish schools（Scientific Reports 2018，葛底斯堡学院存档）",
+        "https://core.ac.uk/download/214065401.pdf",
+        "大学"
+      ],
+      [
+        "Collective gradient sensing in fish schools（arXiv）",
+        "https://web3.arxiv.org/abs/1711.06909v2",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3512",
+    "aid": "FIS-108",
+    "sys": "运动",
+    "f": "三种集体状态",
+    "d": "研究者展示，金体美鳊鱼群表现出三种不同的状态：速度低、秩序差的“蜂群”状态；鱼以较高速度强烈同向游动的“极化”状态；以及每条鱼都绕着群体中心转圈的“旋转”状态。同样的个体行为下可以存在多种集体状态，鱼群在扰动下会相对快速地在不同状态之间切换。",
+    "h": "多稳态让鱼群能灵活应对环境变化。",
+    "m": "“鱼群只是一起游”——它们会在几种模式间切换。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Collective states, multistability and transitional behavior in schooling fish（PMC3585391）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3585391",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3513",
+    "aid": "FIS-108",
+    "sys": "防御",
+    "f": "惊吓像波浪一样传开",
+    "d": "金体美鳊以“惊吓级联”躲避捕食者著称：一条鱼受惊，惊吓会像雪崩或人浪一样迅速传遍整个鱼群。普林斯顿大学的研究者发现，在风险较高时，鱼群通过改变个体之间社会互动的强度或结构来调整集体反应，而不是每条鱼单独改变行为。野外的金体美鳊在面临捕食风险时也会聚集。",
+    "h": "信息在群体中快速传递，提高了逃生效率。",
+    "m": "“只有看到捕食者的鱼才会逃”——惊吓会传遍全群。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Get moving! The mystery of animal group behavior（普林斯顿大学新闻 2019）",
+        "https://www.princeton.edu/news/2019/09/30/get-moving-mystery-animal-group-behavior",
+        "大学"
+      ],
+      [
+        "温度与群体大小对金体美鳊逃避行为的影响（美国国家科学基金会公共存取库）",
+        "https://par.nsf.gov/servlets/purl/10401522",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3514",
+    "aid": "FIS-108",
+    "sys": "感官",
+    "f": "视野宽、盲区窄",
+    "d": "研究者测定了金体美鳊和斑马鱼的视觉系统，发现两者的双眼视野和盲区都较窄，视野覆盖很宽；视觉最敏锐的区域投射在视野的前上方。据此预测，鱼与最近邻之间的距离增大时，金体美鳊发现捕食者的时间可延长100%以上。",
+    "h": "感官特征影响个体在鱼群中的位置。",
+    "m": "“鱼群越密越好”——间距变化会影响发现捕食者的速度。",
+    "w": "资料不详",
+    "src": [
+      [
+        "斑马鱼与金体美鳊的视觉系统（PMC4540049）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4540049",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3515",
+    "aid": "AMP-108",
+    "sys": "遗传",
+    "f": "被“借精”的物种",
+    "d": "在马萨诸塞州，杰斐逊钝口螈复合群包括两个两性物种——杰斐逊钝口螈和蓝斑钝口螈——以及一类杂交来源的单性钝口螈。单性钝口螈几乎全是雌性，其核基因组由杰斐逊钝口螈和蓝斑钝口螈的成分组合而成，线粒体基因组则来自溪边钝口螈。单性雌螈要借用两性物种雄螈的精子来激活卵的发育。",
+    "h": "单性螈依赖两性物种才能繁殖。",
+    "m": "“没有雄性就不能繁殖”——单性螈借用别的物种的精子。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Jefferson salamander (complex)（马萨诸塞州渔业与野生动物局）",
+        "https://www.mass.gov/info-details/jefferson-salamander-complex",
+        "政府机构"
+      ],
+      [
+        "Survival of polyploid hybrid salamander embryos（PMC6849221）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6849221",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3516",
+    "aid": "AMP-108",
+    "sys": "遗传",
+    "f": "500万年的“例外”",
+    "d": "通常认为单性脊椎动物是演化上的短暂异常，应该很快灭绝，但北美东部的单性钝口螈谱系已繁衍了约500万年。研究者认为它们通过“窃精生殖”繁殖：雌螈可以产生减数或未减数的卵，精子的基因组可以被纳入也可以不被纳入，从而在不同物种之间交换基因组。",
+    "h": "偶尔吸收新基因组可能帮助单性谱系长期存续。",
+    "m": "“单性生殖的物种活不长”——这一谱系已存在约500万年。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Survival of polyploid hybrid salamander embryos（PMC6849221）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6849221",
+        "论文"
+      ],
+      [
+        "单性钝口螈的基因组交换（PMC5984407）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5984407",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3517",
+    "aid": "AMP-108",
+    "sys": "生存",
+    "f": "外形无法区分的“影子”",
+    "d": "依赖杰斐逊钝口螈的单性钝口螈与杰斐逊钝口螈外形完全一样，只能靠基因检测区分；这些种群的个体通常含有一套蓝斑钝口螈和两套杰斐逊钝口螈的染色体。单性螈的数量可能远多于作为精子供体的两性物种。大多数单性个体是多倍体，但也有二倍体单性个体，因此倍性并不是可靠的区分依据。",
+    "h": "外形相同给保护和监测带来困难。",
+    "m": "“看起来一样就是同一种”——它们只能靠基因区分。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Unisexual Ambystoma (Jefferson salamander dependent population)（安大略省政府）",
+        "https://www.ontario.ca/page/unisexual-ambystoma-jefferson-salamander-dependent-population",
+        "政府机构"
+      ],
+      [
+        "单性钝口螈 COSEWIC 简介（加拿大物种风险公共登记处）",
+        "https://www.registrelep-sararegistry.gc.ca/virtual_sara/files/public/UnisexualAmbystoma%2DJefferson%2Epdf",
+        "政府机构"
+      ],
+      [
+        "A. laterale 与 A. jeffersonianum 分布记录（American Museum Novitates 2008）",
+        "https://bioone.org/journals/american-museum-novitates/volume-2008/issue-3627/604.1/Additional-Distributional-Records-of-Ambystoma-Laterale-A-Jeffersonianum-Amphibia/10.1206/604.1.full",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3518",
+    "aid": "AMP-108",
+    "sys": "生存",
+    "f": "加拿大的濒危物种",
+    "d": "杰斐逊钝口螈在加拿大仅见于安大略，2000年被评为“受威胁”，2010年重新评估为“濒危”。依赖它的单性钝口螈主要分布在安大略南部的尼亚加拉断崖一带，也被列为濒危。这些蝾螈一年中大部分时间待在地下或遮蔽物下，早春迁往繁殖地时最容易被看到；生境丧失和破碎化是主要威胁。",
+    "h": "两性物种的衰退会连带威胁依赖它的单性种群。",
+    "m": "“单性螈不需要关心两性物种”——它们离不开杰斐逊钝口螈。",
+    "w": "资料不详",
+    "src": [
+      [
+        "COSEWIC 杰斐逊钝口螈评估报告 2010（加拿大政府）",
+        "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/jefferson-salamander-2010.html",
+        "政府机构"
+      ],
+      [
+        "Unisexual Ambystoma (Jefferson salamander dependent population)（安大略省政府）",
+        "https://www.ontario.ca/page/unisexual-ambystoma-jefferson-salamander-dependent-population",
+        "政府机构"
+      ],
+      [
+        "单性钝口螈 COSEWIC 简介（加拿大物种风险公共登记处）",
+        "https://www.registrelep-sararegistry.gc.ca/virtual_sara/files/public/UnisexualAmbystoma%2DJefferson%2Epdf",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3519",
+    "aid": "INS-110",
+    "sys": "防御",
+    "f": "凶巴巴却没有螫针",
+    "d": "雄性弗吉尼亚木蜂会在领地中盘旋，冲向经过的物体，常把人吓一跳；但它们只想和对手雄蜂较量，对人毫无兴趣。雄蜂没有螫针，完全无害；雌蜂有螫针，但除非被抓住或困住，几乎从不蜇人。雄蜂脸上有显眼的白斑，复眼几乎在头顶相接。",
+    "h": "虚张声势的巡逻用来驱赶竞争者。",
+    "m": "“冲着人飞的蜂一定会蜇人”——雄木蜂根本没有螫针。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Eastern Carpenter Bee（佐治亚大学病虫害综合治理）",
+        "https://ipm.uga.edu/2026/03/23/easterncarpenterbee/",
+        "大学"
+      ],
+      [
+        "Carpenter bees（密苏里州保护局）",
+        "https://mdc.mo.gov/node/219202",
+        "政府机构"
+      ],
+      [
+        "Xylocopa virginica（美国国家物候网络）",
+        "https://mynpn.usanpn.org/npnapps/species/Xylocopa/virginica",
+        "科研机构"
+      ],
+      [
+        "Carpenter bees（马里兰大学推广处）",
+        "https://extension.umd.edu/resource/carpenter-bees",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3520",
+    "aid": "INS-110",
+    "sys": "生存",
+    "f": "钻木却不吃木",
+    "d": "雌性弗吉尼亚木蜂用上颚在木头上咬出直径约1.3厘米的圆孔，再在里面挖出复杂的隧道和巢室，每个巢室放一枚卵和花蜜花粉，用木屑和唾液封住。它咬木头筑巢，但并不吃木头。隧道可长达约47厘米；被多只木蜂多年反复使用和扩展时，隧道系统可延伸约3米。",
+    "h": "利用枯木的空间繁殖后代。",
+    "m": "“木蜂吃木头”——它只是在木头里筑巢。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Carpenter Bees（伊利诺伊大学推广处 2020）",
+        "https://hyg.ipm.illinois.edu/article.php?id=1161",
+        "大学"
+      ],
+      [
+        "Xylocopa virginica（美国国家物候网络）",
+        "https://mynpn.usanpn.org/npnapps/species/Xylocopa/virginica",
+        "科研机构"
+      ],
+      [
+        "Xylocopa virginica（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Xylocopa_virginica",
+        "大学"
+      ],
+      [
+        "Carpenter Bees（俄亥俄州立大学推广处）",
+        "https://ohioline.osu.edu/factsheet/hyg-2074",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3521",
+    "aid": "INS-110",
+    "sys": "代谢",
+    "f": "从花侧面“偷”蜜",
+    "d": "木蜂会“盗蜜”：不从花的正口进入，而是在花的侧面切开一道缝来取食花蜜。有研究认为，这种行为会降低蜜蜂为兔眼蓝莓授粉的结实能力；但另一项研究发现，木蜂和蜜蜂的盗蜜也对兔眼蓝莓的授粉有所贡献。",
+    "h": "盗蜜对植物的影响因情况而异。",
+    "m": "“蜂采蜜都会帮花授粉”——盗蜜时可能绕过了花粉。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Eastern Carpenter Bee（佐治亚大学病虫害综合治理）",
+        "https://ipm.uga.edu/2026/03/23/easterncarpenterbee/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3522",
+    "aid": "INS-110",
+    "sys": "生存",
+    "f": "像熊蜂的有益传粉者",
+    "d": "弗吉尼亚木蜂是北美东部唯一的大型木蜂，体型与熊蜂相近，但腹部光亮、几乎无毛，可借此与熊蜂区分。它的社会性比熊蜂低，在自己咬出的木洞中筑巢。尽管因在木结构上筑巢而名声不佳，它其实是非常有益的本土传粉者。",
+    "h": "光亮的腹部是区分木蜂与熊蜂的关键。",
+    "m": "“长得像熊蜂的都是熊蜂”——木蜂腹部光亮无毛。",
+    "w": "资料不详",
+    "src": [
+      [
+        "The Eastern Carpenter Bee（宾夕法尼亚州立大学推广处）",
+        "https://extension.psu.edu/the-eastern-carpenter-bee-beneficial-pollinator-or-unwelcome-houseguest",
+        "大学"
+      ],
+      [
+        "Carpenter Bees（伊利诺伊大学推广处 2020）",
+        "https://hyg.ipm.illinois.edu/article.php?id=1161",
+        "大学"
+      ],
+      [
+        "The Eastern Carpenter Bee 宣传册（宾夕法尼亚州立大学传粉者研究中心）",
+        "https://pollinators.psu.edu/assets/uploads/documents/The-Eastern-Carpenter-Bee-Beneficial-Pollinator-or-Unwelcome-Houseguest.pdf",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3523",
+    "aid": "DIP-002",
+    "sys": "运动",
+    "f": "每节两对足",
+    "d": "马陆的头和尾之外，前几个体节每节只有一对足，其余体节都有两对足，这是倍足纲名称的由来。资料指出，美洲巨马陆和所有马陆一样，前几个胸节各有一对足。它是北美东部最大的马陆，行动缓慢，主要靠躲进土中等其他方式防御，而不是靠速度。",
+    "h": "众多的足提供推土钻缝的力量。",
+    "m": "“马陆有一千只脚”——它的足远没有那么多。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Millipedes 体节（密苏里州保护局）",
+        "https://mdc.mo.gov/node/219673",
+        "政府机构"
+      ],
+      [
+        "North American Millipede（弗吉尼亚大学山湖生物站）",
+        "https://mlbs.virginia.edu/organism/north-american-millipede",
+        "大学"
+      ],
+      [
+        "North American giant millipede（蒙特利尔生命空间）",
+        "https://espacepourlavie.ca/node/31183?lang=en",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3524",
+    "aid": "DIP-002",
+    "sys": "繁殖",
+    "f": "每个巢只放一枚卵",
+    "d": "其他马陆一次可产20—300枚卵，而美洲巨马陆在用嚼碎的落叶和粪便做成的巢中只产一枚卵。资料称，雌马陆在产卵前后都会保护卵。",
+    "h": "少产卵、多投入，提高单个后代的存活率。",
+    "m": "“节肢动物都大量产卵”——它每巢只产一枚。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Narceus americanus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Narceus_americanus",
+        "大学"
+      ],
+      [
+        "Narceus americanus（维基百科）",
+        "https://en.wikipedia.com/wiki/Narceus_americanus",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3525",
+    "aid": "DIP-002",
+    "sys": "繁殖",
+    "f": "越蜕皮脚越多",
+    "d": "美洲巨马陆刚孵出时只有三对足和七个体节，被称为“不完全马陆”；每次蜕皮都会增加体节、足和其他结构。它一生要蜕皮很多次，属于不定生长，体型与年龄直接相关。",
+    "h": "边长边“加装”体节和足。",
+    "m": "“动物一出生腿就数好了”——马陆每蜕一次皮就多几对足。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Narceus americanus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Narceus_americanus",
+        "大学"
+      ],
+      [
+        "North American Millipede（弗吉尼亚大学山湖生物站）",
+        "https://mlbs.virginia.edu/organism/north-american-millipede",
+        "大学"
+      ],
+      [
+        "Millipedes（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/millipedes",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3526",
+    "aid": "DIP-002",
+    "sys": "生存",
+    "f": "离不开倒木的长寿分解者",
+    "d": "资料称，美洲巨马陆只吃腐木，生活史的其他环节也离不开木头，因此依赖枯立木和倒木，多见于成熟森林而非小树为主的早期演替林。密苏里州资料指出，一些马陆的寿命接近十年；美洲巨马陆可活约11年。",
+    "h": "长寿与缓慢的分解生活相匹配。",
+    "m": "“虫子都很短命”——美洲巨马陆能活十年左右。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Giant American Millipedes（Northern Woodlands）",
+        "https://northernwoodlands.org/articles/article/giant-american-millipedes",
+        "媒体"
+      ],
+      [
+        "Millipedes（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/millipedes",
+        "政府机构"
+      ],
+      [
+        "Narceus americanus（维基百科）",
+        "https://en.wikipedia.com/wiki/Narceus_americanus",
+        "媒体"
+      ]
+    ],
+    "st": "待核实",
+    "note": "食性和寿命的具体说法主要来自杂志和维基百科。",
+    "upd": "2026-12-23"
   }
 ]

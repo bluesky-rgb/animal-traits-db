@@ -24838,5 +24838,229 @@
       ]
     ],
     "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-209",
+    "cn": "加氏红背鮃（暂译）",
+    "alias": "学名异名 Clethrionomys gapperi",
+    "en": "Southern red-backed vole",
+    "sci": "Myodes gapperi",
+    "cls": "哺乳纲",
+    "ord": "啮齿目",
+    "fam": "仓鼠科",
+    "range": "不列颠哥伦比亚至纽芬兰本岛，以及美国北部从落基山脉至阿巴拉契亚山脉",
+    "env": "各类陆地生境，包括高山苔原、沼泽和林地，偏爱有落叶和倒木的森林",
+    "size": "头体长70—112毫米，尾长25—60毫米",
+    "life": "资料不详",
+    "diet": "以植物、种子、坚果和真菌为主，偶尔吃小型无脊椎动物",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Southern Red-backed Vole（纽约州立大学环境科学与林业学院）",
+        "https://www.esf.edu/aec/adks/mammals/rbvole.htm"
+      ],
+      [
+        "南阿巴拉契亚加氏红背鮃的真菌取食（American Midland Naturalist 2002，威斯康星大学存档）",
+        "https://orrocklab.zoology.wisc.edu/wp-content/uploads/sites/1134/2020/01/orrock-and-pagels-amn_2002.pdf"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-210",
+    "cn": "美洲侏鼩（暂译）",
+    "alias": "学名异名 Microsorex hoyi",
+    "en": "American pygmy shrew",
+    "sci": "Sorex hoyi",
+    "cls": "哺乳纲",
+    "ord": "劳亚食虫目",
+    "fam": "鼩鼱科",
+    "range": "北美北方地区：阿拉斯加至加拿大东海岸，南至科罗拉多落基山脉和美国东北部阿巴拉契亚山脉",
+    "env": "泥炭藓、湿润土壤、落叶层、根系、树桩及其他动物的隧道等多种微生境",
+    "size": "全长80—91毫米，体重2—4克",
+    "life": "野外最长约2年",
+    "diet": "昆虫幼虫、蜘蛛、甲虫和蚂蚁等",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Sorex hoyi（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Sorex_hoyi"
+      ],
+      [
+        "American Pygmy Shrew（田纳西州野生动物资源局）",
+        "https://tn.gov/twra/wildlife/mammals/small/american-pygmy-shrew.html"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AVE-110",
+    "cn": "金冠戴菊",
+    "alias": "",
+    "en": "Golden-crowned kinglet",
+    "sci": "Regulus satrapa",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "戴菊科",
+    "range": "在北方和西部山地繁殖，冬季遍布北美大部分地区",
+    "env": "茂密的云杉和冷杉林，冬季也见于其他树林",
+    "size": "体重约5克，仅比蜂鸟稍大",
+    "life": "资料不详",
+    "diet": "小型昆虫和节肢动物",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Golden-crowned Kinglet（康奈尔鸟类学实验室 All About Birds）",
+        "https://allaboutbirds.org/guide/Golden-crowned_Kinglet"
+      ],
+      [
+        "Overnighting of Golden-crowned Kinglets during winter（Wilson Bulletin 2003）",
+        "https://bioone.org/journals/the-wilson-bulletin/volume-115/issue-2/03-035/OVERNIGHTING-OF-GOLDEN-CROWNED-KINGLETS-DURING-WINTER/10.1676/03-035.short"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "REP-110",
+    "cn": "东部奶蛇",
+    "alias": "",
+    "en": "Eastern milksnake",
+    "sci": "Lampropeltis triangulum",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "游蛇科",
+    "range": "北美东部和中部；在加拿大见于安大略南部和魁北克西南部",
+    "env": "森林高地、灌丛、草地、旧建筑和岩石露头，常在石块、原木和木板下",
+    "size": "成体约61—89厘米，偶尔可达1.3米",
+    "life": "资料不详",
+    "diet": "以小鼠、田鼠、鼩鼱为主，也吃蜥蜴、蛇、鸟和卵",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Eastern Milksnake（康涅狄格州能源与环境保护部）",
+        "https://portal.ct.gov/-/media/deep/wildlife/pdf_files/outreach/fact_sheets/milksnakepdf.pdf"
+      ],
+      [
+        "Eastern Milksnake（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/eastern-milksnake"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "FIS-108",
+    "cn": "金体美鳊",
+    "alias": "",
+    "en": "Golden shiner",
+    "sci": "Notemigonus crysoleucas",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲤形目",
+    "fam": "雅罗鱼科",
+    "range": "北美东部",
+    "env": "资料不详",
+    "size": "小型鱼类",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Collective gradient sensing in fish schools（Scientific Reports 2018，葛底斯堡学院存档）",
+        "https://core.ac.uk/download/214065401.pdf"
+      ],
+      [
+        "Collective states, multistability and transitional behavior in schooling fish（PLOS Comput Biol 2013，PMC3585391）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3585391"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AMP-108",
+    "cn": "杰斐逊钝口螈",
+    "alias": "",
+    "en": "Jefferson salamander",
+    "sci": "Ambystoma jeffersonianum",
+    "cls": "两栖纲",
+    "ord": "有尾目",
+    "fam": "钝口螈科",
+    "range": "美国东北部、安大略南部和中部、魁北克西南部",
+    "env": "落叶林和混交林的落叶层、原木下和地下洞穴，靠近繁殖水塘",
+    "size": "身体细长",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Jefferson salamander (complex)（马萨诸塞州渔业与野生动物局）",
+        "https://www.mass.gov/info-details/jefferson-salamander-complex"
+      ],
+      [
+        "COSEWIC 杰斐逊钝口螈评估报告 2010（加拿大政府）",
+        "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/jefferson-salamander-2010.html"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "INS-110",
+    "cn": "弗吉尼亚木蜂",
+    "alias": "",
+    "en": "Eastern carpenter bee",
+    "sci": "Xylocopa virginica",
+    "cls": "昆虫纲",
+    "ord": "膜翅目",
+    "fam": "蜜蜂科",
+    "range": "北美东部，南至佛罗里达和得克萨斯，北至缅因和加拿大南部",
+    "env": "枯树枝干、树桩、原木，以及未上漆的篱笆、平台和建筑",
+    "size": "体长约1.9—2.5厘米",
+    "life": "雄蜂通常在初夏交配后不久死去",
+    "diet": "花粉和花蜜",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Eastern Carpenter Bee（佐治亚大学病虫害综合治理）",
+        "https://ipm.uga.edu/2026/03/23/easterncarpenterbee/"
+      ],
+      [
+        "The Eastern Carpenter Bee（宾夕法尼亚州立大学推广处）",
+        "https://extension.psu.edu/the-eastern-carpenter-bee-beneficial-pollinator-or-unwelcome-houseguest"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "DIP-002",
+    "cn": "美洲巨马陆（暂译）",
+    "alias": "",
+    "en": "American giant millipede",
+    "sci": "Narceus americanus",
+    "cls": "倍足纲",
+    "ord": "山蛩目",
+    "fam": "山蛩科",
+    "range": "北美东海岸，西至得克萨斯",
+    "env": "阴暗潮湿的林地，依赖枯立木和倒木",
+    "size": "长约10—13厘米",
+    "life": "可达约11年",
+    "diet": "腐木",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Narceus americanus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Narceus_americanus"
+      ],
+      [
+        "North American Millipede（弗吉尼亚大学山湖生物站）",
+        "https://mlbs.virginia.edu/organism/north-american-millipede"
+      ]
+    ],
+    "upd": "2026-12-23"
   }
 ]

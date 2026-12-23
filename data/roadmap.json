@@ -491,6 +491,10 @@
         [
           "第108批：新增 8 种（沼泽兔、毛尾鼹、短嘴鸦、东部鼠蛇、云斑鮰、北方合唱蛙、黑翅色蟌、黄金园蛛），32 条特点",
           true
+        ],
+        [
+          "第109批：新增 8 种（加氏红背鮃、美洲侏鼩、金冠戴菊、东部奶蛇、金体美鳊、杰斐逊钝口螈、弗吉尼亚木蜂、美洲巨马陆），32 条特点",
+          true
         ]
       ]
     },
@@ -564,7 +568,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 208,
+      "target": 210,
       "batch": 1,
       "candidates": [
         [
@@ -1398,6 +1402,14 @@
         [
           "毛尾鼹",
           "Parascalops breweri"
+        ],
+        [
+          "加氏红背鮃（暂译）",
+          "Myodes gapperi"
+        ],
+        [
+          "美洲侏鼩（暂译）",
+          "Sorex hoyi"
         ]
       ]
     },
@@ -1406,7 +1418,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 109,
+      "target": 110,
       "batch": 2,
       "candidates": [
         [
@@ -1840,6 +1852,10 @@
         [
           "短嘴鸦",
           "Corvus brachyrhynchos"
+        ],
+        [
+          "金冠戴菊",
+          "Regulus satrapa"
         ]
       ]
     },
@@ -1848,7 +1864,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 109,
+      "target": 110,
       "batch": 2,
       "candidates": [
         [
@@ -2282,6 +2298,10 @@
         [
           "东部鼠蛇",
           "Pantherophis alleghaniensis"
+        ],
+        [
+          "东部奶蛇",
+          "Lampropeltis triangulum"
         ]
       ]
     },
@@ -2295,7 +2315,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 107,
+      "target": 108,
       "batch": 3,
       "candidates": [
         [
@@ -2725,6 +2745,10 @@
         [
           "云斑鮰",
           "Ameiurus nebulosus"
+        ],
+        [
+          "金体美鳊",
+          "Notemigonus crysoleucas"
         ]
       ]
     },
@@ -2733,7 +2757,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 106,
+      "target": 107,
       "batch": 3,
       "candidates": [
         [
@@ -3159,6 +3183,10 @@
         [
           "北方合唱蛙",
           "Pseudacris maculata"
+        ],
+        [
+          "杰斐逊钝口螈",
+          "Ambystoma jeffersonianum"
         ]
       ]
     },
@@ -3167,7 +3195,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 109,
+      "target": 110,
       "batch": 4,
       "candidates": [
         [
@@ -3605,6 +3633,10 @@
         [
           "黑翅色蟌（暂译）",
           "Calopteryx maculata"
+        ],
+        [
+          "弗吉尼亚木蜂",
+          "Xylocopa virginica"
         ]
       ]
     },
@@ -3762,7 +3794,7 @@
         "多足水螅纲（暂译）",
         "游线虫纲（暂译）"
       ],
-      "target": 108,
+      "target": 109,
       "batch": 5,
       "candidates": [
         [
@@ -4192,6 +4224,10 @@
         [
           "黄金园蛛（暂译）",
           "Argiope aurantia"
+        ],
+        [
+          "美洲巨马陆（暂译）",
+          "Narceus americanus"
         ]
       ]
     }
