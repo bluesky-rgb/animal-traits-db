@@ -23942,5 +23942,229 @@
       ]
     ],
     "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-201",
+    "cn": "草甸跳鼠（暂译）",
+    "alias": "",
+    "en": "Meadow jumping mouse",
+    "sci": "Zapus hudsonius",
+    "cls": "哺乳纲",
+    "ord": "啮齿目",
+    "fam": "跳鼠科",
+    "range": "阿拉斯加南部经加拿大至新不伦瑞克，南至美国多地",
+    "env": "田野、林地及溪流、池塘、沼泽边潮湿茂密的植被中",
+    "size": "全长18—24厘米，其中尾长10.8—16.5厘米；体重12—28克",
+    "life": "资料不详",
+    "diet": "种子等",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Meadow Jumping Mouse（纽约州立大学环境科学与林业学院）",
+        "https://www.esf.edu/aec/adks/mammals/meadow_jumping.htm"
+      ],
+      [
+        "meadow jumping mouse（伊利诺伊州自然资源部）",
+        "https://dnr.illinois.gov/education/wildaboutpages/wildaboutwildmammals/wildaboutmammalsrodents/wawmmeadowjumpingmouse.html"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-202",
+    "cn": "面具鼩（暂译）",
+    "alias": "",
+    "en": "Masked shrew",
+    "sci": "Sorex cinereus",
+    "cls": "哺乳纲",
+    "ord": "劳亚食虫目",
+    "fam": "鼩鼱科",
+    "range": "北美分布最广的鼩鼱，几乎遍及大陆北半部",
+    "env": "多种生境，偏爱有落叶和倒木的潮湿林地",
+    "size": "全长8—11厘米，尾长3—5厘米；体重约3—6克",
+    "life": "最长约18个月",
+    "diet": "昆虫、蜈蚣、蜘蛛、蚯蚓等，偶尔吃蝾螈和巢中幼鸟，也吃苔藓、种子和腐肉",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Masked Shrew（马里兰州自然资源部）",
+        "https://dnr.maryland.gov/wildlife/Pages/plants_wildlife/Masked-Shrew.aspx"
+      ],
+      [
+        "Shrews（宾夕法尼亚州狩猎委员会 Wildlife Notes）",
+        "https://www.pgc.pa.gov:443/Wildlife/WildlifeSpecies/Documents/shrews.pdf"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AVE-106",
+    "cn": "北美黑啄木鸟",
+    "alias": "",
+    "en": "Pileated woodpecker",
+    "sci": "Dryocopus pileatus",
+    "cls": "鸟纲",
+    "ord": "啄木鸟目",
+    "fam": "啄木鸟科",
+    "range": "加拿大大部分地区，沿北美西海岸南至加州中部，以及美国东部大部分地区",
+    "env": "成熟的落叶林或针阔混交林，也见于有大树的郊区",
+    "size": "体长40—49厘米，翼展66—75厘米，体重250—350克",
+    "life": "资料不详",
+    "diet": "以木匠蚁为主，兼吃其他蚂蚁、蛀木甲虫幼虫、白蚁，以及野果和坚果",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Pileated Woodpecker（康奈尔鸟类学实验室 All About Birds）",
+        "https://allaboutbirds.org/guide/Pileated_Woodpecker/lifehistory"
+      ],
+      [
+        "Pileated Woodpecker（美国国家公园管理局）",
+        "https://www.nps.gov/articles/pileated-woodpecker.htm"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "REP-106",
+    "cn": "五线石龙子",
+    "alias": "",
+    "en": "Common five-lined skink",
+    "sci": "Plestiodon fasciatus",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "石龙子科",
+    "range": "北美东部",
+    "env": "潮湿林地中有遮蔽和晒太阳空地的地方，常在木堆、树桩、倒木、石堆下",
+    "size": "全长约12.7—22厘米",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Common Five-Lined Skink（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/five-lined-skink"
+      ],
+      [
+        "Common Five-lined Skink（田纳西州野生动物资源局）",
+        "https://www.tn.gov/content/tn/twra/wildlife/reptiles/lizards/common-five-lined-skink.html"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "FIS-104",
+    "cn": "彩虹镖鲈",
+    "alias": "",
+    "en": "Rainbow darter",
+    "sci": "Etheostoma caeruleum",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲈形目",
+    "fam": "鲈科",
+    "range": "北美东部的小河和溪流",
+    "env": "清澈、多岩石的浅滩急流",
+    "size": "成鱼约4—7.6厘米",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Rainbow Darter（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/rainbow-darter"
+      ],
+      [
+        "Etheostoma caeruleum（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Etheostoma_caeruleum"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AMP-104",
+    "cn": "四趾螈",
+    "alias": "",
+    "en": "Four-toed salamander",
+    "sci": "Hemidactylium scutatum",
+    "cls": "两栖纲",
+    "ord": "有尾目",
+    "fam": "无肺螈科",
+    "range": "北美东部：新斯科舍、缅因沿海、魁北克南部至佛罗里达狭长地带，西至明尼苏达、密苏里、俄克拉何马东部和路易斯安那",
+    "env": "泥炭藓沼泽、森林湿地、春季池塘、源头溪流及周边林地",
+    "size": "约5—10厘米",
+    "life": "资料不详",
+    "diet": "蜘蛛、蜱螨、弹尾虫、小型蝇类、蝽、步甲、小毛虫、蚂蚁和蜗牛等",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Four-toed Salamander（康涅狄格州能源与环境保护部）",
+        "https://portal.ct.gov/deep/wildlife/fact-sheets/four-toed-salamander"
+      ],
+      [
+        "Four-toed Salamander（田纳西州野生动物资源局）",
+        "https://www.tn.gov/twra/wildlife/amphibians/salamanders/four-toed-salamander.html"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "INS-106",
+    "cn": "东部大力士犀金龟（暂译）",
+    "alias": "",
+    "en": "Eastern Hercules beetle",
+    "sci": "Dynastes tityus",
+    "cls": "昆虫纲",
+    "ord": "鞘翅目",
+    "fam": "金龟科",
+    "range": "美国东部",
+    "env": "东部阔叶林",
+    "size": "雄虫连角可近6.4厘米",
+    "life": "整个生活史需2—3年",
+    "diet": "幼虫只吃腐木和树洞中的枯落物；成虫会剥树皮舔食汁液，也吃腐烂的水果",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Eastern Hercules Beetle（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/eastern-hercules-beetle"
+      ],
+      [
+        "Dynastes tityus（内布拉斯加大学州立博物馆）",
+        "https://unsm-ento.unl.edu/Guide/Scarabaeoidea/Scarabaeidae/Dynastinae/Dynastinae-Tribes/Dynastini/Dynastes/D-tityus/Dtityus.html"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "NEC-001",
+    "cn": "敏捷游线虫（暂译）",
+    "alias": "",
+    "en": "Nectonema agile",
+    "sci": "Nectonema agile",
+    "cls": "游线虫纲（暂译）",
+    "ord": "Nectonematoidea（中文目名资料不详）",
+    "fam": "Nectonematidae（中文科名资料不详）",
+    "range": "西北大西洋",
+    "env": "幼体寄生于海洋十足类甲壳动物体腔内；成体在海中自由生活",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "寄生",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "First report of marine horsehair worms parasitic in isopod crustaceans（Parasitology Research 2021，北海道大学存档）",
+        "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/85646/Parasitol%20Res.%20120(6)%202021.pdf"
+      ],
+      [
+        "Lobster (Homarus americanus), a new host for Nectonema agile（JMBA 2012）",
+        "https://resolve.cambridge.org/core/journals/journal-of-the-marine-biological-association-of-the-united-kingdom/article/lobster-homarus-americanus-a-new-host-for-marine-horsehair-worms-nectonema-agile-nematomorpha/EED77E4B89212F856D771B9AA3EF10E0"
+      ]
+    ],
+    "upd": "2026-12-23"
   }
 ]

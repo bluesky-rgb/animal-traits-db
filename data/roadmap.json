@@ -475,6 +475,10 @@
         [
           "第104批：新增 8 种（东部斑臭鼬、东部红蝠、绒啄木鸟、六线鞭尾蜥、黑斑刺盖太阳鱼、西部合唱蛙、六斑虎甲、鲟卵多足虫；新增多足水螅纲），32 条特点",
           true
+        ],
+        [
+          "第105批：新增 8 种（草甸跳鼠、面具鼩、北美黑啄木鸟、五线石龙子、彩虹镖鲈、四趾螈、东部大力士犀金龟、敏捷游线虫；新增游线虫纲），32 条特点",
+          true
         ]
       ]
     },
@@ -548,7 +552,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 200,
+      "target": 202,
       "batch": 1,
       "candidates": [
         [
@@ -1350,6 +1354,14 @@
         [
           "东部红蝠",
           "Lasiurus borealis"
+        ],
+        [
+          "草甸跳鼠（暂译）",
+          "Zapus hudsonius"
+        ],
+        [
+          "面具鼩（暂译）",
+          "Sorex cinereus"
         ]
       ]
     },
@@ -1358,7 +1370,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 105,
+      "target": 106,
       "batch": 2,
       "candidates": [
         [
@@ -1776,6 +1788,10 @@
         [
           "绒啄木鸟",
           "Dryobates pubescens"
+        ],
+        [
+          "北美黑啄木鸟",
+          "Dryocopus pileatus"
         ]
       ]
     },
@@ -1784,7 +1800,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 105,
+      "target": 106,
       "batch": 2,
       "candidates": [
         [
@@ -2202,6 +2218,10 @@
         [
           "六线鞭尾蜥",
           "Aspidoscelis sexlineatus"
+        ],
+        [
+          "五线石龙子",
+          "Plestiodon fasciatus"
         ]
       ]
     },
@@ -2215,7 +2235,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 103,
+      "target": 104,
       "batch": 3,
       "candidates": [
         [
@@ -2629,6 +2649,10 @@
         [
           "黑斑刺盖太阳鱼",
           "Pomoxis nigromaculatus"
+        ],
+        [
+          "彩虹镖鲈",
+          "Etheostoma caeruleum"
         ]
       ]
     },
@@ -2637,7 +2661,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 102,
+      "target": 103,
       "batch": 3,
       "candidates": [
         [
@@ -3047,6 +3071,10 @@
         [
           "西部合唱蛙",
           "Pseudacris triseriata"
+        ],
+        [
+          "四趾螈",
+          "Hemidactylium scutatum"
         ]
       ]
     },
@@ -3055,7 +3083,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 105,
+      "target": 106,
       "batch": 4,
       "candidates": [
         [
@@ -3477,6 +3505,10 @@
         [
           "六斑虎甲",
           "Cicindela sexguttata"
+        ],
+        [
+          "东部大力士犀金龟（暂译）",
+          "Dynastes tityus"
         ]
       ]
     },
@@ -3631,9 +3663,10 @@
         "吸虫纲",
         "绦虫纲",
         "粘孢子纲",
-        "多足水螅纲（暂译）"
+        "多足水螅纲（暂译）",
+        "游线虫纲（暂译）"
       ],
-      "target": 104,
+      "target": 105,
       "batch": 5,
       "candidates": [
         [
@@ -4047,6 +4080,10 @@
         [
           "鲟卵多足虫（暂译）",
           "Polypodium hydriforme"
+        ],
+        [
+          "敏捷游线虫（暂译）",
+          "Nectonema agile"
         ]
       ]
     }
