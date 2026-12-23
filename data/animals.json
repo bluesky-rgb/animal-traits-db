@@ -22822,5 +22822,229 @@
       ]
     ],
     "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-191",
+    "cn": "东部花栗鼠",
+    "alias": "",
+    "en": "Eastern chipmunk",
+    "sci": "Tamias striatus",
+    "cls": "哺乳纲",
+    "ord": "啮齿目",
+    "fam": "松鼠科",
+    "range": "美国东部和加拿大东南部",
+    "env": "落叶林和城市公园，偏好有岩石、灌丛或倒木堆的地方",
+    "size": "全长约20—30厘米，体重约57—142克",
+    "life": "资料不详",
+    "diet": "种子、坚果、果实、真菌和块茎等，也吃昆虫、蚯蚓、蛞蝓和鸟卵",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Tamias striatus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Tamias_striatus"
+      ],
+      [
+        "Eastern Chipmunk（纽约州立大学环境科学与林业学院）",
+        "https://www.esf.edu/aec/adks/mammals/chipmunk.php"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-192",
+    "cn": "黑尾长耳大野兔",
+    "alias": "",
+    "en": "Black-tailed jackrabbit",
+    "sci": "Lepus californicus",
+    "cls": "哺乳纲",
+    "ord": "兔形目",
+    "fam": "兔科",
+    "range": "美国西南部至墨西哥部分地区",
+    "env": "开阔平坦的荒漠灌丛和豆科灌木草原",
+    "size": "成体约1.4—3.2千克",
+    "life": "资料不详",
+    "diet": "禾草等植物，可从食物中获得大部分甚至全部水分",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Black-tailed Jackrabbit（美国国家公园管理局，白沙国家公园）",
+        "https://www.nps.gov/whsa/learn/nature/black-tailed-jackrabbit.htm"
+      ],
+      [
+        "Black-tailed and Antelope Jackrabbit（亚利桑那—索诺拉沙漠博物馆）",
+        "https://www.desertmuseum.org/kids/oz/long-fact-sheets/Jackrabbit.php"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AVE-101",
+    "cn": "家朱雀",
+    "alias": "学名异名 Carpodacus mexicanus",
+    "en": "House finch",
+    "sci": "Haemorhous mexicanus",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "燕雀科",
+    "range": "北美",
+    "env": "城市、郊区、乡村和荒漠",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "羽色是性选择的雄性质量指标（Nature 1991）",
+        "https://www.nature.com/articles/350337a0.pdf"
+      ],
+      [
+        "食物中的类胡萝卜素预测野生家朱雀羽色（Proc. R. Soc. B 2002，PMC1691014）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1691014"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "REP-101",
+    "cn": "侧斑犹他蜥（暂译）",
+    "alias": "",
+    "en": "Side-blotched lizard",
+    "sci": "Uta stansburiana",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "角蜥科",
+    "range": "北美西部大部分地区（含加利福尼亚海峡群岛）",
+    "env": "干旱和半干旱地区，有零散灌木或矮树，土壤为沙质、砾石或岩石",
+    "size": "吻肛长约3.8—6.4厘米，含尾全长超过12.7厘米",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Side-blotched Lizard（美国国家公园管理局，海峡群岛国家公园）",
+        "https://www.nps.gov/chis/learn/nature/side-blotched-lizard.htm"
+      ],
+      [
+        "侧斑犹他蜥三种雄性策略的父权率（PNAS，PMC18935）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC18935"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "FIS-099",
+    "cn": "美洲西鲱",
+    "alias": "",
+    "en": "American shad",
+    "sci": "Alosa sapidissima",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲱形目",
+    "fam": "鲱科",
+    "range": "北美大西洋沿岸",
+    "env": "海洋与河流（溯河洄游）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "鲱科鱼类能探测超声（Nature 1997）",
+        "https://www.nature.com/articles/38636"
+      ],
+      [
+        "美洲西鲱超声探测能力的发育（Journal of Experimental Biology 2003，温莎大学）",
+        "https://scholar.uwindsor.ca/biologypub/97"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AMP-099",
+    "cn": "美洲绿树蛙",
+    "alias": "学名异名 Hyla cinerea",
+    "en": "Green treefrog",
+    "sci": "Dryophytes cinereus",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "雨蛙科",
+    "range": "美国东南部",
+    "env": "资料不详",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "多模态信号提高美洲绿树蛙的交配成功率（Behavioral Ecology and Sociobiology 2016，索尔兹伯里大学）",
+        "https://faculty.salisbury.edu/~kxhunter/Taylor-Hunter_Lab/Publications/Laird_et_al_2016.pdf"
+      ],
+      [
+        "社会信号调节美洲绿树蛙的促性腺激素释放激素神经元（PMC2581501）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2581501"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "INS-101",
+    "cn": "东部天幕毛虫",
+    "alias": "",
+    "en": "Eastern tent caterpillar",
+    "sci": "Malacosoma americanum",
+    "cls": "昆虫纲",
+    "ord": "鳞翅目",
+    "fam": "枯叶蛾科",
+    "range": "北美东部",
+    "env": "树冠中，常见于樱桃属和苹果属树木",
+    "size": "资料不详",
+    "life": "一年一代",
+    "diet": "幼虫取食树叶",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "天幕在东部天幕毛虫行为体温调节中的作用（Ecological Entomology 1988，联合国粮农组织 AGRIS）",
+        "https://agris.fao.org/search/en/records/65de24b70f3e94b9e5cb13c7"
+      ],
+      [
+        "东部天幕毛虫与树木的关系（约翰斯·霍普金斯大学出版社 Project MUSE）",
+        "https://muse.jhu.edu/books/9781935978022/9781935978022-35.pdf"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "DPZ-001",
+    "cn": "奇异双身虫（暂译）",
+    "alias": "",
+    "en": "Diplozoon",
+    "sci": "Diplozoon paradoxum",
+    "cls": "单殖吸虫纲",
+    "ord": "Mazocraeidea（中文目名资料不详）",
+    "fam": "Diplozoidae（中文科名资料不详）",
+    "range": "欧洲（可能也见于亚洲）",
+    "env": "淡水，寄生于鲤科鱼类的鳃上",
+    "size": "成体长8—10毫米",
+    "life": "资料不详",
+    "diet": "吸食宿主血液",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Diplozoon paradoxum（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Diplozoon_paradoxum/"
+      ],
+      [
+        "拟双身虫属新种描述（PMC10246675）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10246675"
+      ]
+    ],
+    "upd": "2026-12-23"
   }
 ]

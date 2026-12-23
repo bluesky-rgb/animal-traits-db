@@ -455,6 +455,10 @@
         [
           "第99批：新增 8 种（北美水獭、灰狐、雪松太平鸟、北美水蛇、美洲红点鲑、春溪螈、东部巨齿蛉、鲑新棘吻虫），32 条特点",
           true
+        ],
+        [
+          "第100批：新增 8 种（东部花栗鼠、黑尾长耳大野兔、家朱雀、侧斑犹他蜥、美洲西鲱、美洲绿树蛙、东部天幕毛虫、奇异双身虫），32 条特点",
+          true
         ]
       ]
     },
@@ -528,7 +532,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 190,
+      "target": 192,
       "batch": 1,
       "candidates": [
         [
@@ -1290,6 +1294,14 @@
         [
           "灰狐",
           "Urocyon cinereoargenteus"
+        ],
+        [
+          "东部花栗鼠",
+          "Tamias striatus"
+        ],
+        [
+          "黑尾长耳大野兔",
+          "Lepus californicus"
         ]
       ]
     },
@@ -1298,7 +1310,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 100,
+      "target": 101,
       "batch": 2,
       "candidates": [
         [
@@ -1696,6 +1708,10 @@
         [
           "雪松太平鸟",
           "Bombycilla cedrorum"
+        ],
+        [
+          "家朱雀",
+          "Haemorhous mexicanus"
         ]
       ]
     },
@@ -1704,7 +1720,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 100,
+      "target": 101,
       "batch": 2,
       "candidates": [
         [
@@ -2102,6 +2118,10 @@
         [
           "北美水蛇",
           "Nerodia sipedon"
+        ],
+        [
+          "侧斑犹他蜥（暂译）",
+          "Uta stansburiana"
         ]
       ]
     },
@@ -2115,7 +2135,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 98,
+      "target": 99,
       "batch": 3,
       "candidates": [
         [
@@ -2509,6 +2529,10 @@
         [
           "美洲红点鲑",
           "Salvelinus fontinalis"
+        ],
+        [
+          "美洲西鲱",
+          "Alosa sapidissima"
         ]
       ]
     },
@@ -2517,7 +2541,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 97,
+      "target": 98,
       "batch": 3,
       "candidates": [
         [
@@ -2907,6 +2931,10 @@
         [
           "春溪螈（暂译）",
           "Gyrinophilus porphyriticus"
+        ],
+        [
+          "美洲绿树蛙",
+          "Dryophytes cinereus"
         ]
       ]
     },
@@ -2915,7 +2943,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 100,
+      "target": 101,
       "batch": 4,
       "candidates": [
         [
@@ -3317,6 +3345,10 @@
         [
           "东部巨齿蛉（暂译）",
           "Corydalus cornutus"
+        ],
+        [
+          "东部天幕毛虫",
+          "Malacosoma americanum"
         ]
       ]
     },
@@ -3466,9 +3498,10 @@
         "纽皮虫纲（暂译）",
         "链涡虫纲（暂译）",
         "古棘头虫纲",
-        "始棘头虫纲"
+        "始棘头虫纲",
+        "单殖吸虫纲"
       ],
-      "target": 99,
+      "target": 100,
       "batch": 5,
       "candidates": [
         [
@@ -3862,6 +3895,10 @@
         [
           "鲑新棘吻虫（暂译）",
           "Neoechinorhynchus rutili"
+        ],
+        [
+          "奇异双身虫（暂译）",
+          "Diplozoon paradoxum"
         ]
       ]
     }
