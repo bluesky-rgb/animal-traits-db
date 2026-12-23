@@ -77778,5 +77778,930 @@
     "st": "已核实",
     "note": "",
     "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3175",
+    "aid": "MAM-189",
+    "sys": "沟通",
+    "f": "排泄点是“留言板”",
+    "d": "研究者用视频记录构建了北美水獭在排泄点的行为谱。结果支持水獭主要是独居动物的观点，大多数到访都是单只个体；但也记录到最多4只同时使用该区域，群体到访的时间比单只更长。无论单独还是群体到访，排泄点都可能是在个体之间传递信息的“通讯站”。",
+    "h": "气味标记让独居个体也能互通信息。",
+    "m": "“排泄只是生理需要”——水獭的排泄点有沟通作用。",
+    "w": "粪便中的气味可能携带领地、身份或繁殖状态等信息。",
+    "src": [
+      [
+        "北美水獭在排泄点的行为谱（Journal of Ethology 2015，Springer）",
+        "https://link.springer.com/doi/10.1007/s10164-015-0435-7",
+        "论文"
+      ],
+      [
+        "北美水獭排泄点研究方法（Journal of Ethology 2015）",
+        "https://link.springer.com/article/10.1007%2Fs10164-015-0435-7",
+        "论文"
+      ],
+      [
+        "纽芬兰海岸北美水獭的生境、活动与排泄点（纽芬兰纪念大学硕士论文）",
+        "https://research.library.mun.ca/12327/1/thesis.pdf",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3176",
+    "aid": "MAM-189",
+    "sys": "生存",
+    "f": "从几近绝迹到重返河流",
+    "d": "20世纪初，北美大部分地区的水獭种群已经消失或大幅减少。此后的重引入恢复了许多种群，密苏里州的重引入被视为历史上最成功的食肉动物恢复项目之一。研究者还评估了用排泄点监测来估算水獭数量的价值，因为准确的种群数量往往难以获得。",
+    "h": "成功的重引入让水獭回到了许多河流。",
+    "m": "“消失的物种很难恢复”——北美水獭是成功恢复的例子。",
+    "w": "资料不详",
+    "src": [
+      [
+        "利用非侵入式排泄点调查估算水獭种群（Journal of Wildlife Management 2011，BioOne）",
+        "https://complete.bioone.org/journals/journal-of-wildlife-management/volume-75/issue-7/jwmg.193/River-Otter-Population-Size-Estimation-using-Noninvasive-Latrine-Surveys/10.1002/jwmg.193.full",
+        "论文"
+      ],
+      [
+        "Playing For Keeps（美国国家野生动物联合会杂志 1993）",
+        "https://www.nwf.org/Magazines/National-Wildlife/1993/Playing-For-Keeps",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3177",
+    "aid": "MAM-189",
+    "sys": "遗传",
+    "f": "奠基者太少的代价",
+    "d": "在美国西南部上里奥格兰德河的重引入项目中，研究者评估了仅用33只水獭作为奠基群体的遗传后果。重引入8—10年后，该种群的增长比大多数重引入水獭种群低至少40%，并出现明显的奠基者效应：遗传多样性损失13%—21%，遗传有效种群大小下降84%—87%。",
+    "h": "重引入时奠基群体的规模影响种群的长期健康。",
+    "m": "“放归了就算成功”——奠基者太少会留下遗传隐患。",
+    "w": "少数个体只携带原种群的一小部分基因。",
+    "src": [
+      [
+        "利用遗传空间标记重捕评估水獭重引入成效（Ecology and Evolution 2021，PMC8571598）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8571598",
+        "论文"
+      ],
+      [
+        "同上摘要（DOAJ）",
+        "https://doaj.org/article/26318ec48bbd462c98875bb3857113ca",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3178",
+    "aid": "MAM-189",
+    "sys": "沟通",
+    "f": "玩耍是社交",
+    "d": "资料称，研究水獭的科学家认为，水獭的玩耍是建立社会联系的方式，与它们的捕猎行为并不相似。并非所有北美水獭都表现出复杂的社会行为：在食物较少的生境中，如落基山脉浅而急的河流或密苏里的间歇性溪流，社会结构可能不同；研究者在密苏里研究重引入水獭的空间格局时也指出，其社会结构具有可塑性。",
+    "h": "社会结构随资源条件变化。",
+    "m": "“水獭玩耍是在练习捕猎”——研究者认为这是社交行为。",
+    "w": "食物丰富的环境支持更复杂的社会关系，为推测。",
+    "src": [
+      [
+        "Playing For Keeps（美国国家野生动物联合会杂志 1993）",
+        "https://www.nwf.org/Magazines/National-Wildlife/1993/Playing-For-Keeps",
+        "媒体"
+      ],
+      [
+        "纽芬兰海岸北美水獭的生境、活动与排泄点（纽芬兰纪念大学硕士论文）",
+        "https://research.library.mun.ca/12327/1/thesis.pdf",
+        "大学"
+      ]
+    ],
+    "st": "待核实",
+    "note": "玩耍功能的说法来自媒体报道；社会结构可塑性见于学位论文摘要。",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3179",
+    "aid": "MAM-190",
+    "sys": "运动",
+    "f": "会爬树的狐狸",
+    "d": "灰狐是北美唯一能爬树的犬科动物（科罗拉多州资料称它是两种会爬树的犬科动物之一），这得益于它能旋转的前臂（类似猫和熊），以及可旋转的腕部和半可伸缩的爪。爬树时，它用前脚抱住树干、后脚向上推。它爬树是为了躲避捕食者、到达巢穴、觅食、晒太阳或袭击鸟巢；但它不太擅长下树，容易在下来时受伤。",
+    "h": "爬树能力为它提供了额外的避难和觅食空间。",
+    "m": "“狗和狐狸都不会爬树”——灰狐能爬树。",
+    "w": "可旋转的前臂让它能抱住树干。",
+    "src": [
+      [
+        "Gray Fox（美国国家公园管理局，锡安国家公园）",
+        "https://home.nps.gov/zion/learn/nature/gray-fox.htm",
+        "政府机构"
+      ],
+      [
+        "Gray Fox（科罗拉多州公园与野生动物局）",
+        "https://cpw.state.co.us/species/gray-fox",
+        "政府机构"
+      ],
+      [
+        "Gray Fox（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/gray-fox",
+        "政府机构"
+      ],
+      [
+        "Gray Fox 食性（美国国家公园管理局，锡安国家公园）",
+        "https://www.nps.gov/zion/learn/nature/gray-fox.htm",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3180",
+    "aid": "MAM-190",
+    "sys": "代谢",
+    "f": "臼齿适合吃果实",
+    "d": "灰狐的第二臼齿扩大，提供了更大的研磨面，比其他狐类更能有效地咀嚼果实和坚果等植物性食物。它是机会主义的杂食动物，偏爱小型哺乳动物，尤其是棉尾兔，也吃蜥蜴、无脊椎动物和植物；在锡安国家公园，它的粪便中常含仙人掌果实或刺柏种子。与赤狐相比，它捕食的家畜家禽少得多。",
+    "h": "宽广的食性让它不错过任何一顿饭。",
+    "m": "“狐狸只吃肉”——灰狐也大量吃果实。",
+    "w": "扩大的臼齿适合研磨植物。",
+    "src": [
+      [
+        "Gray Fox（美国国家公园管理局，锡安国家公园）",
+        "https://home.nps.gov/zion/learn/nature/gray-fox.htm",
+        "政府机构"
+      ],
+      [
+        "Gray Fox 食性（美国国家公园管理局，锡安国家公园）",
+        "https://www.nps.gov/zion/learn/nature/gray-fox.htm",
+        "政府机构"
+      ],
+      [
+        "Gray Fox（明尼苏达州自然资源部）",
+        "https://dnr.state.mn.us/mammals/grayfox.html",
+        "政府机构"
+      ],
+      [
+        "Gray Fox 繁殖（密苏里州保护局）",
+        "https://mdc.mo.gov/index%2Ephp/discover-nature/field-guide/gray-fox",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3181",
+    "aid": "MAM-190",
+    "sys": "遗传",
+    "f": "最古老的犬科谱系",
+    "d": "灰狐所在的谱系是所有犬科动物中最原始的，表明它大约在1000万年前起源于北美。灰狐属只有两个现存物种：灰狐和只分布于加利福尼亚海峡群岛中6个岛上、体型小得多的岛屿灰狐。种名 cinereoargenteus 在拉丁语中意为“灰银色”。",
+    "h": "灰狐保留了犬科祖先的一些特征。",
+    "m": "“灰狐是赤狐的灰色变种”——它们属于不同的属。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Gray Fox（科罗拉多州公园与野生动物局）",
+        "https://cpw.state.co.us/species/gray-fox",
+        "政府机构"
+      ],
+      [
+        "Gray Fox（美国国家公园管理局，宝石洞国家纪念地）",
+        "https://home.nps.gov/jeca/learn/nature/gray-fox-urucyon-cineoargenteus.htm",
+        "政府机构"
+      ],
+      [
+        "Gray Fox 名称（美国国家公园管理局，宝石洞国家纪念地）",
+        "https://www.nps.gov/jeca/learn/nature/gray-fox-urucyon-cineoargenteus.htm",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3182",
+    "aid": "MAM-190",
+    "sys": "生存",
+    "f": "林中的隐士",
+    "d": "灰狐非常害羞隐秘，很少被看到，白天更少见；它们偏爱水边的灌丛、岩石露头、空心树或倒木，有时也住在废弃建筑或地下洞穴中。它夜间偏好成熟林，白天偏好年轻的茂密林。雌狐3月至5月中旬产崽，每窝多为3—5只，幼崽约3个月大时第一次离开巢穴，随父母外出捕猎。资料称，它曾是美国东部最常见的狐，后来因森林砍伐等原因被赤狐取代。",
+    "h": "隐秘的习性帮助它避开天敌和人类。",
+    "m": "“狐狸都生活在开阔地”——灰狐偏爱茂密的森林。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Gray Fox（美国国家公园管理局，宝石洞国家纪念地）",
+        "https://home.nps.gov/jeca/learn/nature/gray-fox-urucyon-cineoargenteus.htm",
+        "政府机构"
+      ],
+      [
+        "Gray Fox（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/gray-fox",
+        "政府机构"
+      ],
+      [
+        "Gray Fox 繁殖（密苏里州保护局）",
+        "https://mdc.mo.gov/index%2Ephp/discover-nature/field-guide/gray-fox",
+        "政府机构"
+      ],
+      [
+        "Gray fox（维基百科）",
+        "https://EN.wikipedia.com/wiki/Grey_fox",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "被赤狐取代的说法来自维基百科。",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3183",
+    "aid": "AVE-100",
+    "sys": "皮肤与体色",
+    "f": "吃出来的橙色尾巴",
+    "d": "雪松太平鸟的尾端通常是黄色带。过去几十年里，美国东北部和加拿大东南部开始出现尾带呈橙色的个体。研究者在检查多种可能来源后，只在外来的莫罗忍冬的红色浆果中发现了深红色的类胡萝卜素——视紫黄质（rhodoxanthin）；这种灌木从日本引入，用作路边观赏植物。后来的实验证实，在长尾羽时喂食忍冬浆果，确实会长出橙色尾带。",
+    "h": "外来植物改变了本地鸟类的羽色。",
+    "m": "“鸟的羽色由基因决定”——雪松太平鸟的尾色取决于换羽时吃了什么。",
+    "w": "换羽时摄入的色素沉积到新长的羽毛中。",
+    "src": [
+      [
+        "雪松太平鸟橙色尾带的成因（The Auk 1996，SORA 存档）",
+        "https://sora.unm.edu/sites/default/files/journals/auk/v113n04/p0735-p0743.pdf",
+        "论文"
+      ],
+      [
+        "雪松太平鸟尾羽中视紫黄质的可能来源（Journal of Field Ornithology 1990，SORA 存档）",
+        "https://sora.unm.edu/sites/default/files/journals/jfo/v061n03/p0355-p0355.pdf",
+        "论文"
+      ],
+      [
+        "雪松太平鸟尾羽变橙源于食物（Journal of Field Ornithology 1992，SORA 存档）",
+        "https://sora-dev.unm.edu/sites/default/files/journals/jfo/v063n02/p0212-p0216.pdf",
+        "论文"
+      ],
+      [
+        "北美鸟类异常橙红羽色（North American Bird Bander 2017，SORA 存档）",
+        "https://sora.unm.edu/sites/default/files/NABB_42-4_95-103.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3184",
+    "aid": "AVE-100",
+    "sys": "皮肤与体色",
+    "f": "秋季成鸟也能变橙",
+    "d": "研究者观察到，成年雪松太平鸟在秋季也会长出橙色尾带，这与当地秋季大量取食忍冬有关。这种体色异常最初多见于幼鸟，安大略的观察者在1989和1990年的8月都在同一地点见到尾带橙色的幼鸟。研究还发现，雪松太平鸟在主要吃低蛋白果实时仍能正常换羽。",
+    "h": "食物的季节变化决定了哪些个体会变色。",
+    "m": "“只有幼鸟才有橙色尾带”——成鸟秋季换羽时也可能变橙。",
+    "w": "换羽时间与忍冬结果期重叠。",
+    "src": [
+      [
+        "雪松太平鸟橙色尾带的成因（The Auk 1996，SORA 存档）",
+        "https://sora.unm.edu/sites/default/files/journals/auk/v113n04/p0735-p0743.pdf",
+        "论文"
+      ],
+      [
+        "安大略的橙色尾带雪松太平鸟（Ontario Birds 1991，SORA 存档）",
+        "https://sora.unm.edu/sites/default/files/7-8%20OB%20Vol9%231%20Apr1991.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3185",
+    "aid": "AVE-100",
+    "sys": "代谢",
+    "f": "整个吞下果实",
+    "d": "雪松太平鸟是高度食果的鸟类。它能栖着、倒挂或短暂悬停在空中摘取浆果；资料称，与大多数会把种子吐出的食果鸟不同，它会消化整个果实。它把筑巢时间安排在夏季浆果大量成熟时，因此是北美筑巢最晚的鸟类之一；迁徙和越冬时常结成数百甚至上千只的大群。",
+    "h": "高度依赖果实使它随浆果资源移动。",
+    "m": "“鸟都在春天筑巢”——雪松太平鸟要等到夏季浆果成熟。",
+    "w": "繁殖期与果实丰盛期同步，保证雏鸟食物充足。",
+    "src": [
+      [
+        "雪松太平鸟橙色尾带的成因（The Auk 1996，SORA 存档）",
+        "https://sora.unm.edu/sites/default/files/journals/auk/v113n04/p0735-p0743.pdf",
+        "论文"
+      ],
+      [
+        "Cedar Waxwing（美国国家野生动物联合会）",
+        "https://nwf.org/Educational-Resources/Wildlife-Guide/Birds/Cedar-Waxwing",
+        "媒体"
+      ],
+      [
+        "Cedar Waxwing（National Geographic）",
+        "https://www.nationalgeographic.com/animals/birds/c/cedar-waxwing/",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "整果消化和筑巢时间的说法来自科普资料。",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3186",
+    "aid": "AVE-100",
+    "sys": "皮肤与体色",
+    "f": "翅上的“红蜡滴”",
+    "d": "雪松太平鸟因次级飞羽末端蜡状的红色尖端而得名，但这种蜡质分泌物的功能尚不清楚。它有冠羽、淡黄色腹部和与之相配的黄色尾端，黑色眼罩镶白边，其余羽毛为灰褐色。属名 Bombycilla 意为“丝尾”，指其丝滑柔软的羽毛。",
+    "h": "红色蜡尖可能是一种视觉信号，为推测。",
+    "m": "“鸟的名字都来自叫声”——雪松太平鸟因翅上的“蜡滴”得名。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Cedar Waxwing（美国国家野生动物联合会）",
+        "https://nwf.org/Educational-Resources/Wildlife-Guide/Birds/Cedar-Waxwing",
+        "媒体"
+      ],
+      [
+        "Cedar Waxwing（National Geographic）",
+        "https://www.nationalgeographic.com/animals/birds/c/cedar-waxwing/",
+        "媒体"
+      ]
+    ],
+    "st": "待核实",
+    "note": "仅有科普来源。",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3187",
+    "aid": "REP-100",
+    "sys": "繁殖",
+    "f": "胎生的水蛇",
+    "d": "北美水蛇是胎生蛇类，在夏末或初秋直接产下幼蛇。对其伊利湖亚种的研究显示，入侵的圆鳍鰕虎鱼出现后，记录的4061条幼蛇中，每窝幼蛇数量和幼蛇吻肛长都增加了，产后母蛇体重也增加了26%。夏季怀着幼蛇的雌蛇常在岩石上懒洋洋地晒太阳。",
+    "h": "胎生让幼蛇出生时就能独立生活。",
+    "m": "“蛇都下蛋”——北美水蛇直接生下小蛇。",
+    "w": "母体晒太阳可加速胚胎发育，为推测。",
+    "src": [
+      [
+        "伊利湖水蛇从联邦濒危物种名录中移除（美国联邦公报 2011）",
+        "https://www.govinfo.gov/content/pkg/FR-2011-08-16/pdf/2011-20104.pdf",
+        "政府机构"
+      ],
+      [
+        "伊利湖水蛇恢复策略（安大略省政府）",
+        "https://ontario.ca/page/lake-erie-watersnake-recovery-strategy",
+        "政府机构"
+      ],
+      [
+        "伊利湖水蛇人口参数的时空变化（北伊利诺伊大学博士论文摘要）",
+        "https://www.niu.edu/clas/biology/_pdfs/rking-grad-abstracts/Stanford_dissertation_abstract.pdf",
+        "大学"
+      ],
+      [
+        "拯救伊利湖水蛇：外展教育的一课（IRCF Reptiles & Amphibians 2017，堪萨斯大学）",
+        "https://journals.ku.edu/reptilesandamphibians/article/download/14174/13060",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3188",
+    "aid": "REP-100",
+    "sys": "代谢",
+    "f": "改吃入侵鱼类",
+    "d": "伊利湖水蛇亚种在水中觅食，但很少离岸超过50米。它的食性已经转变，如今超过92%的食物是外来入侵的圆鳍鰕虎鱼。它主要在白天待在水中或水边捕猎两栖动物和鱼类，偏爱有良好灌木和树木覆盖的岩石岸线。",
+    "h": "灵活的食性让它利用了新出现的丰富猎物。",
+    "m": "“入侵物种对本地动物只有害处”——水蛇反而从中受益。",
+    "w": "圆鳍鰕虎鱼数量多、易捕捉。",
+    "src": [
+      [
+        "伊利湖水蛇 COSEWIC 报告第2章（加拿大政府）",
+        "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/lake-erie-watersnake/chapter-2.html",
+        "政府机构"
+      ],
+      [
+        "伊利湖水蛇恢复策略（安大略省政府）",
+        "https://ontario.ca/page/lake-erie-watersnake-recovery-strategy",
+        "政府机构"
+      ],
+      [
+        "Lake Erie watersnake（安大略省政府）",
+        "https://www.ontario.ca/page/lake-erie-watersnake",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "离岸距离各报告不一：COSEWIC 第2章称很少超过50米，2015年报告摘要称很少超过200米。",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3189",
+    "aid": "REP-100",
+    "sys": "皮肤与体色",
+    "f": "岛屿上的“褪色”水蛇",
+    "d": "伊利湖水蛇是北美水蛇的一个亚种，与北方水蛇的区别在于斑纹减少或消失。它是北美分布范围最小的蛇类之一，只见于伊利湖西部的岛屿和俄亥俄州一小段大陆岸线；它对植被稀少的岛屿生境有局部适应，因而在遗传和生态上都与北方水蛇不同。",
+    "h": "斑纹减少可能是适应岛屿岩石环境的结果。",
+    "m": "“同种动物的花纹到处一样”——岛屿水蛇的斑纹明显减少。",
+    "w": "浅色无斑的体色在裸露的石灰岩岸上更隐蔽，为推测。",
+    "src": [
+      [
+        "伊利湖水蛇从联邦濒危物种名录中移除（美国联邦公报 2011）",
+        "https://www.govinfo.gov/content/pkg/FR-2011-08-16/pdf/2011-20104.pdf",
+        "政府机构"
+      ],
+      [
+        "伊利湖水蛇 COSEWIC 报告第2章（加拿大政府）",
+        "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/lake-erie-watersnake/chapter-2.html",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3190",
+    "aid": "REP-100",
+    "sys": "生存",
+    "f": "从濒危到除名",
+    "d": "伊利湖水蛇由于人类捕杀和栖息地丧失曾一度被列为受威胁物种；在美国，它于2011年因恢复而被移出联邦濒危与受威胁野生动物名录。在加拿大，它被列为“特别关注”。它野外最长可活12年；雌蛇3岁、雄蛇2岁性成熟，求偶时常有多条雄蛇同时追求一条雌蛇。",
+    "h": "公众教育帮助扭转了人们对水蛇的敌意。",
+    "m": "“蛇很难得到保护”——伊利湖水蛇成功恢复。",
+    "w": "资料不详",
+    "src": [
+      [
+        "伊利湖水蛇从联邦濒危物种名录中移除（美国联邦公报 2011）",
+        "https://www.govinfo.gov/content/pkg/FR-2011-08-16/pdf/2011-20104.pdf",
+        "政府机构"
+      ],
+      [
+        "伊利湖水蛇 COSEWIC 评估与现状报告 2015（加拿大政府）",
+        "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/lake-erie-watersnake-2015.html",
+        "政府机构"
+      ],
+      [
+        "伊利湖水蛇 COSEWIC 报告第2章（加拿大政府）",
+        "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/lake-erie-watersnake/chapter-2.html",
+        "政府机构"
+      ],
+      [
+        "拯救伊利湖水蛇：外展教育的一课（IRCF Reptiles & Amphibians 2017，堪萨斯大学）",
+        "https://journals.ku.edu/reptilesandamphibians/article/download/14174/13060",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3191",
+    "aid": "FIS-098",
+    "sys": "繁殖",
+    "f": "在地下水涌出处产卵",
+    "d": "美洲红点鲑在秋季产卵，卵在产卵巢中越冬发育，受益于地下水渗出区稳定且相对温暖的水温。在马萨诸塞州科德角奎什内特河10年的观察中，红点鲑偏爱的产卵巢都位于陡峭切岸的凹处，那里是河流弯道切入冰川沉积物、富氧地下水涌出的地方；而受有机沉积影响、偏缺氧的地下水排泄区则没有被明显偏好。",
+    "h": "选择合适的地下水涌出点提高了卵的存活率。",
+    "m": "“鱼随便找个地方产卵”——红点鲑会精确选择地下水涌出点。",
+    "w": "冬季地下水比河水暖，且富含氧气。",
+    "src": [
+      [
+        "沿海溪流中美洲红点鲑产卵生境的水文地球化学控制（HESS 2018，PMC6516499）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6516499",
+        "论文"
+      ],
+      [
+        "同上研究（美国地质调查局）",
+        "https://www.usgs.gov/publications/hydrogeochemical-controls-brook-trout-spawning-habitats-a-coastal-stream",
+        "政府机构"
+      ],
+      [
+        "同上论文（HESS）",
+        "https://hess.copernicus.org/articles/22/6383/2018/",
+        "论文"
+      ],
+      [
+        "同上论文全文（HESS）",
+        "https://hess.copernicus.org/articles/22/6383/2018/hess-22-6383-2018.html",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3192",
+    "aid": "FIS-098",
+    "sys": "生存",
+    "f": "离不开冷水",
+    "d": "在新罕布什尔州，夏季水温经常超过约21°C的水域很少见到美洲红点鲑。北部较凉爽的气候能维持合适的水温；越往南，它越依赖地下水补给的溪流作为夏季稳定的冷水来源。追踪研究表明，它会直接利用溪流汇合处的混合区和地下水排泄点来度过炎热的夏季。",
+    "h": "冷水依赖使它对气候变暖格外敏感。",
+    "m": "“鱼对水温不挑剔”——红点鲑需要冷水。",
+    "w": "地下水全年温度较稳定，可作为夏季避难所。",
+    "src": [
+      [
+        "Brook Trout（新罕布什尔州渔业与狩猎局）",
+        "https://wildlife.nh.gov/fishing-new-hampshire/fish-species-nh/brook-trout",
+        "政府机构"
+      ],
+      [
+        "同上论文（HESS）",
+        "https://hess.copernicus.org/articles/22/6383/2018/",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3193",
+    "aid": "FIS-098",
+    "sys": "运动",
+    "f": "为寻找冷水长途迁移",
+    "d": "有些美洲红点鲑一辈子都待在一条小溪里，但无线电追踪显示，也有个体会游动数英里，寻找避暑的冷水、产卵生境和觅食地。五大湖的“海岸型”红点鲑是一种生活史变体，会在湖泊与河流之间洄游，并特别偏好在地下水排泄区筑巢。能进入海水的海洋型红点鲑常显得银白、褪色，缺乏典型的鲜明体色。",
+    "h": "灵活的生活史让它适应不同的水体。",
+    "m": "“溪鳟只待在小溪里”——有的红点鲑会长距离迁移。",
+    "w": "迁移帮助它在不同季节找到合适的生境。",
+    "src": [
+      [
+        "Brook Trout（新罕布什尔州渔业与狩猎局）",
+        "https://wildlife.nh.gov/fishing-new-hampshire/fish-species-nh/brook-trout",
+        "政府机构"
+      ],
+      [
+        "沿海溪流中美洲红点鲑产卵生境的水文地球化学控制（HESS 2018，PMC6516499）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6516499",
+        "论文"
+      ],
+      [
+        "Brook Trout（马萨诸塞州政府）",
+        "https://www.mass.gov/info-details/brook-trout",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3194",
+    "aid": "FIS-098",
+    "sys": "皮肤与体色",
+    "f": "繁殖季的红腹",
+    "d": "美洲红点鲑通常为深绿或橄榄色，腹部白色；产卵期体色加深，雄鱼下侧和腹部变成红色或橙色。它是马萨诸塞州唯一的本土鳟鱼，在10月和11月于湖泊和溪流中产卵（该州湖泊产卵种群已被认为灭绝）。在许多小溪中，最常见的是1—2岁、体长约8—15厘米的个体。",
+    "h": "鲜艳的婚姻色可能用于吸引配偶。",
+    "m": "“鱼的颜色一年四季不变”——红点鲑繁殖季会变红。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Brook Trout（马萨诸塞州政府）",
+        "https://www.mass.gov/info-details/brook-trout",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3195",
+    "aid": "AMP-098",
+    "sys": "繁殖",
+    "f": "无肺螈中最长的幼体期",
+    "d": "春溪螈的幼体期比任何其他无肺螈都长，一般为3—5年，甚至可达6年；幼体生长受水生生境条件和捕食压力影响。孵化时幼体全长仅18—26毫米，要长到小型成体那么大才变态。变态后的幼螈在春季或夏季出现，再过一年才性成熟。资料称，属名 Gyrinophilus 意为“喜爱蝌蚪”，指它长期以有鳃幼体形态生活。",
+    "h": "漫长的幼体期让它在稳定的溪流中长得很大才上岸。",
+    "m": "“蝾螈幼体几个月就变态”——春溪螈要等好几年。",
+    "w": "冷水溪流中食物有限，生长缓慢。",
+    "src": [
+      [
+        "Spring salamander COSEWIC 评估与现状报告第8章（加拿大政府）",
+        "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/spring-salamander/chapter-8.html",
+        "政府机构"
+      ],
+      [
+        "Spring Salamander（马萨诸塞州政府）",
+        "https://www.mass.gov/info-details/spring-salamander",
+        "政府机构"
+      ],
+      [
+        "Spring salamander（维基百科）",
+        "https://Www.Wikipedia.org/wiki/Spring_salamander",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3196",
+    "aid": "AMP-098",
+    "sys": "代谢",
+    "f": "吃其他蝾螈的蝾螈",
+    "d": "北方种群的春溪螈主要吃无脊椎动物，但北卡罗来纳州的种群会大量捕食其他蝾螈，成体食物中有一半可能是蝾螈，大个体甚至会同类相食；幼体则主要吃无脊椎动物。它是受口裂限制的捕食者，几乎能吞下任何够得着的小动物。",
+    "h": "南方种群成为溪流中的顶级捕食者。",
+    "m": "“蝾螈只吃昆虫”——春溪螈会吃其他蝾螈。",
+    "w": "体型大，能捕食小型同类。",
+    "src": [
+      [
+        "Spring Salamander（戴维森学院北卡两栖爬行动物）",
+        "https://bio.davidson.edu/herpcons/herps_of_nc/salamanders/Gyrpor/Gyr_por.html",
+        "大学"
+      ],
+      [
+        "Spring Salamander（马萨诸塞州政府）",
+        "https://www.mass.gov/info-details/spring-salamander",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3197",
+    "aid": "AMP-098",
+    "sys": "感官",
+    "f": "洞穴中靠触觉捕猎",
+    "d": "春溪螈除了栖息在泉水、小溪和渗流地，也见于洞穴。研究发现，洞穴中的春溪螈幼体利用机械感受器定位猎物。求偶时，雄螈颏腺释放信息素来表达交配意愿。成体在遇到捕食者时会钻入泥中逃跑。圈养条件下最长可活18.5年。",
+    "h": "在黑暗中，机械感受比视觉更可靠。",
+    "m": "“没有光就无法捕猎”——洞穴幼体靠感知水流振动捕食。",
+    "w": "猎物游动产生的水流扰动被侧线等机械感受器探测。",
+    "src": [
+      [
+        "Gyrinophilus porphyriticus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Gyrinophilus_porphyriticus/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3198",
+    "aid": "AMP-098",
+    "sys": "繁殖",
+    "f": "秋冬季繁殖",
+    "d": "与大多数在春季繁殖的蝾螈不同，春溪螈从10月起整个冬季都在繁殖；求偶时雌雄会相互推挤、在水中翻滚，但野外很少被观察到。雌螈夏季产卵，可产多达100枚，通常附着在溪流地下缝隙中岩石的底面，幼体在夏末孵化。它是新英格兰最大的无肺螈，成体全长11—21厘米，体色从淡粉到橙红色。",
+    "h": "在地下缝隙产卵可保护卵免受捕食和水流冲刷。",
+    "m": "“蝾螈都在春天繁殖”——春溪螈在秋冬求偶。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Spring Salamander Larvae（弗吉尼亚大学山湖生物站）",
+        "https://mlbs.virginia.edu/organism/spring-salamander-larvae",
+        "大学"
+      ],
+      [
+        "Spring Salamander（弗吉尼亚州野生动物资源部）",
+        "https://dwr.virginia.gov/wildlife/information/spring-salamander/",
+        "政府机构"
+      ],
+      [
+        "Spring Salamander（马萨诸塞州政府）",
+        "https://www.mass.gov/info-details/spring-salamander",
+        "政府机构"
+      ],
+      [
+        "Spring Salamander（戴维森学院北卡两栖爬行动物）",
+        "https://bio.davidson.edu/herpcons/herps_of_nc/salamanders/Gyrpor/Gyr_por.html",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3199",
+    "aid": "INS-100",
+    "sys": "繁殖",
+    "f": "雄虫的“镰刀”大颚",
+    "d": "东部巨齿蛉雄成虫有巨大的镰刀状大颚，可比身体再长出约2.5厘米以上，用于与对手角力，也可能用来吸引雌虫；但由于缺乏杠杆力，这对大颚咬人并不痛。雌虫的大颚短而粗壮，可用于自卫，咬人会很疼甚至破皮。雄虫在蛹中时，长长的大颚像手风琴一样折叠着。雌雄成虫都不进食。",
+    "h": "夸张的大颚是性选择的产物。",
+    "m": "“大颚越大咬得越狠”——雄虫的大颚几乎咬不疼人。",
+    "w": "长大颚用于雄虫之间的较量。",
+    "src": [
+      [
+        "Eastern Dobsonfly 外观（密西西比州立大学推广处）",
+        "https://extension.msstate.edu/taxonomy/term/4171/2023/eastern-dobsonfly-vol-9-no-24",
+        "大学"
+      ],
+      [
+        "Hellgrammite（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/hellgrammite",
+        "政府机构"
+      ],
+      [
+        "Eastern Dobsonfly 图示说明（佛罗里达大学 IFAS EDIS）",
+        "https://ask.ifas.ufl.edu/publication/in987",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3200",
+    "aid": "INS-100",
+    "sys": "生存",
+    "f": "溪流中的顶级无脊椎猎手",
+    "d": "它的幼虫称为“黑甲虫”（hellgrammite），是多岩石溪流中的顶级无脊椎捕食者。幼虫腹部两侧有8对尖锐的附肢，基部各有一簇棉絮状的鳃；腹部末端有一对带钩的附肢，能让它牢牢抓住溪底，不被水流冲走，通常藏在石头边缘下。幼虫期1—3年或更长，常被垂钓者用作鱼饵。",
+    "h": "钩状附肢让它在湍急水流中站稳。",
+    "m": "“水生昆虫都很弱小”——它的幼虫是溪流里的顶级猎手。",
+    "w": "末端钩子锚定身体，鳃簇在水中呼吸。",
+    "src": [
+      [
+        "Eastern Dobsonfly, Hellgrammite（佛罗里达大学 IFAS EDIS）",
+        "https://ask.ifas.ufl.edu/publication/IN987",
+        "大学"
+      ],
+      [
+        "Hellgrammite（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/hellgrammite",
+        "政府机构"
+      ],
+      [
+        "Eastern Dobsonfly 生活史（密西西比州立大学推广处）",
+        "https://extension.msstate.edu/newsletters/bugs-eye-view/2023/eastern-dobsonfly-vol-9-no-24?page=110",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3201",
+    "aid": "INS-100",
+    "sys": "繁殖",
+    "f": "白色“笔触”卵块",
+    "d": "雌虫产下卵块后，用腹部末端刷涂一层透明液体，干后形成白色涂层，看起来像一笔笔刷痕。东部巨齿蛉是体型最大的非鳞翅目昆虫之一，成虫体长可达约7.6厘米，翅展可达约12.7厘米，常在户外灯光下被发现。巨齿蛉属共有约30种，大多分布于南美洲。",
+    "h": "白色涂层可能保护卵块，为推测。",
+    "m": "“大型昆虫都是蝴蝶或蛾子”——巨齿蛉也是大型昆虫。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Eastern Dobsonfly PDF（佛罗里达大学 IFAS EDIS）",
+        "https://edis.ifas.ufl.edu/publication/IN987/pdf",
+        "大学"
+      ],
+      [
+        "Eastern Dobsonfly（密西西比州立大学推广处）",
+        "https://extension.msstate.edu/newsletters/bugs-eye-view/2023/eastern-dobsonfly-vol-9-no-24",
+        "大学"
+      ],
+      [
+        "Eastern Dobsonfly 生活史（密西西比州立大学推广处）",
+        "https://extension.msstate.edu/newsletters/bugs-eye-view/2023/eastern-dobsonfly-vol-9-no-24?page=110",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3202",
+    "aid": "INS-100",
+    "sys": "生存",
+    "f": "水质的指示者",
+    "d": "东部巨齿蛉是溪流水质的关键指示物种：只有健康、未受污染的溪流才能支撑良好的巨齿蛉种群以及它所捕食的其他水生无脊椎动物。它们是水生食物链的重要环节，其存在和数量能反映水质状况。它们大多在浅而多岩石的溪流中繁殖，有时也在富氧的湖泊和池塘中繁殖。",
+    "h": "监测巨齿蛉可评估溪流健康。",
+    "m": "“虫子多说明水脏”——巨齿蛉多说明水干净。",
+    "w": "幼虫对污染和低氧敏感，为推测。",
+    "src": [
+      [
+        "Eastern Dobsonfly（密西西比州立大学推广处）",
+        "https://extension.msstate.edu/newsletters/bugs-eye-view/2023/eastern-dobsonfly-vol-9-no-24",
+        "大学"
+      ],
+      [
+        "Hellgrammite 生态意义（密苏里州保护局）",
+        "https://mdc.mo.gov/node/219867",
+        "政府机构"
+      ],
+      [
+        "Eastern Dobsonfly 生活史（密西西比州立大学推广处）",
+        "https://extension.msstate.edu/newsletters/bugs-eye-view/2023/eastern-dobsonfly-vol-9-no-24?page=110",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3203",
+    "aid": "NEO-001",
+    "sys": "生存",
+    "f": "借道介形虫进入鱼体",
+    "d": "研究者在两年间研究了一个三刺鱼种群中该寄生虫的生活史、分布和数量，通过分析鱼的胃内容物并实验感染食物生物，证明介形虫是它的中间宿主，而水生的泥蛉幼虫并不参与其生活史。在意大利，研究者也从一条运河中采集的介形虫中发现了它的幼虫，同地的三刺鱼体内寄生着成虫。",
+    "h": "复杂的生活史依赖食物链传递。",
+    "m": "“寄生虫直接从水中钻进鱼体”——它要借道介形虫。",
+    "w": "鱼吃下被感染的介形虫后被感染。",
+    "src": [
+      [
+        "Neoechinorhynchus rutili 的生态学（Journal of Parasitology 1967，Scilit）",
+        "https://scilit.com/publications/6029bb4fa2d4b706b083cd7f4620e893",
+        "论文"
+      ],
+      [
+        "Cypria reptans 作为 N. rutili 的中间宿主（Journal of Parasitology 1996）",
+        "https://acnpsearch.tweb-dev.unibo.it/singlejournalindex/17375485",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3204",
+    "aid": "NEO-001",
+    "sys": "生存",
+    "f": "鱼越老，寄生越多",
+    "d": "研究发现，该寄生虫在三刺鱼中的出现率变化与鱼对介形虫的摄食变化相关，而且感染随鱼的年龄增加而增加。研究者认为，这部分是由于鱼的取食习性变化，部分是由于寄生虫的附着方式。在奥地利的调查中，它是5种鱼类寄生棘头虫中唯一属于始棘头虫纲的。",
+    "h": "宿主的食性决定了感染风险。",
+    "m": "“年轻的鱼更容易被寄生”——这种寄生虫在老鱼中更多。",
+    "w": "老鱼累积了更多次摄食介形虫的机会。",
+    "src": [
+      [
+        "Neoechinorhynchus rutili 的生态学（Journal of Parasitology 1967，Scilit）",
+        "https://scilit.com/publications/6029bb4fa2d4b706b083cd7f4620e893",
+        "论文"
+      ],
+      [
+        "奥地利鱼类寄生棘头虫多样性（PMC7677897）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7677897",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3205",
+    "aid": "NEO-001",
+    "sys": "繁殖",
+    "f": "雌虫比雄虫大一倍",
+    "d": "这种棘头虫体型很小：雄虫2—6毫米，雌虫5—10毫米；卵约26—27×14—17微米。它分布于全北界，终宿主为鲑科及其他鱼类，中间宿主为介形虫。同属的其他种也以介形虫为中间宿主，有的以掠食性鱼类或龟类为终宿主，有的还利用小鱼或水螺作为转续宿主。",
+    "h": "雌虫体型更大，可产更多卵。",
+    "m": "“雄性总是更大”——这种棘头虫雌虫明显更大。",
+    "w": "资料不详",
+    "src": [
+      [
+        "棘头虫门重要物种表（Springer 参考工具书）",
+        "https://link.springer.com/referenceworkentry/10.1007/978-3-662-43978-4_15/tables/1",
+        "论文"
+      ],
+      [
+        "Neoechinorhynchus rutili（全球生物多样性信息网络 GBIF）",
+        "https://www.gbif.org/species/2501052",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3206",
+    "aid": "NEO-001",
+    "sys": "遗传",
+    "f": "独立的“始棘头虫”类群",
+    "d": "根据全球生物多样性信息网络的分类，它属于棘头虫门始棘头虫纲新棘吻虫目新棘吻虫科。始棘头虫纲的一个研究方向是“巨核”的形态变化与虫体生殖周期之间的关系。研究者还以同属的 N. agilis 为对象分析了雌雄转录组差异；在南美的鱼类养殖中，同属的 N. buttnerae 可使高达100%的养殖鱼受感染。",
+    "h": "这一类群为研究寄生虫生物学提供了模型。",
+    "m": "“棘头虫都是一类”——棘头虫门下分若干纲。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Neoechinorhynchus rutili（全球生物多样性信息网络 GBIF）",
+        "https://www.gbif.org/species/2501052",
+        "科研机构"
+      ],
+      [
+        "寄生虫学会议摘要：始棘头虫纲巨核变化与生殖周期（PMC6662007）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6662007",
+        "论文"
+      ],
+      [
+        "鱼类寄生虫 Neoechinorhynchus agilis 的转录组（美因茨大学存档）",
+        "https://openscience.ub.uni-mainz.de/bitstreams/9cec0be9-3451-487f-8ed6-2b310a46cd80/download",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "转录组和养殖感染数据来自同属其他种，为属级背景。",
+    "upd": "2026-12-23"
   }
 ]

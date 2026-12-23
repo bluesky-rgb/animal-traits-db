@@ -451,6 +451,10 @@
         [
           "第98批：新增 8 种（美洲水貂、美洲旱獭、红翅黑鹂、粗鳞绿蛇、小口黑鲈、大理石钝口螈、美洲覆葬甲、光滑泡吻棘头虫），32 条特点",
           true
+        ],
+        [
+          "第99批：新增 8 种（北美水獭、灰狐、雪松太平鸟、北美水蛇、美洲红点鲑、春溪螈、东部巨齿蛉、鲑新棘吻虫），32 条特点",
+          true
         ]
       ]
     },
@@ -524,7 +528,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 188,
+      "target": 190,
       "batch": 1,
       "candidates": [
         [
@@ -1278,6 +1282,14 @@
         [
           "美洲旱獭",
           "Marmota monax"
+        ],
+        [
+          "北美水獭",
+          "Lontra canadensis"
+        ],
+        [
+          "灰狐",
+          "Urocyon cinereoargenteus"
         ]
       ]
     },
@@ -1286,7 +1298,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 99,
+      "target": 100,
       "batch": 2,
       "candidates": [
         [
@@ -1680,6 +1692,10 @@
         [
           "红翅黑鹂",
           "Agelaius phoeniceus"
+        ],
+        [
+          "雪松太平鸟",
+          "Bombycilla cedrorum"
         ]
       ]
     },
@@ -1688,7 +1704,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 99,
+      "target": 100,
       "batch": 2,
       "candidates": [
         [
@@ -2082,6 +2098,10 @@
         [
           "粗鳞绿蛇（暂译）",
           "Opheodrys aestivus"
+        ],
+        [
+          "北美水蛇",
+          "Nerodia sipedon"
         ]
       ]
     },
@@ -2095,7 +2115,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 97,
+      "target": 98,
       "batch": 3,
       "candidates": [
         [
@@ -2485,6 +2505,10 @@
         [
           "小口黑鲈",
           "Micropterus dolomieu"
+        ],
+        [
+          "美洲红点鲑",
+          "Salvelinus fontinalis"
         ]
       ]
     },
@@ -2493,7 +2517,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 96,
+      "target": 97,
       "batch": 3,
       "candidates": [
         [
@@ -2879,6 +2903,10 @@
         [
           "大理石钝口螈",
           "Ambystoma opacum"
+        ],
+        [
+          "春溪螈（暂译）",
+          "Gyrinophilus porphyriticus"
         ]
       ]
     },
@@ -2887,7 +2915,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 99,
+      "target": 100,
       "batch": 4,
       "candidates": [
         [
@@ -3285,6 +3313,10 @@
         [
           "美洲覆葬甲",
           "Nicrophorus americanus"
+        ],
+        [
+          "东部巨齿蛉（暂译）",
+          "Corydalus cornutus"
         ]
       ]
     },
@@ -3433,9 +3465,10 @@
         "刺嘴纲（暂译）",
         "纽皮虫纲（暂译）",
         "链涡虫纲（暂译）",
-        "古棘头虫纲"
+        "古棘头虫纲",
+        "始棘头虫纲"
       ],
-      "target": 98,
+      "target": 99,
       "batch": 5,
       "candidates": [
         [
@@ -3825,6 +3858,10 @@
         [
           "光滑泡吻棘头虫（暂译）",
           "Pomphorhynchus laevis"
+        ],
+        [
+          "鲑新棘吻虫（暂译）",
+          "Neoechinorhynchus rutili"
         ]
       ]
     }
