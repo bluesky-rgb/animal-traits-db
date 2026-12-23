@@ -543,6 +543,10 @@
         [
           "第121批：新增 8 种（哥伦比亚地松鼠、长耳狐、灰噪鸦、沙漠角蜥、剃刀背亚口鱼、西部蟾蜍、普通绿晏蜓、斑马贻贝），32 条特点",
           true
+        ],
+        [
+          "第122批：新增 8 种（汤氏大耳蝠、西部跳鼠、岩鹪鹩、普通叉鬣蜥、魔鬼洞鳉、喀斯喀特蛙、加州锯天牛、长尾鲎虫），32 条特点",
+          true
         ]
       ]
     },
@@ -616,7 +620,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 234,
+      "target": 236,
       "batch": 1,
       "candidates": [
         [
@@ -1554,6 +1558,14 @@
         [
           "长耳狐（暂译）",
           "Vulpes macrotis"
+        ],
+        [
+          "汤氏大耳蝠",
+          "Corynorhinus townsendii"
+        ],
+        [
+          "西部跳鼠（暂译）",
+          "Zapus princeps"
         ]
       ]
     },
@@ -1562,7 +1574,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 122,
+      "target": 123,
       "batch": 2,
       "candidates": [
         [
@@ -2048,6 +2060,10 @@
         [
           "灰噪鸦",
           "Perisoreus canadensis"
+        ],
+        [
+          "岩鹪鹩",
+          "Salpinctes obsoletus"
         ]
       ]
     },
@@ -2056,7 +2072,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 122,
+      "target": 123,
       "batch": 2,
       "candidates": [
         [
@@ -2542,6 +2558,10 @@
         [
           "沙漠角蜥",
           "Phrynosoma platyrhinos"
+        ],
+        [
+          "普通叉鬣蜥（暂译）",
+          "Sauromalus ater"
         ]
       ]
     },
@@ -2555,7 +2575,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 120,
+      "target": 121,
       "batch": 3,
       "candidates": [
         [
@@ -3037,6 +3057,10 @@
         [
           "剃刀背亚口鱼",
           "Xyrauchen texanus"
+        ],
+        [
+          "魔鬼洞鳉",
+          "Cyprinodon diabolis"
         ]
       ]
     },
@@ -3045,7 +3069,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 119,
+      "target": 120,
       "batch": 3,
       "candidates": [
         [
@@ -3523,6 +3547,10 @@
         [
           "西部蟾蜍",
           "Anaxyrus boreas"
+        ],
+        [
+          "喀斯喀特蛙（暂译）",
+          "Rana cascadae"
         ]
       ]
     },
@@ -3531,7 +3559,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 122,
+      "target": 123,
       "batch": 4,
       "candidates": [
         [
@@ -4021,6 +4049,10 @@
         [
           "普通绿晏蜓",
           "Anax junius"
+        ],
+        [
+          "加州锯天牛（暂译）",
+          "Prionus californicus"
         ]
       ]
     },
@@ -4178,7 +4210,7 @@
         "多足水螅纲（暂译）",
         "游线虫纲（暂译）"
       ],
-      "target": 121,
+      "target": 122,
       "batch": 5,
       "candidates": [
         [
@@ -4660,6 +4692,10 @@
         [
           "斑马贻贝",
           "Dreissena polymorpha"
+        ],
+        [
+          "长尾鲎虫",
+          "Triops longicaudatus"
         ]
       ]
     }

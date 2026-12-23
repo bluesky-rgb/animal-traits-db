@@ -27782,5 +27782,257 @@
       ]
     ],
     "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-235",
+    "cn": "汤氏大耳蝠",
+    "alias": "学名异名 Plecotus townsendii",
+    "en": "Townsend's big-eared bat",
+    "sci": "Corynorhinus townsendii",
+    "cls": "哺乳纲",
+    "ord": "翼手目",
+    "fam": "蝙蝠科",
+    "range": "北美西部，从加拿大南部到墨西哥南部；奥沙克和阿巴拉契亚山区有孤立种群",
+    "env": "多在洞穴和矿坑附近，从松林到干旱荒漠灌丛均有分布",
+    "size": "体重7–12克，全长约100毫米，耳长约35–38毫米",
+    "life": "平均约16年，最长可达30年",
+    "diet": "专吃蛾类，也吃甲虫、蝇和胡蜂等昆虫",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Corynorhinus townsendii（得克萨斯理工大学）",
+        "https://www.depts.ttu.edu/nsrl/mammals-of-texas-online-edition/Accounts_Chiroptera/Corynorhinus_townsendii.php"
+      ],
+      [
+        "Townsend's big-eared bat（海峡群岛国家公园）",
+        "https://www.nps.gov/chis/learn/nature/townsends-bats.htm"
+      ],
+      [
+        "Townsend's big-eared bat（亚利桑那-索诺拉沙漠博物馆）",
+        "https://desertmuseum.org/kids/bats/townsends.php"
+      ],
+      [
+        "Corynorhinus townsendii（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Plecotus_townsendii"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-236",
+    "cn": "西部跳鼠（暂译）",
+    "alias": "",
+    "en": "Western jumping mouse",
+    "sci": "Zapus princeps",
+    "cls": "哺乳纲",
+    "ord": "啮齿目",
+    "fam": "跳鼠科",
+    "range": "加拿大西部和美国西部大部分地区",
+    "env": "潮湿的田野、灌丛和林地，尤其是草、莎草等绿色植被茂密处",
+    "size": "头体长87–98毫米，尾长118–160毫米，体重17–40克",
+    "life": "熬过首个冬眠期后最长可活约6年",
+    "diet": "种子、节肢动物和叶片",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Zapus princeps（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Zapus_princeps"
+      ],
+      [
+        "Zapus princeps（哺乳动物手册第7卷，Plazi）",
+        "https://treatment.plazi.org/GgServer/html/787F87982C01FFBDFF9BA197958961BC"
+      ],
+      [
+        "Zapus princeps（不列颠哥伦比亚省物种与生态系统资源）",
+        "https://a100.gov.bc.ca/pub/eswp/speciesSummary.do?id=16682"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AVE-123",
+    "cn": "岩鹪鹩",
+    "alias": "",
+    "en": "Rock wren",
+    "sci": "Salpinctes obsoletus",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "鹪鹩科",
+    "range": "北美西部岩石干旱地带；北部种群迁徙",
+    "env": "岩石裸露的干旱地带：巨石缝隙、陡岸和石砌建筑缝隙",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Paving the way: Multifunctional nest architecture of the Rock Wren（The Auk 2015）",
+        "https://www.unco.edu/nhs/biology/about-us/labs/benedict-lauryn/documents/publications/warning_benedict_2015_nests.pdf"
+      ],
+      [
+        "Breeding biology … Rock Wrens in northern Colorado（Wilson J. Ornithol. 2022）",
+        "https://www.unco.edu/nhs/biology/about-us/labs/benedict-lauryn/documents/publications/Pitt_Benedict_2022.pdf"
+      ],
+      [
+        "Wrens（亚利桑那-索诺拉沙漠博物馆）",
+        "https://desertmuseum.org/books/nhsd_wrens.php?print=y"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "REP-123",
+    "cn": "普通叉鬣蜥（暂译）",
+    "alias": "学名异名 Sauromalus obesus",
+    "en": "Common chuckwalla",
+    "sci": "Sauromalus ater",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "美洲鬣蜥科",
+    "range": "美国西南部和墨西哥西北部的莫哈韦沙漠与索诺拉沙漠",
+    "env": "荒漠中的岩石地带",
+    "size": "身体宽扁粗壮，颈侧和体侧有皮褶",
+    "life": "野外最长纪录30年，圈养最长65年",
+    "diet": "以植物为主，植被稀少时也吃昆虫",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Sauromalus ater（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Sauromalus_ater/"
+      ],
+      [
+        "Common Chuckwalla（大峡谷-帕拉善特国家纪念区）",
+        "https://home.nps.gov/para/learn/nature/common-chuckwalla.htm"
+      ],
+      [
+        "Mechanism of defensive inflation in the chuckwalla（北亚利桑那大学）",
+        "https://experts.nau.edu/en/publications/mechanism-of-defensive-inflation-in-the-chuckwalla-sauromalus-obe/"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "FIS-121",
+    "cn": "魔鬼洞鳉",
+    "alias": "",
+    "en": "Devils Hole pupfish",
+    "sci": "Cyprinodon diabolis",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲤齿目",
+    "fam": "鳉科",
+    "range": "仅见于美国内华达州魔鬼洞（死亡谷国家公园的飞地）",
+    "env": "灌满地下水的石灰岩洞穴，在水面下的一块浅石台上觅食和产卵",
+    "size": "成鱼约2.5厘米",
+    "life": "被视为一年生物种",
+    "diet": "以石台上生长的藻类为主，也吃小型无脊椎动物",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Devils Hole pupfish（美国鱼类及野生动物管理局）",
+        "https://fws.gov/species/devils-hole-pupfish-cyprinodon-diabolis"
+      ],
+      [
+        "Devils Hole（死亡谷国家公园）",
+        "https://nps.gov/deva/learn/nature/devils-hole.htm"
+      ],
+      [
+        "Cyprinodon diabolis（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Cyprinodon_diabolis/"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AMP-121",
+    "cn": "喀斯喀特蛙（暂译）",
+    "alias": "",
+    "en": "Cascades frog",
+    "sci": "Rana cascadae",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "蛙科",
+    "range": "美国太平洋西北部的喀斯喀特山脉，以及华盛顿西北部的奥林匹克山和加州北部的特里尼蒂山",
+    "env": "山地静水或缓流水体：沼泽、池塘、湖泊、融雪池和湿草甸",
+    "size": "雄性头体长50–60毫米，雌性50–75毫米",
+    "life": "通常5–7年",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Cascades frog（美国鱼类及野生动物管理局）",
+        "https://www.fws.gov/species/cascades-frog-rana-cascadae"
+      ],
+      [
+        "Rana cascadae（AmphibiaWeb，加州大学伯克利分校）",
+        "https://amphibiaweb.org/species/4998"
+      ],
+      [
+        "Cascades Frog（美国国家公园管理局）",
+        "https://www.nps.gov/articles/000/cascades-frog.htm"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "INS-123",
+    "cn": "加州锯天牛（暂译）",
+    "alias": "",
+    "en": "California prionus",
+    "sci": "Prionus californicus",
+    "cls": "昆虫纲",
+    "ord": "鞘翅目",
+    "fam": "天牛科",
+    "range": "北美西部大部，从阿拉斯加到墨西哥，东至落基山脉和科罗拉多",
+    "env": "林地、果园和啤酒花田等有寄主树木的地带，幼虫生活在土中根部",
+    "size": "成虫体长45–60毫米；幼虫约2–11厘米",
+    "life": "生活史3–5年或更长，大部分时间是地下幼虫",
+    "diet": "幼虫取食树木根系",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Identification and Synthesis of a Female-Produced Sex Pheromone for Prionus californicus（J. Chem. Ecol.）",
+        "https://link.springer.com/article/10.1007/s10886-009-9623-7"
+      ],
+      [
+        "Prionus Root Borer（犹他州立大学推广中心）",
+        "https://extension.usu.edu/pests/research/prionus-root-borer"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "BRA-003",
+    "cn": "长尾鲎虫",
+    "alias": "",
+    "en": "Longtail tadpole shrimp",
+    "sci": "Triops longicaudatus",
+    "cls": "鳃足纲",
+    "ord": "背甲目",
+    "fam": "鲎虫科",
+    "range": "资料不详（在美国加州稻田中常见）",
+    "env": "临时性水塘和淹水稻田",
+    "size": "成熟时约3.8厘米",
+    "life": "淹水后约30天内完成生活史",
+    "diet": "觅食有机物质，也会取食萌发的稻种",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详",
+    "src": [
+      [
+        "Tadpole Shrimp（加州大学农业与自然资源部 IPM）",
+        "https://ipm.ucanr.edu/agriculture/rice/Tadpole-Shrimp"
+      ],
+      [
+        "Ten Facts You May Not Know About Tadpole Shrimp（加州大学农业与自然资源部）",
+        "https://ucanr.edu/node/110036"
+      ]
+    ],
+    "upd": "2026-12-23"
   }
 ]
