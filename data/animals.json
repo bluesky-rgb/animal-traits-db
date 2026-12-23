@@ -24390,5 +24390,229 @@
       ]
     ],
     "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-205",
+    "cn": "银毛蝠",
+    "alias": "",
+    "en": "Silver-haired bat",
+    "sci": "Lasionycteris noctivagans",
+    "cls": "哺乳纲",
+    "ord": "翼手目",
+    "fam": "蝙蝠科",
+    "range": "阿拉斯加南部经加拿大南部，南至美国大部分地区；百慕大、墨西哥也有记录",
+    "env": "林地、森林和沿溪流的林区",
+    "size": "体长96—116毫米，体重8—11克，翼展27—32厘米",
+    "life": "资料不详",
+    "diet": "昆虫",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Silver-Haired Bat（马里兰州自然资源部）",
+        "https://dnr.maryland.gov/wildlife/Pages/plants_wildlife/bats/Battypes/silverhaired-bat.aspx"
+      ],
+      [
+        "Silver-haired Bat（南卡罗来纳州自然资源部 SWAP 2015）",
+        "https://www.dnr.sc.gov/swap/supplemental/mammals/silverhairedbat2015.pdf"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-206",
+    "cn": "东部林鼠",
+    "alias": "",
+    "en": "Eastern woodrat",
+    "sci": "Neotoma floridana",
+    "cls": "哺乳纲",
+    "ord": "啮齿目",
+    "fam": "仓鼠科",
+    "range": "美国中部和东部：南达科他南部至得克萨斯东部，东至佛罗里达中部，北至马里兰",
+    "env": "林地为主，也见于中西部草地和东南沿海地区",
+    "size": "身体短而粗壮，尾长15—20厘米",
+    "life": "资料不详",
+    "diet": "果实、种子和叶片，并储存过冬",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Neotoma floridana（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Neotoma_floridana/"
+      ],
+      [
+        "Eastern Woodrat（南卡罗来纳州自然资源部）",
+        "https://dc.statelibrary.sc.gov/server/api/core/bitstreams/7d629b9f-0b55-4878-8ca5-285dfa7a3cf0/content"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AVE-108",
+    "cn": "簇山雀",
+    "alias": "",
+    "en": "Tufted titmouse",
+    "sci": "Baeolophus bicolor",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "山雀科",
+    "range": "北美东半部和墨西哥东北部",
+    "env": "落叶林、沼泽林、果园、公园和郊区",
+    "size": "资料不详",
+    "life": "野外最长记录13年3个月",
+    "diet": "夏季主要吃昆虫，也吃蜘蛛、蜗牛、种子、坚果和浆果",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Tufted Titmouse（田纳西州野生动物资源局）",
+        "https://www.tn.gov/twra/wildlife/birds/forest-birds/tufted-titmouse.html"
+      ],
+      [
+        "Tufted Titmouse 生活史（康奈尔鸟类学实验室 All About Birds）",
+        "https://www.allaboutbirds.org/guide/Tufted_Titmouse/food"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "REP-108",
+    "cn": "北方地图龟",
+    "alias": "",
+    "en": "Northern map turtle",
+    "sci": "Graptemys geographica",
+    "cls": "爬行纲",
+    "ord": "龟鳖目",
+    "fam": "泽龟科",
+    "range": "北美东部，北至魁北克南部和安大略",
+    "env": "大中型河流、水库、牛轭湖，需要大量晒背处和砾石或岩石底质",
+    "size": "雌龟背甲约17—29厘米，雄龟约10—16厘米",
+    "life": "资料不详",
+    "diet": "雄龟吃螺、小型贻贝和水生昆虫；雌龟吃螯虾、螺和其他淡水软体动物",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Northern Map Turtle（密苏里州保护局）",
+        "https://mdc.mo.gov/index%2ephp/node/219575"
+      ],
+      [
+        "Graptemys geographica（IUCN 淡水龟鳖专家组，2018）",
+        "https://iucn-tftsg.org/wp-content/uploads/file/Accounts/crm_5_104_geographica_v1_2018.pdf"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "FIS-106",
+    "cn": "白亚口鱼",
+    "alias": "",
+    "en": "White sucker",
+    "sci": "Catostomus commersonii",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲤形目",
+    "fam": "亚口鱼科",
+    "range": "北美：拉布拉多至不列颠哥伦比亚，南至新墨西哥和田纳西河流域；被引入科罗拉多河流域",
+    "env": "各种大小的河流、溪流、湖泊和池塘",
+    "size": "通常25—40厘米，最长约64厘米",
+    "life": "资料不详",
+    "diet": "底栖泛食者，吃昆虫幼虫、软体动物、其他无脊椎动物和鱼卵",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "White Sucker（马萨诸塞州渔业与野生动物局）",
+        "https://www.mass.gov/info-details/white-sucker"
+      ],
+      [
+        "Catostomus commersonii（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Catostomus_commersonii"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AMP-106",
+    "cn": "福勒蟾蜍",
+    "alias": "学名异名 Bufo fowleri",
+    "en": "Fowler's toad",
+    "sci": "Anaxyrus fowleri",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "蟾蜍科",
+    "range": "美国东部大部分地区及加拿大邻近地区",
+    "env": "水边的沙地：河谷、泛滥平原、湖岸、沟渠和临时水塘",
+    "size": "5.1—10厘米",
+    "life": "资料不详",
+    "diet": "昆虫等小型无脊椎动物",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Fowler's Toad（美国国家公园管理局，查塔胡奇河国家游憩区）",
+        "https://www.nps.gov/chat/learn/nature/fowlers-toad.htm"
+      ],
+      [
+        "Anaxyrus fowleri（密歇根州立大学密歇根自然特征清单）",
+        "https://mnfi.anr.msu.edu/species/description/10846/Anaxyrus-fowleri"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "INS-108",
+    "cn": "美洲樟凤蝶（暂译）",
+    "alias": "",
+    "en": "Spicebush swallowtail",
+    "sci": "Papilio troilus",
+    "cls": "昆虫纲",
+    "ord": "鳞翅目",
+    "fam": "凤蝶科",
+    "range": "北美东部：加拿大南部至佛罗里达，西至俄克拉何马、马尼托巴和得克萨斯中部",
+    "env": "落叶林、林间沼泽和松林荒地",
+    "size": "翼展约6.4—11.5厘米",
+    "life": "一年两代（佛罗里达可三代）",
+    "diet": "幼虫只吃樟科植物（如美国山胡椒、檫木）的叶；成虫吸花蜜",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Papilio troilus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Papilio_troilus"
+      ],
+      [
+        "Spicebush Swallowtail（北卡罗来纳州立大学推广处）",
+        "https://content.ces.ncsu.edu/spicebush-swallowtail"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "CRU-006",
+    "cn": "北方螯虾（暂译）",
+    "alias": "学名异名 Orconectes virilis",
+    "en": "Virile crayfish",
+    "sci": "Faxonius virilis",
+    "cls": "软甲纲",
+    "ord": "十足目",
+    "fam": "蝲蛄科",
+    "range": "原产五大湖、北冰洋南部水系和密西西比河上游等地；已引入美国24个州、墨西哥",
+    "env": "中等流速的溪流、河流、湖岸",
+    "size": "成体可达约13厘米",
+    "life": "资料不详",
+    "diet": "杂食，吃死的和活的动植物",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Virile Crayfish（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/virile-crayfish-northern-crayfish"
+      ],
+      [
+        "Faxonius virilis（史密森尼环境研究中心 NEMESIS）",
+        "https://invasions.si.edu/nemesis/species_summary/97425"
+      ]
+    ],
+    "upd": "2026-12-23"
   }
 ]

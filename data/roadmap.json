@@ -483,6 +483,10 @@
         [
           "第106批：新增 8 种（北方鼯鼠、博塔囊鼠、卡罗苇鹪鹩、德凯褐蛇、溪鲦、北方暗螈、长尾大姬蜂、六斑狡蛛），32 条特点",
           true
+        ],
+        [
+          "第107批：新增 8 种（银毛蝠、东部林鼠、簇山雀、北方地图龟、白亚口鱼、福勒蟾蜍、美洲樟凤蝶、北方螯虾），32 条特点",
+          true
         ]
       ]
     },
@@ -556,7 +560,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 204,
+      "target": 206,
       "batch": 1,
       "candidates": [
         [
@@ -1374,6 +1378,14 @@
         [
           "博塔囊鼠",
           "Thomomys bottae"
+        ],
+        [
+          "银毛蝠",
+          "Lasionycteris noctivagans"
+        ],
+        [
+          "东部林鼠",
+          "Neotoma floridana"
         ]
       ]
     },
@@ -1382,7 +1394,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 107,
+      "target": 108,
       "batch": 2,
       "candidates": [
         [
@@ -1808,6 +1820,10 @@
         [
           "卡罗苇鹪鹩",
           "Thryothorus ludovicianus"
+        ],
+        [
+          "簇山雀",
+          "Baeolophus bicolor"
         ]
       ]
     },
@@ -1816,7 +1832,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 107,
+      "target": 108,
       "batch": 2,
       "candidates": [
         [
@@ -2242,6 +2258,10 @@
         [
           "德凯褐蛇（暂译）",
           "Storeria dekayi"
+        ],
+        [
+          "北方地图龟",
+          "Graptemys geographica"
         ]
       ]
     },
@@ -2255,7 +2275,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 105,
+      "target": 106,
       "batch": 3,
       "candidates": [
         [
@@ -2677,6 +2697,10 @@
         [
           "溪鲦（暂译）",
           "Semotilus atromaculatus"
+        ],
+        [
+          "白亚口鱼",
+          "Catostomus commersonii"
         ]
       ]
     },
@@ -2685,7 +2709,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 104,
+      "target": 105,
       "batch": 3,
       "candidates": [
         [
@@ -3103,6 +3127,10 @@
         [
           "北方暗螈（暂译）",
           "Desmognathus fuscus"
+        ],
+        [
+          "福勒蟾蜍",
+          "Anaxyrus fowleri"
         ]
       ]
     },
@@ -3111,7 +3139,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 107,
+      "target": 108,
       "batch": 4,
       "candidates": [
         [
@@ -3541,6 +3569,10 @@
         [
           "长尾大姬蜂（暂译）",
           "Megarhyssa macrurus"
+        ],
+        [
+          "美洲樟凤蝶（暂译）",
+          "Papilio troilus"
         ]
       ]
     },
@@ -3698,7 +3730,7 @@
         "多足水螅纲（暂译）",
         "游线虫纲（暂译）"
       ],
-      "target": 106,
+      "target": 107,
       "batch": 5,
       "candidates": [
         [
@@ -4120,6 +4152,10 @@
         [
           "六斑狡蛛（暂译）",
           "Dolomedes triton"
+        ],
+        [
+          "北方螯虾（暂译）",
+          "Faxonius virilis"
         ]
       ]
     }
