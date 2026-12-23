@@ -25286,5 +25286,229 @@
       ]
     ],
     "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-213",
+    "cn": "美洲貂",
+    "alias": "",
+    "en": "American marten",
+    "sci": "Martes americana",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "鼬科",
+    "range": "北美北部",
+    "env": "成熟的北方森林",
+    "size": "全长约46—66厘米，体重0.7—1.6千克，雌性比雄性小",
+    "life": "资料不详",
+    "diet": "以小型哺乳动物为主，包括红背鮃、红松鼠、花栗鼠和雪兔，也吃鸟、昆虫、浆果和坚果",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "American Marten（纽约州立大学环境科学与林业学院）",
+        "https://www.esf.edu/aec/adks/mammals/marten.php"
+      ],
+      [
+        "American marten 自然史（美国林务局 GTR-RM-254 第2章）",
+        "https://www.fs.usda.gov/psw/publications/documents/gtr_rm254/chap2.pdf"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-214",
+    "cn": "林跳鼠（暂译）",
+    "alias": "",
+    "en": "Woodland jumping mouse",
+    "sci": "Napaeozapus insignis",
+    "cls": "哺乳纲",
+    "ord": "啮齿目",
+    "fam": "跳鼠科",
+    "range": "北美东北部：马尼托巴中部至魁北克北部，南沿阿巴拉契亚山脉至佐治亚北部",
+    "env": "针叶林和落叶林中草本茂密的潮湿地带及林缘",
+    "size": "全长约20—26厘米，体重17—26克，冬眠前可达35克",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Napaeozapus insignis（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Napaeozapus_insignis"
+      ],
+      [
+        "Woodland Jumping Mouse（田纳西州野生动物资源局）",
+        "https://www.tn.gov/twra/wildlife/mammals/small/woodland-jumping-mouse.html"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AVE-112",
+    "cn": "美洲旋木雀",
+    "alias": "",
+    "en": "Brown creeper",
+    "sci": "Certhia americana",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "旋木雀科",
+    "range": "北美，从阿拉斯加和加拿大南至尼加拉瓜北部",
+    "env": "茂密的森林，有大型枯树或濒死树",
+    "size": "体长12—14厘米，翼展17—20厘米，体重7—10克",
+    "life": "资料不详",
+    "diet": "树皮缝中的昆虫、昆虫卵和蜘蛛",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Brown Creeper 生活史（康奈尔鸟类学实验室 All About Birds）",
+        "https://www.allaboutbirds.org/guide/Brown_Creeper/food"
+      ],
+      [
+        "Certhia americana（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Certhia_americana"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "REP-112",
+    "cn": "星点水龟",
+    "alias": "",
+    "en": "Spotted turtle",
+    "sci": "Clemmys guttata",
+    "cls": "爬行纲",
+    "ord": "龟鳖目",
+    "fam": "泽龟科",
+    "range": "北美：五大湖区东部，及大西洋沿岸从缅因南部至佛罗里达；魁北克南部、安大略南部、伊利诺伊中部等地有孤立种群",
+    "env": "缓流溪、湿草甸、沼泽、池塘、春季水塘和沟渠等浅水湿地，常有泥炭藓",
+    "size": "背甲约9—14厘米，体重约230—340克",
+    "life": "约25—50年",
+    "diet": "杂食，吃水生植物、小鱼、螺、蠕虫、蛞蝓、蜘蛛、蝌蚪和小型甲壳类",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Spotted Turtle（康涅狄格州能源与环境保护部）",
+        "https://Portal.CT.gov/-/media/deep/wildlife/pdf_files/outreach/fact_sheets/spottedturtlepdf.pdf"
+      ],
+      [
+        "Spotted Turtle（缅因州内陆渔业与野生动物部）",
+        "https://www.maine.gov/ifw/fish-wildlife/wildlife/species-information/reptiles-amphibians/spotted-turtle.html"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "FIS-110",
+    "cn": "链斑狗鱼",
+    "alias": "",
+    "en": "Chain pickerel",
+    "sci": "Esox niger",
+    "cls": "辐鳍鱼纲",
+    "ord": "狗鱼目",
+    "fam": "狗鱼科",
+    "range": "北美东部：圣劳伦斯河流域南至佛罗里达，阿巴拉契亚山脉以东，以及密西西比河南部流域",
+    "env": "湖泊、池塘和缓流河段的浅水，多水草",
+    "size": "常见38—51厘米、0.5—1千克，最大约99厘米",
+    "life": "在弗吉尼亚可活约10年",
+    "diet": "小鱼、螯虾、蛙、小鼠、蝾螈和昆虫",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Chain Pickerel（弗吉尼亚州野生动物资源部）",
+        "https://dwr.virginia.gov/wildlife/fish/chain-pickerel/"
+      ],
+      [
+        "Chain Pickerel（新泽西州环境保护部）",
+        "https://www.nj.gov/dep/fgw/pdf/delriver/artdel_sp_chn_pickerel.pdf"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AMP-110",
+    "cn": "貂蛙（暂译）",
+    "alias": "学名异名 Rana septentrionalis",
+    "en": "Mink frog",
+    "sci": "Lithobates septentrionalis",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "蛙科",
+    "range": "北美东北部，主要在加拿大，小部分延伸至美国",
+    "env": "有大片挺水植物的池塘、湖泊、沼泽和溪流浅水区",
+    "size": "约3.8—7.6厘米，雌性较大",
+    "life": "资料不详",
+    "diet": "蝌蚪吃藻类；成蛙吃水生无脊椎动物，有时吃小鱼",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Mink Frog（缅因州内陆渔业与野生动物部）",
+        "https://www.maine.gov/IFW/fish-wildlife/wildlife/species-information/reptiles-amphibians/mink-frog.html"
+      ],
+      [
+        "Mink frog（明尼苏达州自然资源部）",
+        "https://dnr.state.mn.us/reptiles_amphibians/frogs_toads/truefrogs/mink.html"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "INS-112",
+    "cn": "美洲红斑色蟌（暂译）",
+    "alias": "",
+    "en": "American rubyspot",
+    "sci": "Hetaerina americana",
+    "cls": "昆虫纲",
+    "ord": "蜻蜓目",
+    "fam": "色蟌科",
+    "range": "北美",
+    "env": "阳光充足的水边",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Intrasexual competition alone favors a sexually dimorphic ornament in the rubyspot damselfly（Evolution 1996，加州大学洛杉矶分校存档）",
+        "https://sites.lifesci.ucla.edu/eeb-gretherlab/wp-content/uploads/sites/146/2017/07/Grether-1996b.pdf"
+      ],
+      [
+        "Brilliant coloration in American rubyspots signals male quality（科罗拉多大学博尔德分校）",
+        "https://www.colorado.edu/asmagazine/2019/01/11/brilliant-coloration-american-rubyspots-signals-male-quality"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "MOL-011",
+    "cn": "火焰盘蜗牛（暂译）",
+    "alias": "",
+    "en": "Flamed disc",
+    "sci": "Anguispira alternata",
+    "cls": "腹足纲",
+    "ord": "柄眼目",
+    "fam": "盘蜗牛科",
+    "range": "北至新不伦瑞克，南至佛罗里达北部，西至得克萨斯东北部、堪萨斯和明尼苏达西部",
+    "env": "多种生境，常见于原木和石块周围",
+    "size": "壳径17—25毫米",
+    "life": "资料不详",
+    "diet": "腐烂的植物、真菌和藻类",
+    "iucn": "资料不详（NatureServe 全球等级 G5）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Anguispira alternata（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Anguispira_alternata"
+      ],
+      [
+        "Pennsylvania Land Snails: Anguispira alternata（卡内基自然历史博物馆）",
+        "https://www.carnegiemnh.org/science/mollusks/pa_anguispira_alternata.html"
+      ]
+    ],
+    "upd": "2026-12-23"
   }
 ]

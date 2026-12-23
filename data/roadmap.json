@@ -499,6 +499,10 @@
         [
           "第110批：新增 8 种（渔貂、松田鼠、红胸䴓、东部泥龟、胖头鲦、北方黏螈、美东熊蜂、壮观羽苔虫），32 条特点",
           true
+        ],
+        [
+          "第111批：新增 8 种（美洲貂、林跳鼠、美洲旋木雀、星点水龟、链斑狗鱼、貂蛙、美洲红斑色蟌、火焰盘蜗牛），32 条特点",
+          true
         ]
       ]
     },
@@ -572,7 +576,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 212,
+      "target": 214,
       "batch": 1,
       "candidates": [
         [
@@ -1422,6 +1426,14 @@
         [
           "松田鼠",
           "Microtus pinetorum"
+        ],
+        [
+          "美洲貂",
+          "Martes americana"
+        ],
+        [
+          "林跳鼠（暂译）",
+          "Napaeozapus insignis"
         ]
       ]
     },
@@ -1430,7 +1442,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 111,
+      "target": 112,
       "batch": 2,
       "candidates": [
         [
@@ -1872,6 +1884,10 @@
         [
           "红胸䴓",
           "Sitta canadensis"
+        ],
+        [
+          "美洲旋木雀",
+          "Certhia americana"
         ]
       ]
     },
@@ -1880,7 +1896,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 111,
+      "target": 112,
       "batch": 2,
       "candidates": [
         [
@@ -2322,6 +2338,10 @@
         [
           "东部泥龟",
           "Kinosternon subrubrum"
+        ],
+        [
+          "星点水龟",
+          "Clemmys guttata"
         ]
       ]
     },
@@ -2335,7 +2355,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 109,
+      "target": 110,
       "batch": 3,
       "candidates": [
         [
@@ -2773,6 +2793,10 @@
         [
           "胖头鲦",
           "Pimephales promelas"
+        ],
+        [
+          "链斑狗鱼",
+          "Esox niger"
         ]
       ]
     },
@@ -2781,7 +2805,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 108,
+      "target": 109,
       "batch": 3,
       "candidates": [
         [
@@ -3215,6 +3239,10 @@
         [
           "北方黏螈（暂译）",
           "Plethodon glutinosus"
+        ],
+        [
+          "貂蛙（暂译）",
+          "Lithobates septentrionalis"
         ]
       ]
     },
@@ -3223,7 +3251,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 111,
+      "target": 112,
       "batch": 4,
       "candidates": [
         [
@@ -3669,6 +3697,10 @@
         [
           "美东熊蜂（暂译）",
           "Bombus impatiens"
+        ],
+        [
+          "美洲红斑色蟌（暂译）",
+          "Hetaerina americana"
         ]
       ]
     },
@@ -3826,7 +3858,7 @@
         "多足水螅纲（暂译）",
         "游线虫纲（暂译）"
       ],
-      "target": 110,
+      "target": 111,
       "batch": 5,
       "candidates": [
         [
@@ -4264,6 +4296,10 @@
         [
           "壮观羽苔虫（暂译）",
           "Pectinatella magnifica"
+        ],
+        [
+          "火焰盘蜗牛（暂译）",
+          "Anguispira alternata"
         ]
       ]
     }
