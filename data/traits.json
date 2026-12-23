@@ -93638,5 +93638,875 @@
     "st": "已核实",
     "note": "",
     "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3719",
+    "aid": "MAM-223",
+    "sys": "代谢",
+    "f": "每天要喝体重三分之一的水",
+    "d": "山河狸的肾脏结构简单，保水效率低，因此每天需要摄入相当于体重三分之一的水，成体约300—450毫升，可来自饮水或食物。正因如此，它们只分布在靠近水源或太平洋沿岸夏季多雾的地区。",
+    "h": "低效的肾脏把它“拴”在了潮湿环境中。",
+    "m": "“名叫河狸就住在水里”——它住在地下洞穴，只是离不开水。",
+    "w": "简单的肾脏结构无法高效回收水分。",
+    "src": [
+      [
+        "Mountain Beaver 饮水（美国国家公园管理局，雷斯岬）",
+        "https://home.nps.gov/pore/learn/nature/mountain_beaver.htm",
+        "政府机构"
+      ],
+      [
+        "Mountain Beaver（美国国家公园管理局，雷斯岬）",
+        "https://www.nps.gov/pore/learn/nature/mountain_beaver.htm",
+        "政府机构"
+      ],
+      [
+        "Mountain Beaver（美国国家公园管理局，俄勒冈洞穴）",
+        "https://home.nps.gov/orca/learn/nature/mountain-beaver.htm",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3720",
+    "aid": "MAM-223",
+    "sys": "遗传",
+    "f": "不是河狸的“河狸”",
+    "d": "山河狸并不是人们想象中住在池塘、筑坝的河狸，而是一种不寻常的原始啮齿类；它是山河狸属、也是山河狸科唯一现存的物种。它是唯一一种颌部肌肉未经特化的现存啮齿类，因此常被称为“活化石”。但大自然保护协会的文章指出，它在过去三四百万年里其实变化很大，不应简单视为活化石。",
+    "h": "原始的颌肌结构保留了早期啮齿类的特征。",
+    "m": "“山河狸就是住在山里的河狸”——它属于独立的一科。",
+    "w": "资料不详",
+    "src": [
+      [
+        "The Mountain Beaver That Is Not A Beaver（大自然保护协会）",
+        "https://blog.nature.org/2021/03/30/the-mountain-beaver-that-is-not-a-beaver/",
+        "科研机构"
+      ],
+      [
+        "Mountain Beaver（美国国家公园管理局，俄勒冈洞穴）",
+        "https://home.nps.gov/orca/learn/nature/mountain-beaver.htm",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3721",
+    "aid": "MAM-223",
+    "sys": "运动",
+    "f": "多出口的地下迷宫",
+    "d": "山河狸在茂密灌丛或林间空地挖掘地下洞穴，洞穴系统可有多达30个出口，并有分别用于排泄、储藏食物和筑巢的独立洞室；通道高约13—18厘米、宽15—25厘米。它们需要排水良好、有坡度的深厚湿润土壤以防洞穴被淹。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Aplodontia rufa（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Aplodontia_rufa",
+        "大学"
+      ],
+      [
+        "Mountain Beaver（美国国家公园管理局，雷斯岬）",
+        "https://www.nps.gov/pore/learn/nature/mountain_beaver.htm",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3722",
+    "aid": "MAM-223",
+    "sys": "感官",
+    "f": "视听差，触嗅灵",
+    "d": "山河狸的视力和听力较差，但敏锐的触觉和嗅觉弥补了这些不足。它们独居，很少远离洞穴，并且会积极保卫自己的住所。在重新造林的地区，它啃食幼苗可能造成较大的经济损失。",
+    "h": "地下生活使触觉和嗅觉比视觉更重要。",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Mountain Beaver（美国国家公园管理局，俄勒冈洞穴）",
+        "https://home.nps.gov/orca/learn/nature/mountain-beaver.htm",
+        "政府机构"
+      ],
+      [
+        "Mountain Beaver Natural History Summary（太平洋路德大学）",
+        "https://www.plu.edu/biology/wp-content/uploads/sites/7/2017/09/final_aplodontia-rufa_parillo_20170914.pdf",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3723",
+    "aid": "MAM-224",
+    "sys": "沟通",
+    "f": "会“嚎叫”的老鼠",
+    "d": "北方蝗鼠被称为“披着老鼠外衣的郊狼”，因为它是高效的捕食者，甚至会“嚎叫”。资料记载它会像狼一样嚎叫，声音至少在30米外都能听到；这种尖厉的叫声被认为既是狩猎叫声，也是求偶叫声。",
+    "h": "嚎叫可能用于宣示领地和联络配偶。",
+    "m": "“老鼠只会吱吱叫”——蝗鼠会嚎叫。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Northern Grasshopper Mouse（科罗拉多州公园与野生动物局）",
+        "https://cpw.state.co.us/species/northern-grasshopper-mouse",
+        "政府机构"
+      ],
+      [
+        "Northern Grasshopper Mouse（西德克萨斯农工大学）",
+        "https://wtamu.edu/~rmatlack/Mammalogy/Species_accounts_2003/Onychomys_leucogaster_account.htm",
+        "大学"
+      ],
+      [
+        "Onychomys leucogaster（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Onychomys_leucogaster",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3724",
+    "aid": "MAM-224",
+    "sys": "代谢",
+    "f": "肉食性的啮齿类",
+    "d": "北方蝗鼠以昆虫为主要食物，是少见的肉食性啮齿类，甚至会吃其他老鼠，包括同类。它像猫一样潜行接近猎物，在攻击前发出尖厉叫声。它偶尔也吃植物，有人推测它能调节昆虫种群。",
+    "h": "资料不详",
+    "m": "“老鼠都吃种子”——蝗鼠主要吃虫和肉。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Northern Grasshopper Mouse（亚利桑那州渔猎部）",
+        "https://azgfd.com/?p=12485",
+        "政府机构"
+      ],
+      [
+        "Onychomys leucogaster（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Onychomys_leucogaster",
+        "大学"
+      ],
+      [
+        "Onychomys leucogaster（Handbook of the Mammals of the World 摘录，Plazi）",
+        "https://tb.plazi.org/GgServer/html/03F06D13FFF1200708B512960A43FD0B",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3725",
+    "aid": "MAM-224",
+    "sys": "生存",
+    "f": "数量天生稀少",
+    "d": "德克萨斯理工大学资料称，北方蝗鼠虽是西得州和南得州的常见居民，却很少大量出现；这可能是因为它占据类似食肉动物的生态位，自然密度就比较低。同属的蝗鼠独居，会激烈保卫大片领地。",
+    "h": "捕食者需要更大的领地，因此密度低。",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Northern Grasshopper Mouse（德克萨斯理工大学）",
+        "https://www.depts.ttu.edu/nsrl/mammals-of-texas-online-edition/Accounts_Rodentia/Onychomys_leucogaster.php",
+        "大学"
+      ],
+      [
+        "Onychomys torridus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Onychomys_torridus/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3726",
+    "aid": "MAM-224",
+    "sys": "运动",
+    "f": "会狗刨的蝗鼠",
+    "d": "北方蝗鼠被观察到用“狗刨式”游泳，把头露在水面上。它是夜行性的捕食者，通常生活在半干旱的灌丛荒漠中。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Northern Grasshopper Mouse（西德克萨斯农工大学）",
+        "https://wtamu.edu/~rmatlack/Mammalogy/Species_accounts_2003/Onychomys_leucogaster_account.htm",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3727",
+    "aid": "AVE-117",
+    "sys": "繁殖",
+    "f": "带屋顶的大巢",
+    "d": "黑嘴喜鹊夫妻共同筑造带圆顶的巢，巢通常高约76厘米、宽约50厘米；雄鸟负责收集外层的树枝。巢底用泥土固定，顶部常是带刺细枝搭成的圆顶，侧面留有入口，里面是用细根、植物茎和马毛铺成的巢杯。巢常被年复一年地使用；因为需要泥土筑巢，它的家域内总有水源。",
+    "h": "带刺的顶盖保护卵和雏鸟免受捕食。",
+    "m": "“鸟巢都是开放的碗形”——喜鹊巢有屋顶。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Black-billed Magpie 生活史（康奈尔鸟类学实验室 All About Birds）",
+        "https://blog.allaboutbirds.org/guide/Black-billed_Magpie/lifehistory",
+        "大学"
+      ],
+      [
+        "Black-billed Magpie（加州鱼类与野生动物部野生生境关系系统）",
+        "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=1999",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3728",
+    "aid": "AVE-117",
+    "sys": "沟通",
+    "f": "围着同伴遗体的“葬礼”",
+    "d": "黑嘴喜鹊有时会聚集在死去的同伴遗体周围，看起来就像在举行葬礼。它们是聪明、适应力强且大胆的鸟。发现丰富的食物时，喜鹊会短期储藏食物。",
+    "h": "聚集可能帮助它们了解危险来源，为推测。",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "黑嘴喜鹊行为（密歇根大学 BioKIDS）",
+        "https://biokids.umich.edu/critters/Pica_hudsonia/index.html",
+        "大学"
+      ],
+      [
+        "Black-billed Magpie（美国鸟类保护协会）",
+        "https://abcbirds.org/birds/black-billed-magpie/",
+        "科研机构"
+      ],
+      [
+        "Black-billed Magpie 生活史（康奈尔鸟类学实验室 All About Birds）",
+        "https://blog.allaboutbirds.org/guide/Black-billed_Magpie/lifehistory",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3729",
+    "aid": "AVE-117",
+    "sys": "遗传",
+    "f": "不是欧亚喜鹊的亚种",
+    "d": "北美的黑嘴喜鹊过去被视为欧亚喜鹊的一个亚种，但线粒体DNA证据显示，北美的两种喜鹊（黑嘴喜鹊和黄嘴喜鹊）彼此亲缘更近，可能有共同祖先。远看它主要是黑白两色，但尾、身体和翅膀上有从古铜色到绿色的彩虹光泽；雌鸟比雄鸟小约10%。",
+    "h": "资料不详",
+    "m": "“全世界的喜鹊都是同一种”——北美喜鹊是独立物种。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Pica hudsonia（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Pica_hudsonia",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3730",
+    "aid": "AVE-117",
+    "sys": "繁殖",
+    "f": "雌鸟主动“求食”结对",
+    "d": "黑嘴喜鹊结成一夫一妻的配对，在一些地方可能终生相伴，在另一些地方几乎每年更换配偶。配对由雌鸟发起：她向雄鸟乞求食物。求偶时雄鸟会闪动翅膀、张开尾羽。产卵前后主要由雌鸟守巢，之后雄鸟接手守卫，雌鸟专心护卵。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Black-billed Magpie 生活史（康奈尔鸟类学实验室 All About Birds）",
+        "https://blog.allaboutbirds.org/guide/Black-billed_Magpie/lifehistory",
+        "大学"
+      ],
+      [
+        "黑嘴喜鹊（密歇根大学 BioKIDS）",
+        "https://biokids.umich.edu/critters/Pica_hudsonia/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3731",
+    "aid": "REP-117",
+    "sys": "运动",
+    "f": "直上树干的攀爬高手",
+    "d": "灰锦蛇身体横截面近似方形，北卡资料认为这种体形是对攀爬的适应。与大多数蛇不同，它能在没有树枝的情况下沿大树树干笔直向上爬，有时住在离地很高的树洞中；它常爬树晒太阳或寻找猎物，也常出现在谷仓等建筑的椽子上。",
+    "h": "方形横截面让腹鳞更好地抓住树皮。",
+    "m": "“蛇只能在地上爬”——它能垂直爬上树干。",
+    "w": "腹鳞边缘形成棱角，可能有助于卡住树皮凹凸处，为推测。",
+    "src": [
+      [
+        "Rat snake（北卡罗来纳州野生动物资源委员会）",
+        "https://ncwildlife.gov/media/3303/open",
+        "政府机构"
+      ],
+      [
+        "Gray Ratsnake 描述（印第安纳州自然资源部）",
+        "https://www.in.gov/dnr/fish-and-wildlife/wildlife-resources/animals/gray-ratsnake",
+        "政府机构"
+      ],
+      [
+        "Gray Ratsnake（印第安纳州自然资源部）",
+        "https://secure.in.gov/dnr/fish-and-wildlife/wildlife-resources/animals/gray-ratsnake",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3732",
+    "aid": "REP-117",
+    "sys": "防御",
+    "f": "僵住并扭成“Z”字",
+    "d": "遇到人时，灰锦蛇可能会“僵住”不动，把身体拉成一连串的弯折。它是无毒蛇；幼蛇在浅灰色底上有显眼的深色斑块，看起来与成体很不一样，而成体大多呈黑色或深褐色，嘴部、下巴和喉部为白色。",
+    "h": "静止和弯折的身体可能让它看起来像树枝，为推测。",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Gray Ratsnake（印第安纳州自然资源部）",
+        "https://secure.in.gov/dnr/fish-and-wildlife/wildlife-resources/animals/gray-ratsnake",
+        "政府机构"
+      ],
+      [
+        "Gray Ratsnake 描述（印第安纳州自然资源部）",
+        "https://www.in.gov/dnr/fish-and-wildlife/wildlife-resources/animals/gray-ratsnake",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3733",
+    "aid": "REP-117",
+    "sys": "代谢",
+    "f": "掏鸟巢的绞杀者",
+    "d": "灰锦蛇是绞杀型的蛇，主要吃小型哺乳动物和鸟类。由于它部分时间在树上活动，它是高效的鸟巢捕食者，经常爬树吃雏鸟或鸟卵。它常出没于谷仓、附属建筑和旧地基附近，在北卡被俗称为“鸡蛇”。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Gray Ratsnake（安大略省政府）",
+        "https://www.ontario.ca/page/gray-ratsnake",
+        "政府机构"
+      ],
+      [
+        "Gray rat snake（密歇根州立大学密歇根自然特征清单）",
+        "https://mnfi.anr.msu.edu/species/description/11503",
+        "大学"
+      ],
+      [
+        "Gray Ratsnake（伊利诺伊自然历史调查所）",
+        "https://herpetology.inhs.illinois.edu/resources/species-lists/ilspecies/gray-ratsnake/",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3734",
+    "aid": "REP-117",
+    "sys": "遗传",
+    "f": "一分为三的鼠蛇",
+    "d": "过去的黑鼠蛇（Elaphe obsoleta）根据DNA研究被分为三个物种：东部的东部鼠蛇、中部的灰锦蛇和西部的得克萨斯鼠蛇，各自不再有亚种；属名也从 Elaphe 改为 Pantherophis。灰锦蛇是五大湖区最大的蛇，在安大略被列为濒危（卡罗来纳种群）。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Pantherophis spiloides（密歇根自然特征清单摘要）",
+        "https://mnfi.anr.msu.edu/abstracts/zoology/Pantherophis_spiloides.pdf",
+        "大学"
+      ],
+      [
+        "Gray Ratsnake（伊利诺伊自然历史调查所）",
+        "https://herpetology.inhs.illinois.edu/resources/species-lists/ilspecies/gray-ratsnake/",
+        "科研机构"
+      ],
+      [
+        "Gray rat snake（密歇根州立大学密歇根自然特征清单）",
+        "https://mnfi.anr.msu.edu/species/description/11503",
+        "大学"
+      ],
+      [
+        "Gray Ratsnake（安大略省政府）",
+        "https://www.ontario.ca/page/gray-ratsnake",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3735",
+    "aid": "FIS-115",
+    "sys": "繁殖",
+    "f": "背鳍上的“假卵”",
+    "d": "繁殖期的雄性扇尾镖鲈第一背鳍每根鳍棘末端有金色的肉质小球。研究者提出这些小球是“卵的拟态”，能刺激雌鱼产卵。肯塔基大学的研究检验了这一假说：雌鱼更偏爱巢中已有卵的雄鱼，也更偏爱有“假卵”的雄鱼。",
+    "h": "假卵让雄鱼看起来像是“已有其他雌鱼认可”的好父亲。",
+    "m": "“雌鱼只看雄鱼的体色”——它们会看巢里有没有卵。",
+    "w": "资料不详",
+    "src": [
+      [
+        "fantail darter（伊利诺伊州自然资源部）",
+        "https://dnr.illinois.gov/education/wildaboutpages/wildaboutfishes/wafperch/waffantaildarter.html",
+        "政府机构"
+      ],
+      [
+        "Fantail Darter（亚拉巴马州保护与自然资源部）",
+        "https://outdooralabama.com/darters/fantail",
+        "政府机构"
+      ],
+      [
+        "Egg-mimicry as a mating strategy in the fantail darter（肯塔基大学，Knapp & Sargent）",
+        "https://scholars.uky.edu/en/publications/egg-mimicry-as-a-mating-strategy-in-the-fantail-darter-etheostoma/",
+        "论文"
+      ],
+      [
+        "Incipient second dorsal fin egg mimics in the spottail darter（Proc. Indiana Acad. Sci. 2004）",
+        "https://journals.indianapolis.iu.edu/index.php/ias/article/download/8538/8536/14709",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3736",
+    "aid": "FIS-115",
+    "sys": "繁殖",
+    "f": "倒着在石下产卵",
+    "d": "扇尾镖鲈在4—5月产卵。产卵时雄鱼和雌鱼都翻身倒转，把卵产在石头底面。伊利诺伊资料称，繁殖期雄鱼背鳍上的小球还用于清洁巢址和清理产下的卵。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "fantail darter（伊利诺伊州自然资源部）",
+        "https://dnr.illinois.gov/education/wildaboutpages/wildaboutfishes/wafperch/waffantaildarter.html",
+        "政府机构"
+      ],
+      [
+        "fantail darter 特征（伊利诺伊州自然资源部）",
+        "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/education/cdindex/fantaildarter.pdf",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3737",
+    "aid": "FIS-115",
+    "sys": "皮肤与体色",
+    "f": "扇形的尾",
+    "d": "扇尾镖鲈体长约4—8厘米，绿褐色或褐色，胸鳍基部上方有一枚大黑鳞。它的下颌突出于上颌，头部无鳞，第一背鳍比第二背鳍矮得多。繁殖期雄鱼呈深绿褐色，尾鳍有黑色横纹、第二背鳍有深色斑点。尾鳍圆形，常有数条深色竖纹。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "fantail darter 特征（伊利诺伊州自然资源部）",
+        "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/education/cdindex/fantaildarter.pdf",
+        "政府机构"
+      ],
+      [
+        "Fantail Darter（亚拉巴马州保护与自然资源部）",
+        "https://outdooralabama.com/darters/fantail",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3738",
+    "aid": "FIS-115",
+    "sys": "生存",
+    "f": "急流石底的居民",
+    "d": "扇尾镖鲈生活在溪流和小河中流速快、多石的浅滩底部，通常在浅水中。它广泛分布于密西西比河上游流域和五大湖区，南至亚拉巴马；它容易与条尾镖鲈混淆，后者的鳍棘较短、末端小球较小，且小球下方有明显的深色带。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "fantail darter（伊利诺伊州自然资源部）",
+        "https://dnr.illinois.gov/education/wildaboutpages/wildaboutfishes/wafperch/waffantaildarter.html",
+        "政府机构"
+      ],
+      [
+        "Fantail Darter（亚拉巴马州保护与自然资源部）",
+        "https://outdooralabama.com/darters/fantail",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3739",
+    "aid": "AMP-115",
+    "sys": "代谢",
+    "f": "两种蝌蚪：杂食型与肉食型",
+    "d": "平原锄足蟾的蝌蚪有杂食型和肉食型两种形态，可在同一水塘中共存。在艾奥瓦西部被淹的大豆和玉米田里，研究者发现肉食型蝌蚪吻更长、喙更大（上喙有尖突、下喙有缺刻），肠更短、盘绕更少，以丰年虾为食。肉食型可能长出由增大的颌肌驱动的大型喙状颌，还会吃其他蝌蚪，包括同类。",
+    "h": "肉食型发育更快，能在水塘干涸前完成变态。",
+    "m": "“同一窝蝌蚪都长一个样”——锄足蟾蝌蚪可分成两种形态。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Carnivorous spadefoot tadpoles and fairy shrimp in western Iowa（Journal of the Iowa Academy of Science 1997）",
+        "https://scholarworks.uni.edu/jias/vol104/iss1/4",
+        "论文"
+      ],
+      [
+        "Spea bombifrons（美国国家物候网络）",
+        "https://mynpn.usanpn.org/npnapps/species/Spea/bombifrons",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3740",
+    "aid": "AMP-115",
+    "sys": "繁殖",
+    "f": "抢在水塘干涸前变态",
+    "d": "平原锄足蟾在临时水塘中繁殖。肉食型蝌蚪生长迅速，可能最早完成变态，这是一种优势。在同属的新墨西哥锄足蟾中，类似的多态性能提高在荒漠中的存活率，因为肉食型吃了丰年虾后发育更快，能在快速干涸的水塘中完成变态；这种机制是否同样适用于平原锄足蟾尚待验证。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Spea bombifrons（美国国家物候网络）",
+        "https://mynpn.usanpn.org/npnapps/species/Spea/bombifrons",
+        "科研机构"
+      ],
+      [
+        "Carnivorous spadefoot tadpoles and fairy shrimp in western Iowa（Journal of the Iowa Academy of Science 1997）",
+        "https://scholarworks.uni.edu/jias/vol104/iss1/4",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3741",
+    "aid": "AMP-115",
+    "sys": "运动",
+    "f": "后脚上的“铲子”",
+    "d": "平原锄足蟾每只后脚上有一枚坚硬的楔形“铲”，两眼之间稍前方有一个明显的硬质隆起。它白天躲藏，夜间捕食；在非常潮湿的夜晚也可能从地下出来。",
+    "h": "后脚的铲可能用于向后挖掘、钻入土中，为推测。",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Spea bombifrons（美国国家物候网络）",
+        "https://mynpn.usanpn.org/npnapps/species/Spea/bombifrons",
+        "科研机构"
+      ],
+      [
+        "Plains spadefoot（堪萨斯州立大学）",
+        "https://www.k-state.edu/herplab/amphibians/spadefoot.html",
+        "大学"
+      ],
+      [
+        "Plains Spadefoot（北达科他州渔猎局）",
+        "https://gf.nd.gov/wildlife/id/herps/plains-spadefoot",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3742",
+    "aid": "AMP-115",
+    "sys": "生存",
+    "f": "耕地与降水影响蝌蚪形态",
+    "d": "一项针对大平原季节性浅湖的研究分析了土地利用（耕地与草地）和年降水差异如何影响平原锄足蟾和新墨西哥锄足蟾蝌蚪形态的表达。它分布广泛的大平原可能是北美最脆弱的生态系统之一；北达科他州把它列为一级保护优先物种，在其北部分布区的大部分地方都较脆弱。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Ecological correlates of trophic polyphenism in spadefoot tadpoles inhabiting playas（美国地质调查局 ScienceBase）",
+        "https://sciencebase.gov/catalog/item/51cb6f55e4b0d298e543596e",
+        "政府机构"
+      ],
+      [
+        "Plains Spadefoot（北达科他州渔猎局）",
+        "https://gf.nd.gov/wildlife/id/herps/plains-spadefoot",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3743",
+    "aid": "INS-117",
+    "sys": "沟通",
+    "f": "超过110分贝的歌声",
+    "d": "雄性犬日蝉在夏季“三伏天”鸣唱以吸引雌蝉，其歌声是地球上最响亮的昆虫声音之一，近距离有时超过110分贝。它的鸣声像电锯的高频嗡鸣，持续约15秒。与周期蝉不同，它们不会大量同步齐鸣。",
+    "h": "响亮的歌声帮助雄蝉在广阔林地中吸引配偶。",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Annual cicadas enliven dog days with love song（伊利诺伊大学 WILL 环境年鉴）",
+        "https://will.illinois.edu/environmentalalmanac/program/annual-cicadas-enliven-dog-days-with-love-song",
+        "大学"
+      ],
+      [
+        "Cicada Basics（威斯康星大学麦迪逊分校）",
+        "https://cicadas.wisc.edu/cicada-basics",
+        "大学"
+      ],
+      [
+        "Dog-Day Cicadas（俄亥俄州立大学推广处）",
+        "https://bygl.osu.edu/node/1651",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3744",
+    "aid": "INS-117",
+    "sys": "繁殖",
+    "f": "“年年出现”却不是一年一代",
+    "d": "犬日蝉被称为“一年生蝉”，因为每年都能看到；但它的生命周期通常为2—5年，各世代重叠，羽化也不同步，因此每年都有一些个体出土。若虫孵化后落到地面钻入土中，靠吸食植物根部汁液生活数年，犬日蝉尤其喜欢栎树和松树的根。",
+    "h": "世代重叠让它每年都有成虫出现。",
+    "m": "“一年生蝉一年就完成一代”——它们其实要好几年。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Cicada Basics（威斯康星大学麦迪逊分校）",
+        "https://cicadas.wisc.edu/cicada-basics",
+        "大学"
+      ],
+      [
+        "Dog-day cicadas are still singing（罗格斯大学）",
+        "https://plant-pest-advisory.rutgers.edu/dog-day-cicadas-are-still-singing-but-cicada-killer-wasps-arent-fans",
+        "大学"
+      ],
+      [
+        "Dogday Cicada（威斯康星大学密尔沃基分校野外站）",
+        "https://uwm.edu/field-station/bug-of-the-week/dogday-cicada-family-cicadidae/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3745",
+    "aid": "INS-117",
+    "sys": "生存",
+    "f": "名字来自天狼星",
+    "d": "种加词 canicularis 源自拉丁语 canicula，指“犬星”天狼星；它的成虫出现在盛夏“三伏天”（dog days），通常从7月开始零星出现。它是美国东部和加拿大最常见的森林蝉，也已很好地适应了城郊生活。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Dog-Day Cicadas（俄亥俄州立大学推广处）",
+        "https://bygl.osu.edu/node/1651",
+        "大学"
+      ],
+      [
+        "Annual cicadas enliven dog days with love song（伊利诺伊大学 WILL 环境年鉴）",
+        "https://will.illinois.edu/environmentalalmanac/program/annual-cicadas-enliven-dog-days-with-love-song",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3746",
+    "aid": "INS-117",
+    "sys": "生存",
+    "f": "蝉杀手胡蜂的猎物",
+    "d": "犬日蝉的天敌之一是东部蝉杀手（一种大型胡蜂），它会捕捉犬日蝉。蝉的一生始于产在树枝切口中的卵，有些种类产在活枝上，有些产在枯枝上。在美国东部，一年生蝉现归入 Neotibicen 属，西部和墨西哥的则归入 Hadoa 属。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Dog-day cicadas are still singing（罗格斯大学）",
+        "https://plant-pest-advisory.rutgers.edu/dog-day-cicadas-are-still-singing-but-cicada-killer-wasps-arent-fans",
+        "大学"
+      ],
+      [
+        "Annual Cicadas（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/annual-cicadas",
+        "政府机构"
+      ],
+      [
+        "Dog-Day Cicadas（俄亥俄州立大学推广处）",
+        "https://bygl.osu.edu/node/1651",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3747",
+    "aid": "MOL-013",
+    "sys": "繁殖",
+    "f": "悬在黏液绳上的空中交配",
+    "d": "豹纹蛞蝓以“空中交配”闻名：一对蛞蝓从树枝或其他物体上沿一根黏液绳悬挂下来，身体和蓝白色的交接器相互缠绕，在交接器末端交换精子。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Limax maximus（卡内基自然历史博物馆）",
+        "https://carnegiemnh.org/mollusks/limax-maximus",
+        "博物馆"
+      ],
+      [
+        "Limax maximus Giant Gardenslug（犹他大学）",
+        "https://ants.biology.utah.edu/TESCBiota/mollusc/key/lim_max/lim_max.htm",
+        "大学"
+      ],
+      [
+        "Limax maximus（陆生蛞蝓数据库，Rollo & Wellington 1979 引述）",
+        "https://terrslugs.myspecies.info/taxonomy/term/1229/descriptions",
+        "科研机构"
+      ],
+      [
+        "Leopard slugs mate in the most beautifully bizarre way（The Conversation）",
+        "https://theconversation.com/leopard-slugs-mate-in-the-most-beautifully-bizarre-way-and-nobody-knows-why-128284",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3748",
+    "aid": "MOL-013",
+    "sys": "沟通",
+    "f": "绕圈舔舐的求偶",
+    "d": "豹纹蛞蝓是雌雄同体，求偶往往持续数小时，双方互相绕圈、舔舐。媒体报道称，交配结束后一只爬走，另一只跟上，一边爬一边吃掉黏液“秋千”。有观点认为，长长的黏液“秋千”可能是性选择过度发展的产物，表明双方对交配的投入，但为何如此仍无定论。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Leopard slugs mate in the most beautifully bizarre way（The Conversation）",
+        "https://theconversation.com/leopard-slugs-mate-in-the-most-beautifully-bizarre-way-and-nobody-knows-why-128284",
+        "媒体"
+      ],
+      [
+        "Leopard Slug factsheet（英国野生动物信息）",
+        "https://wildlifeinformation.co.uk/wp-content/uploads/2024/05/Leopard-Slug-factsheet.pdf",
+        "媒体"
+      ]
+    ],
+    "st": "待核实",
+    "note": "来源仅为媒体，待补充学术来源。",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3749",
+    "aid": "MOL-013",
+    "sys": "生存",
+    "f": "好斗的蛞蝓",
+    "d": "豹纹蛞蝓无论在野外还是实验室都是好斗的物种，尤其在高密度时，常会杀死并吃掉同种或其他种的蛞蝓。它夜间觅食，杂食性，吃真菌、腐烂植物和腐肉。",
+    "h": "资料不详",
+    "m": "“蛞蝓都很温和”——豹纹蛞蝓会吃其他蛞蝓。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Limax maximus（陆生蛞蝓数据库，Rollo & Wellington 1979 引述）",
+        "https://terrslugs.myspecies.info/taxonomy/term/1229/descriptions",
+        "科研机构"
+      ],
+      [
+        "Limax maximus Giant Gardenslug（犹他大学）",
+        "https://ants.biology.utah.edu/TESCBiota/mollusc/key/lim_max/lim_max.htm",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3750",
+    "aid": "MOL-013",
+    "sys": "皮肤与体色",
+    "f": "豹纹与外套膜",
+    "d": "豹纹蛞蝓体长10—20厘米，浅褐至灰色，身体有深色斑点和条纹，由此得名；外套膜覆盖背部前段。它通过外套膜侧面的呼吸孔呼吸，爬行时分泌无色带虹彩的黏液保护足部。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Limax maximus（卡内基自然历史博物馆，弗吉尼亚陆生蜗牛）",
+        "https://www.carnegiemnh.org/science/mollusks/VA_PDFs/Limax%20maximus%20Linnaeus,%201758.pdf",
+        "博物馆"
+      ],
+      [
+        "Leopard slugs（布法罗大学）",
+        "https://soil.evs.buffalo.edu/index.php/Leopard_slugs",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
   }
 ]

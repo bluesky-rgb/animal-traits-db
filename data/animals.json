@@ -26406,5 +26406,229 @@
       ]
     ],
     "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-223",
+    "cn": "山河狸",
+    "alias": "",
+    "en": "Mountain beaver",
+    "sci": "Aplodontia rufa",
+    "cls": "哺乳纲",
+    "ord": "啮齿目",
+    "fam": "山河狸科",
+    "range": "北美太平洋沿岸：从不列颠哥伦比亚西南部到加州北部，以及沙斯塔山至内华达西部",
+    "env": "次生林附近靠近河溪等水源、土壤深厚湿润的茂密灌丛和林间空地",
+    "size": "体长约27—30厘米，尾不到1厘米",
+    "life": "资料不详",
+    "diet": "蕨类、荨麻、山茱萸、悬钩子、柳兰和鲑莓等植物",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Mountain Beaver（美国国家公园管理局，雷斯岬）",
+        "https://www.nps.gov/pore/learn/nature/mountain_beaver.htm"
+      ],
+      [
+        "Aplodontia rufa（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Aplodontia_rufa"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-224",
+    "cn": "北方蝗鼠",
+    "alias": "",
+    "en": "Northern grasshopper mouse",
+    "sci": "Onychomys leucogaster",
+    "cls": "哺乳纲",
+    "ord": "啮齿目",
+    "fam": "仓鼠科",
+    "range": "北美西部：从加拿大西南部经美国西部至墨西哥西北部，东至明尼苏达西部和艾奥瓦",
+    "env": "干旱地区的短草草原、蒿草荒漠、沙丘和半干旱灌丛荒漠",
+    "size": "体长约9—13厘米，尾2.5—6厘米，体重约27—57克",
+    "life": "圈养可活4年以上",
+    "diet": "以昆虫为主的肉食性，也吃其他啮齿类，偶尔吃植物",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Onychomys leucogaster（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Onychomys_leucogaster"
+      ],
+      [
+        "Northern Grasshopper Mouse（亚利桑那州渔猎部）",
+        "https://azgfd.com/?p=12485"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AVE-117",
+    "cn": "黑嘴喜鹊",
+    "alias": "",
+    "en": "Black-billed magpie",
+    "sci": "Pica hudsonia",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "鸦科",
+    "range": "北美西半部",
+    "env": "西部的草甸、草地和蒿草平原，筑巢领地常沿溪流分布；也见于疏林、河岸灌丛、农田和郊区",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "杂食性，食物广泛",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Black-billed Magpie 生活史（康奈尔鸟类学实验室 All About Birds）",
+        "https://blog.allaboutbirds.org/guide/Black-billed_Magpie/lifehistory"
+      ],
+      [
+        "Pica hudsonia（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Pica_hudsonia"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "REP-117",
+    "cn": "灰锦蛇",
+    "alias": "学名异名 Elaphe spiloides",
+    "en": "Gray ratsnake",
+    "sci": "Pantherophis spiloides",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "游蛇科",
+    "range": "北美东部：阿巴拉契亚山脉与密西西比河之间，北至纽约西部和安大略南部，南至佛罗里达狭长地带和路易斯安那",
+    "env": "林地（松林和阔叶林）、田边、溪边、农场和郊区；常在柴堆、空心树、谷仓和旧房屋中",
+    "size": "成体约107—183厘米，最长可达257厘米",
+    "life": "资料不详",
+    "diet": "小型哺乳动物（尤其是啮齿类）、鸟和鸟卵",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Gray Ratsnake（印第安纳州自然资源部）",
+        "https://www.in.gov/dnr/fish-and-wildlife/wildlife-resources/animals/gray-ratsnake"
+      ],
+      [
+        "Pantherophis spiloides（密歇根州立大学密歇根自然特征清单）",
+        "https://mnfi.anr.msu.edu/abstracts/zoology/Pantherophis_spiloides.pdf"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "FIS-115",
+    "cn": "扇尾镖鲈",
+    "alias": "",
+    "en": "Fantail darter",
+    "sci": "Etheostoma flabellare",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲈形目",
+    "fam": "鲈科",
+    "range": "北美：密西西比河上游流域和五大湖区，南至亚拉巴马",
+    "env": "溪流和小河中流速快、多石的浅滩底部",
+    "size": "约4—8厘米",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "fantail darter（伊利诺伊州自然资源部）",
+        "https://dnr.illinois.gov/education/wildaboutpages/wildaboutfishes/wafperch/waffantaildarter.html"
+      ],
+      [
+        "Fantail Darter（亚拉巴马州保护与自然资源部）",
+        "https://outdooralabama.com/darters/fantail"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AMP-115",
+    "cn": "平原锄足蟾",
+    "alias": "学名异名 Scaphiopus bombifrons",
+    "en": "Plains spadefoot",
+    "sci": "Spea bombifrons",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "锄足蟾科",
+    "range": "从加拿大西南部经美国大平原至墨西哥北部",
+    "env": "沙质或砾质土壤的干草原和开阔泛滥平原，在临时水塘繁殖",
+    "size": "全长约3.8—5厘米",
+    "life": "资料不详",
+    "diet": "成体吃小型陆生节肢动物等无脊椎动物",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Plains Spadefoot（北达科他州渔猎局）",
+        "https://gf.nd.gov/wildlife/id/herps/plains-spadefoot"
+      ],
+      [
+        "Spea bombifrons（美国国家物候网络）",
+        "https://mynpn.usanpn.org/npnapps/species/Spea/bombifrons"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "INS-117",
+    "cn": "犬日蝉（暂译）",
+    "alias": "学名异名 Tibicen canicularis",
+    "en": "Dog-day cicada",
+    "sci": "Neotibicen canicularis",
+    "cls": "昆虫纲",
+    "ord": "半翅目",
+    "fam": "蝉科",
+    "range": "美国东部和加拿大",
+    "env": "森林，也已很好地适应了城郊环境",
+    "size": "资料不详",
+    "life": "若虫在地下生活多年",
+    "diet": "若虫吸食植物根部汁液，偏爱栎树和松树根",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Annual cicadas enliven dog days with love song（伊利诺伊大学 WILL 环境年鉴）",
+        "https://will.illinois.edu/environmentalalmanac/program/annual-cicadas-enliven-dog-days-with-love-song"
+      ],
+      [
+        "Dog-Day Cicadas（俄亥俄州立大学推广处）",
+        "https://bygl.osu.edu/node/1651"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "MOL-013",
+    "cn": "豹纹蛞蝓",
+    "alias": "",
+    "en": "Leopard slug",
+    "sci": "Limax maximus",
+    "cls": "腹足纲",
+    "ord": "柄眼目",
+    "fam": "蛞蝓科",
+    "range": "原产欧洲，已被引入世界许多国家",
+    "env": "花园、林地和营地周围等潮湿环境",
+    "size": "体长10—20厘米",
+    "life": "约2.5—3年",
+    "diet": "杂食，吃真菌、腐烂植物和腐肉",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详",
+    "src": [
+      [
+        "Limax maximus（卡内基自然历史博物馆，弗吉尼亚陆生蜗牛）",
+        "https://www.carnegiemnh.org/science/mollusks/VA_PDFs/Limax%20maximus%20Linnaeus,%201758.pdf"
+      ],
+      [
+        "Limax maximus Giant Gardenslug（犹他大学）",
+        "https://ants.biology.utah.edu/TESCBiota/mollusc/key/lim_max/lim_max.htm"
+      ]
+    ],
+    "upd": "2026-12-23"
   }
 ]

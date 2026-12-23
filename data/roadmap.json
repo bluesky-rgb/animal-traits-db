@@ -519,6 +519,10 @@
         [
           "第115批：新增 8 种（道格拉斯松鼠、白尾杰克兔、白喉带鹀、东部蠕蛇、斑杜父鱼、长尾北美螈、普通真螽斯、平口袋蚌），32 条特点",
           true
+        ],
+        [
+          "第116批：新增 8 种（山河狸、北方蝗鼠、黑嘴喜鹊、灰锦蛇、扇尾镖鲈、平原锄足蟾、犬日蝉、豹纹蛞蝓），32 条特点",
+          true
         ]
       ]
     },
@@ -592,7 +596,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 222,
+      "target": 224,
       "batch": 1,
       "candidates": [
         [
@@ -1482,6 +1486,14 @@
         [
           "白尾杰克兔",
           "Lepus townsendii"
+        ],
+        [
+          "山河狸",
+          "Aplodontia rufa"
+        ],
+        [
+          "北方蝗鼠",
+          "Onychomys leucogaster"
         ]
       ]
     },
@@ -1490,7 +1502,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 116,
+      "target": 117,
       "batch": 2,
       "candidates": [
         [
@@ -1952,6 +1964,10 @@
         [
           "白喉带鹀",
           "Zonotrichia albicollis"
+        ],
+        [
+          "黑嘴喜鹊",
+          "Pica hudsonia"
         ]
       ]
     },
@@ -1960,7 +1976,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 116,
+      "target": 117,
       "batch": 2,
       "candidates": [
         [
@@ -2422,6 +2438,10 @@
         [
           "东部蠕蛇",
           "Carphophis amoenus"
+        ],
+        [
+          "灰锦蛇",
+          "Pantherophis spiloides"
         ]
       ]
     },
@@ -2435,7 +2455,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 114,
+      "target": 115,
       "batch": 3,
       "candidates": [
         [
@@ -2893,6 +2913,10 @@
         [
           "斑杜父鱼",
           "Cottus bairdii"
+        ],
+        [
+          "扇尾镖鲈",
+          "Etheostoma flabellare"
         ]
       ]
     },
@@ -2901,7 +2925,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 113,
+      "target": 114,
       "batch": 3,
       "candidates": [
         [
@@ -3355,6 +3379,10 @@
         [
           "长尾北美螈（暂译）",
           "Eurycea longicauda"
+        ],
+        [
+          "平原锄足蟾",
+          "Spea bombifrons"
         ]
       ]
     },
@@ -3363,7 +3391,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 116,
+      "target": 117,
       "batch": 4,
       "candidates": [
         [
@@ -3829,6 +3857,10 @@
         [
           "普通真螽斯（暂译）",
           "Pterophylla camellifolia"
+        ],
+        [
+          "犬日蝉（暂译）",
+          "Neotibicen canicularis"
         ]
       ]
     },
@@ -3986,7 +4018,7 @@
         "多足水螅纲（暂译）",
         "游线虫纲（暂译）"
       ],
-      "target": 115,
+      "target": 116,
       "batch": 5,
       "candidates": [
         [
@@ -4444,6 +4476,10 @@
         [
           "平口袋蚌（暂译）",
           "Lampsilis cardium"
+        ],
+        [
+          "豹纹蛞蝓",
+          "Limax maximus"
         ]
       ]
     }
