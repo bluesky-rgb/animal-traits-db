@@ -511,6 +511,10 @@
         [
           "第113批：新增 8 种（美洲水鼩、新英格兰棉尾兔、歌带鹀、锦箱龟、江鳕、蓝斑钝口螈、寡妇蜻、普通水螅），32 条特点",
           true
+        ],
+        [
+          "第114批：新增 8 种（北美草甸田鼠、灰蓬毛蝠、东唧鹀、环颈蛇、斑纹小鲈、红色伪螈、日本弧丽金龟、北美医蛭），32 条特点",
+          true
         ]
       ]
     },
@@ -584,7 +588,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 218,
+      "target": 220,
       "batch": 1,
       "candidates": [
         [
@@ -1458,6 +1462,14 @@
         [
           "新英格兰棉尾兔",
           "Sylvilagus transitionalis"
+        ],
+        [
+          "北美草甸田鼠",
+          "Microtus pennsylvanicus"
+        ],
+        [
+          "灰蓬毛蝠",
+          "Lasiurus cinereus"
         ]
       ]
     },
@@ -1466,7 +1478,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 114,
+      "target": 115,
       "batch": 2,
       "candidates": [
         [
@@ -1920,6 +1932,10 @@
         [
           "歌带鹀",
           "Melospiza melodia"
+        ],
+        [
+          "东唧鹀",
+          "Pipilo erythrophthalmus"
         ]
       ]
     },
@@ -1928,7 +1944,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 114,
+      "target": 115,
       "batch": 2,
       "candidates": [
         [
@@ -2382,6 +2398,10 @@
         [
           "锦箱龟",
           "Terrapene ornata"
+        ],
+        [
+          "环颈蛇",
+          "Diadophis punctatus"
         ]
       ]
     },
@@ -2395,7 +2415,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 112,
+      "target": 113,
       "batch": 3,
       "candidates": [
         [
@@ -2845,6 +2865,10 @@
         [
           "江鳕",
           "Lota lota"
+        ],
+        [
+          "斑纹小鲈",
+          "Percina caprodes"
         ]
       ]
     },
@@ -2853,7 +2877,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 111,
+      "target": 112,
       "batch": 3,
       "candidates": [
         [
@@ -3299,6 +3323,10 @@
         [
           "蓝斑钝口螈",
           "Ambystoma laterale"
+        ],
+        [
+          "红色伪螈（暂译）",
+          "Pseudotriton ruber"
         ]
       ]
     },
@@ -3307,7 +3335,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 114,
+      "target": 115,
       "batch": 4,
       "candidates": [
         [
@@ -3765,6 +3793,10 @@
         [
           "寡妇蜻（暂译）",
           "Libellula luctuosa"
+        ],
+        [
+          "日本弧丽金龟",
+          "Popillia japonica"
         ]
       ]
     },
@@ -3922,7 +3954,7 @@
         "多足水螅纲（暂译）",
         "游线虫纲（暂译）"
       ],
-      "target": 113,
+      "target": 114,
       "batch": 5,
       "candidates": [
         [
@@ -4372,6 +4404,10 @@
         [
           "普通水螅",
           "Hydra vulgaris"
+        ],
+        [
+          "北美医蛭",
+          "Macrobdella decora"
         ]
       ]
     }

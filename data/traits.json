@@ -91753,5 +91753,960 @@
     "st": "已核实",
     "note": "",
     "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3655",
+    "aid": "MAM-219",
+    "sys": "繁殖",
+    "f": "繁殖力惊人",
+    "d": "草原田鼠是繁殖力极强的小型哺乳动物：缅因州资料称它每年最多产8窝、每窝4—5只；幼崽出生时只有2—3克，4—5周就能性成熟。只要食物充足，雌鼠一年中任何月份都能产仔，春秋两季最多，冬季最少。但约90%的幼鼠活不到1岁。",
+    "h": "高繁殖率抵消了极高的被捕食率。",
+    "m": "“小老鼠能活好几年”——大多数草原田鼠活不到一岁。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Meadow Vole（缅因州内陆渔业与野生动物部）",
+        "https://www.maine.gov/IFW/fish-wildlife/wildlife/species-information/mammals/meadow-vole.html",
+        "政府机构"
+      ],
+      [
+        "Microtus pennsylvanicus（威斯康星大学史蒂文斯角分校）",
+        "https://www3.uwsp.edu/biology/VertebrateCollection/Pages/Vertebrates/Mammals%20of%20Wisconsin/Microtus%20pennsylvanicus/Microtus%20pennsylvanicus.aspx",
+        "大学"
+      ],
+      [
+        "Meadow Vole（纽约州立大学环境科学与林业学院）",
+        "https://www.esf.edu/aec/adks/mammals/meadow_vole.php",
+        "大学"
+      ],
+      [
+        "meadow vole（大英百科全书）",
+        "https://eb.com/animal/meadow-vole",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3656",
+    "aid": "MAM-219",
+    "sys": "运动",
+    "f": "草丛中的“高速公路”",
+    "d": "草原田鼠剪断小植物的茎来取食或够到种穗，由此形成宽2.5—5厘米的迷宫般通道，地表通道和地下隧道可布满一片区域。阿拉斯加资料称，田鼠以几只到300只的小群落生活在草甸中，通道纵横交错，常能看到剪下的草段。它用干草筑直径15—20厘米的球形巢，秋季把种子和块茎储存在地下作为冬粮。",
+    "h": "通道网络让它在草下安全觅食和移动。",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Meadow Vole（纽约州立大学环境科学与林业学院）",
+        "https://www.esf.edu/aec/adks/mammals/meadow_vole.php",
+        "大学"
+      ],
+      [
+        "Meadow Vole（阿拉斯加州渔猎部）",
+        "https://www.adfg.alaska.gov/index.cfm?adfg=meadowvole.main",
+        "政府机构"
+      ],
+      [
+        "Meadow vole（弗吉尼亚州野生动物资源部）",
+        "https://dwr.virginia.gov/?p=6283",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3657",
+    "aid": "MAM-219",
+    "sys": "代谢",
+    "f": "4.8小时的活动节律",
+    "d": "草原田鼠昼夜都可能活动，但以约4.8小时为周期，任何时刻约有一半个体处于活动状态。它不冬眠，全年活动，春秋最活跃。阿拉斯加资料还指出，它会吃肉，并有同类相食的现象，尤其是吃新生幼崽。",
+    "h": "短周期活动有助于满足高代谢的能量需求，为推测。",
+    "m": "“田鼠只在夜里活动”——它全天分段活动。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Microtus pennsylvanicus（威斯康星大学史蒂文斯角分校）",
+        "https://www3.uwsp.edu/biology/VertebrateCollection/Pages/Vertebrates/Mammals%20of%20Wisconsin/Microtus%20pennsylvanicus/Microtus%20pennsylvanicus.aspx",
+        "大学"
+      ],
+      [
+        "Meadow Voles（爱达荷大学推广处）",
+        "https://www.uidaho.edu/extension/food/ipm/ag-pests/meadow-voles",
+        "大学"
+      ],
+      [
+        "Meadow Vole（阿拉斯加州渔猎部）",
+        "https://www.adfg.alaska.gov/index.cfm?adfg=meadowvole.main",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3658",
+    "aid": "MAM-219",
+    "sys": "生存",
+    "f": "数量周期性暴涨暴跌",
+    "d": "草原田鼠的种群数量呈周期性波动：弗吉尼亚资料称高峰间隔3—4年；爱达荷资料称小高峰约每4—6年、大暴发约每10—12年出现一次，但周期并不规则，暴发持续约一年后便崩溃。它是北美分布最广的田鼠，几乎是所有捕食者的重要猎物。",
+    "h": "大量田鼠支撑了猛禽、狐和鼬等捕食者的种群。",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Meadow vole（弗吉尼亚州野生动物资源部）",
+        "https://dwr.virginia.gov/?p=6283",
+        "政府机构"
+      ],
+      [
+        "Meadow Voles（爱达荷大学推广处）",
+        "https://www.uidaho.edu/extension/food/ipm/ag-pests/meadow-voles",
+        "大学"
+      ],
+      [
+        "Microtus pennsylvanicus（美国林务局火灾影响信息系统）",
+        "https://www.fs.usda.gov/database/feis/animals/mammal/mipe/all.html",
+        "政府机构"
+      ],
+      [
+        "Meadow Vole（缅因州内陆渔业与野生动物部）",
+        "https://www.maine.gov/IFW/fish-wildlife/wildlife/species-information/mammals/meadow-vole.html",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3659",
+    "aid": "MAM-220",
+    "sys": "皮肤与体色",
+    "f": "像结了霜的毛",
+    "d": "“Hoary”意为“结霜的”，指它褐灰色的毛尖端带白色，像覆了一层白霜；每根丝滑的毛基部深色、中段黄色、末端黑色并带白尖。它的翼膜橙褐色，尾膜毛很浓密。学名 Lasiurus cinereus 意为“毛尾、灰色”。佛罗里达资料称，它偶尔在树洞中栖息时，结霜般的外观能与树皮融为一体。",
+    "h": "斑驳的毛色帮助它在树上伪装。",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "ʻŌpeʻapeʻa, the Hawaiian Hoary Bat（夏威夷土地与自然资源部）",
+        "https://dlnr.hawaii.gov/wildlife/opeapea/",
+        "政府机构"
+      ],
+      [
+        "Lasiurus cinereus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Lasiurus_cinereus",
+        "大学"
+      ],
+      [
+        "Hoary Bat（美国国家公园管理局）",
+        "https://www.nps.gov/articles/000/hoarybat.htm",
+        "政府机构"
+      ],
+      [
+        "Hoary Bat（佛罗里达鱼类与野生动物保护委员会）",
+        "https://myfwc.com/wildlifehabitats/profiles/mammals/bats/hoary-bat/",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3660",
+    "aid": "MAM-220",
+    "sys": "生存",
+    "f": "独自挂在树叶间",
+    "d": "灰蓬毛蝠是独居的树栖蝙蝠，夏季白天独自挂在树叶间栖息，通常只有母亲和幼崽在一起；只在迁徙时例外。它活动高峰约在日落后5小时，在树冠上方、溪流和湖岸以及树木茂密的城区觅食。",
+    "h": "在树叶中独栖分散了被捕食的风险，为推测。",
+    "m": "“蝙蝠都住在洞里成群栖息”——灰蓬毛蝠独自挂在树叶间。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Hoary Bat（美国国家公园管理局）",
+        "https://www.nps.gov/articles/000/hoarybat.htm",
+        "政府机构"
+      ],
+      [
+        "Hoary Bat（得克萨斯州公园与野生动物部）",
+        "https://tpwd.texas.gov/huntwild/wild/species/hoary",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3661",
+    "aid": "MAM-220",
+    "sys": "运动",
+    "f": "成群迁徙",
+    "d": "灰蓬毛蝠平时独居，但在春秋繁殖和迁徙季节可以看到大群一起飞行；8月至10月秋季迁徙时，可能有数百只同行。它分布极广，从加拿大林木线南至危地马拉，并遍及南美。",
+    "h": "季节性迁徙让它避开北方寒冬。",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Hoary Bat（美国国家公园管理局）",
+        "https://www.nps.gov/articles/000/hoarybat.htm",
+        "政府机构"
+      ],
+      [
+        "Hoary Bat（得克萨斯州公园与野生动物部）",
+        "https://tpwd.texas.gov/huntwild/wild/species/hoary",
+        "政府机构"
+      ],
+      [
+        "灰蓬毛蝠分布（密歇根大学 BioKIDS）",
+        "https://www.biokids.umich.edu/critters/Lasiurus_cinereus/index.html",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3662",
+    "aid": "MAM-220",
+    "sys": "遗传",
+    "f": "夏威夷唯一的原生陆地哺乳动物",
+    "d": "夏威夷灰蓬毛蝠（亚种 L. c. semotus，夏威夷语 ʻŌpeʻapeʻa）是夏威夷唯一的原生陆地哺乳动物，分布于夏威夷各主要岛屿，被联邦和州列为濒危。夏威夷较早的种群通常呈栗褐色，已基本失去“结霜”外观。古代夏威夷人取名 ʻŌpeʻapeʻa，是因为它的翅膀让人联想到芋头茎上剩下的半片叶子。",
+    "h": "岛屿隔离让夏威夷种群发生了分化。",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Hawaiian Hoary Bat（美国国家公园管理局 IRMA）",
+        "https://irma.nps.gov/Datastore/DownloadFile/575228",
+        "政府机构"
+      ],
+      [
+        "Hawaii SWAP 2025: Hawaiian hoary bat（夏威夷土地与自然资源部）",
+        "https://dlnr.hawaii.gov/wildlife/files/2026/04/2025-SWAP-Fact-Sheets-Terrestrial-Mammal.pdf",
+        "政府机构"
+      ],
+      [
+        "Hawaiian Hoary Bat（美国鱼类及野生动物管理局）",
+        "https://www.fws.gov/node/34950",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3663",
+    "aid": "AVE-115",
+    "sys": "代谢",
+    "f": "双脚向后刨落叶",
+    "d": "东唧鹀以独特的双脚向后跳跃动作刨开落叶，然后冲向翻出的食物。它通常在落叶层中翻找或在茂密灌丛中穿行，总是跳着前进，动作从容，给自己充分时间发现食物。人们常能循着它在枯叶中觅食的声响找到这种隐秘的鸟。",
+    "h": "刨开落叶能找到地表下的种子和昆虫。",
+    "m": "资料不详",
+    "w": "双脚同时后刨，翻动面积更大。",
+    "src": [
+      [
+        "Eastern Towhee 生活史（康奈尔鸟类学实验室 All About Birds）",
+        "https://blog.allaboutbirds.org/guide/Eastern_Towhee/lifehistory",
+        "大学"
+      ],
+      [
+        "Eastern Towhee 行为（康奈尔鸟类学实验室）",
+        "https://www.allaboutbirds.org/guide/Eastern_Towhee/credits",
+        "大学"
+      ],
+      [
+        "Eastern Towhee 叫声（田纳西州野生动物资源局）",
+        "https://www.tn.gov/twra/wildlife/birds/grassland-and-shrub-birds/eastern-towhee.html",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3664",
+    "aid": "AVE-115",
+    "sys": "沟通",
+    "f": "“喝你的茶”",
+    "d": "东唧鹀的歌声常被描述为“drink-your-tea”（喝你的茶）：两个哨音后接一段更高的颤音；鸣叫声则是响亮的“che-wink”或“tow-whee”，它的英文名正来自叫声。它的俗名还有“chewink”“joree”等。初学观鸟者最先学会的鸟鸣之一就是它的歌。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Eastern Towhee（田纳西州野生动物资源局）",
+        "https://www.tn.gov/content/tn/twra/wildlife/birds/grassland-and-shrub-birds/eastern-towhee.html",
+        "政府机构"
+      ],
+      [
+        "Eastern Towhee（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/eastern-towhee",
+        "政府机构"
+      ],
+      [
+        "Eastern Towhee（美国鸟类保护协会）",
+        "https://abcbirds.org/birds/eastern-towhee/",
+        "科研机构"
+      ],
+      [
+        "Eastern Towhee 叫声（田纳西州野生动物资源局）",
+        "https://www.tn.gov/twra/wildlife/birds/grassland-and-shrub-birds/eastern-towhee.html",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3665",
+    "aid": "AVE-115",
+    "sys": "沟通",
+    "f": "闪动白色尾角",
+    "d": "东唧鹀的尾巴外角有大块白斑，它会对其他唧鹀或在受惊时抖动、闪示这些白斑；雄鸟也通过闪示翅膀和尾巴上的白斑向配偶求偶。雌鸟初次进入雄鸟领地时，雄鸟会把她赶走，几天后逐渐容忍，继而殷勤地处处跟随。雄鸟黑色，雌鸟则为浓褐色。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Eastern Towhee 生活史（康奈尔鸟类学实验室 All About Birds）",
+        "https://blog.allaboutbirds.org/guide/Eastern_Towhee/lifehistory",
+        "大学"
+      ],
+      [
+        "Eastern Towhee（田纳西州野生动物资源局）",
+        "https://www.tn.gov/content/tn/twra/wildlife/birds/grassland-and-shrub-birds/eastern-towhee.html",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3666",
+    "aid": "AVE-115",
+    "sys": "生存",
+    "f": "50年减少过半",
+    "d": "根据北美繁殖鸟类调查，东唧鹀在1966—2019年间每年约减少1.4%，累计下降约53%；2025年《鸟类现状报告》把它列为“橙色警报临界物种”，意为50年内损失超过一半且下降在加速。田纳西资料认为，下降与自然森林演替、更“干净”的耕作方式和城市开发有关；它在地面筑巢，也易被户外家猫捕食。",
+    "h": "依赖灌丛的物种随灌丛减少而衰退。",
+    "m": "“常见鸟不会减少”——东唧鹀已减少过半。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Eastern Towhee 行为（康奈尔鸟类学实验室）",
+        "https://www.allaboutbirds.org/guide/Eastern_Towhee/credits",
+        "大学"
+      ],
+      [
+        "Eastern Towhee 生活史（康奈尔鸟类学实验室 All About Birds）",
+        "https://blog.allaboutbirds.org/guide/Eastern_Towhee/lifehistory",
+        "大学"
+      ],
+      [
+        "Eastern Towhee（田纳西州野生动物资源局）",
+        "https://www.tn.gov/content/tn/twra/wildlife/birds/grassland-and-shrub-birds/eastern-towhee.html",
+        "政府机构"
+      ],
+      [
+        "Eastern Towhee 威胁（美国鸟类保护协会）",
+        "https://abcbirds.org/bird/eastern-towhee/",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3667",
+    "aid": "REP-115",
+    "sys": "防御",
+    "f": "卷尾亮出红肚皮",
+    "d": "环颈蛇受到威胁时会把尾巴紧紧卷成螺旋，露出鲜红的腹面，同时把头藏在身体下面。国家公园管理局资料认为，这可能让捕食者以为它有毒不能吃，从而减少被捕食；密苏里资料则认为，这能把注意力从头部引开。它很少咬人。",
+    "h": "鲜艳的颜色把攻击引向尾部而非头部。",
+    "m": "“红色的蛇都很危险”——环颈蛇是用红色“虚张声势”。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Ring-necked Snake（美国国家公园管理局，宝石洞）",
+        "https://www.nps.gov/JECA/learn/nature/ring-necked-snake.htm",
+        "政府机构"
+      ],
+      [
+        "Prairie Ring-Necked Snake（密苏里州保护局）",
+        "https://mdc.mo.gov/index%2Ephp/discover-nature/field-guide/prairie-ring-necked-snake",
+        "政府机构"
+      ],
+      [
+        "Diadophis punctatus（生命百科全书）",
+        "https://eol.org/pages/815710/articles",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3668",
+    "aid": "REP-115",
+    "sys": "皮肤与体色",
+    "f": "颈部的彩色环",
+    "d": "环颈蛇体型小而细长，背部为单一的深灰、橄榄或黑色，颈部有一圈黄色或橙色的环，后缘常镶黑边。它的腹部亮黄、橙或红色，中央有一排黑色半月形斑点；尾部下方通常为鲜红色。在佛罗里达群岛下部，有些个体完全没有颈环。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Ring-necked Snake（佛罗里达自然历史博物馆）",
+        "https://www.floridamuseum.ufl.edu/florida-snake-id/snake/ring-necked-snake/",
+        "博物馆"
+      ],
+      [
+        "Prairie Ring-Necked Snake 习性（密苏里州保护局）",
+        "https://mdc.mo.gov/node/219276",
+        "政府机构"
+      ],
+      [
+        "Prairie Ring-Necked Snake（密苏里州保护局）",
+        "https://mdc.mo.gov/index%2Ephp/discover-nature/field-guide/prairie-ring-necked-snake",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3669",
+    "aid": "REP-115",
+    "sys": "代谢",
+    "f": "靠吃蚯蚓住进城镇",
+    "d": "环颈蛇靠气味寻找猎物，口腔后部有一对增大的牙齿帮助吞咽。在密苏里，蚯蚓可能几乎构成草原环颈蛇的全部食物，这种食性使它能生活在城镇和小城市附近；在某些地方，它是当地最常见的蛇。生命百科全书称，密歇根的东部环颈蛇几乎只吃红背无肺螈。",
+    "h": "以蚯蚓为食让它能适应人类居住区。",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Prairie Ring-Necked Snake 习性（密苏里州保护局）",
+        "https://mdc.mo.gov/node/219276",
+        "政府机构"
+      ],
+      [
+        "Diadophis punctatus（生命百科全书）",
+        "https://eol.org/pages/815710/articles",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3670",
+    "aid": "REP-115",
+    "sys": "遗传",
+    "f": "12个亚种",
+    "d": "环颈蛇在体色和体型上随地理分布变化很大，共有12个亚种或地理族；例如密苏里有两个亚种，交界区的个体可能兼具两者特征。在佛罗里达，半岛种群尾下多为鲜红色，而狭长地带种群则为黄色。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Prairie Ring-Necked Snake（密苏里州保护局）",
+        "https://mdc.mo.gov/index%2Ephp/discover-nature/field-guide/prairie-ring-necked-snake",
+        "政府机构"
+      ],
+      [
+        "Ring-necked Snake（佛罗里达自然历史博物馆）",
+        "https://www.floridamuseum.ufl.edu/florida-snake-id/snake/ring-necked-snake/",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3671",
+    "aid": "FIS-113",
+    "sys": "代谢",
+    "f": "用鼻子翻石头",
+    "d": "斑纹小鲈的头和吻呈独特的圆锥形，吻部突出在嘴的上方。它用这个锥形吻翻动石头和沙子，寻找藏在下面的小型甲壳类、水生昆虫幼虫、螺和小螯虾，这在镖鲈中独树一帜。",
+    "h": "锥形吻是翻石觅食的“撬棍”。",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Percina caprodes（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Percina_caprodes",
+        "大学"
+      ],
+      [
+        "Logperch（美国国家物候网络）",
+        "https://mynpn.usanpn.org/npnapps/species/Percina/caprodes",
+        "科研机构"
+      ],
+      [
+        "Logperch（伊利诺伊州自然资源部）",
+        "https://dnr.illinois.gov/education/wildaboutpages/wildaboutfishes/wafperch/waflogperch.html",
+        "政府机构"
+      ],
+      [
+        "Logperch（密苏里州保护局）",
+        "https://mdc.mo.gov/index%2Ephp/discover-nature/field-guide/logperch",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3672",
+    "aid": "FIS-113",
+    "sys": "皮肤与体色",
+    "f": "老虎般的条纹",
+    "d": "斑纹小鲈有独特的虎纹：淡黄色底色上有15—20条狭窄的深色竖条纹，长短交替，一条只延伸到侧线附近，下一条几乎延伸到腹部；条纹越过背部与另一侧相连。眼下通常有一道暗纹，尾鳍基部有一个小黑点。它是密苏里体型最大的镖鲈。",
+    "h": "条纹在砂砾底上起伪装作用。",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Percina caprodes（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Percina_caprodes",
+        "大学"
+      ],
+      [
+        "Logperch 描述（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/logperch",
+        "政府机构"
+      ],
+      [
+        "Logperch（美国国家物候网络）",
+        "https://mynpn.usanpn.org/npnapps/species/Percina/caprodes",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3673",
+    "aid": "FIS-113",
+    "sys": "繁殖",
+    "f": "雄鱼群中的“选婿”",
+    "d": "繁殖时，大量雄鱼聚集在浅滩的砾石或沙底上，雄鱼不建立领地，而是在整个产卵场中游动；雌鱼在附近较深的水中聚集，准备好时才游入雄鱼群中。她只与一条雄鱼交配，两者部分埋入底泥中产卵受精。卵约5—8天孵化，孵出的幼鱼外形与成鱼很像。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Logperch（伊利诺伊州自然资源部）",
+        "https://dnr.illinois.gov/education/wildaboutpages/wildaboutfishes/wafperch/waflogperch.html",
+        "政府机构"
+      ],
+      [
+        "Logperch（密苏里州保护局）",
+        "https://mdc.mo.gov/index%2Ephp/discover-nature/field-guide/logperch",
+        "政府机构"
+      ],
+      [
+        "Percina caprodes（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Percina_caprodes",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3674",
+    "aid": "FIS-113",
+    "sys": "生存",
+    "f": "不穿婚装的镖鲈",
+    "d": "与许多镖鲈（尤其是 Etheostoma 属）不同，雄性斑纹小鲈繁殖期不会长出鲜艳的婚姻色，雌雄外形相似；伊利诺伊资料称雄鱼第一背鳍基部有一条橙色带。它是密苏里少数能在水库中存续的镖鲈之一，通常寿命3—4年，约2岁性成熟。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "斑纹小鲈生长（密歇根大学 BioKIDS）",
+        "https://biokids.umich.edu/critters/Percina_caprodes/",
+        "大学"
+      ],
+      [
+        "Logperch（伊利诺伊州自然资源部）",
+        "https://dnr.illinois.gov/education/wildaboutpages/wildaboutfishes/wafperch/waflogperch.html",
+        "政府机构"
+      ],
+      [
+        "Logperch 描述（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/logperch",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3675",
+    "aid": "AMP-113",
+    "sys": "防御",
+    "f": "红色警告与拟态",
+    "d": "红色伪螈受威胁时会把身体卷起，把头藏到尾基下面，同时抬起尾巴和后肢。它能分泌对捕食者有害的皮肤分泌物。资料认为，它可能与红东美螈的红色幼体期、春螈等一起构成缪勒拟态：几种不好吃的红色蝾螈互相“共享”警告色。",
+    "h": "共享警告色让捕食者更快学会回避。",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Red Salamander 防御（美国国家公园管理局）",
+        "https://home.nps.gov/chat/learn/nature/red-salamander.htm",
+        "政府机构"
+      ],
+      [
+        "Spring Salamander（美国国家公园管理局）",
+        "https://www.nps.gov/chat/learn/nature/spring-salamander.htm",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3676",
+    "aid": "AMP-113",
+    "sys": "皮肤与体色",
+    "f": "越老越暗",
+    "d": "红色伪螈身体粗壮，呈鲜红至橙红色，背部和体侧有许多不规则黑斑，眼睛为黄色或金色。幼体往往比成体更鲜艳；随着年龄增长，颜色变暗、斑点可能连成一片，使它看起来呈紫褐色。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Red Salamander（美国国家公园管理局，查特胡奇河）",
+        "https://www.nps.gov/chat/learn/nature/red-salamander.htm",
+        "政府机构"
+      ],
+      [
+        "Red Salamander（戴维森学院，北卡罗来纳两栖爬行动物）",
+        "https://bio.davidson.edu/herpcons/herps_of_NC/salamanders/Pserub/Pse_rub.html",
+        "大学"
+      ],
+      [
+        "Red Salamander（田纳西州野生动物资源局）",
+        "https://tn.gov/twra/wildlife/amphibians/salamanders/red-salamander.html",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3677",
+    "aid": "AMP-113",
+    "sys": "生存",
+    "f": "靠眼睛颜色区分",
+    "d": "红色伪螈很难与泥伪螈区分，两者分布重叠。主要区别在眼睛和吻部：红色伪螈的眼睛是金黄色、吻部稍长；泥伪螈眼睛褐色、吻较短而钝，斑点也较少较圆。小幼体与泥伪螈和春螈的幼体极难区分。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Pseudotriton ruber（AmphibiaWeb，加州大学伯克利分校）",
+        "https://amphibiaweb.org/species/4198",
+        "大学"
+      ],
+      [
+        "Red Salamander 描述（戴维森学院）",
+        "https://bio.davidson.edu/herpcons/herps_of_NC/salamanders/Pserub/Pse_rub.html",
+        "大学"
+      ],
+      [
+        "Red Salamander（田纳西州野生动物资源局）",
+        "https://tn.gov/twra/wildlife/amphibians/salamanders/red-salamander.html",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3678",
+    "aid": "AMP-113",
+    "sys": "繁殖",
+    "f": "秋冬在水中产卵",
+    "d": "红色伪螈在秋季于小溪中繁殖，深秋或初冬把卵产在水下，雌螈可能一直守着卵直到几个月后孵化。幼体适应溪流生活，可以长得很大；变态后的幼螈期较短，通常不到一年，新变态的幼螈几个月内就形成成体的斑纹。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Red Salamander（田纳西州野生动物资源局）",
+        "https://tn.gov/twra/wildlife/amphibians/salamanders/red-salamander.html",
+        "政府机构"
+      ],
+      [
+        "Red Salamander（戴维森学院，北卡罗来纳两栖爬行动物）",
+        "https://bio.davidson.edu/herpcons/herps_of_NC/salamanders/Pserub/Pse_rub.html",
+        "大学"
+      ],
+      [
+        "Red Salamander（美国国家公园管理局，查特胡奇河）",
+        "https://www.nps.gov/chat/learn/nature/red-salamander.htm",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3679",
+    "aid": "INS-115",
+    "sys": "代谢",
+    "f": "把叶子啃成“骨架”",
+    "d": "日本弧丽金龟成虫取食300多种植物，咬食叶脉之间的组织，只留下叶脉，把叶片“骨架化”；它们也啃食花和果实。成虫喜群聚，数量多时能迅速吃光一株植物的叶子。幼虫（蛴螬）则取食草坪草的根。",
+    "h": "广食性让它能在新地区迅速立足。",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "The Japanese beetle（康涅狄格农业试验站）",
+        "https://portal.ct.gov/CAES/Fact-Sheets/Entomology/The-Japanese-beetle-Popillia-japonica-Newman-Scarabaeidae-Coleoptera",
+        "政府机构"
+      ],
+      [
+        "Japanese Beetle（马萨诸塞大学阿默斯特分校）",
+        "https://www.umass.edu/agriculture-food-environment/landscape/fact-sheets/japanese-beetle",
+        "大学"
+      ],
+      [
+        "Japanese Beetle（普渡大学）",
+        "https://ag.purdue.edu/reportinvasive/species/japanese-beetle",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3680",
+    "aid": "INS-115",
+    "sys": "生存",
+    "f": "1916年从新泽西开始的入侵",
+    "d": "日本弧丽金龟原产日本本州，1916年首次在美国新泽西南部的苗圃中被发现，很可能是随苗木根部的土壤传入。它在日本并不是严重害虫，因为那里适合其繁殖的大片草地较少，天敌也能控制其数量；而在美国，它已在41个州全部或部分定殖，并入侵欧洲。",
+    "h": "缺少天敌和大片草坪让它在美国大暴发。",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Japanese beetle, Popillia japonica（加州大学河滨分校入侵物种研究中心）",
+        "https://cisr.ucr.edu/japanese-beetle-popillia-japonica",
+        "大学"
+      ],
+      [
+        "Japanese Beetle Pest Profile（加州食品农业部）",
+        "https://www.cdfa.ca.gov/plant/jb/pdfs/JBSacramentoCounty_PestProfile.pdf",
+        "政府机构"
+      ],
+      [
+        "The Japanese beetle（康涅狄格农业试验站）",
+        "https://portal.ct.gov/CAES/Fact-Sheets/Entomology/The-Japanese-beetle-Popillia-japonica-Newman-Scarabaeidae-Coleoptera",
+        "政府机构"
+      ],
+      [
+        "Japanese Beetle Pest Alert（俄勒冈州农业部）",
+        "https://oregon.gov/oda/Documents/Publications/IPPM/JBFactSheet.pdf",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3681",
+    "aid": "INS-115",
+    "sys": "皮肤与体色",
+    "f": "金属绿与铜色",
+    "d": "日本弧丽金龟成虫是宽椭圆形的甲虫，长约13毫米，头部和胸部为金属绿色，鞘翅为有光泽的铜褐色，体侧边缘有白色毛簇。幼虫为C形蛴螬，胸部有3对足。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Japanese Beetle（马萨诸塞大学阿默斯特分校）",
+        "https://www.umass.edu/agriculture-food-environment/landscape/fact-sheets/japanese-beetle",
+        "大学"
+      ],
+      [
+        "Japanese Beetle Pest Profile（加州食品农业部）",
+        "https://www.cdfa.ca.gov/plant/jb/pdfs/JBSacramentoCounty_PestProfile.pdf",
+        "政府机构"
+      ],
+      [
+        "Japanese Beetle（普渡大学）",
+        "https://ag.purdue.edu/reportinvasive/species/japanese-beetle",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3682",
+    "aid": "INS-115",
+    "sys": "繁殖",
+    "f": "一年一代，大半在地下",
+    "d": "日本弧丽金龟通常一年只有一代，生命的大部分时间在地下以幼虫形态度过；成虫从晚春到夏季出土。为防止它向西部扩散，俄勒冈州禁止从东部疫区运入未经认证的植物和土壤，并在成虫飞行季检查来自疫区的货运飞机。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Japanese beetle, Popillia japonica（加州大学河滨分校入侵物种研究中心）",
+        "https://cisr.ucr.edu/japanese-beetle-popillia-japonica",
+        "大学"
+      ],
+      [
+        "Japanese Beetle Pest Alert（俄勒冈州农业部）",
+        "https://oregon.gov/oda/Documents/Publications/IPPM/JBFactSheet.pdf",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3683",
+    "aid": "ANN-004",
+    "sys": "繁殖",
+    "f": "雌雄同体",
+    "d": "北美医蛭是雌雄同体，每个个体同时具有雄性和雌性生殖器官。马萨诸塞州资料指出，它腹面只有4个腺孔，生殖孔间隔4.5个体环；近缘的新英格兰医蛭则有24个交配腺、生殖孔间隔2.5个体环，可据此区分两者。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Macrobdella decora（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Macrobdella_decora/",
+        "大学"
+      ],
+      [
+        "New England Medicinal Leech（马萨诸塞州渔业与野生动物局）",
+        "https://www.mass.gov/info-details/new-england-medicinal-leech",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3684",
+    "aid": "ANN-004",
+    "sys": "代谢",
+    "f": "约65颗牙齿",
+    "d": "北美医蛭是吸血的蛭类，约有65颗牙齿。它属于“医蛭”类群，这一名称来自与欧洲医蛭相似的吸血习性；欧洲医蛭在18—19世纪被广泛用于医疗。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Macrobdella decora（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Macrobdella_decora/",
+        "大学"
+      ],
+      [
+        "New England Medicinal Leech（马萨诸塞州渔业与野生动物局）",
+        "https://www.mass.gov/info-details/new-england-medicinal-leech",
+        "政府机构"
+      ],
+      [
+        "Discovery in Smithsonian collection broadens understanding of rare North American leech（史密森学会）",
+        "https://insider.si.edu/?p=39485",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3685",
+    "aid": "ANN-004",
+    "sys": "运动",
+    "f": "肌肉较薄的医蛭",
+    "d": "北美医蛭依靠流体静力骨骼支撑身体并保持柔韧；与欧洲医蛭等其他医蛭相比，它的肌肉较薄。它和新英格兰医蛭的游泳行为曾被专门研究。它常躲在水下巨石等隐蔽的小生境中。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Macrobdella decora（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Macrobdella_decora/",
+        "大学"
+      ],
+      [
+        "Range extension for the New England medicinal leech（Proc. Calif. Acad. Sci. 2018）",
+        "https://blog.calacademy.org/sites/default/files/assets/ibss/departments/ichthyology/poly_2018_pcas_v64_lr.compressed.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3686",
+    "aid": "ANN-004",
+    "sys": "遗传",
+    "f": "被认错78年的标本",
+    "d": "北美医蛭是 Macrobdella 属中分布最广、最常见的种，2018年的资料称该属有4个有效种。1936年在新罕布什尔采集的几条蛭曾被鉴定为北美医蛭，78年后在史密森学会的重新检查中才被确认是罕见的新英格兰医蛭。2024年，史密森学会等机构的研究者为填补认识空白，对北美医蛭做了谱系地理分析。",
+    "h": "资料不详",
+    "m": "“标本鉴定一定可靠”——馆藏标本也可能被认错几十年。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Range extension for the New England medicinal leech（Proc. Calif. Acad. Sci. 2018）",
+        "https://blog.calacademy.org/sites/default/files/assets/ibss/departments/ichthyology/poly_2018_pcas_v64_lr.compressed.pdf",
+        "论文"
+      ],
+      [
+        "Discovery in Smithsonian collection broadens understanding of rare North American leech（史密森学会）",
+        "https://insider.si.edu/?p=39485",
+        "博物馆"
+      ],
+      [
+        "A phylogeographic analysis of the North American medicinal leech（Zoologica Scripta 2024，史密森学会）",
+        "https://repository.si.edu/items/d640f205-3a68-4958-874a-9974ce0dd8f8/full",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
   }
 ]

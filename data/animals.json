@@ -25958,5 +25958,229 @@
       ]
     ],
     "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-219",
+    "cn": "北美草甸田鼠",
+    "alias": "",
+    "en": "Meadow vole",
+    "sci": "Microtus pennsylvanicus",
+    "cls": "哺乳纲",
+    "ord": "啮齿目",
+    "fam": "仓鼠科",
+    "range": "北美分布最广的田鼠：从拉布拉多西至阿拉斯加，向南覆盖美国约一半地区",
+    "env": "草地，偏爱较潮湿、草被茂密的地方，也见于林地",
+    "size": "全长约160—190毫米，体重25—50克",
+    "life": "约90%活不到1岁，几乎没有个体能活过一年",
+    "diet": "以禾草、莎草、种子、块茎和根为主，偶尔吃昆虫",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Microtus pennsylvanicus（美国林务局火灾影响信息系统）",
+        "https://www.fs.usda.gov/database/feis/animals/mammal/mipe/all.html"
+      ],
+      [
+        "Meadow Vole（纽约州立大学环境科学与林业学院）",
+        "https://www.esf.edu/aec/adks/mammals/meadow_vole.php"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-220",
+    "cn": "灰蓬毛蝠",
+    "alias": "",
+    "en": "Hoary bat",
+    "sci": "Lasiurus cinereus",
+    "cls": "哺乳纲",
+    "ord": "翼手目",
+    "fam": "蝙蝠科",
+    "range": "从加拿大林木线南至危地马拉，并遍及南美；夏威夷有独立的亚种",
+    "env": "森林，在树叶间栖息",
+    "size": "体重20—35克，翼展34—41厘米",
+    "life": "资料不详",
+    "diet": "昆虫",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Hoary Bat（美国国家公园管理局）",
+        "https://www.nps.gov/articles/000/hoarybat.htm"
+      ],
+      [
+        "Hoary Bat（得克萨斯州公园与野生动物部）",
+        "https://tpwd.texas.gov/huntwild/wild/species/hoary"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AVE-115",
+    "cn": "东唧鹀",
+    "alias": "",
+    "en": "Eastern towhee",
+    "sci": "Pipilo erythrophthalmus",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "雀鹀科",
+    "range": "繁殖于美国东部，从加拿大南部至佛罗里达南部和墨西哥湾沿岸；冬季见于繁殖区东南部至得克萨斯南部",
+    "env": "林缘、荒废田地、灌丛和有茂密灌木与落叶层的庭院",
+    "size": "体长约19—20厘米，翼展约25厘米",
+    "life": "资料不详",
+    "diet": "在地面或低矮灌丛觅食种子、昆虫和果实",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Eastern Towhee 生活史（康奈尔鸟类学实验室 All About Birds）",
+        "https://blog.allaboutbirds.org/guide/Eastern_Towhee/lifehistory"
+      ],
+      [
+        "Eastern Towhee（田纳西州野生动物资源局）",
+        "https://www.tn.gov/content/tn/twra/wildlife/birds/grassland-and-shrub-birds/eastern-towhee.html"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "REP-115",
+    "cn": "环颈蛇",
+    "alias": "",
+    "en": "Ring-necked snake",
+    "sci": "Diadophis punctatus",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "游蛇科",
+    "range": "北美广泛分布",
+    "env": "多种生境，偏好有大量藏身处的地方，如草原、牧场、疏林、林缘和干燥石质林间空地",
+    "size": "成体约25—38厘米，偶尔可达71厘米；雌性较大",
+    "life": "资料不详",
+    "diet": "小型蝾螈、蜥蜴、蛙、蚯蚓和其他蛇类幼蛇；密苏里种群几乎全吃蚯蚓",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Prairie Ring-Necked Snake（密苏里州保护局）",
+        "https://mdc.mo.gov/node/219276"
+      ],
+      [
+        "Ring-necked Snake（佛罗里达自然历史博物馆）",
+        "https://www.floridamuseum.ufl.edu/florida-snake-id/snake/ring-necked-snake/"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "FIS-113",
+    "cn": "斑纹小鲈",
+    "alias": "",
+    "en": "Logperch",
+    "sci": "Percina caprodes",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲈形目",
+    "fam": "鲈科",
+    "range": "北美：北至圣劳伦斯河—五大湖、哈得孙湾和密西西比河流域，南至墨西哥湾水系",
+    "env": "河溪无淤泥的浅滩和深潭，水库的砾石岸边，偏爱流速较快的砂砾底",
+    "size": "常见10—15厘米，最大15—18厘米",
+    "life": "通常3—4年",
+    "diet": "底栖无脊椎动物，包括摇蚊幼虫、小螯虾、水生蠕虫、昆虫、甲壳类和螺",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Percina caprodes（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Percina_caprodes"
+      ],
+      [
+        "Logperch（密苏里州保护局）",
+        "https://mdc.mo.gov/index%2Ephp/discover-nature/field-guide/logperch"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AMP-113",
+    "cn": "红色伪螈（暂译）",
+    "alias": "",
+    "en": "Red salamander",
+    "sci": "Pseudotriton ruber",
+    "cls": "两栖纲",
+    "ord": "有尾目",
+    "fam": "无肺螈科",
+    "range": "美国东部特有",
+    "env": "泉、渗流区、沼泽、溪流源头等湿地，春夏常在附近高地的潮湿腐木下",
+    "size": "全长约9.6—18.2厘米",
+    "life": "资料不详",
+    "diet": "水生和陆生无脊椎动物，以及较小的蝾螈",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Red Salamander（美国国家公园管理局，查特胡奇河）",
+        "https://www.nps.gov/chat/learn/nature/red-salamander.htm"
+      ],
+      [
+        "Red Salamander（戴维森学院，北卡罗来纳两栖爬行动物）",
+        "https://bio.davidson.edu/herpcons/herps_of_NC/salamanders/Pserub/Pse_rub.html"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "INS-115",
+    "cn": "日本弧丽金龟",
+    "alias": "",
+    "en": "Japanese beetle",
+    "sci": "Popillia japonica",
+    "cls": "昆虫纲",
+    "ord": "鞘翅目",
+    "fam": "金龟科",
+    "range": "原产日本本州；1916年传入美国新泽西，现已在美国41个州全部或部分定殖，并入侵欧洲",
+    "env": "草坪、牧场、农田、果园和城市绿地",
+    "size": "体长约13—15毫米",
+    "life": "通常一年一代，大部分时间在地下度过",
+    "diet": "成虫取食300多种植物的叶、花和果实；幼虫取食草坪草的根",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Japanese Beetle（马萨诸塞大学阿默斯特分校）",
+        "https://www.umass.edu/agriculture-food-environment/landscape/fact-sheets/japanese-beetle"
+      ],
+      [
+        "Japanese beetle, Popillia japonica（加州大学河滨分校入侵物种研究中心）",
+        "https://cisr.ucr.edu/japanese-beetle-popillia-japonica"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "ANN-004",
+    "cn": "北美医蛭",
+    "alias": "",
+    "en": "North American medicinal leech",
+    "sci": "Macrobdella decora",
+    "cls": "环带纲（蛭亚纲）",
+    "ord": "无吻蛭目",
+    "fam": "大蛭科（暂译）",
+    "range": "美国、加拿大和墨西哥（落基山脉以东为主）",
+    "env": "河流、溪流、湖泊和沼泽，常躲在水下巨石等隐蔽处",
+    "size": "体长5—9厘米，体重1.5—4克",
+    "life": "资料不详",
+    "diet": "吸食脊椎动物血液",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Macrobdella decora（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Macrobdella_decora/"
+      ],
+      [
+        "New England Medicinal Leech（马萨诸塞州渔业与野生动物局）",
+        "https://www.mass.gov/info-details/new-england-medicinal-leech"
+      ]
+    ],
+    "upd": "2026-12-23"
   }
 ]
