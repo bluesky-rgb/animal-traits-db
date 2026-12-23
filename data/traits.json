@@ -86248,5 +86248,920 @@
     "st": "已核实",
     "note": "",
     "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3463",
+    "aid": "MAM-207",
+    "sys": "运动",
+    "f": "会游泳的兔子",
+    "d": "沼泽兔通常生活在水边，是游泳好手；它会主动横渡河流和溪流，这在得克萨斯的其他兔类中很少见。捕食者靠近时，它可能跳进水里游走，或潜到树根和岸边悬垂物下躲避。",
+    "h": "游泳让它能利用水域摆脱陆地捕食者。",
+    "m": "“兔子怕水”——沼泽兔善于游泳。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Swamp Rabbits（田纳西州野生动物资源局）",
+        "https://tn.gov/twra/wildlife/mammals/medium/swamp-rabbit.html",
+        "政府机构"
+      ],
+      [
+        "Swamp Rabbit（得克萨斯理工大学《得州哺乳动物》）",
+        "https://www.depts.ttu.edu/nsrl/mammals-of-texas-online-edition/Accounts_Lagomorpha/Sylvilagus_aquaticus.php",
+        "大学"
+      ],
+      [
+        "Swamp Rabbit（美国国家野生动物联合会）",
+        "https://nwf.org/Educational-Resources/Wildlife-Guide/Mammals/Swamp-Rabbit",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3464",
+    "aid": "MAM-207",
+    "sys": "生存",
+    "f": "最大的棉尾兔",
+    "d": "沼泽兔是棉尾兔属中体型最大的种类，头体长45—55厘米，但耳朵相对其他棉尾兔较小；它的毛粗短，背部为深褐、锈褐或黑色。它俗称“砍藤者”，是佐治亚州最大的兔子。",
+    "h": "较小的耳朵在湿热环境中的功能尚不清楚。",
+    "m": "“体型越大耳朵越长”——沼泽兔体大耳小。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Sylvilagus aquaticus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Sylvilagus_aquaticus",
+        "大学"
+      ],
+      [
+        "Sylvilagus aquaticus（Zenodo，《世界哺乳动物手册》条目）",
+        "https://doi.org/10.5281/zenodo.6625404",
+        "论文"
+      ],
+      [
+        "Swamp Rabbit（得克萨斯理工大学《得州哺乳动物》）",
+        "https://www.depts.ttu.edu/nsrl/mammals-of-texas-online-edition/Accounts_Lagomorpha/Sylvilagus_aquaticus.php",
+        "大学"
+      ],
+      [
+        "Rabbit fact sheet 2005（佐治亚州自然资源部）",
+        "https://dlg.usg.edu/record/dlg_ggpd_s-ga-bn200-pg2-bm1-b2005-br3-belec-p-btext",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3465",
+    "aid": "MAM-207",
+    "sys": "沟通",
+    "f": "跺脚表示威胁",
+    "d": "资料称，沼泽兔和其他棉尾兔一样，会用后脚跺地来表示攻击性。在雪覆盖时，分布区北缘的沼泽兔死亡率几乎增加一倍，主要因为积雪限制了它的藏身之处。",
+    "h": "跺脚是兔类常见的声音信号。",
+    "m": "“兔子不会发出信号”——它们会跺脚示威。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Sylvilagus aquaticus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Sylvilagus_aquaticus",
+        "大学"
+      ],
+      [
+        "Sylvilagus aquaticus（EOL，引自动物多样性网等）",
+        "https://eol.org/pages/970830/articles",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "积雪与死亡率的研究信息来自 EOL 转引。",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3466",
+    "aid": "MAM-207",
+    "sys": "生存",
+    "f": "随湿地消失而减少",
+    "d": "沼泽兔整体上被认为是安全的，在一些地区局部数量丰富，但在俄克拉何马和密苏里等州，由于湿地退化和丧失，它的分布正在迅速缩小。密苏里州将其列为需要保护关注的物种。",
+    "h": "湿地依赖型物种随湿地一起消失。",
+    "m": "“兔子到处都有”——沼泽兔依赖正在减少的湿地。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Swamp Rabbit（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/swamp-rabbit",
+        "政府机构"
+      ],
+      [
+        "Swamp Rabbit（美国国家野生动物联合会）",
+        "https://nwf.org/Educational-Resources/Wildlife-Guide/Mammals/Swamp-Rabbit",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3467",
+    "aid": "MAM-208",
+    "sys": "皮肤与体色",
+    "f": "名副其实的毛尾巴",
+    "d": "毛尾鼹的尾巴约3厘米长，粗而渐尖，基部略缢缩，覆盖着粗硬的褐黑色毛，与东部鼹几乎裸露的尾巴截然不同。它的毛呈黑或黑褐色，带紫褐色光泽；幼体的脚、尾和吻是深褐色，成年后变白。它的吻也比东部鼹平均短约9毫米。",
+    "h": "毛尾巴是识别它的关键特征。",
+    "m": "“鼹鼠的尾巴都是光秃的”——毛尾鼹的尾巴毛茸茸。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Hairy-tailed Mole（纽约州立大学环境科学与林业学院）",
+        "https://www.esf.edu/aec/adks/mammals/hairytailed_mole.php",
+        "大学"
+      ],
+      [
+        "Hairy-tailed mole（马里兰州自然资源部）",
+        "https://dnr.maryland.gov/wildlife/Pages/plants_wildlife/Hairy-tailed_mole.aspx",
+        "政府机构"
+      ],
+      [
+        "Parascalops breweri 范围与共用（动物多样性网）",
+        "https://animaldiversity.org/accounts/Parascalops_breweri",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3468",
+    "aid": "MAM-208",
+    "sys": "运动",
+    "f": "两层隧道系统",
+    "d": "毛尾鼹建造两套隧道：一套在地下10—20厘米、长15—24米，用于觅食，靠近地表觅食时会把土拱起形成鼹鼠垄；另一套更深，可达45厘米，用于休息、繁殖和冬季避寒。天冷时它会挖更深、更宽的隧道。它的前脚宽大近圆形，长着短而粗壮的爪。",
+    "h": "深浅两层隧道分别应对觅食和越冬需求。",
+    "m": "“鼹鼠只有一层隧道”——它有深浅两套系统。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Parascalops breweri（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/parascalops_breweri",
+        "大学"
+      ],
+      [
+        "Hairy-tailed Mole（纽约州立大学环境科学与林业学院）",
+        "https://www.esf.edu/aec/adks/mammals/hairytailed_mole.php",
+        "大学"
+      ],
+      [
+        "Hairy-tailed Mole 习性（纽约州立大学环境科学与林业学院）",
+        "https://www.esf.edu/aec/adks/mammals/hairytailed_mole.htm",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3469",
+    "aid": "MAM-208",
+    "sys": "感官",
+    "f": "靠触觉和嗅觉找食物",
+    "d": "毛尾鼹的眼睛极小，被毛覆盖，没有外耳；它依靠高度发达的触觉和嗅觉寻找猎物，有些猎物是在地面上捕到的。蚯蚓约占它食物的30%，其余是昆虫幼虫和其他无脊椎动物。它的隧道还会被白足鼠、北方短尾鼩、松田鼠和星鼻鼹等其他动物利用。",
+    "h": "视觉退化，其他感官补偿。",
+    "m": "“鼹鼠只在地下吃东西”——它有时也在地面觅食。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Hairy-tailed Mole 习性（纽约州立大学环境科学与林业学院）",
+        "https://www.esf.edu/aec/adks/mammals/hairytailed_mole.htm",
+        "大学"
+      ],
+      [
+        "Hairy-tailed Mole（纽约州立大学环境科学与林业学院）",
+        "https://www.esf.edu/aec/adks/mammals/hairytailed_mole.php",
+        "大学"
+      ],
+      [
+        "Parascalops breweri 范围与共用（动物多样性网）",
+        "https://animaldiversity.org/accounts/Parascalops_breweri",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3470",
+    "aid": "MAM-208",
+    "sys": "繁殖",
+    "f": "每年只生一窝",
+    "d": "毛尾鼹在3—4月繁殖，妊娠4—6周，每窝2—6只，平均4—5只。新生幼鼹眼盲、几乎无毛，经过一个月的快速生长后断奶。田纳西资料称，由于被捕食率低，鼹鼠每年只生一窝。它是田纳西州三种鼹中最小的，在该州被列为“需要管理”的物种。",
+    "h": "低被捕食率允许较低的繁殖速度。",
+    "m": "“小型哺乳动物都生很多窝”——毛尾鼹一年只生一窝。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Hairy-tailed Mole（田纳西州野生动物资源局）",
+        "https://www.tn.gov/content/tn/twra/wildlife/mammals/small/hairy-tailed-mole.html",
+        "政府机构"
+      ],
+      [
+        "Hairy-tailed Mole（弗吉尼亚州野生动物资源部）",
+        "https://dwr.virginia.gov/wildlife/information/hairy-tailed-mole/",
+        "政府机构"
+      ],
+      [
+        "Hairy-tailed Mole 描述（田纳西州）",
+        "https://www.tn.gov/twra/wildlife/mammals/small/hairy-tailed-mole.html",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3471",
+    "aid": "AVE-109",
+    "sys": "繁殖",
+    "f": "子女留在家里帮忙",
+    "d": "短嘴鸦是合作繁殖者：在纽约的研究中，子女会留在父母身边1—6年帮助抚养弟妹，80%的巢有帮手，家族规模可达15只，同时包括五个不同年份出生的子女；有的个体离开原家庭去帮助已经繁殖的兄弟姐妹。帮手会给孵卵的雌鸟喂食、喂养雏鸟、保卫领地和巢，并在家人觅食时站岗。",
+    "h": "合作繁殖在鸟类中很少见。",
+    "m": "“鸟长大就离家”——短嘴鸦的子女会留下帮忙多年。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Cornell crow study findings（康奈尔大学）",
+        "https://www.birds.cornell.edu/crows/hatchrep.html",
+        "大学"
+      ],
+      [
+        "Family Lives of the Uncommon American Crow（康奈尔大学 K. McGowan）",
+        "https://www.birds.cornell.edu/crows/planta.htm",
+        "大学"
+      ],
+      [
+        "Breeding biology of American Crows（Wilson Bulletin 1990）",
+        "https://sora.unm.edu/sites/default/files/journals/wilson/v102n04/p0615-p0622.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3472",
+    "aid": "AVE-109",
+    "sys": "沟通",
+    "f": "冬季数万只聚集夜栖",
+    "d": "短嘴鸦白天常以家族为单位活动，冬季则会聚集成巨大的夜栖群，有时多达数十万只。康奈尔大学的研究者曾在一个冬夜数到1200只乌鸦飞往伊萨卡的一个夜栖地。有些个体即使参加冬季夜栖，白天仍留在自己的领地。",
+    "h": "群栖可能有助于躲避捕食者和交流信息，为推测。",
+    "m": "“乌鸦总是单独活动”——冬季它们聚成巨大的群体。",
+    "w": "资料不详",
+    "src": [
+      [
+        "American Crow 生活史（康奈尔鸟类学实验室 All About Birds）",
+        "https://www.allaboutbirds.org/guide/American_Crow/life-history",
+        "大学"
+      ],
+      [
+        "Family Lives of the Uncommon American Crow（康奈尔大学 K. McGowan）",
+        "https://www.birds.cornell.edu/crows/planta.htm",
+        "大学"
+      ],
+      [
+        "短嘴鸦（密歇根大学 BioKIDS）",
+        "https://biokids.umich.edu/critters/Corvus_brachyrhynchos",
+        "大学"
+      ],
+      [
+        "American Crow（斯坦福大学鸟类）",
+        "https://web.stanford.edu/group/stanfordbirds/text/uspecies/American_Crow.html",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3473",
+    "aid": "AVE-109",
+    "sys": "神经",
+    "f": "聪明的解题者",
+    "d": "短嘴鸦常因聪明而受人赞赏：它们能合作、想办法解决问题，并能识别不寻常的食物来源。资料称它们会把软体动物从高处扔到石头上摔开外壳。它们还会合作骚扰或驱赶捕食者，这种行为称为“围攻”。",
+    "h": "灵活的行为让它们适应了包括城市在内的多种环境。",
+    "m": "“鸟脑袋很笨”——短嘴鸦善于解决问题。",
+    "w": "资料不详",
+    "src": [
+      [
+        "American Crow 生活史（康奈尔鸟类学实验室 All About Birds）",
+        "https://www.allaboutbirds.org/guide/American_Crow/life-history",
+        "大学"
+      ],
+      [
+        "American Crow（斯坦福大学鸟类）",
+        "https://web.stanford.edu/group/stanfordbirds/text/uspecies/American_Crow.html",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3474",
+    "aid": "AVE-109",
+    "sys": "繁殖",
+    "f": "雌性帮手更多",
+    "d": "对加州西部短嘴鸦的五年观察发现，其社会结构不同于大多数合作繁殖鸟类：繁殖密度异常高，留在家中的子女充当帮手，而且协助父母繁殖的雌性多于雄性。研究者认为，这种在扩散和帮助行为上的雌性偏向很不寻常。家族成员之间还经常互相理羽。",
+    "h": "不同地区的乌鸦社会结构存在差异。",
+    "m": "“合作繁殖的帮手大多是雄性”——这里的帮手雌性更多。",
+    "w": "资料不详",
+    "src": [
+      [
+        "西部短嘴鸦的社会结构（The Auk 1992，SORA 存档）",
+        "https://sora.unm.edu/sites/default/files/journals/auk/v109n03/p0609-p0619.pdf",
+        "论文"
+      ],
+      [
+        "短嘴鸦（密歇根大学 BioKIDS）",
+        "https://biokids.umich.edu/critters/Corvus_brachyrhynchos",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3475",
+    "aid": "REP-109",
+    "sys": "运动",
+    "f": "方形身体爬直树",
+    "d": "东部鼠蛇的身体横截面呈方形（下方两侧有棱角），而不像大多数蛇那样是圆柱形，这被认为是对攀爬的适应。它是爬树高手，与大多数蛇不同，它能在没有树枝的情况下直接爬上大树的笔直树干，有时住在离地很高的树洞中；马萨诸塞州资料称它甚至能爬上陡峭的悬崖。",
+    "h": "棱角能卡住树皮缝隙，提供抓力。",
+    "m": "“蛇只能在树枝间爬”——它能爬上光秃的树干。",
+    "w": "腹鳞两侧的棱角卡住树皮缝隙。",
+    "src": [
+      [
+        "Rat Snake（北卡罗来纳州野生动物资源委员会）",
+        "https://ncwildlife.gov/media/3303/open",
+        "政府机构"
+      ],
+      [
+        "Eastern Ratsnake 体形（康涅狄格州）",
+        "https://portal.ct.gov/deep/wildlife/fact-sheets/eastern-ratsnake",
+        "政府机构"
+      ],
+      [
+        "Learn about eastern ratsnakes（马萨诸塞州）",
+        "https://www.mass.gov/info-details/learn-about-eastern-ratsnakes",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3476",
+    "aid": "REP-109",
+    "sys": "防御",
+    "f": "僵住并扭成“之”字",
+    "d": "东部鼠蛇很害羞，遇到危险时常一动不动或悄悄溜走；受惊时它可能僵住，把身体扭成一连串弯折。有的成蛇会盘起身体，在枯叶中振动尾巴模仿响尾蛇的声音；被抓起时会释放难闻的麝香。几乎所有咬人事件都发生在蛇被故意骚扰时。",
+    "h": "多种防御策略层层递进。",
+    "m": "“蛇遇到人就攻击”——鼠蛇通常僵住或逃走。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Eastern Ratsnake（佛罗里达自然历史博物馆）",
+        "https://www.floridamuseum.ufl.edu/florida-snake-id/snake/eastern-ratsnake/",
+        "博物馆"
+      ],
+      [
+        "鼠蛇（密歇根大学 BioKIDS）",
+        "https://biokids.umich.edu/critters/Pantherophis_obsoletus/",
+        "大学"
+      ],
+      [
+        "Eastern Ratsnake（康涅狄格州能源与环境保护部）",
+        "https://portal.ct.gov/-/media/deep/wildlife/pdf_files/outreach/fact_sheets/easternratsnakepdf.pdf",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3477",
+    "aid": "REP-109",
+    "sys": "生存",
+    "f": "最常进入房屋的蛇",
+    "d": "由于善于攀爬又爱寻找隐蔽处，东部鼠蛇进入建筑物的频率比北卡罗来纳州任何其他蛇都高，在房屋里发现的大块蛇蜕常是它留下的。它常出现在旧谷仓或建筑周围，因为那里有大量啮齿类。它是康涅狄格州和马萨诸塞州最大的蛇，在马萨诸塞州被列为濒危物种。",
+    "h": "以鼠为食，自然被吸引到人类建筑附近。",
+    "m": "“蛇进屋是来伤人的”——它是来抓老鼠的。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Rat Snake（北卡罗来纳州野生动物资源委员会）",
+        "https://ncwildlife.gov/media/3303/open",
+        "政府机构"
+      ],
+      [
+        "Eastern Ratsnake 体形（康涅狄格州）",
+        "https://portal.ct.gov/deep/wildlife/fact-sheets/eastern-ratsnake",
+        "政府机构"
+      ],
+      [
+        "Eastern Ratsnake（马萨诸塞州渔业与野生动物局）",
+        "https://www.mass.gov/info-details/eastern-ratsnake",
+        "政府机构"
+      ],
+      [
+        "Learn about eastern ratsnakes（马萨诸塞州）",
+        "https://www.mass.gov/info-details/learn-about-eastern-ratsnakes",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3478",
+    "aid": "REP-109",
+    "sys": "生存",
+    "f": "受益于森林恢复",
+    "d": "东部鼠蛇栖息在有岩架和露头的崎岖林地及林边小草地中。康涅狄格州资料称，随着农业衰退、森林重新覆盖景观，该州的东部鼠蛇种群受益。它是主动出击的猎手，捕食花栗鼠、鼹、小鼠和大鼠等小型哺乳动物，以缠绕方式制服猎物。",
+    "h": "森林回归为它恢复了栖息地。",
+    "m": "“人类活动只会让蛇减少”——撂荒后的森林恢复有利于它。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Eastern Ratsnake 历史（康涅狄格州）",
+        "https://portal.ct.gov/deep/wildlife/fact-sheets/eastern-ratsnake?archived=true",
+        "政府机构"
+      ],
+      [
+        "Eastern Ratsnake（康涅狄格州能源与环境保护部）",
+        "https://portal.ct.gov/-/media/deep/wildlife/pdf_files/outreach/fact_sheets/easternratsnakepdf.pdf",
+        "政府机构"
+      ],
+      [
+        "Black Rat Snake（美国国家野生动物联合会）",
+        "https://nwf.org/Educational-Resources/Wildlife-Guide/Reptiles/Black-Rat-Snake",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3479",
+    "aid": "FIS-107",
+    "sys": "感官",
+    "f": "全身都是味蕾",
+    "d": "云斑鮰头上有8根深色触须（2根鼻须、2根上颌须、4根颏须），对触碰和化学刺激都很敏感。和其他鮰类一样，它没有鳞片，身体表面布满味蕾。资料称，它主要依靠敏锐的嗅觉寻找食物，从水底取食各种植物和动物。",
+    "h": "在浑浊的水底，化学感觉比视觉更可靠。",
+    "m": "“鱼只用嘴品尝”——鮰类全身都能“尝”味道。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Ameiurus nebulosus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Ameiurus_nebulosus",
+        "大学"
+      ],
+      [
+        "Bullheads（明尼苏达州自然资源部）",
+        "https://dnr.state.mn.us/minnaqua/speciesprofile/bullheads.html",
+        "政府机构"
+      ],
+      [
+        "Brown Bullhead（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/brown-bullhead",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3480",
+    "aid": "FIS-107",
+    "sys": "繁殖",
+    "f": "父母一起带鱼苗",
+    "d": "云斑鮰在繁殖季为一夫一妻制，在泥、沙或砾石中筑巢或利用洞穴，巢通常靠近原木或水草。双亲用鳍为胶质卵扇水，偶尔把卵含进嘴里；孵出的幼鱼看起来很像蝌蚪，会紧密成群跟随父母数周，直到长到约5厘米。",
+    "h": "长时间的亲代照料提高了幼鱼存活率。",
+    "m": "“鲶鱼不管后代”——云斑鮰父母共同照顾鱼苗。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Ameiurus nebulosus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Ameiurus_nebulosus",
+        "大学"
+      ],
+      [
+        "Bullheads（密歇根州自然资源部）",
+        "https://www.michigan.gov/dnr/education/michigan-species/fish-species/bullheads",
+        "政府机构"
+      ],
+      [
+        "Brown Bullhead（新罕布什尔州渔猎局）",
+        "https://www.wildlife.nh.gov/fishing-new-hampshire/fish-species-nh/brown-bullhead",
+        "政府机构"
+      ],
+      [
+        "云斑鮰（密歇根大学 BioKIDS）",
+        "https://www.biokids.umich.edu/critters/Ameiurus_nebulosus",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3481",
+    "aid": "FIS-107",
+    "sys": "生存",
+    "f": "耐低氧的硬汉",
+    "d": "云斑鮰能耐受高达36°C的水温和低至0.2 ppm的溶解氧，在生活和工业污染的水中也能生存得很好。新罕布什尔州资料称，正因如此，它不是水质好坏的良好指示物种。",
+    "h": "极强的耐受力让它能在其他鱼无法生存的水中生活。",
+    "m": "“有鱼的水就是干净的”——云斑鮰能在很差的水中生存。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Ameiurus nebulosus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Ameiurus_nebulosus",
+        "大学"
+      ],
+      [
+        "云斑鮰（密歇根大学 BioKIDS）",
+        "https://www.biokids.umich.edu/critters/Ameiurus_nebulosus",
+        "大学"
+      ],
+      [
+        "Brown Bullhead（新罕布什尔州渔猎局）",
+        "https://www.wildlife.nh.gov/fishing-new-hampshire/fish-species-nh/brown-bullhead",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3482",
+    "aid": "FIS-107",
+    "sys": "生存",
+    "f": "夜行的底栖杂食者",
+    "d": "云斑鮰是夜行性鱼类，成鱼吃藻类、浮游生物、水生昆虫、软体动物、甲壳类、螯虾、其他鱼、蛭和蠕虫，幼鱼吃水生昆虫和小型甲壳类。幼鱼常被北美狗鱼、白斑狗鱼、大眼梭鲈等捕食。它的背鳍和胸鳍各有一根尖刺，可活到约7年。",
+    "h": "尖刺让捕食者难以下咽。",
+    "m": "“鲶鱼只吃腐烂的东西”——它的食谱很广泛。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Brown Bullhead（费尔法克斯县野生动物指南）",
+        "https://www.fairfaxcounty.gov/publicworks/sites/publicworks/files/assets/fieldguide/files/basic-html/page99.html",
+        "政府机构"
+      ],
+      [
+        "Bullheads（密歇根州自然资源部）",
+        "https://www.michigan.gov/dnr/education/michigan-species/fish-species/bullheads",
+        "政府机构"
+      ],
+      [
+        "Bullheads（明尼苏达州自然资源部）",
+        "https://dnr.state.mn.us/minnaqua/speciesprofile/bullheads.html",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3483",
+    "aid": "AMP-107",
+    "sys": "代谢",
+    "f": "能被冻住的小蛙",
+    "d": "北方合唱蛙是耐冻的蛙类。在耐冻蛙类中，冰冻开始会触发肝糖原分解，产生高浓度的葡萄糖或甘油（可达正常值的100倍），作为防冻保护剂。研究者为确认北方合唱蛙是否依赖多种溶质，比较了不同季节和冰冻处理下的组织成分，发现心、肝和腿肌中的葡萄糖、尿素和甘油水平在季节间没有显著变化，冰冻也不增加尿素或甘油，说明尿素并非所有冬眠蛙类通用的防冻剂。",
+    "h": "不同耐冻蛙类的防冻“配方”并不相同。",
+    "m": "“所有耐冻蛙都用同一种防冻剂”——北方合唱蛙不依赖尿素。",
+    "w": "冰冻开始后动员糖类等溶质保护细胞。",
+    "src": [
+      [
+        "Urea is not a universal cryoprotectant among hibernating anurans（Higgins & Swanson 2012）",
+        "https://dissem.in/p/28286023/urea-is-not-a-universal-cryoprotectant-among-hibernating-anurans-evidence-from-the-freeze-tolerant-boreal-chorus-frog-pseudacris-maculata",
+        "论文"
+      ],
+      [
+        "Adaptations of frogs to survive freezing（CORE）",
+        "https://core.ac.uk/works/70733246",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3484",
+    "aid": "AMP-107",
+    "sys": "沟通",
+    "f": "像指甲划过梳子",
+    "d": "雄性北方合唱蛙的叫声是一种振动或金属般的咔哒声“咯——”，结尾音调上扬，持续约一秒，类似用指甲划过小梳子的细齿。它和西部合唱蛙的叫声很相似，但北方合唱蛙的脉冲更短更快。",
+    "h": "叫声是区分近缘合唱蛙的主要依据。",
+    "m": "“小蛙叫声都一样”——合唱蛙靠脉冲快慢区分物种。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Boreal Chorus Frog（密苏里州保护局）",
+        "https://mdc.mo.gov/species/boreal-chorus-frog",
+        "政府机构"
+      ],
+      [
+        "Western Chorus Frog（安大略自然协会）",
+        "https://ontarionature.org/programs/citizen-science/reptile-amphibian-atlas/western-chorus-frog/",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3485",
+    "aid": "AMP-107",
+    "sys": "遗传",
+    "f": "曾被当作西部合唱蛙",
+    "d": "密苏里州的北方合唱蛙长期被认为是西部合唱蛙，现在科学家认识到它是独立物种。两者外形几乎一样，只是北方合唱蛙后腿略短；最好靠雄蛙的叫声区分。在安大略，1989年以前两者也被视为同一物种。",
+    "h": "隐存种的发现改变了地区物种名录。",
+    "m": "“看起来一样就是同一物种”——两种合唱蛙要靠叫声区分。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Boreal Chorus Frog（密苏里州保护局）",
+        "https://mdc.mo.gov/species/boreal-chorus-frog",
+        "政府机构"
+      ],
+      [
+        "Chorus Frogs（波科诺环境教育中心）",
+        "https://peecnature.org/?p=75873",
+        "科研机构"
+      ],
+      [
+        "Western Chorus Frog（安大略自然协会）",
+        "https://ontarionature.org/programs/citizen-science/reptile-amphibian-atlas/western-chorus-frog/",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3486",
+    "aid": "AMP-107",
+    "sys": "繁殖",
+    "f": "偏爱没有鱼的水塘",
+    "d": "北方合唱蛙偏爱在没有鱼的地点繁殖，因此常见于浅水和临时水塘、牛饮水槽、被淹田地、湿草甸和路边沟渠。它体长最多约3.8厘米，体重最多约0.3克，寿命最长约3年；繁殖期雄蛙喉部有深色斑块，且体型通常比雌蛙小。",
+    "h": "避开有鱼的水体，减少蝌蚪被捕食。",
+    "m": "“大水塘对蛙更好”——它偏爱会干涸的小水塘。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Chorus Frogs（波科诺环境教育中心）",
+        "https://peecnature.org/?p=75873",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3487",
+    "aid": "INS-109",
+    "sys": "皮肤与体色",
+    "f": "金属绿身体配黑翅",
+    "d": "黑翅色蟌是色蟌科的大型豆娘，原产北美东部，身体呈闪亮的金属绿色，翅为深色。雌性翅色偏褐而非黑，翅尖附近有一个明显的白色翅痣。资料称它可能是北美最常见的豆娘，偏爱落基山脉以东斑驳树荫下的溪流；飞行常被形容为“像蝴蝶”。",
+    "h": "雌雄翅色差异便于相互识别。",
+    "m": "“豆娘都是透明翅”——它的翅几乎全黑。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Ebony Jewelwing（佛罗里达大学食品与农业科学研究所 EENY-693）",
+        "https://edis.ifas.ufl.edu/publication/IN1193/pdf",
+        "大学"
+      ],
+      [
+        "River Damsels 分布（威斯康星大学密尔沃基分校）",
+        "https://uwm.edu/field-station/?p=5201",
+        "大学"
+      ],
+      [
+        "River Damsels（威斯康星大学密尔沃基分校野外站）",
+        "https://uwm.edu/field-station/?p=9454",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3488",
+    "aid": "INS-109",
+    "sys": "沟通",
+    "f": "十字展示求偶",
+    "d": "研究描述了两种配对展示：雌性飞入雄性领地时，雄性会在领地内的产卵点做“十字展示”，即翘起腹部、展开后翅、合拢前翅；如果雌性不为所动，雄性会飞到她面前悬停求偶。十字展示把特定雄性与其领地内的产卵点联系起来，只有占有领地的雄性才会做。",
+    "h": "展示产卵点帮助雌性选择合适的产卵场所。",
+    "m": "“昆虫求偶都很简单”——黑翅色蟌有精细的求偶展示。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Calopteryx maculata 求偶行为（Scilit 摘要）",
+        "https://scilit.net/publications/fa66ac5b6ec03d0ac05aa5e66ab476f8",
+        "论文"
+      ],
+      [
+        "River Damsels（威斯康星大学密尔沃基分校野外站）",
+        "https://uwm.edu/field-station/?p=9454",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3489",
+    "aid": "INS-109",
+    "sys": "繁殖",
+    "f": "无领地雄性的“偷袭”",
+    "d": "雄性黑翅色蟌会通过开合翅膀进行求偶展示。研究者假设，没有领地的雄性会潜入其他雄性的领地，被发现后被赶出，因此展示频率可能高于有领地的雄性。占有领地的雄性看到闯入的雄性会尝试驱赶。",
+    "h": "无领地雄性靠偷袭争取繁殖机会，为推测。",
+    "m": "“只有领地主人能繁殖”——无领地雄性也会尝试。",
+    "w": "资料不详",
+    "src": [
+      [
+        "黑翅色蟌展示频率与领地状态（密歇根大学生物站）",
+        "https://deepblue.lib.umich.edu/items/c8bb61dc-3f9d-41bc-911a-62004ff00c9d",
+        "大学"
+      ],
+      [
+        "River Damsels（威斯康星大学密尔沃基分校野外站）",
+        "https://uwm.edu/field-station/?p=9454",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3490",
+    "aid": "INS-109",
+    "sys": "繁殖",
+    "f": "领地围绕产卵点",
+    "d": "雄性黑翅色蟌的领地内有雌性产卵的地点，十字展示正是在这些产卵点进行的。研究者区分了三种雌雄相遇方式：雌性飞入雄性领地、雄性发现正在产卵的雌性、雄性在岸上发现雌性；只有第一种只涉及有领地的雄性，而求偶飞行在三种情况中都会出现。",
+    "h": "雄性控制产卵点以吸引雌性。",
+    "m": "“雄性只守护配偶”——它守护的是产卵地点。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Calopteryx maculata 求偶行为（Scilit 摘要）",
+        "https://scilit.net/publications/fa66ac5b6ec03d0ac05aa5e66ab476f8",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3491",
+    "aid": "ARA-013",
+    "sys": "防御",
+    "f": "网中央的“之”字带",
+    "d": "黄金园蛛的垂直圆网直径常达50—100厘米，中央有一条白色“之”字形的稠密丝带，称为“稳定带”，其确切功能尚不清楚。阿肯色大学资料认为它可能提供保护，比如伪装蜘蛛、惊吓捕食者，或作为警示表明网的存在，似乎尤其能防止鸟误撞穿网。蜘蛛日夜头朝下停在网中心的稳定带上。",
+    "h": "醒目的标记可能让鸟绕开，避免网被毁。",
+    "m": "“蛛网越隐蔽越好”——它偏要在网上织出醒目的花纹。",
+    "w": "功能仍有争议。",
+    "src": [
+      [
+        "Yellow Garden Spider（宾夕法尼亚州立大学推广处）",
+        "https://extension.psu.edu/yellow-garden-spider",
+        "大学"
+      ],
+      [
+        "Yellow garden spider（阿肯色大学节肢动物博物馆）",
+        "https://arthropod.uark.edu/?p=27316",
+        "大学"
+      ],
+      [
+        "Black-and-Yellow Garden Spider（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/black-yellow-garden-spider",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3492",
+    "aid": "ARA-013",
+    "sys": "代谢",
+    "f": "每天吃掉旧网再织新网",
+    "d": "雌性黄金园蛛通常每天吃掉自己的网再织一张新的，往往就在原处。昆虫被粘住后，它常摇动蛛网让猎物缠得更牢，再用丝把猎物紧紧裹住；它常先修补网的破损处，再回头处理猎物。",
+    "h": "吃掉旧网可以回收丝蛋白。",
+    "m": "“蜘蛛织一次网用很久”——它几乎每天都重织。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Yellow garden spider（阿肯色大学节肢动物博物馆）",
+        "https://arthropod.uark.edu/?p=27316",
+        "大学"
+      ],
+      [
+        "Black-and-Yellow Garden Spider 捕食（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/black-and-yellow-garden-spider",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3493",
+    "aid": "ARA-013",
+    "sys": "繁殖",
+    "f": "泪滴形的卵囊",
+    "d": "黄金园蛛的卵为球形，白色到浅褐色，被包在白色、多层、泪滴形的卵囊中，悬挂在网里。产完卵囊后，雌蛛常躲藏几天恢复体力，再回到旧网或在附近织新网。秋季气温下降时雌蛛活动变慢，在初霜时死去；冬季，簇山雀和山雀等鸟会啄食它的大卵囊。",
+    "h": "卵囊让后代在亲代死后越冬。",
+    "m": "“蜘蛛会照看到小蛛出生”——雌蛛在小蛛孵出前就死了。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Yellow Garden Spider（佛罗里达大学食品与农业科学研究所）",
+        "https://ask.ifas.ufl.edu/publication/in1273",
+        "大学"
+      ],
+      [
+        "Black-and-Yellow Garden Spider（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/black-yellow-garden-spider",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3494",
+    "aid": "ARA-013",
+    "sys": "繁殖",
+    "f": "雌大雄小",
+    "d": "黄金园蛛雌蛛体长19—28毫米，雄蛛只有约6毫米，很少被注意到。只有雌蛛织大型圆网，雄蛛的小网常在附近。它常出现在路边、农场和花园等受人类干扰的地方；密苏里州资料建议把番茄间的雌蛛看作一个“靠吃蚱蜢交房租”的房客。",
+    "h": "雌蛛体大利于产卵，雄蛛体小利于四处寻找配偶，为推测。",
+    "m": "“雌雄蜘蛛差不多大”——雌蛛比雄蛛大好几倍。",
+    "w": "资料不详",
+    "src": [
+      [
+        "Yellow Garden Spider（宾夕法尼亚州立大学推广处）",
+        "https://extension.psu.edu/yellow-garden-spider",
+        "大学"
+      ],
+      [
+        "Black-and-Yellow Garden Spider（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/black-yellow-garden-spider",
+        "政府机构"
+      ],
+      [
+        "Yellow Garden Spider（佛罗里达大学食品与农业科学研究所）",
+        "https://ask.ifas.ufl.edu/publication/in1273",
+        "大学"
+      ],
+      [
+        "Black-and-Yellow Garden Spider 体型（密苏里州保护局）",
+        "https://mdc.mo.gov/node/219775",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
   }
 ]

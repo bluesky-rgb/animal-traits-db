@@ -487,6 +487,10 @@
         [
           "第107批：新增 8 种（银毛蝠、东部林鼠、簇山雀、北方地图龟、白亚口鱼、福勒蟾蜍、美洲樟凤蝶、北方螯虾），32 条特点",
           true
+        ],
+        [
+          "第108批：新增 8 种（沼泽兔、毛尾鼹、短嘴鸦、东部鼠蛇、云斑鮰、北方合唱蛙、黑翅色蟌、黄金园蛛），32 条特点",
+          true
         ]
       ]
     },
@@ -560,7 +564,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 206,
+      "target": 208,
       "batch": 1,
       "candidates": [
         [
@@ -1386,6 +1390,14 @@
         [
           "东部林鼠",
           "Neotoma floridana"
+        ],
+        [
+          "沼泽兔",
+          "Sylvilagus aquaticus"
+        ],
+        [
+          "毛尾鼹",
+          "Parascalops breweri"
         ]
       ]
     },
@@ -1394,7 +1406,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 108,
+      "target": 109,
       "batch": 2,
       "candidates": [
         [
@@ -1824,6 +1836,10 @@
         [
           "簇山雀",
           "Baeolophus bicolor"
+        ],
+        [
+          "短嘴鸦",
+          "Corvus brachyrhynchos"
         ]
       ]
     },
@@ -1832,7 +1848,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 108,
+      "target": 109,
       "batch": 2,
       "candidates": [
         [
@@ -2262,6 +2278,10 @@
         [
           "北方地图龟",
           "Graptemys geographica"
+        ],
+        [
+          "东部鼠蛇",
+          "Pantherophis alleghaniensis"
         ]
       ]
     },
@@ -2275,7 +2295,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 106,
+      "target": 107,
       "batch": 3,
       "candidates": [
         [
@@ -2701,6 +2721,10 @@
         [
           "白亚口鱼",
           "Catostomus commersonii"
+        ],
+        [
+          "云斑鮰",
+          "Ameiurus nebulosus"
         ]
       ]
     },
@@ -2709,7 +2733,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 105,
+      "target": 106,
       "batch": 3,
       "candidates": [
         [
@@ -3131,6 +3155,10 @@
         [
           "福勒蟾蜍",
           "Anaxyrus fowleri"
+        ],
+        [
+          "北方合唱蛙",
+          "Pseudacris maculata"
         ]
       ]
     },
@@ -3139,7 +3167,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 108,
+      "target": 109,
       "batch": 4,
       "candidates": [
         [
@@ -3573,6 +3601,10 @@
         [
           "美洲樟凤蝶（暂译）",
           "Papilio troilus"
+        ],
+        [
+          "黑翅色蟌（暂译）",
+          "Calopteryx maculata"
         ]
       ]
     },
@@ -3730,7 +3762,7 @@
         "多足水螅纲（暂译）",
         "游线虫纲（暂译）"
       ],
-      "target": 107,
+      "target": 108,
       "batch": 5,
       "candidates": [
         [
@@ -4156,6 +4188,10 @@
         [
           "北方螯虾（暂译）",
           "Faxonius virilis"
+        ],
+        [
+          "黄金园蛛（暂译）",
+          "Argiope aurantia"
         ]
       ]
     }

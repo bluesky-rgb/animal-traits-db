@@ -24614,5 +24614,229 @@
       ]
     ],
     "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-207",
+    "cn": "沼泽兔",
+    "alias": "",
+    "en": "Swamp rabbit",
+    "sci": "Sylvilagus aquaticus",
+    "cls": "哺乳纲",
+    "ord": "兔形目",
+    "fam": "兔科",
+    "range": "美国中南部大部分地区和墨西哥湾沿岸",
+    "env": "美国南部的沼泽、湿地和洼地森林",
+    "size": "头体长45—55厘米，体重约1.6—2.7千克；棉尾兔属中最大",
+    "life": "野外平均约1.8年",
+    "diet": "植食",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Sylvilagus aquaticus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Sylvilagus_aquaticus"
+      ],
+      [
+        "Swamp Rabbit（得克萨斯理工大学《得州哺乳动物》）",
+        "https://www.depts.ttu.edu/nsrl/mammals-of-texas-online-edition/Accounts_Lagomorpha/Sylvilagus_aquaticus.php"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-208",
+    "cn": "毛尾鼹",
+    "alias": "",
+    "en": "Hairy-tailed mole",
+    "sci": "Parascalops breweri",
+    "cls": "哺乳纲",
+    "ord": "劳亚食虫目",
+    "fam": "鼹科",
+    "range": "安大略、魁北克和美国东北部，沿阿巴拉契亚山脉南下",
+    "env": "土壤疏松、排水良好的阔叶林、次生林、老田和篱笆带",
+    "size": "全长约14—18厘米，尾长2.5—3.8厘米，体重可达约65克",
+    "life": "资料不详",
+    "diet": "以蚯蚓为主，也吃昆虫幼虫、甲虫、蚂蚁等土壤无脊椎动物",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Hairy-tailed Mole（纽约州立大学环境科学与林业学院）",
+        "https://www.esf.edu/aec/adks/mammals/hairytailed_mole.php"
+      ],
+      [
+        "Parascalops breweri（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/parascalops_breweri"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AVE-109",
+    "cn": "短嘴鸦",
+    "alias": "",
+    "en": "American crow",
+    "sci": "Corvus brachyrhynchos",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "鸦科",
+    "range": "北美",
+    "env": "任何有树可栖、食物可靠的开阔地，包括城镇",
+    "size": "成鸟平均体重约450克",
+    "life": "资料不详",
+    "diet": "杂食，包括其他鸟的卵和雏鸟、腐肉和垃圾",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "American Crow 生活史（康奈尔鸟类学实验室 All About Birds）",
+        "https://www.allaboutbirds.org/guide/American_Crow/life-history"
+      ],
+      [
+        "Family Lives of the Uncommon American Crow（康奈尔大学 K. McGowan）",
+        "https://www.birds.cornell.edu/crows/planta.htm"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "REP-109",
+    "cn": "东部鼠蛇",
+    "alias": "",
+    "en": "Eastern ratsnake",
+    "sci": "Pantherophis alleghaniensis",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "游蛇科",
+    "range": "美国东部大部分地区：佐治亚至佛蒙特和安大略南部，西至伊利诺伊和路易斯安那",
+    "env": "多岩石和岩架的崎岖林地及林边草地，也常出入建筑物",
+    "size": "成体常1.5—1.8米，大个体可超过2米",
+    "life": "资料不详",
+    "diet": "以啮齿类等小型哺乳动物为主，也吃鸟和鸟卵",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Eastern Ratsnake（康涅狄格州能源与环境保护部）",
+        "https://portal.ct.gov/-/media/deep/wildlife/pdf_files/outreach/fact_sheets/easternratsnakepdf.pdf"
+      ],
+      [
+        "Eastern Ratsnake（马萨诸塞州渔业与野生动物局）",
+        "https://www.mass.gov/info-details/eastern-ratsnake"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "FIS-107",
+    "cn": "云斑鮰",
+    "alias": "",
+    "en": "Brown bullhead",
+    "sci": "Ameiurus nebulosus",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲶形目",
+    "fam": "鮰科",
+    "range": "北美东部，北纬25°至54°之间的加拿大和美国淡水",
+    "env": "溪流和河流的水潭与缓流段、水库、池塘和湖泊，喜欢有植物的软底",
+    "size": "资料不详",
+    "life": "可活到约7年",
+    "diet": "杂食底栖，吃藻类、浮游生物、水生昆虫、软体动物、甲壳类、小鱼、蛭和蠕虫",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Ameiurus nebulosus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Ameiurus_nebulosus"
+      ],
+      [
+        "Brown Bullhead（新罕布什尔州渔猎局）",
+        "https://www.wildlife.nh.gov/fishing-new-hampshire/fish-species-nh/brown-bullhead"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AMP-107",
+    "cn": "北方合唱蛙",
+    "alias": "",
+    "en": "Boreal chorus frog",
+    "sci": "Pseudacris maculata",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "雨蛙科",
+    "range": "北美",
+    "env": "浅水和临时水塘、牛饮水槽、被淹田地、湿草甸和路边沟渠",
+    "size": "可达约3.8厘米",
+    "life": "最长约3年",
+    "diet": "资料不详",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Boreal Chorus Frog（密苏里州保护局）",
+        "https://mdc.mo.gov/species/boreal-chorus-frog"
+      ],
+      [
+        "Chorus Frogs（波科诺环境教育中心）",
+        "https://peecnature.org/?p=75873"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "INS-109",
+    "cn": "黑翅色蟌（暂译）",
+    "alias": "",
+    "en": "Ebony jewelwing",
+    "sci": "Calopteryx maculata",
+    "cls": "昆虫纲",
+    "ord": "蜻蜓目",
+    "fam": "色蟌科",
+    "range": "北美东部，北至加拿大，落基山脉以东",
+    "env": "斑驳树荫下的林间溪流",
+    "size": "大型豆娘",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Ebony Jewelwing（佛罗里达大学食品与农业科学研究所 EENY-693）",
+        "https://edis.ifas.ufl.edu/publication/IN1193/pdf"
+      ],
+      [
+        "River Damsels（威斯康星大学密尔沃基分校野外站）",
+        "https://uwm.edu/field-station/?p=9454"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "ARA-013",
+    "cn": "黄金园蛛（暂译）",
+    "alias": "",
+    "en": "Yellow garden spider",
+    "sci": "Argiope aurantia",
+    "cls": "蛛形纲",
+    "ord": "蜘蛛目",
+    "fam": "园蛛科",
+    "range": "美国大部分地区、加拿大、墨西哥和中美洲",
+    "env": "花园、高草丛、路边、农田等阳光充足、有植物可挂网的地方",
+    "size": "雌蛛体长19—28毫米，雄蛛约6毫米",
+    "life": "雌蛛在秋季初霜时死去",
+    "diet": "昆虫，如蚱蜢",
+    "iucn": "未评估（NE）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Yellow Garden Spider（宾夕法尼亚州立大学推广处）",
+        "https://extension.psu.edu/yellow-garden-spider"
+      ],
+      [
+        "Black-and-Yellow Garden Spider（密苏里州保护局）",
+        "https://mdc.mo.gov/discover-nature/field-guide/black-yellow-garden-spider"
+      ]
+    ],
+    "upd": "2026-12-23"
   }
 ]
