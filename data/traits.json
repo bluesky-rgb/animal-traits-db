@@ -98033,5 +98033,750 @@
     "st": "待核实",
     "note": "近亲灭绝原因仅见于生命百科全书，待补充原始文献。",
     "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3879",
+    "aid": "MAM-233",
+    "sys": "生存",
+    "f": "一年冬眠七八个月，盛夏就可能入眠",
+    "d": "哥伦比亚地松鼠在干燥天气下可能早在7月就进入冬眠洞开始冬眠，最晚10月，并在次年2至4月出眠；具体时间随海拔而变。NHPBS 的资料称它一年中有七到八个月在冬眠。",
+    "h": "地面活动期短，需要在几个月内完成繁殖和储备脂肪",
+    "m": "高海拔、短生长季草甸的季节性适应",
+    "w": "把一年中最难熬的时段整段“跳过”",
+    "src": [
+      [
+        "Urocitellus columbianus（不列颠哥伦比亚省物种与生态系统资源）",
+        "https://a100.gov.bc.ca/pub/eswp/speciesSummary.do;jsessionid=5c15a18850e8401fad69cde673c2d6b281906a0fcbb55e733db0c689ccfd49ee.e3uMah8KbhmLe3aOchqKaNuOci1ynknvrkLOlQzNp65In0?id=17397",
+        "政府机构"
+      ],
+      [
+        "Columbian Ground Squirrel（NHPBS NatureWorks）",
+        "https://natureworks.nhpbs.org/animals/columbian-ground-squirrel/",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3880",
+    "aid": "MAM-233",
+    "sys": "代谢",
+    "f": "入眠前多吃一点，冬眠账本就不同",
+    "d": "萨斯喀彻温大学一项2009–2020年的野外研究分析了天气、植被和蛰伏程度对其能量收支的影响。实验中对一组雌性进行冬眠前补饲，补饲组入眠时平均体重约567克，比未补饲组（约527克）多约40克，用于检验入眠体重对冬眠期蛰伏和越冬失重的影响。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Smith 2023 硕士论文（萨斯喀彻温大学）",
+        "https://harvest.usask.ca/bitstream/handle/10388/15159/SMITH-THESIS-2023.pdf?sequence=1",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3881",
+    "aid": "MAM-233",
+    "sys": "生存",
+    "f": "与濒危近亲共处时可能占上风",
+    "d": "爱达荷大学一项关于受威胁物种北爱达荷地松鼠的研究指出，同域分布的哥伦比亚地松鼠可能通过竞争限制北爱达荷地松鼠的种群，研究将这种竞争与气候、冬眠一同纳入对觅食和存活的分析。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Allison 硕士论文：北爱达荷地松鼠（爱达荷大学）",
+        "https://objects.lib.uidaho.edu/etd/pdf/Allison_idaho_0089N_12380.pdf",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3882",
+    "aid": "MAM-233",
+    "sys": "繁殖",
+    "f": "雄性先醒，雌性留守出生群落",
+    "d": "NHPBS 资料称，哥伦比亚地松鼠群居，交配季在早春出眠后；雄性先出眠，雌性约一周后才醒来。雌性通常留在出生的群落，雄性则会离开。",
+    "h": "雄性先出眠可能有利于在雌性醒来前建立优势，为推测",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Columbian Ground Squirrel（NHPBS NatureWorks）",
+        "https://natureworks.nhpbs.org/animals/columbian-ground-squirrel/",
+        "媒体"
+      ]
+    ],
+    "st": "待核实",
+    "note": "出眠顺序与扩散模式目前仅见于 NHPBS 科普资料。",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3883",
+    "aid": "MAM-234",
+    "sys": "感官",
+    "f": "一对紧挨着的大耳朵",
+    "d": "长耳狐是北美最小的犬科动物，最显眼的特征是一对紧靠在头顶的大耳朵，耳高71–95毫米。约书亚树国家公园指出，它的耳朵相对头部的比例比北美任何其他犬科动物都长。大耳朵既帮助散热，也带来出色的听力。",
+    "h": "耳廓面积大、血管多，利于向空气散热；同时可收集更多声波，为推测",
+    "m": "荒漠高温与夜间捕猎小型啮齿类的双重压力",
+    "w": "兼顾“散热器”和“雷达”的双用途器官",
+    "src": [
+      [
+        "Vulpes macrotis（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/site/accounts/information/Vulpes_macrotis.html",
+        "大学"
+      ],
+      [
+        "San Joaquin kit fox（美国鱼类及野生动物管理局）",
+        "https://www.fws.gov/species/san-joaquin-kit-fox-vulpes-macrotis-mutica",
+        "政府机构"
+      ],
+      [
+        "Kit fox（约书亚树国家公园）",
+        "https://www.nps.gov/jotr/learn/nature/kitfox.htm",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3884",
+    "aid": "MAM-234",
+    "sys": "代谢",
+    "f": "几乎不用喝水",
+    "d": "加州农药管理局资料称长耳狐似乎不喝水也能生存，是对荒漠环境的适应。白沙国家公园指出，那里地表水稀少，长耳狐通常靠摄入猎物的血液获得足够的水分。",
+    "h": "依靠猎物体液补水",
+    "m": "干旱荒漠缺乏地表水",
+    "w": "水分自给自足的捕食者",
+    "src": [
+      [
+        "San Joaquin kit fox 生物学（加州农药管理局）",
+        "https://cdpr.ca.gov/wp-content/uploads/2025/01/san_joaquin_kit_fox_bio.pdf",
+        "政府机构"
+      ],
+      [
+        "Kit fox（白沙国家公园）",
+        "https://www.nps.gov/whsa/learn/nature/kit-fox.htm",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3885",
+    "aid": "MAM-234",
+    "sys": "生存",
+    "f": "多出口的地下迷宫",
+    "d": "长耳狐常挖出迷宫般的洞穴群，入口多达8个，隧道呈螺旋状；入口高大于宽，先以陡角向下挖，在地下约60厘米处转平。它也会改造废弃的獾洞或扩大更格卢鼠的洞。它全年使用洞穴，白天躲在洞中避开高温，入夜后才出来捕猎。",
+    "h": "资料不详",
+    "m": "躲避荒漠白昼高温和天敌",
+    "w": "全年都住的“地下公寓”",
+    "src": [
+      [
+        "Kit fox（白沙国家公园）",
+        "https://www.nps.gov/whsa/learn/nature/kit-fox.htm",
+        "政府机构"
+      ],
+      [
+        "Vulpes macrotis（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/site/accounts/information/Vulpes_macrotis.html",
+        "大学"
+      ],
+      [
+        "San Joaquin kit fox（美国鱼类及野生动物管理局）",
+        "https://www.fws.gov/species/san-joaquin-kit-fox-vulpes-macrotis-mutica",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3886",
+    "aid": "MAM-234",
+    "sys": "生存",
+    "f": "一对狐的猎场可达数百公顷",
+    "d": "白沙国家公园资料称，一对长耳狐的觅食范围可达500–1000英亩（约200–400公顷）；它敏捷迅速，善于捕捉啮齿类和野兔，有些地区几乎只吃更格卢鼠。约书亚树国家公园的观察记录中，75%的目击发生在植被覆盖不到20%的地区。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Kit fox（白沙国家公园）",
+        "https://www.nps.gov/whsa/learn/nature/kit-fox.htm",
+        "政府机构"
+      ],
+      [
+        "Kit fox（约书亚树国家公园）",
+        "https://www.nps.gov/jotr/learn/nature/kitfox.htm",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3887",
+    "aid": "AVE-122",
+    "sys": "生存",
+    "f": "用口水把食物“粘”在树上",
+    "d": "灰噪鸦全年都在贮藏食物：它由大型唾液腺分泌特殊唾液，把食物裹成黏团，粘在树皮片后、地衣下、针叶丛中或树杈里，位置常高于日后的积雪线。它在领地内分散建立数以千计的贮藏点，并凭记忆取回。",
+    "h": "大型唾液腺分泌的黏性唾液",
+    "m": "北方林冬季漫长、新鲜食物稀缺",
+    "w": "自带“胶水”的储粮专家",
+    "src": [
+      [
+        "Canada Jay 生活史（康奈尔鸟类学实验室）",
+        "https://blog.allaboutbirds.org/guide/Canada_Jay/lifehistory",
+        "大学"
+      ],
+      [
+        "Canada Jay（康奈尔鸟类学实验室）",
+        "https://allaboutbirds.org/guide/Canada_Jay",
+        "大学"
+      ],
+      [
+        "Canada Jay（加拿大鸟类研究组织）",
+        "https://www.birdscanada.org/?p=607",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3888",
+    "aid": "AVE-122",
+    "sys": "繁殖",
+    "f": "在隆冬末尾开始育雏",
+    "d": "灰噪鸦在冬末和早春筑巢育雏，而不是在短暂的北方夏季。2024年一项粪便DNA宏条形码研究分析了662条取食记录：成鸟冬季吃下的87种食物中，39%被判定为“可能来自贮藏”，仅6%被判定为“可能是新鲜食物”，支持贮藏食物对其冬季存活和冬末繁殖至关重要。",
+    "h": "依靠夏秋积累的贮藏食物",
+    "m": "提前繁殖可能让幼鸟有更长时间成长，为推测",
+    "w": "把育雏期押在“粮仓”上",
+    "src": [
+      [
+        "Fecal DNA metabarcoding … Canada jay’s diet（PLOS One 2024）",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11042713/",
+        "论文"
+      ],
+      [
+        "Canada Jay（康奈尔鸟类学实验室）",
+        "https://allaboutbirds.org/guide/Canada_Jay",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3889",
+    "aid": "AVE-122",
+    "sys": "神经",
+    "f": "会不会“为明天做打算”？",
+    "d": "有研究用西丛鸦“未来计划”实验的方法测试灰噪鸦：西丛鸦会在预期将来缺食的地点多藏食物。研究者想知道灰噪鸦是否表现出同样的储食模式，结果与西丛鸦不同，论文讨论了造成差异的可能原因。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Canada jay 未来计划性储食实验（PMC8651407）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8651407",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3890",
+    "aid": "AVE-122",
+    "sys": "代谢",
+    "f": "主动降低体温熬过严冬",
+    "d": "加拿大鸟类研究组织指出，灰噪鸦全年留在北方林中，借助主动低体温等适应度过严寒冬季。它的食物极杂，甚至记录到从活驼鹿背上啄食冬蜱、捕捉水中的蝾螈幼体和蟾蜍。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Canada Jay（加拿大鸟类研究组织）",
+        "https://www.birdscanada.org/?p=607",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3891",
+    "aid": "REP-122",
+    "sys": "代谢",
+    "f": "超大号的胃",
+    "d": "按占体重的比例计算，沙漠角蜥的胃约占体重的13%，比同域分布的所有其他荒漠蜥蜴都大得多。蚂蚁富含难消化的几丁质、营养回报低，专吃蚂蚁的动物需要大胃容纳大量猎物。",
+    "h": "大容量胃",
+    "m": "蚂蚁个体小、可消化部分少",
+    "w": "容量换营养的“食蚁胃”",
+    "src": [
+      [
+        "Horned Lizards, Part 2（Pianka，得克萨斯大学奥斯汀分校）",
+        "https://www.bio.utexas.edu/faculty/pianka/phryno2.html",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3892",
+    "aid": "REP-122",
+    "sys": "生存",
+    "f": "挑着吃的食蚁者",
+    "d": "西华盛顿大学的野外研究比较了粪便中的蚂蚁与陷阱捕获的蚂蚁，发现沙漠角蜥的食性并不只是反映各种蚂蚁的数量：在其最常利用的沙质平地中，它吃的某些蚂蚁比例明显高于环境中的比例。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Foraging Patterns of the Desert Horned Lizard（西华盛顿大学）",
+        "https://www.biol.wwu.edu/anderson/projects/PP&Ants2006.pdf",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3893",
+    "aid": "REP-122",
+    "sys": "生存",
+    "f": "比同域蜥蜴活动时间更长",
+    "d": "Pianka 指出，沙漠角蜥一天中的活动时段比任何同域蜥蜴都长。角蜥类通常体温变化幅度较大，食性高度特化。",
+    "h": "资料不详",
+    "m": "以低回报的蚂蚁为食，可能需要更长的觅食时间，为推测",
+    "w": "资料不详",
+    "src": [
+      [
+        "Horned Lizards, Part 2（Pianka，得克萨斯大学奥斯汀分校）",
+        "https://www.bio.utexas.edu/faculty/pianka/phryno2.html",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3894",
+    "aid": "REP-122",
+    "sys": "防御",
+    "f": "先趴下不动，再跑一小段急停",
+    "d": "生命百科全书称，沙漠角蜥受威胁时会立刻把身体压扁贴地、保持静止，等危险过去。它比其他角蜥更常逃跑，但通常只跑一小段就突然停在最近的灌丛下。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Phrynosoma platyrhinos（生命百科全书）",
+        "https://www.eol.org/pages/459422/articles",
+        "媒体"
+      ]
+    ],
+    "st": "待核实",
+    "note": "防御行为细节仅见于生命百科全书，待补充原始文献。",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3895",
+    "aid": "FIS-120",
+    "sys": "运动",
+    "f": "头后隆起的骨质“刀背”",
+    "d": "剃刀背亚口鱼最独特的特征是头后突然隆起的一道骨质龙骨，形如剃刀，名字由此而来。美国鱼类及野生动物管理局认为，这道龙骨可能帮助它在湍急的河流中游泳。",
+    "h": "骨质背部龙骨",
+    "m": "科罗拉多河流量大、水流急",
+    "w": "可能起“稳流鳍”作用的背脊，为推测",
+    "src": [
+      [
+        "Razorback sucker（美国鱼类及野生动物管理局）",
+        "https://fws.gov/species/razorback-sucker-xyrauchen-texanus",
+        "政府机构"
+      ],
+      [
+        "Razorback sucker（大峡谷国家公园）",
+        "https://WWW.NPS.GOV/grca/learn/nature/fish-razorback-sucker.htm",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3896",
+    "aid": "FIS-120",
+    "sys": "生存",
+    "f": "能活四十多年",
+    "d": "剃刀背亚口鱼寿命可超过40年，3至4岁即可繁殖。它适应的是流量和浊度剧烈、难以预测地波动的河流系统，如今却要应对大坝、水库和渠道等人为改造。该物种于1991年被列为濒危物种。",
+    "h": "资料不详",
+    "m": "长寿可让种群熬过多年繁殖失败，为推测",
+    "w": "资料不详",
+    "src": [
+      [
+        "Razorback sucker（美国鱼类及野生动物管理局）",
+        "https://fws.gov/species/razorback-sucker-xyrauchen-texanus",
+        "政府机构"
+      ],
+      [
+        "Xyrauchen texanus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Xyrauchen_texanus",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3897",
+    "aid": "FIS-120",
+    "sys": "繁殖",
+    "f": "比别的鱼更早开始产卵",
+    "d": "在莫哈韦湖，剃刀背亚口鱼12月就开始产卵，比当地任何本地或引入鱼类都早得多。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Razorback sucker（美国林务局）",
+        "https://www.fs.usda.gov/rm/boise/AWAE/projects/fish_cattle/Razorback sucker.pdf",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3898",
+    "aid": "FIS-120",
+    "sys": "运动",
+    "f": "在三类栖息地之间往返",
+    "d": "为完成生活史，剃刀背亚口鱼在成鱼栖息地、产卵地和育幼地之间迁移。研究显示，幼鱼可在泛滥平原湿地中一直长到成鱼大小；春季，成鱼会返回往往相距很远的产卵滩。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Razorback sucker（美国鱼类及野生动物管理局）",
+        "https://fws.gov/species/razorback-sucker-xyrauchen-texanus",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3899",
+    "aid": "AMP-120",
+    "sys": "运动",
+    "f": "习惯走路而不是跳",
+    "d": "西部蟾蜍身体粗壮、四肢短，通常以行走而不是跳跃的方式移动。",
+    "h": "短腿、粗壮的体型",
+    "m": "资料不详",
+    "w": "慢步巡游的夜行捕虫者",
+    "src": [
+      [
+        "Anaxyrus boreas（AmphibiaWeb，加州大学伯克利分校）",
+        "https://amphibiaweb.org/species/122",
+        "大学"
+      ],
+      [
+        "Western Toad（不列颠哥伦比亚省环境部）",
+        "https://www.env.gov.bc.ca/wld/documents/westerntoad.pdf",
+        "政府机构"
+      ],
+      [
+        "Western toad（俄勒冈动物园）",
+        "https://www.oregonzoo.org/animals/western-toad",
+        "动物园/水族馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3900",
+    "aid": "AMP-120",
+    "sys": "沟通",
+    "f": "不会求偶鸣叫",
+    "d": "西部蟾蜍雌雄都没有求偶鸣叫，但已知会发出“释放叫声”。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Anaxyrus boreas（AmphibiaWeb，加州大学伯克利分校）",
+        "https://amphibiaweb.org/species/122",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3901",
+    "aid": "AMP-120",
+    "sys": "繁殖",
+    "f": "雄性的拇指垫和光滑皮肤",
+    "d": "雄性通常比雌性小，拇指上有深色垫，帮助交配时抱紧雌性；繁殖季雄性的皮肤比雌性更光滑。背部中央的白色纵纹在雌性身上更明显。",
+    "h": "拇指婚垫",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Western Toad（不列颠哥伦比亚省环境部）",
+        "https://www.env.gov.bc.ca/wld/documents/westerntoad.pdf",
+        "政府机构"
+      ],
+      [
+        "Western toad（华盛顿州鱼类及野生动物部）",
+        "https://wdfw.wa.gov/species-habitats/species/anaxyrus-boreas",
+        "政府机构"
+      ],
+      [
+        "Western Toad（俄勒冈州鱼类及野生动物部）",
+        "https://swap.oregon.gov/media/western-toad_small.pdf",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3902",
+    "aid": "AMP-120",
+    "sys": "生存",
+    "f": "成千上万的蝌蚪抱团找暖水",
+    "d": "俄勒冈动物园资料称，西部蟾蜍的卵中超过99%活不到成年。孵出的蝌蚪会成百上千地聚集，寻找最温暖、最浅的水域；蝌蚪起初是植食性的。",
+    "h": "资料不详",
+    "m": "暖浅水可能加快发育，为推测",
+    "w": "资料不详",
+    "src": [
+      [
+        "Western toad（俄勒冈动物园）",
+        "https://www.oregonzoo.org/animals/western-toad",
+        "动物园/水族馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3903",
+    "aid": "INS-122",
+    "sys": "运动",
+    "f": "三代接力完成一年的迁徙",
+    "d": "研究发现，普通绿晏蜓需要至少三代才能完成一年的迁徙循环：一代在春季向北迁，另一代在秋季向南迁。研究者利用翅膀中氢同位素的比例结合首次到达记录重建了这一过程。北方地区的南迁最早从7月开始，一直持续到10月。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "类似帝王蝶的多代迁徙接力",
+    "src": [
+      [
+        "A dragonfly migration three generations long（美国野生动物学会）",
+        "https://wildlife.org/?p=42173",
+        "科研机构"
+      ],
+      [
+        "Insects on the move – dragonfly migration（伊利诺伊大学推广中心）",
+        "https://extension.illinois.edu/blogs/good-growing/2022-09-23-insects-move-dragonfly-migration",
+        "大学"
+      ],
+      [
+        "Green darner dragonflies migrate a bit like monarch butterflies（Science News）",
+        "https://www.sciencenews.org/article/green-darner-dragonflies-migrate-bit-monarch-butterflies?tgt=nr",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3904",
+    "aid": "INS-122",
+    "sys": "生存",
+    "f": "迁徙与否和稚虫生境有关",
+    "d": "2017年一项研究用四项互补研究考察了稚虫生境、羽化时间和气候如何共同塑造普通绿晏蜓的迁徙策略。其成虫可北达北纬约50°，稚虫至少可在北纬45°越冬。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Emergence phenology … in Anax junius（PLOS One 2017）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5591007",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3905",
+    "aid": "INS-122",
+    "sys": "运动",
+    "f": "跟着冷锋成群南下",
+    "d": "普通绿晏蜓是北美数量最多的蜻蜓之一。研究指出，大规模迁徙飞行多沿海岸线和湖岸等地形导向线进行，大群迁徙通常紧随天气尺度冷锋过境之后出现。",
+    "h": "资料不详",
+    "m": "冷锋带来的北风可能提供顺风助力，为推测",
+    "w": "资料不详",
+    "src": [
+      [
+        "Emergence phenology … in Anax junius（PLOS One 2017）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5591007",
+        "论文"
+      ],
+      [
+        "Insects on the move – dragonfly migration（伊利诺伊大学推广中心）",
+        "https://extension.illinois.edu/blogs/good-growing/2022-09-23-insects-move-dragonfly-migration",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3906",
+    "aid": "INS-122",
+    "sys": "繁殖",
+    "f": "雄性夹住雌性头部护送产卵",
+    "d": "美国国家野生动物联合会资料称，交配后雄性会抓住雌性头部，雌性在河中产卵；孵出的稚虫在水中生活数月到数年，捕食蚊幼虫等猎物，然后羽化为成虫。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Eat, Fly, Love, Die（美国国家野生动物联合会）",
+        "https://nwf.org/Magazines/National-Wildlife/2020/April-May/Conservation/Dragonflies",
+        "媒体"
+      ]
+    ],
+    "st": "待核实",
+    "note": "产卵行为和稚虫期长度目前仅见于媒体资料。",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3907",
+    "aid": "MOL-015",
+    "sys": "生存",
+    "f": "用足丝“钉”在任何硬物上",
+    "d": "斑马贻贝由足后方的足丝腺分泌足丝，从壳缘的足丝缺刻伸出，把自己固定在几乎任何硬质表面上。这种足丝附着方式使它区别于北美所有同等或更大体型的淡水双壳类。全球入侵物种数据库指出，它的快速扩散与浮游幼虫、足丝附着和高生长率有关。",
+    "h": "足丝腺与足丝",
+    "m": "资料不详",
+    "w": "把漂流幼虫和固着成体结合起来的扩散组合",
+    "src": [
+      [
+        "Dreissena polymorpha（全球入侵物种数据库）",
+        "https://iucngisd.org/gisd/pdf.php?sc=50",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3908",
+    "aid": "MOL-015",
+    "sys": "繁殖",
+    "f": "漂流两三周再定居",
+    "d": "受精后约3至5天，卵孵出面盘幼虫，直径仅约0.1毫米，能随水漂流，可向上游动但无法逆流。面盘上有纤毛，既用于游动也帮助摄食。两三周后，幼虫沉降并用足丝附着在硬物上，此后不再移动。",
+    "h": "带纤毛的面盘",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Dreissena polymorpha（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Dreissena_polymorpha/",
+        "大学"
+      ],
+      [
+        "Zebra mussel（明尼苏达自然资源部）",
+        "https://www.dnr.state.mn.us/invasives/aquaticanimals/zebramussel/index.html",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3909",
+    "aid": "MOL-015",
+    "sys": "代谢",
+    "f": "一只每天过滤约一升水",
+    "d": "单只斑马贻贝每天可过滤约1夸脱（约1升）水，主要以藻类为食。它们可密集成床，每平方码可达数万只，还会大量附着在本地蚌类的壳上，导致许多地区本地淡水蚌类严重减少。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Zebra mussel（明尼苏达自然资源部）",
+        "https://www.dnr.state.mn.us/invasives/aquaticanimals/zebramussel/index.html",
+        "政府机构"
+      ],
+      [
+        "Zebra Mussel（密苏里自然保护部）",
+        "https://mdc.mo.gov/species/zebra-mussel",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3910",
+    "aid": "MOL-015",
+    "sys": "生存",
+    "f": "从里海到欧洲再到北美",
+    "d": "斑马贻贝最早由帕拉斯于1769年在里海采集。原产地被认为是里海、咸海，以及黑海的低盐潟湖和相邻河流。19世纪初，它进入连通多瑙河与第聂伯河流域的运河，随后迅速扩散到欧洲各地，1825年已到达英格兰和普鲁士。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Dreissena polymorpha 入侵史（史密森环境研究中心）",
+        "https://invasions.si.edu/nemesis/species_summary/81339",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
   }
 ]

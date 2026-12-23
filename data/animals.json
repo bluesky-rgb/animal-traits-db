@@ -27526,5 +27526,261 @@
       ]
     ],
     "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-233",
+    "cn": "哥伦比亚地松鼠",
+    "alias": "学名异名 Spermophilus columbianus",
+    "en": "Columbian ground squirrel",
+    "sci": "Urocitellus columbianus",
+    "cls": "哺乳纲",
+    "ord": "啮齿目",
+    "fam": "松鼠科",
+    "range": "加拿大不列颠哥伦比亚省东部和艾伯塔省西部；美国俄勒冈和华盛顿东部、爱达荷北部、蒙大拿西部",
+    "env": "高山草甸、干草原和灌丛地带，群居于地下洞穴",
+    "size": "入眠前成年雌性体重约530–570克",
+    "life": "野外约5年",
+    "diet": "以草类及植物茎、叶、鳞茎、果实和种子为主，偶尔吃昆虫等小动物",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Urocitellus columbianus（不列颠哥伦比亚省物种与生态系统资源）",
+        "https://a100.gov.bc.ca/pub/eswp/speciesSummary.do;jsessionid=5c15a18850e8401fad69cde673c2d6b281906a0fcbb55e733db0c689ccfd49ee.e3uMah8KbhmLe3aOchqKaNuOci1ynknvrkLOlQzNp65In0?id=17397"
+      ],
+      [
+        "Columbian Ground Squirrel（NHPBS NatureWorks）",
+        "https://nhpbs.org/natureworks/columbiangroundsquirrel.htm"
+      ],
+      [
+        "Smith 2023 硕士论文（萨斯喀彻温大学）",
+        "https://harvest.usask.ca/bitstream/handle/10388/15159/SMITH-THESIS-2023.pdf?sequence=1"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-234",
+    "cn": "长耳狐（暂译）",
+    "alias": "",
+    "en": "Kit fox",
+    "sci": "Vulpes macrotis",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "犬科",
+    "range": "北美荒漠：从俄勒冈东南部、科罗拉多西南部向南延伸至墨西哥；加州圣华金河谷有濒危亚种",
+    "env": "荒漠、沙丘、植被稀疏的灌丛平地和草地",
+    "size": "体重约1.8–2.7千克（圣华金亚种）；耳高71–95毫米",
+    "life": "资料不详",
+    "diet": "以地松鼠、更格卢鼠、棉尾兔、鼠类为主，也吃昆虫、腐肉和地面营巢鸟类",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Vulpes macrotis（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/site/accounts/information/Vulpes_macrotis.html"
+      ],
+      [
+        "San Joaquin kit fox（美国鱼类及野生动物管理局）",
+        "https://www.fws.gov/species/san-joaquin-kit-fox-vulpes-macrotis-mutica"
+      ],
+      [
+        "San Joaquin kit fox 生物学（加州农药管理局）",
+        "https://cdpr.ca.gov/wp-content/uploads/2025/01/san_joaquin_kit_fox_bio.pdf"
+      ],
+      [
+        "Kit Fox（DesertUSA）",
+        "https://www.desertusa.com/animals/kit-fox.html"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AVE-122",
+    "cn": "灰噪鸦",
+    "alias": "",
+    "en": "Canada jay",
+    "sci": "Perisoreus canadensis",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "鸦科",
+    "range": "北美北方针叶林和亚高山森林，全年留居",
+    "env": "常见黑云杉或白云杉的北方林和亚高山林",
+    "size": "体长27–31厘米，体重62–82克",
+    "life": "资料不详",
+    "diet": "杂食：浆果、真菌、节肢动物、腐肉等，几乎什么都吃",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Canada Jay（康奈尔鸟类学实验室）",
+        "https://allaboutbirds.org/guide/Canada_Jay"
+      ],
+      [
+        "Canada Jay（加拿大鸟类研究组织）",
+        "https://www.birdscanada.org/?p=607"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "REP-122",
+    "cn": "沙漠角蜥",
+    "alias": "",
+    "en": "Desert horned lizard",
+    "sci": "Phrynosoma platyrhinos",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "角蜥科",
+    "range": "美国西部大盆地、莫哈韦沙漠和索诺拉沙漠",
+    "env": "沙质平地和灌丛荒漠",
+    "size": "头体长可达约95毫米",
+    "life": "资料不详",
+    "diet": "以蚂蚁为主，也吃其他昆虫",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Horned Lizards, Part 2（Pianka，得克萨斯大学奥斯汀分校）",
+        "https://www.bio.utexas.edu/faculty/pianka/phryno2.html"
+      ],
+      [
+        "Phrynosoma platyrhinos（生命百科全书）",
+        "https://www.eol.org/pages/459422/articles"
+      ],
+      [
+        "Short-Horned Lizard 与 Desert Horned Lizard 比较（俄勒冈大学课程博客）",
+        "https://blogs.uoregon.edu/bi468titus/?p=552"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "FIS-120",
+    "cn": "剃刀背亚口鱼",
+    "alias": "",
+    "en": "Razorback sucker",
+    "sci": "Xyrauchen texanus",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲤形目",
+    "fam": "亚口鱼科",
+    "range": "美国西南部科罗拉多河水系特有，从怀俄明西南部到加州东南部；现存最大种群在莫哈韦湖",
+    "env": "流量与浊度剧烈波动的大河，以及水库和泛滥平原湿地",
+    "size": "体长可达约91厘米",
+    "life": "可超过40年",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Razorback sucker（美国鱼类及野生动物管理局）",
+        "https://fws.gov/species/razorback-sucker-xyrauchen-texanus"
+      ],
+      [
+        "Xyrauchen texanus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Xyrauchen_texanus"
+      ],
+      [
+        "Razorback sucker（美国林务局）",
+        "https://www.fs.usda.gov/rm/boise/AWAE/projects/fish_cattle/Razorback sucker.pdf"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AMP-120",
+    "cn": "西部蟾蜍",
+    "alias": "学名异名 Bufo boreas",
+    "en": "Western toad",
+    "sci": "Anaxyrus boreas",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "蟾蜍科",
+    "range": "北美西部，从不列颠哥伦比亚到墨西哥北部",
+    "env": "荒漠溪流、草地、林地和山地草甸，常在水体附近",
+    "size": "体长5.5–14.5厘米，雌性大于雄性",
+    "life": "资料不详",
+    "diet": "成体捕食昆虫等无脊椎动物；蝌蚪以水生植物、碎屑和藻类为食",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Anaxyrus boreas（AmphibiaWeb，加州大学伯克利分校）",
+        "https://amphibiaweb.org/species/122"
+      ],
+      [
+        "Western Toad（不列颠哥伦比亚省环境部）",
+        "https://www.env.gov.bc.ca/wld/documents/westerntoad.pdf"
+      ],
+      [
+        "Anaxyrus boreas（美国林务局 FEIS）",
+        "https://www.fs.usda.gov/database/feis/animals/amphibian/anbo/all.html"
+      ],
+      [
+        "Western toad（俄勒冈动物园）",
+        "https://www.oregonzoo.org/animals/western-toad"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "INS-122",
+    "cn": "普通绿晏蜓",
+    "alias": "",
+    "en": "Common green darner",
+    "sci": "Anax junius",
+    "cls": "昆虫纲",
+    "ord": "蜻蜓目",
+    "fam": "蜓科",
+    "range": "北美温带大部，成虫北至北纬约50°",
+    "env": "池塘、湖泊和缓流水域；迁徙时沿海岸线和湖岸飞行",
+    "size": "体长约7.6厘米，翅展约8.9厘米",
+    "life": "资料不详",
+    "diet": "肉食性：稚虫捕食蚊幼虫等水生猎物",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Emergence phenology … in Anax junius（PLOS One 2017）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5591007"
+      ],
+      [
+        "Insects on the move – dragonfly migration（伊利诺伊大学推广中心）",
+        "https://extension.illinois.edu/blogs/good-growing/2022-09-23-insects-move-dragonfly-migration"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "MOL-015",
+    "cn": "斑马贻贝",
+    "alias": "",
+    "en": "Zebra mussel",
+    "sci": "Dreissena polymorpha",
+    "cls": "双壳纲",
+    "ord": "帘蛤目",
+    "fam": "饰贝科",
+    "range": "原产里海、咸海及黑海低盐潟湖和相邻河流；已入侵欧洲大部和北美五大湖等水域",
+    "env": "淡水湖泊、河流及低盐河口，附着在硬质表面上，水深1–60米",
+    "size": "壳长通常不超过5厘米",
+    "life": "资料不详",
+    "diet": "滤食浮游生物，主要是藻类",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Dreissena polymorpha（全球入侵物种数据库）",
+        "https://iucngisd.org/gisd/pdf.php?sc=50"
+      ],
+      [
+        "Zebra mussel（明尼苏达自然资源部）",
+        "https://www.dnr.state.mn.us/invasives/aquaticanimals/zebramussel/index.html"
+      ],
+      [
+        "Dreissena polymorpha（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Dreissena_polymorpha/"
+      ]
+    ],
+    "upd": "2026-12-23"
   }
 ]

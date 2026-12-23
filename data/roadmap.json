@@ -539,6 +539,10 @@
         [
           "第120批：新增 8 种（侏兔、小花栗鼠、侏䴓、尖尾蛇、科罗拉多叶唇鱼、西部红背无肺螈、蓝蜻、信号螯虾），32 条特点",
           true
+        ],
+        [
+          "第121批：新增 8 种（哥伦比亚地松鼠、长耳狐、灰噪鸦、沙漠角蜥、剃刀背亚口鱼、西部蟾蜍、普通绿晏蜓、斑马贻贝），32 条特点",
+          true
         ]
       ]
     },
@@ -612,7 +616,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 232,
+      "target": 234,
       "batch": 1,
       "candidates": [
         [
@@ -1542,6 +1546,14 @@
         [
           "小花栗鼠",
           "Tamias minimus"
+        ],
+        [
+          "哥伦比亚地松鼠",
+          "Urocitellus columbianus"
+        ],
+        [
+          "长耳狐（暂译）",
+          "Vulpes macrotis"
         ]
       ]
     },
@@ -1550,7 +1562,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 121,
+      "target": 122,
       "batch": 2,
       "candidates": [
         [
@@ -2032,6 +2044,10 @@
         [
           "侏䴓",
           "Sitta pygmaea"
+        ],
+        [
+          "灰噪鸦",
+          "Perisoreus canadensis"
         ]
       ]
     },
@@ -2040,7 +2056,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 121,
+      "target": 122,
       "batch": 2,
       "candidates": [
         [
@@ -2522,6 +2538,10 @@
         [
           "尖尾蛇",
           "Contia tenuis"
+        ],
+        [
+          "沙漠角蜥",
+          "Phrynosoma platyrhinos"
         ]
       ]
     },
@@ -2535,7 +2555,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 119,
+      "target": 120,
       "batch": 3,
       "candidates": [
         [
@@ -3013,6 +3033,10 @@
         [
           "科罗拉多叶唇鱼",
           "Ptychocheilus lucius"
+        ],
+        [
+          "剃刀背亚口鱼",
+          "Xyrauchen texanus"
         ]
       ]
     },
@@ -3021,7 +3045,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 118,
+      "target": 119,
       "batch": 3,
       "candidates": [
         [
@@ -3495,6 +3519,10 @@
         [
           "西部红背无肺螈",
           "Plethodon vehiculum"
+        ],
+        [
+          "西部蟾蜍",
+          "Anaxyrus boreas"
         ]
       ]
     },
@@ -3503,7 +3531,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 121,
+      "target": 122,
       "batch": 4,
       "candidates": [
         [
@@ -3989,6 +4017,10 @@
         [
           "蓝蜻（暂译）",
           "Pachydiplax longipennis"
+        ],
+        [
+          "普通绿晏蜓",
+          "Anax junius"
         ]
       ]
     },
@@ -4146,7 +4178,7 @@
         "多足水螅纲（暂译）",
         "游线虫纲（暂译）"
       ],
-      "target": 120,
+      "target": 121,
       "batch": 5,
       "candidates": [
         [
@@ -4624,6 +4656,10 @@
         [
           "信号螯虾",
           "Pacifastacus leniusculus"
+        ],
+        [
+          "斑马贻贝",
+          "Dreissena polymorpha"
         ]
       ]
     }
