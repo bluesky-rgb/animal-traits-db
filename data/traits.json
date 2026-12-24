@@ -113783,5 +113783,750 @@
     "st": "已核实",
     "note": "",
     "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4551",
+    "aid": "MAM-275",
+    "sys": "代谢",
+    "f": "皮肤温度降到零下",
+    "d": "研究不同冬季条件对榛睡鼠冬眠生理的影响时发现，它并不会补偿环境温度的变化：在大部分冬眠期，体温随环境温度起伏，皮肤温度最低可降到–2.9°C。环境温度和冬眠开始后的时间都对它从蛰伏中苏醒的概率有显著的非线性影响。",
+    "h": "资料不详",
+    "m": "寒冷的冬季",
+    "w": "资料不详",
+    "src": [
+      [
+        "Impact of Climatic Variation on the Hibernation Physiology of Muscardinus avellanarius（Living in a Seasonal World）",
+        "https://link.springer.com/chapter/10.1007/978-3-642-28678-0_8",
+        "论文"
+      ],
+      [
+        "Arousal from hibernation in hazel dormice（汉堡大学，Publisso）",
+        "https://repository.publisso.de/resource/frl:6427327/data",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4552",
+    "aid": "MAM-275",
+    "sys": "代谢",
+    "f": "夏天也会“打个盹”",
+    "d": "榛睡鼠以漫长的冬眠著称，但在活动季也会使用不到24小时的短暂蛰伏。野外研究发现，天气越冷、一天中越早、个体越轻，就越常进入蛰伏；雄性和不繁殖的雌性经常使用蛰伏。研究者认为，短暂蛰伏可能是环境影响种群动态的一个中介。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Environmental and population correlates of variation in short torpor use by wild hazel dormice（Oecologia）",
+        "https://visualize.jove.com/40459598",
+        "论文"
+      ],
+      [
+        "Torpor use and euthermic energy expenditure of hazel dormice（Rau 等）",
+        "https://independent.academia.edu/DanielaRau",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4553",
+    "aid": "MAM-275",
+    "sys": "生存",
+    "f": "冬眠窝建得像夏天的窝",
+    "d": "无线电追踪显示，榛睡鼠在秋季家域内选择冬眠地点；冬眠巢的建造方式与夏季巢相似，用的是冬眠点附近能找到的各种材料。对不同种群的研究估计，平均只有约36%的个体能熬过冬天。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Hibernation ecology and population biology of the hazel dormouse（埃克塞特大学博士论文 2025）",
+        "https://ore.exeter.ac.uk/articles/thesis/Hibernation_ecology_and_population_biology_of_the_hazel_dormouse/29792951",
+        "大学"
+      ],
+      [
+        "Hibernation ecology of the hazel dormouse（埃克塞特大学）",
+        "https://ore.exeter.ac.uk/repository/bitstream/10871/132059/1/GubertL.pdf",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4554",
+    "aid": "MAM-275",
+    "sys": "生存",
+    "f": "冬眠是了解它的关键",
+    "d": "冬眠是榛睡鼠区别于林地中其他小型哺乳动物的重要能力，也是一种有明显权衡的复杂策略，塑造着种群的人口学和结构，但却是它生活史中研究最少的方面之一。研究者还量化了野生个体在冬眠中的体重下降速度。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Hibernation ecology and population biology of the hazel dormouse（埃克塞特大学博士论文 2025）",
+        "https://ore.exeter.ac.uk/articles/thesis/Hibernation_ecology_and_population_biology_of_the_hazel_dormouse/29792951",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4555",
+    "aid": "MAM-276",
+    "sys": "神经",
+    "f": "跟着光照和天气安排作息",
+    "d": "这是第一项详细的阿尔卑斯岩羚羊野外活动研究：研究者用GPS项圈长期监测雌雄个体，发现它们有清晰的日节律和年节律，并与明暗周期同步；春夏更活跃，秋冬较不活跃。",
+    "h": "资料不详",
+    "m": "季节变化明显的高山环境",
+    "w": "资料不详",
+    "src": [
+      [
+        "The weather dictates the rhythms: Alpine chamois activity（Behav. Ecol. Sociobiol. 2016，萨萨里大学）",
+        "https://iris.uniss.it//retrieve/handle/11388/85037/247660/BEAS-S-15-00490.pdf",
+        "论文"
+      ],
+      [
+        "The weather dictates the rhythms（费拉拉大学预印本）",
+        "https://sfera.unife.it/bitstream/11392/2350603/5/Preprint11392_2350603.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4556",
+    "aid": "MAM-276",
+    "sys": "代谢",
+    "f": "天热就少动",
+    "d": "研究发现，天气更热时岩羚羊会减少活动，这可能解释了它们只做小幅度海拔迁移的原因；而与家养绵羊的相互作用，对它们海拔利用的影响甚至超过气温。研究者认为，谨慎管理牲畜或可缓解气候变化的影响。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Predicting potential responses to future climate in an alpine ungulate（杜伦大学）",
+        "https://dro.dur.ac.uk/12834",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4557",
+    "aid": "MAM-276",
+    "sys": "生存",
+    "f": "森林为它们“降温”",
+    "d": "研究者分析了1993–2019年奥地利东阿尔卑斯28个山脉的20573只一岁岩羚羊的数据，发现森林覆盖比例越高的地区，体重随时间下降得越不明显；只生活在森林中的岩羚羊，体重没有显著的时间变化，提示森林能缓冲气候变化的影响。",
+    "h": "资料不详",
+    "m": "气候变暖",
+    "w": "资料不详",
+    "src": [
+      [
+        "Forests buffer climate effects on chamois body mass（Ecol. Evol.，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/pmid/33993622",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4558",
+    "aid": "MAM-276",
+    "sys": "运动",
+    "f": "随天气改变栖息地",
+    "d": "高山地区的天气变化因气候变化而加速，但山地也提供了多样的生态位和潜在避难所。2024年的研究分析了岩羚羊栖息地利用如何随天气变化，指出动物对不利天气最快的回应是行为调整，因此它们对气候变化的响应远比简单的海拔移动复杂。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Weather-dependent changes in habitat use by Alpine chamois（Movement Ecology 2024）",
+        "https://movementecologyjournal.biomedcentral.com/articles/10.1186/s40462-024-00449-x",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4559",
+    "aid": "AVE-143",
+    "sys": "沟通",
+    "f": "不停抖动的红翅膀",
+    "d": "红翅旋壁雀有不停抖动翅膀的习惯；翅膀收拢时红色斑纹并不显眼，抖翅时才露出又大又醒目的椭圆形彩色翅面。雏鸟一出巢就会这样做；它通过抖翅的幅度和角度表达兴奋或警觉。初级飞羽外侧的圆形白斑在飞行和抖翅时尤其明显。",
+    "h": "红色翅覆羽",
+    "m": "资料不详",
+    "w": "会眨眼的翅膀",
+    "src": [
+      [
+        "Types of flight and climbing in the wallcreeper（Monticola 8）",
+        "https://www.zobodat.at/pdf/Mont_8_0225-0233.pdf",
+        "论文"
+      ],
+      [
+        "Tichodroma muraria（荷兰自然生物多样性中心）",
+        "https://birds-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=130958",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4560",
+    "aid": "AVE-143",
+    "sys": "运动",
+    "f": "贴着悬崖攀爬",
+    "d": "一项行为学研究描述了红翅旋壁雀的多种飞行和攀爬方式，包括“探查飞行”、沿岩壁的“平稳飞行”、典型的向下“滑翔飞行”，以及边抖翅边横向攀爬。它的飞行起伏很大，配合圆翅，看起来像一只小戴胜。",
+    "h": "资料不详",
+    "m": "垂直岩壁",
+    "w": "资料不详",
+    "src": [
+      [
+        "Types of flight and climbing in the wallcreeper（Monticola 8）",
+        "https://www.zobodat.at/pdf/Mont_8_0225-0233.pdf",
+        "论文"
+      ],
+      [
+        "Tichodroma muraria（荷兰自然生物多样性中心 Birds of Europe）",
+        "https://birds-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?id=130958",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4561",
+    "aid": "AVE-143",
+    "sys": "生存",
+    "f": "冬天不往南飞，而是往山下走",
+    "d": "红翅旋壁雀不常见、多为留鸟，冬季不向南迁徙，而是迁到山麓。夏季它多在林线附近或以上的高山活动，在垂直悬崖和峭壁的阴影中觅食；冬季有时出现在城镇、城堡、采石场和废墟。虽然羽色鲜艳，却常常很难找到。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Tichodroma muraria（荷兰自然生物多样性中心 Birds of Europe）",
+        "https://birds-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?id=130958",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4562",
+    "aid": "AVE-143",
+    "sys": "皮肤与体色",
+    "f": "夏季雄鸟才有黑喉",
+    "d": "繁殖期的雄鸟喉部黑色，冬季变成灰白；雌鸟全年喉部浅色，繁殖期胸部常有暗斑。它有又长又弯的黑色细喙。BirdForum 称它是欧洲唯一同时具有灰、黑、红、白四色羽毛并习惯在岩壁上爬行的小鸟。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Tichodroma muraria（荷兰自然生物多样性中心）",
+        "https://birds-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=130958",
+        "科研机构"
+      ],
+      [
+        "Wallcreeper（BirdForum Opus）",
+        "https://www.birdforum.net/opus/Tichodroma_muraria",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4563",
+    "aid": "REP-143",
+    "sys": "防御",
+    "f": "装死高手",
+    "d": "水游蛇被捉住时常常装死。一位研究者回忆，他捉到的第一条水游蛇软软地挂在手上、张着嘴，一开始还以为自己不小心把它弄死了。研究者指出，人们对游蛇类这类防御行为在面对天然捕食者时如何使用及其适应价值仍知之甚少。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Responses of Natricine Snakes to Predatory Threat: A Mini-review（J. Herpetol. 2016）",
+        "https://bioone.org/journals/Journal-of-Herpetology/volume-50/issue-2/15-103/Responses-of-Natricine-Snakes-to-Predatory-Threat--A-Mini/10.1670/15-103.full",
+        "论文"
+      ],
+      [
+        "Responses of Natricine Snakes to Predatory Threat（J. Herpetol. 2016）",
+        "https://complete.bioone.org/journals/journal-of-herpetology/volume-50/issue-2/15-103/Responses-of-Natricine-Snakes-to-Predatory-Threat--A-Mini/10.1670/15-103.full",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4564",
+    "aid": "REP-143",
+    "sys": "防御",
+    "f": "模仿眼镜蛇的“化石行为”",
+    "d": "2017年的研究描述了水游蛇复合种的“眼镜蛇姿态”，尽管它们的分布区与现存眼镜蛇几乎不重叠；在水游蛇的各种防御行为中，这种姿态并不常见。研究者认为这是一种“化石行为”——当地早已没有眼镜蛇，行为却保留了下来（为推测）。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Grass snakes mimicking cobras display a 'fossil behavior'（Vertebrate Zoology 2017）",
+        "https://zenodo.org/records/7511949/files/VZ_article_31593.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4565",
+    "aid": "REP-143",
+    "sys": "防御",
+    "f": "先臭后装死",
+    "d": "据《bioGraphic》介绍，一条幼年水游蛇被发现后蜷成一团、垂下头、张嘴露出舌头，然后一动不动地装死；水游蛇通常把排泄物和难闻的液体留给更积极的防御，常在装死之前或代替装死使用。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "The Reptile Who Plays Possum（bioGraphic）",
+        "https://biographic.com/the-reptile-who-plays-possum/",
+        "媒体"
+      ]
+    ],
+    "st": "待核实",
+    "note": "具体顺序目前来自科普媒体。",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4566",
+    "aid": "REP-143",
+    "sys": "生存",
+    "f": "一个分成三种的“蛇”",
+    "d": "水游蛇复合种广泛分布在欧洲、非洲西北部和西亚。据《Discover Wildlife》介绍，2017年的分类修订后，欧洲的水游蛇被分为三种：横纹水游蛇、伊比利亚水游蛇和狭义的水游蛇，英国的是横纹水游蛇。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Grass snakes mimicking cobras display a 'fossil behavior'（Vertebrate Zoology 2017）",
+        "https://zenodo.org/records/7511949/files/VZ_article_31593.pdf",
+        "论文"
+      ],
+      [
+        "Grass snakes guide（Discover Wildlife）",
+        "https://www.discoverwildlife.com/animal-facts/reptiles/grass-snakes",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4567",
+    "aid": "FIS-141",
+    "sys": "皮肤与体色",
+    "f": "像帆一样的背鳍",
+    "d": "茴鱼属鱼类有一个极度增大的背鳍，常带有物种特有的色彩图案。2021年对各种茴鱼的比较研究发现，所有茴鱼都表现出两性形态差异，背鳍和臀鳍是重要的第二性征。",
+    "h": "增大的背鳍",
+    "m": "资料不详",
+    "w": "水中的旗帜",
+    "src": [
+      [
+        "Sexual dimorphism in graylings（Rev. Fish Biol. Fish. 2021）",
+        "https://link.springer.com/content/pdf/10.1007/s11160-021-09694-4.pdf",
+        "论文"
+      ],
+      [
+        "Sexual dimorphism in graylings（Rev. Fish Biol. Fish. 2021）",
+        "https://link.springer.com/10.1007/s11160-021-09694-4",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4568",
+    "aid": "FIS-141",
+    "sys": "繁殖",
+    "f": "雄鱼先到先占地盘",
+    "d": "雄鱼会比雌鱼早几天来到产卵场，占据并保卫领地；与大多数在河中产卵的鲑科鱼类不同，茴鱼的优势雄鱼在雌鱼到来之前就占好产卵领地。产卵前三天，雄雌比约为3:1，中期降至1.5:1，末期趋于持平。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Review of available literature – grayling（英国环境署）",
+        "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/770798/Appendix_3d_Review_of_available_literature_-_grayling.pdf",
+        "政府机构"
+      ],
+      [
+        "Review of available literature – grayling（英国环境署）",
+        "https://assets.publishing.service.gov.uk/media/5c3c72a340f0b67c4cfbd140/Appendix_3d_Review_of_available_literature_-_grayling.pdf",
+        "政府机构"
+      ],
+      [
+        "Sexual dimorphism in graylings（Rev. Fish Biol. Fish. 2021）",
+        "https://link.springer.com/10.1007/s11160-021-09694-4",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4569",
+    "aid": "FIS-141",
+    "sys": "繁殖",
+    "f": "三成多的产卵尝试能成功",
+    "d": "1996年4月在比利时乌尔特河的野外观察发现，产卵期持续三天，日均水温约8.8°C；36%的产卵尝试顺利完成，其他雄鱼的干扰可能是部分失败的原因。茴鱼是在砾石上产卵的鲑科鱼，雌雄都会与多个配偶多次交配。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Field observations of the spawning behaviour of European grayling（J. Fish Biol. 1997，列日大学）",
+        "https://orbi.uliege.be/bitstream/2268/26920/1/Darchambeau%20et%20Poncin%20%281997%29.pdf",
+        "论文"
+      ],
+      [
+        "Sexual dimorphism in graylings（Rev. Fish Biol. Fish. 2021）",
+        "https://link.springer.com/10.1007/s11160-021-09694-4",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4570",
+    "aid": "FIS-141",
+    "sys": "生存",
+    "f": "河流里的“茴鱼带”",
+    "d": "欧洲茴鱼偏好坡降适中（通常每千米2–5米）的河段，经典文献因此提出了“茴鱼带”的概念。它在砾石中产卵的深度比鲑鱼和鳟鱼浅，与褐鳟有明显的微生境分隔；性成熟年龄因地而异，英国一条河中要到第三年末才成熟。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Review of available literature – grayling（英国环境署）",
+        "https://assets.publishing.service.gov.uk/media/5c3c72a340f0b67c4cfbd140/Appendix_3d_Review_of_available_literature_-_grayling.pdf",
+        "政府机构"
+      ],
+      [
+        "Review of available literature – grayling（英国环境署）",
+        "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/770798/Appendix_3d_Review_of_available_literature_-_grayling.pdf",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4571",
+    "aid": "AMP-141",
+    "sys": "繁殖",
+    "f": "在车辙积水里繁殖",
+    "d": "黄腹铃蟾喜欢在开阔、向阳、浅而小、植物稀少的水体中繁殖，比如饮水槽、积水的车辙、小池塘、沼泽中的水洼或河边浅滩。夏季大雨后，小湿地里常会出现密集产卵；每窝45到100枚或更多的卵分批产下。",
+    "h": "资料不详",
+    "m": "短暂的小水体",
+    "w": "资料不详",
+    "src": [
+      [
+        "Yellow-bellied Toad（荷兰自然生物多样性中心）",
+        "https://reptiles-and-amphibians.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=98983",
+        "科研机构"
+      ],
+      [
+        "Bombina variegata（AmphibiaWeb）",
+        "https://amphibiaweb.org/species/2046",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4572",
+    "aid": "AMP-141",
+    "sys": "生存",
+    "f": "工地上的“先锋物种”",
+    "d": "在缺乏自然景观动态的地区，黄腹铃蟾主要生活在人为生境中：它是先锋物种，会在工业区的采掘坑和军事训练场等地定居。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Yellow-bellied toad（柏林自然博物馆 Naturblick）",
+        "https://naturblick.museumfuernaturkunde.berlin/species/portrait/3?lang=en",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4573",
+    "aid": "AMP-141",
+    "sys": "皮肤与体色",
+    "f": "心形瞳孔与黄色肚皮",
+    "d": "黄腹铃蟾体小、多疣、身体扁平，体长不超过5厘米，瞳孔呈三角形或心形，没有可见的鼓膜和耳后腺；腹部黄橙色带深色斑。繁殖期雄蟾前臂内侧和几根手指会长出深褐色婚垫。据维基百科，铃蟾类遇到捕食者时常摆出露出鲜艳腹面的“铃蟾反射”姿势。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Yellow-bellied Toad（荷兰自然生物多样性中心）",
+        "https://reptiles-and-amphibians.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=98983",
+        "科研机构"
+      ],
+      [
+        "Yellow-bellied toad（柏林自然博物馆 Naturblick）",
+        "https://naturblick.museumfuernaturkunde.berlin/species/portrait/3?lang=en",
+        "博物馆"
+      ],
+      [
+        "Fire-bellied toad（维基百科）",
+        "https://www.Wikipedia.org/wiki/Bombina",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4574",
+    "aid": "AMP-141",
+    "sys": "遗传",
+    "f": "栖息地破碎化的考验",
+    "d": "黄腹铃蟾在其分布区北部和西部受到栖息地破碎化的威胁；它的分布格局反映了冰期后的重新扩散历史。2021年在德国莱茵兰-普法尔茨州九个地点的保护遗传学研究表明，遗传结构取决于地理尺度和隔离程度。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Conservation genetics of yellow-bellied toads（Conserv. Genet. 2021）",
+        "https://link.springer.com/content/pdf/10.1007/s10592-020-01320-3.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4575",
+    "aid": "INS-143",
+    "sys": "感官",
+    "f": "三色视觉的蛾子",
+    "d": "训练实验证实，小豆长喙天蛾有三种光谱感受器，在学习食物来源的颜色时使用真正的颜色视觉；即使改变光的强度，它们仍能认出训练时的颜色。在颜色和亮度线索冲突时，它们明显依赖颜色本身。",
+    "h": "三种光感受器",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Trichromatic colour vision in the hummingbird hawkmoth（J. Comp. Physiol. A 1999）",
+        "https://link.springer.com/doi/10.1007/s003590050353",
+        "论文"
+      ],
+      [
+        "Chromatic and achromatic colour learning in Macroglossum（Proc. R. Soc. B，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1559944",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4576",
+    "aid": "INS-143",
+    "sys": "感官",
+    "f": "能分辨相差1纳米的颜色",
+    "d": "小豆长喙天蛾能分辨波长只差1–2纳米的光，与四色视觉的柑橘凤蝶相当，比蜜蜂更好；对长波光，它还能利用亮度信息来区分。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Wavelength discrimination in the hummingbird hawkmoth（J. Exp. Biol. 2016）",
+        "https://cob.silverchair.com/jeb/article/219/4/553/16578/Wavelength-discrimination-in-the-hummingbird",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4577",
+    "aid": "INS-143",
+    "sys": "运动",
+    "f": "悬停时用颜色瞄准花蜜",
+    "d": "小豆长喙天蛾飞得很快，会一边悬停一边用长喙探查花朵，并能借助花朵上的“蜜导”图案控制这一行为。实验表明，它们能利用颜色或亮度信号来探查花朵模型，学会更快找到花蜜，说明它们能通过颜色视觉看清小图案。",
+    "h": "长喙",
+    "m": "资料不详",
+    "w": "会悬停的“蜂鸟”",
+    "src": [
+      [
+        "Chromatic Signals Control Proboscis Movements during Hovering Flight（PLOS One 2012）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3328476",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4578",
+    "aid": "INS-143",
+    "sys": "神经",
+    "f": "颜色优先于气味",
+    "d": "小豆长喙天蛾悬停在各种颜色、气味、大小和形状的花前吸蜜，能学会任何颜色以及不同的花型和大小；但气味学习取决于花色，当颜色本身已经很有吸引力时，就不会去学气味。它是少数白天活动的天蛾之一。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Sensory ecology of feeding in the hummingbird hawkmoth（隆德大学）",
+        "https://lup.lub.lu.se/record/629127",
+        "大学"
+      ],
+      [
+        "Hawkmoth senses review（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6579779",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4579",
+    "aid": "MOL-019",
+    "sys": "生存",
+    "f": "用石灰“盖子”封住壳口过冬",
+    "d": "冬眠时，罗马蜗牛会完全缩进壳内，分泌一层覆盖物封住壳口。萨福克生物多样性信息服务指出，它会形成一个钙化的白色结构（壳口膜）来过冬。",
+    "h": "钙质壳口膜",
+    "m": "寒冷与干燥",
+    "w": "自带的门",
+    "src": [
+      [
+        "Helix pomatia（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/helix_pomatia/",
+        "大学"
+      ],
+      [
+        "Roman snail（萨福克生物多样性信息服务）",
+        "https://vev.suffolkbis.org.uk/july-2022---roman-snail",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4580",
+    "aid": "MOL-019",
+    "sys": "繁殖",
+    "f": "射出“爱之箭”",
+    "d": "罗马蜗牛的交配分五步：先抬头相互绕圈，用触角互相触碰；受到刺激后，其中一只把钙质的“恋矢”刺入另一只的足部。交配通常在晚春初夏进行，最晚可到10月，之后可产8到30枚卵。在高密度种群中，更多的黏液分泌会抑制繁殖。",
+    "h": "恋矢",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Helix pomatia（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Helix_pomatia",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4581",
+    "aid": "MOL-019",
+    "sys": "感官",
+    "f": "可以翻进去的眼柄",
+    "d": "罗马蜗牛的眼睛是长触角顶端的小黑点；触角是中空的，眼睛缩回时可以像手套的手指一样翻转进去。它是英国最大的陆生软体动物，在英格兰是受保护物种。",
+    "h": "可内翻的触角",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Roman snail（萨福克生物多样性信息服务）",
+        "https://vev.suffolkbis.org.uk/july-2022---roman-snail",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4582",
+    "aid": "MOL-019",
+    "sys": "生存",
+    "f": "难养的“法式蜗牛”",
+    "d": "罗马蜗牛自古希腊、古罗马时期就被食用，如今在法国菜中尤其受欢迎。在波兰，研究者指出它比庭园蜗牛难养；一项养殖试验中，约32%的个体在围栏中熬过冬眠；研究者还提出从孵化到性成熟的两年养殖周期。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Roman snail（萨福克生物多样性信息服务）",
+        "https://vev.suffolkbis.org.uk/july-2022---roman-snail",
+        "科研机构"
+      ],
+      [
+        "Farm rearing of the Roman snail（BioStor）",
+        "https://archive.org/download/biostor-143340/biostor-143340.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
   }
 ]

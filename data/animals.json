@@ -32398,5 +32398,237 @@
       ]
     ],
     "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-275",
+    "cn": "榛睡鼠",
+    "alias": "",
+    "en": "Hazel dormouse",
+    "sci": "Muscardinus avellanarius",
+    "cls": "哺乳纲",
+    "ord": "啮齿目",
+    "fam": "睡鼠科",
+    "range": "欧洲（研究多在英国和德国）",
+    "env": "林地",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Environmental and population correlates of variation in short torpor use by wild hazel dormice（Oecologia）",
+        "https://visualize.jove.com/40459598"
+      ],
+      [
+        "Hibernation ecology and population biology of the hazel dormouse（埃克塞特大学博士论文 2025）",
+        "https://ore.exeter.ac.uk/articles/thesis/Hibernation_ecology_and_population_biology_of_the_hazel_dormouse/29792951"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-276",
+    "cn": "阿尔卑斯岩羚羊",
+    "alias": "",
+    "en": "Alpine chamois",
+    "sci": "Rupicapra rupicapra",
+    "cls": "哺乳纲",
+    "ord": "偶蹄目",
+    "fam": "牛科",
+    "range": "欧洲阿尔卑斯地区及其他山地",
+    "env": "高山和山地（含林区）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "The impact of climatic factors on habitat selection and activity of Alpine chamois（维也纳农业大学）",
+        "https://forschung.boku.ac.at/en/projects/16171"
+      ],
+      [
+        "The weather dictates the rhythms: Alpine chamois activity（Behav. Ecol. Sociobiol. 2016，萨萨里大学）",
+        "https://iris.uniss.it//retrieve/handle/11388/85037/247660/BEAS-S-15-00490.pdf"
+      ],
+      [
+        "Forests buffer climate effects on chamois body mass（Ecol. Evol.，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/pmid/33993622"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AVE-143",
+    "cn": "红翅旋壁雀",
+    "alias": "",
+    "en": "Wallcreeper",
+    "sci": "Tichodroma muraria",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "旋壁雀科",
+    "range": "欧亚大陆山区",
+    "env": "夏季在林线附近或以上的高山岩壁；冬季下到山麓，有时进入城镇、城堡、采石场和遗迹",
+    "size": "体长约16厘米",
+    "life": "资料不详",
+    "diet": "无脊椎动物",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详",
+    "src": [
+      [
+        "Tichodroma muraria（荷兰自然生物多样性中心 Birds of Europe）",
+        "https://birds-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?id=130958"
+      ],
+      [
+        "Types of flight and climbing in the wallcreeper（Monticola 8）",
+        "https://www.zobodat.at/pdf/Mont_8_0225-0233.pdf"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "REP-143",
+    "cn": "水游蛇",
+    "alias": "",
+    "en": "Grass snake",
+    "sci": "Natrix natrix",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "游蛇科",
+    "range": "欧洲、非洲西北部和西亚（指整个复合种）",
+    "env": "资料不详",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详",
+    "src": [
+      [
+        "Grass snakes mimicking cobras display a 'fossil behavior'（Vertebrate Zoology 2017）",
+        "https://zenodo.org/records/7511949/files/VZ_article_31593.pdf"
+      ],
+      [
+        "Responses of Natricine Snakes to Predatory Threat: A Mini-review（J. Herpetol. 2016）",
+        "https://bioone.org/journals/Journal-of-Herpetology/volume-50/issue-2/15-103/Responses-of-Natricine-Snakes-to-Predatory-Threat--A-Mini/10.1670/15-103.full"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "FIS-141",
+    "cn": "欧洲茴鱼",
+    "alias": "",
+    "en": "European grayling",
+    "sci": "Thymallus thymallus",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲑形目",
+    "fam": "鲑科",
+    "range": "欧洲河流",
+    "env": "坡降适中（常为每千米2–5米）的河段，即所谓“茴鱼带”",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Review of available literature – grayling（英国环境署）",
+        "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/770798/Appendix_3d_Review_of_available_literature_-_grayling.pdf"
+      ],
+      [
+        "Field observations of the spawning behaviour of European grayling（J. Fish Biol. 1997，列日大学）",
+        "https://orbi.uliege.be/bitstream/2268/26920/1/Darchambeau%20et%20Poncin%20%281997%29.pdf"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AMP-141",
+    "cn": "黄腹铃蟾",
+    "alias": "",
+    "en": "Yellow-bellied toad",
+    "sci": "Bombina variegata",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "铃蟾科",
+    "range": "中欧和东南欧的大部分地区",
+    "env": "山麓和山地的针叶林、阔叶林、混交林、灌丛、草甸和河漫滩等",
+    "size": "体长可达5厘米",
+    "life": "资料不详",
+    "diet": "主要吃陆生节肢动物",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Bombina variegata（AmphibiaWeb）",
+        "https://amphibiaweb.org/species/2046"
+      ],
+      [
+        "Yellow-bellied Toad（荷兰自然生物多样性中心）",
+        "https://reptiles-and-amphibians.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=98983"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "INS-143",
+    "cn": "小豆长喙天蛾",
+    "alias": "",
+    "en": "Hummingbird hawk-moth",
+    "sci": "Macroglossum stellatarum",
+    "cls": "昆虫纲",
+    "ord": "鳞翅目",
+    "fam": "天蛾科",
+    "range": "欧亚大陆",
+    "env": "资料不详",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "成虫悬停吸食花蜜",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详",
+    "src": [
+      [
+        "Hawkmoth senses review（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6579779"
+      ],
+      [
+        "Trichromatic colour vision in the hummingbird hawkmoth（J. Comp. Physiol. A 1999）",
+        "https://link.springer.com/doi/10.1007/s003590050353"
+      ],
+      [
+        "Sensory ecology of feeding in the hummingbird hawkmoth（隆德大学）",
+        "https://lup.lub.lu.se/record/629127"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "MOL-019",
+    "cn": "罗马蜗牛",
+    "alias": "",
+    "en": "Roman snail",
+    "sci": "Helix pomatia",
+    "cls": "腹足纲",
+    "ord": "柄眼目",
+    "fam": "大蜗牛科",
+    "range": "原产中欧和东南欧，已被人类带到欧洲、亚洲和美洲各地",
+    "env": "英格兰东南部多见于白垩质生境",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Helix pomatia（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Helix_pomatia"
+      ],
+      [
+        "Roman snail（萨福克生物多样性信息服务）",
+        "https://vev.suffolkbis.org.uk/july-2022---roman-snail"
+      ]
+    ],
+    "upd": "2026-12-23"
   }
 ]

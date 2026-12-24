@@ -623,6 +623,10 @@
         [
           "第141批：新增 8 种（阿拉伯羚羊、狞猫、纳马沙鸡、埃及王者蜥、淡红墨头鱼、大蒜蟾、东方胡蜂、阿拉伯避日蛛），32 条特点",
           true
+        ],
+        [
+          "第142批：新增 8 种（欧洲：榛睡鼠、阿尔卑斯岩羚羊、红翅旋壁雀、水游蛇、欧洲茴鱼、黄腹铃蟾、小豆长喙天蛾、罗马蜗牛），32 条特点",
+          true
         ]
       ]
     },
@@ -696,7 +700,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 274,
+      "target": 276,
       "batch": 1,
       "candidates": [
         [
@@ -1794,6 +1798,14 @@
         [
           "狞猫",
           "Caracal caracal"
+        ],
+        [
+          "榛睡鼠",
+          "Muscardinus avellanarius"
+        ],
+        [
+          "阿尔卑斯岩羚羊",
+          "Rupicapra rupicapra"
         ]
       ]
     },
@@ -1802,7 +1814,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 142,
+      "target": 143,
       "batch": 2,
       "candidates": [
         [
@@ -2368,6 +2380,10 @@
         [
           "纳马沙鸡",
           "Pterocles namaqua"
+        ],
+        [
+          "红翅旋壁雀",
+          "Tichodroma muraria"
         ]
       ]
     },
@@ -2376,7 +2392,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 142,
+      "target": 143,
       "batch": 2,
       "candidates": [
         [
@@ -2942,6 +2958,10 @@
         [
           "埃及王者蜥",
           "Uromastyx aegyptia"
+        ],
+        [
+          "水游蛇",
+          "Natrix natrix"
         ]
       ]
     },
@@ -2955,7 +2975,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 140,
+      "target": 141,
       "batch": 3,
       "candidates": [
         [
@@ -3517,6 +3537,10 @@
         [
           "淡红墨头鱼",
           "Garra rufa"
+        ],
+        [
+          "欧洲茴鱼",
+          "Thymallus thymallus"
         ]
       ]
     },
@@ -3525,7 +3549,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 139,
+      "target": 140,
       "batch": 3,
       "candidates": [
         [
@@ -4083,6 +4107,10 @@
         [
           "大蒜蟾（暂译）",
           "Pelobates fuscus"
+        ],
+        [
+          "黄腹铃蟾",
+          "Bombina variegata"
         ]
       ]
     },
@@ -4091,7 +4119,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 142,
+      "target": 143,
       "batch": 4,
       "candidates": [
         [
@@ -4661,6 +4689,10 @@
         [
           "东方胡蜂",
           "Vespa orientalis"
+        ],
+        [
+          "小豆长喙天蛾",
+          "Macroglossum stellatarum"
         ]
       ]
     },
@@ -4818,7 +4850,7 @@
         "多足水螅纲（暂译）",
         "游线虫纲（暂译）"
       ],
-      "target": 141,
+      "target": 142,
       "batch": 5,
       "candidates": [
         [
@@ -5380,6 +5412,10 @@
         [
           "阿拉伯避日蛛（暂译）",
           "Galeodes arabs"
+        ],
+        [
+          "罗马蜗牛",
+          "Helix pomatia"
         ]
       ]
     }
