@@ -116038,5 +116038,740 @@
     "st": "已核实",
     "note": "",
     "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4647",
+    "aid": "MAM-281",
+    "sys": "代谢",
+    "f": "像啮齿动物一样长个不停的门牙",
+    "d": "小羊驼的门牙终生不停生长，而且只有一面有釉质。这种像啮齿动物一样开放牙根、持续生长的门牙，让它能啃食贴近地面的小型草本和多年生禾草；据称它是唯一有这种门牙的有蹄类。",
+    "h": "持续生长的门牙",
+    "m": "坚韧的高原草",
+    "w": "资料不详",
+    "src": [
+      [
+        "Vicugna vicugna（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Vicugna_vicugna/",
+        "大学"
+      ],
+      [
+        "Vicuña Ecology and Management（Bonacic，詹姆斯·赫顿研究所存档）",
+        "https://macaulay.webarchive.hutton.ac.uk/macs/Publications/EcoilogyPart1.pdf",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4648",
+    "aid": "MAM-281",
+    "sys": "运动",
+    "f": "深裂的蹄子适合岩坡",
+    "d": "小羊驼的蹄子深深分裂，使它能更灵活地在普纳高原常见的岩坡、悬崖和碎石坡上行走和奔跑。",
+    "h": "深裂的蹄",
+    "m": "岩坡",
+    "w": "资料不详",
+    "src": [
+      [
+        "Vicuña Ecology and Management（Bonacic，詹姆斯·赫顿研究所存档）",
+        "https://macaulay.webarchive.hutton.ac.uk/macs/Publications/EcoilogyPart1.pdf",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4649",
+    "aid": "MAM-281",
+    "sys": "繁殖",
+    "f": "一公带几母的家庭",
+    "d": "小羊驼组成两类群体：家庭群和雄性群。家庭群由一只成年雄性、几只雌性和当年的幼崽组成，并占据固定领地；雄性群在区域内随机、不可预测地游荡。闯入领地的雄性群一天常遭领地雄性攻击数次，群体往往因此被冲散。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "The Vicuna（Oryx，Koford）",
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/308CD061330AA966F1961FDA7E8C2105/S0030605300001058a.pdf/vicuna.pdf",
+        "论文"
+      ],
+      [
+        "Vicugna vicugna（GBIF）",
+        "https://gbif.org/species/190542148",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4650",
+    "aid": "MAM-281",
+    "sys": "皮肤与体色",
+    "f": "极细的毛",
+    "d": "小羊驼的毛极其细软，因此非常适合做衣物；它的纤维比羊驼、美洲驼等其他骆驼科动物细得多。它的体色较单一，躯干通常为浅棕色，腹部为乳白色。",
+    "h": "细绒毛",
+    "m": "高寒",
+    "w": "资料不详",
+    "src": [
+      [
+        "Vicugna vicugna（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Vicugna_vicugna/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4651",
+    "aid": "MAM-282",
+    "sys": "代谢",
+    "f": "从小睡到冬眠",
+    "d": "智鲁负鼠是智鲁负鼠目（Microbiotheria）仅存的代表，既有短暂蛰伏，也有持续多日的冬眠。实验室和野外实验发现，它全年都会使用短暂蛰伏，与环境温度无关，甚至在繁殖期也会；季节性蛰伏最长持续5天。随着日照缩短，蛰伏会从短暂蛰伏逐渐过渡到冬眠。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Heterothermy as the Norm, Homeothermy as the Exception（Front. Physiol. 2021）",
+        "https://www.frontiersin.org/articles/10.3389/fphys.2021.682394/full",
+        "论文"
+      ],
+      [
+        "Heterothermy as the Norm（DOAJ）",
+        "https://doaj.org/article/1e36fe8bee2849fe808900e578b2f395",
+        "论文"
+      ],
+      [
+        "Heterothermy as the Norm（Front. Physiol. 2021，PDF）",
+        "https://www.frontiersin.org/articles/10.3389/fphys.2021.682394/pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4652",
+    "aid": "MAM-282",
+    "sys": "代谢",
+    "f": "体温守在3.6°C",
+    "d": "蛰伏中的智鲁负鼠会把体温维持在约3.6±0.9°C；有一只个体在环境温度低于冰点时，把体温控制在0.09°C。研究者据此认为，变温是它的常态，恒温反而是例外。",
+    "h": "资料不详",
+    "m": "冰点以下",
+    "w": "资料不详",
+    "src": [
+      [
+        "Heterothermy as the Norm（Front. Physiol. 2021，PDF）",
+        "https://www.frontiersin.org/articles/10.3389/fphys.2021.682394/pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4653",
+    "aid": "MAM-282",
+    "sys": "生存",
+    "f": "饿了才“关机”",
+    "d": "实验室中，智鲁负鼠主要在禁食时进入变温状态，寒冷条件下蛰伏更深更久。研究认为它的有氧能力低，大部分体温调节特征的时间一致性也低，应对低温的主要方式是降低体温和蛰伏，与是否挤在一起取暖无关。",
+    "h": "资料不详",
+    "m": "寒冷与缺食",
+    "w": "资料不详",
+    "src": [
+      [
+        "Heterothermy as the Norm, Homeothermy as the Exception（Front. Physiol. 2021）",
+        "https://www.frontiersin.org/articles/10.3389/fphys.2021.682394/full",
+        "论文"
+      ],
+      [
+        "Thermoregulatory capacities and energy-saving strategies in Dromiciops gliroides（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3522878",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4654",
+    "aid": "MAM-282",
+    "sys": "代谢",
+    "f": "给冬眠“记账”",
+    "d": "研究者在温带雨林中设置户外围栏，用定量磁共振无创测量智鲁负鼠的体成分，计算出一个完整冬眠周期中消耗的脂肪和瘦体重，进而估算冬眠的日能量消耗，并分析其与先前脂肪积累和存活的关系。结果符合哺乳动物冬眠代谢率的等速异速生长规律。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Energy savings by hibernation in Dromiciops gliroides measured by qMR（Oecologia，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10615951",
+        "论文"
+      ],
+      [
+        "Hibernation energy expenditure and selection in Dromiciops（Oecologia 2023）",
+        "https://link.springer.com/article/10.1007/s00442-023-05452-4",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4655",
+    "aid": "AVE-146",
+    "sys": "遗传",
+    "f": "一个变成两个",
+    "d": "2024年的研究发现，南美洲西部的巨蜂鸟其实是两个物种：北方种群全年留在安第斯高地，南方种群在非繁殖期从海平面迁到约14000英尺高处。两者外表几乎一样，但基因组差异很深，并有决定性的合子后生殖隔离。研究者称两者已分开数百万年。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Extreme elevational migration spurred cryptic speciation in giant hummingbirds（PNAS 2024，NSF PAR）",
+        "https://par.nsf.gov/servlets/purl/10520309",
+        "论文"
+      ],
+      [
+        "World's largest hummingbird is actually two species（康奈尔大学）",
+        "https://news.cornell.edu/node/328661",
+        "大学"
+      ],
+      [
+        "World's largest hummingbird is actually two species（康奈尔大学）",
+        "https://news.cornell.edu/index%2Ephp/node/328661",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4656",
+    "aid": "AVE-146",
+    "sys": "运动",
+    "f": "最长的蜂鸟迁徙之一",
+    "d": "研究者给8只巨蜂鸟装上微型“背包”追踪器，发现它们从智利海岸迁到秘鲁安第斯山再返回，往返可达5200英里，是已知最长的蜂鸟迁徙之一，比纽约到伊斯坦布尔还远。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "World's largest hummingbird is actually two species（康奈尔大学）",
+        "https://news.cornell.edu/index%2Ephp/node/328661",
+        "大学"
+      ],
+      [
+        "How miniature backpacks led to the discovery（新墨西哥大学，EurekAlert!）",
+        "https://www.eurekalert.org/news-releases/1044247",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4657",
+    "aid": "AVE-146",
+    "sys": "代谢",
+    "f": "停一停再往上爬",
+    "d": "据 Phys.org 报道，卫星追踪显示，一只巨蜂鸟在21天中阵发性地上升，中间有停顿甚至轻微下降；它在中海拔停留适应，然后才登上安第斯高峰。",
+    "h": "资料不详",
+    "m": "高海拔低氧",
+    "w": "资料不详",
+    "src": [
+      [
+        "Ornithologists discover world's largest hummingbird is actually two species（Phys.org）",
+        "https://phys.org/news/2024-05-ornithologists-world-largest-hummingbird-species.html",
+        "媒体"
+      ]
+    ],
+    "st": "待核实",
+    "note": "细节目前来自科普媒体对研究图片的说明。",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4658",
+    "aid": "AVE-146",
+    "sys": "生存",
+    "f": "最能适应多种环境的蜂鸟",
+    "d": "在363种蜂鸟中，巨蜂鸟分布的环境范围最广。研究者想知道它为何能突破气候生态位的限制，最终发现极端的海拔迁徙伴随着与高海拔留居种群的深度基因组分化。康奈尔大学指出，巨蜂鸟约为红喉北蜂鸟的8倍大。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Extreme elevational migration spurred cryptic speciation in giant hummingbirds（PNAS 2024，NSF PAR）",
+        "https://par.nsf.gov/servlets/purl/10520309",
+        "论文"
+      ],
+      [
+        "World's largest hummingbird is actually two species（康奈尔大学）",
+        "https://news.cornell.edu/index%2Ephp/node/328661",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4659",
+    "aid": "REP-146",
+    "sys": "代谢",
+    "f": "向阴坡的妈妈更“耗能”",
+    "d": "研究者从同一海拔、温湿度不同的两面山坡采集怀孕的贝氏树蜥雌性，在相同条件下饲养到分娩。来自南坡的雌性在分娩前后偏好体温都更高，分娩前的日能量消耗也更高；研究者认为，孕期较高的代谢可能与多雪南坡上较短的活动期有关（为推测）。",
+    "h": "资料不详",
+    "m": "多雪的山坡",
+    "w": "资料不详",
+    "src": [
+      [
+        "How do ectotherms perform in cold environments? An Andean viviparous lizard（Front. Ecol. Evol. 2022）",
+        "https://www.frontiersin.org/articles/10.3389/fevo.2022.974968/full",
+        "论文"
+      ],
+      [
+        "How do ectotherms perform in cold environments?（Frontiers 全文）",
+        "https://public-pages-files-2025.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2022.974968/text",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4660",
+    "aid": "REP-146",
+    "sys": "繁殖",
+    "f": "肾更大、生得更晚",
+    "d": "南坡雌性的肾更大，分娩时间也比北坡雌性晚，可能源于发育可塑性或遗传分化；但它们后代的偏好体温没有差异。研究者认为，这些性状有多固定，将决定该种群应对气候变化的能力。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "How do ectotherms perform in cold environments?（智利天主教大学存档）",
+        "https://repositorio.cloud.uc.cl/dspace/items/5b843326-8561-44d2-b821-3d196ef95f1a",
+        "大学"
+      ],
+      [
+        "How do ectotherms perform in cold environments?（Front. Ecol. Evol. 2022）",
+        "https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2022.974968/full",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4661",
+    "aid": "REP-146",
+    "sys": "繁殖",
+    "f": "寒冷高山里的胎生",
+    "d": "生活在高山的蜥蜴进化出多种应对极端温度的机制，包括较高的代谢以便在低温下活动，以及胎生以改善胚胎发育。贝氏树蜥就是一种胎生的安第斯蜥蜴；它所在的 Liolaemus 属既有卵生种也有胎生种，胎生种通常在高纬度和高海拔地区占优势。",
+    "h": "资料不详",
+    "m": "高山低温",
+    "w": "资料不详",
+    "src": [
+      [
+        "How do ectotherms perform in cold environments? An Andean viviparous lizard（Front. Ecol. Evol. 2022）",
+        "https://www.frontiersin.org/articles/10.3389/fevo.2022.974968/full",
+        "论文"
+      ],
+      [
+        "Lizard Oviparity at High Elevations? Liolaemus variegatus（澳大利亚国立大学存档）",
+        "https://openresearch-repository.anu.edu.au/signposting/describedby/c79753c9-ea29-40d2-ad23-3f6f18195214",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4662",
+    "aid": "REP-146",
+    "sys": "代谢",
+    "f": "胎生种的“温度缓冲”",
+    "d": "对 Liolaemus 属的比较研究发现，胎生种的野外体温低于卵生种，但两种生殖方式的偏好体温都很高；这一关键差异为胎生种应对全球变暖提供了热缓冲。",
+    "h": "资料不详",
+    "m": "气候变暖",
+    "w": "资料不详",
+    "src": [
+      [
+        "Viviparity and body temperature in Liolaemus（Evolution 2021，NSF PAR）",
+        "https://par.nsf.gov/servlets/purl/10323623",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4663",
+    "aid": "FIS-144",
+    "sys": "遗传",
+    "f": "高原鱼的基因组“瘦身”",
+    "d": "研究者从头组装了阿斯科坦山鳉的高覆盖度基因组。比较分析显示它的基因组整体呈收缩趋势，包括与G蛋白相关的基因丢失；而维持基因组稳定性的基因受到选择和扩张，可能是它适应高海拔水生生活的潜在机制。",
+    "h": "资料不详",
+    "m": "高海拔",
+    "w": "资料不详",
+    "src": [
+      [
+        "Genome sequencing and transcriptomic analysis of the Andean killifish Orestias ascotanensis（智利大学）",
+        "https://repositorio.uchile.cl/handle/2250/184967",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4664",
+    "aid": "FIS-144",
+    "sys": "生存",
+    "f": "只住在盐沼边的泉眼里",
+    "d": "阿斯科坦山鳉是一种鳉鱼，仅分布于智利高原海拔约3700米、注入阿斯科坦盐沼的泉水中，为研究高海拔水生环境的适应提供了机会。",
+    "h": "资料不详",
+    "m": "盐沼泉水",
+    "w": "资料不详",
+    "src": [
+      [
+        "Genome sequencing and transcriptomic analysis of the Andean killifish Orestias ascotanensis（智利大学）",
+        "https://repositorio.uchile.cl/handle/2250/184967",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4665",
+    "aid": "FIS-144",
+    "sys": "繁殖",
+    "f": "为保护而记录胚胎发育",
+    "d": "鉴于繁殖和早期发育对鱼类种群保护的重要性，研究者在实验室条件下描述了阿斯科坦山鳉的胚胎发育过程。此前的研究也分析过这种濒危鳉鱼残存种群的遗传结构。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Embryonic development of Orestias ascotanensis（Environ. Biol. Fish.）",
+        "https://link.springer.com/article/10.1007/s10641-019-00859-6",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4666",
+    "aid": "FIS-144",
+    "sys": "遗传",
+    "f": "高原上的物种群",
+    "d": "阿斯科坦山鳉所在的 Orestias 属只生活在安第斯高原的水体中，被描述为一个“物种群”，目前在秘鲁、玻利维亚和智利的高原水系中已描述47种。的的喀喀湖被认为是该属的辐射中心。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Phylogeography of Orestias in the Altiplano（PeerJ，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8381884",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4667",
+    "aid": "AMP-144",
+    "sys": "生存",
+    "f": "活化石大蛙",
+    "d": "智利有60种两栖动物，其中62%为特有种、73%处于受威胁等级，智利盔头蛙就是其中一种被视为“活化石”的易危物种。研究者指出，人们对它基础生物学的了解不足，限制了保护计划的制定。据路透社报道，它的种群自1990年以来估计至少下降了30%。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "State of knowledge of the Chilean giant frog（Gayana 2021）",
+        "https://doaj.org/article/c0baeb47c36f4306b3adde002d42cc1d",
+        "论文"
+      ],
+      [
+        "Calyptocephalella gayi（AmphibiaWeb）",
+        "https://amphibiaweb.org/species/2585",
+        "大学"
+      ],
+      [
+        "Chile's giant 'living fossil' frog faces threat（路透社）",
+        "https://www.aol.com/news/chiles-giant-living-fossil-frog-112310397.html",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4668",
+    "aid": "AMP-144",
+    "sys": "繁殖",
+    "f": "巨型蝌蚪",
+    "d": "智利盔头蛙的蝌蚪长得非常大，最长可达150毫米、体重超过30克。成蛙雌大雄小：雄性可达120毫米，雌性可达320毫米。繁殖季雄蛙拇指上会长出婚垫。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "巨无霸蝌蚪",
+    "src": [
+      [
+        "Calyptocephalella gayi（AmphibiaWeb）",
+        "https://amphibiaweb.org/species/2585",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4669",
+    "aid": "AMP-144",
+    "sys": "防御",
+    "f": "被入侵的爪蟾捕食",
+    "d": "研究记录到入侵智利的非洲爪蟾捕食智利盔头蛙的证据，提示外来物种对这种本土大蛙构成威胁。",
+    "h": "资料不详",
+    "m": "入侵物种",
+    "w": "资料不详",
+    "src": [
+      [
+        "Predation on Calyptocephalella gayi by the invasive Xenopus laevis（智利大学等，DOAJ）",
+        "https://doaj.org/article/54cfe7a345e742bab716be22da5115c9",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4670",
+    "aid": "AMP-144",
+    "sys": "代谢",
+    "f": "连同类都吃",
+    "d": "据《科学美国人》博客介绍，智利盔头蛙强烈依赖水体，多见于深水塘和大泻湖；成蛙据报道吃各种节肢动物，也吃鱼、小鸟、小型哺乳动物和其他蛙类，甚至同类。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "It's the helmeted water toad（Scientific American 博客）",
+        "https://blogs.scientificamerican.com/tetrapod-zoology/it-s-the-helmeted-water-toad-8230-this-time-with-information/",
+        "媒体"
+      ]
+    ],
+    "st": "待核实",
+    "note": "食性细节目前来自科普博客。",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4671",
+    "aid": "INS-146",
+    "sys": "遗传",
+    "f": "被达尔文写进《人类的由来》",
+    "d": "格氏智利锹甲有时被称为“达尔文锹甲”，是该属中最大的种，达尔文在1871年的《人类的由来》中讨论过它。据华西昆虫博物馆介绍，达尔文是在小猎犬号第二次航行中采集到它的。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Chiasognathus grantii（内布拉斯加大学州立博物馆）",
+        "https://unsm-ento.unl.edu/Guide/Scarabaeoidea/Lucanidae/LUC/CHIA/grantii.html",
+        "博物馆"
+      ],
+      [
+        "Chiasognathus grantii（华西昆虫博物馆，Google Arts & Culture）",
+        "https://artsandculture.google.com/asset/chiasognathus-grantii/AwFMKJBrUpHMrw?hl=en",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4672",
+    "aid": "INS-146",
+    "sys": "运动",
+    "f": "超长的前足和大颚",
+    "d": "雄虫体长可达90毫米，是南美洲最长的锹甲；它的足和大颚夸张地伸长，看起来与身体不成比例。研究指出，雄性前足延长在锹甲等多个甲虫类群中反复独立演化，格氏智利锹甲就是例子之一。",
+    "h": "延长的前足",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Chiasognathus grantii（华西昆虫博物馆，Google Arts & Culture）",
+        "https://artsandculture.google.com/asset/chiasognathus-grantii/AwFMKJBrUpHMrw?hl=en",
+        "博物馆"
+      ],
+      [
+        "Multiple male weapons in a flower beetle（Biol. J. Linn. Soc. 2017）",
+        "https://web.ntnu.edu.tw/~treehopper/lib/publications_lib_pdf/kojima_lin_final_2017.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4673",
+    "aid": "INS-146",
+    "sys": "防御",
+    "f": "雌雄都好斗",
+    "d": "据华西昆虫博物馆介绍，它生活在气温只有十几度的智利和阿根廷高海拔地区；雌雄都很好斗，雄性之间不必说，连雌虫之间也容易打架。早在1928年就有学者通过观察行动变慢的衰老雄虫来研究它的打斗。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Chiasognathus grantii（华西昆虫博物馆，Google Arts & Culture）",
+        "https://artsandculture.google.com/asset/chiasognathus-grantii/AwFMKJBrUpHMrw?hl=en",
+        "博物馆"
+      ],
+      [
+        "Behavior of Golofa porteri（Psyche 1977，史密森学会）",
+        "https://repository.si.edu/server/api/core/bitstreams/a06da26f-32ea-4bd7-b73a-b72a12d0d6f9/content",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4674",
+    "aid": "INS-146",
+    "sys": "繁殖",
+    "f": "从树上把对手扔下去",
+    "d": "据维基百科，雄虫打斗时会把大颚钩到对手翅下，向上一抬，把对手从高处扔到地上；它们大部分时间待在大树上。",
+    "h": "大颚",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Chiasognathus grantii（维基百科）",
+        "https://wikipedia.com/wiki/Chiasognathus_grantii",
+        "媒体"
+      ]
+    ],
+    "st": "待核实",
+    "note": "具体打斗方式目前仅有维基百科来源。",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4675",
+    "aid": "CRU-017",
+    "sys": "生存",
+    "f": "用专门的附肢“梳洗”",
+    "d": "普拉塔南美蟹等南美淡水蟹的梳洗行为主要靠第三颚足和第五步足完成。研究者认为，它们是以海洋为主的异尾类中唯一的淡水类群，生活史却在许多方面与淡水螯虾相似，因此是比较研究的好材料。",
+    "h": "第三颚足与第五步足",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Grooming behaviour and the morphology of grooming appendages in Aegla（J. Zool. 1986，洛杉矶自然历史博物馆）",
+        "https://research.nhm.org/pdfs/11498/11498.pdf",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4676",
+    "aid": "CRU-017",
+    "sys": "生存",
+    "f": "全世界独一份的淡水异尾类",
+    "d": "Aegla 所属的科是唯一完全局限于淡水生境、也完全局限于南美新热带区的异尾类家族。早在1942年就有学者写道：世界其他地方再也没有像 Aegla 这样的淡水甲壳动物。它们生活在湖泊、溪流、盐沼和洞穴中。",
+    "h": "资料不详",
+    "m": "淡水",
+    "w": "资料不详",
+    "src": [
+      [
+        "Molecular Systematics and Biogeography of Aegla（Syst. Biol. 2004）",
+        "https://decapoda.nhm.org/pdfs/10160/10160.pdf",
+        "论文"
+      ],
+      [
+        "External morphology of aeglid crabs（Smithsonian Contrib. Zool. 1988，洛杉矶自然历史博物馆）",
+        "https://research.nhm.org/pdfs/11494/11494.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4677",
+    "aid": "CRU-017",
+    "sys": "遗传",
+    "f": "几十种“隐藏的蟹”",
+    "d": "Aegla 是该科唯一现存的属，已知有83种，而且有证据表明可能存在隐存种，多样性也许更高。研究者呼吁采取保护措施，减缓它们所在河流淡水生态系统面临的主要威胁。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Aegla diversity（Nauplius，SciELO）",
+        "https://scielo.br/j/nau/a/NY7HzWLwMX7CHQ6RxsK9vZS/?lang=en",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4678",
+    "aid": "CRU-017",
+    "sys": "繁殖",
+    "f": "不寻常的精子",
+    "d": "人们对 Aegla 的繁殖生物学所知甚少。研究发现它们没有结构明显的精荚，球形精细胞呈多态性，这两点在异尾类中都很不寻常。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Endemic and enigmatic: the reproductive biology of Aegla（维多利亚博物馆）",
+        "https://museumsvictoria.com.au/collections-research/journals/memoirs-of-museum-victoria/volume-60-issue-1-2003/pages-63-70/",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
   }
 ]
