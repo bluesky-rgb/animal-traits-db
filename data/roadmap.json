@@ -575,6 +575,10 @@
         [
           "第129批：新增 8 种（领西猯、白鼻浣熊、走鹃、沙漠地鼠龟、吉拉鳉、加州拟蝗蛙、会聚长足瓢虫、西部海蟑螂），32 条特点",
           true
+        ],
+        [
+          "第130批：新增 8 种（侏食蚁兽、霍氏二趾树懒、油鸱、眼镜凯门鳄、四眼鱼、绿黑箭毒蛙、迷惑兰花蜂、金丝蛛），32 条特点",
+          true
         ]
       ]
     },
@@ -648,7 +652,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 250,
+      "target": 252,
       "batch": 1,
       "candidates": [
         [
@@ -1650,6 +1654,14 @@
         [
           "白鼻浣熊",
           "Nasua narica"
+        ],
+        [
+          "侏食蚁兽",
+          "Cyclopes didactylus"
+        ],
+        [
+          "霍氏二趾树懒",
+          "Choloepus hoffmanni"
         ]
       ]
     },
@@ -1658,7 +1670,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 130,
+      "target": 131,
       "batch": 2,
       "candidates": [
         [
@@ -2176,6 +2188,10 @@
         [
           "走鹃",
           "Geococcyx californianus"
+        ],
+        [
+          "油鸱",
+          "Steatornis caripensis"
         ]
       ]
     },
@@ -2184,7 +2200,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 130,
+      "target": 131,
       "batch": 2,
       "candidates": [
         [
@@ -2702,6 +2718,10 @@
         [
           "沙漠地鼠龟",
           "Gopherus agassizii"
+        ],
+        [
+          "眼镜凯门鳄",
+          "Caiman crocodilus"
         ]
       ]
     },
@@ -2715,7 +2735,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 128,
+      "target": 129,
       "batch": 3,
       "candidates": [
         [
@@ -3229,6 +3249,10 @@
         [
           "吉拉鳉（暂译）",
           "Poeciliopsis occidentalis"
+        ],
+        [
+          "四眼鱼",
+          "Anableps anableps"
         ]
       ]
     },
@@ -3237,7 +3261,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 127,
+      "target": 128,
       "batch": 3,
       "candidates": [
         [
@@ -3747,6 +3771,10 @@
         [
           "加州拟蝗蛙（暂译）",
           "Pseudacris cadaverina"
+        ],
+        [
+          "绿黑箭毒蛙",
+          "Dendrobates auratus"
         ]
       ]
     },
@@ -3755,7 +3783,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 130,
+      "target": 131,
       "batch": 4,
       "candidates": [
         [
@@ -4277,6 +4305,10 @@
         [
           "会聚长足瓢虫（暂译）",
           "Hippodamia convergens"
+        ],
+        [
+          "迷惑兰花蜂（暂译）",
+          "Euglossa dilemma"
         ]
       ]
     },
@@ -4434,7 +4466,7 @@
         "多足水螅纲（暂译）",
         "游线虫纲（暂译）"
       ],
-      "target": 129,
+      "target": 130,
       "batch": 5,
       "candidates": [
         [
@@ -4948,6 +4980,10 @@
         [
           "西部海蟑螂（暂译）",
           "Ligia occidentalis"
+        ],
+        [
+          "金丝蛛",
+          "Trichonephila clavipes"
         ]
       ]
     }
