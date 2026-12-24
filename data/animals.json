@@ -33750,5 +33750,229 @@
       ]
     ],
     "upd": "2026-12-24"
+  },
+  {
+    "aid": "MAM-287",
+    "cn": "喜马拉雅小熊猫",
+    "alias": "",
+    "en": "Himalayan red panda",
+    "sci": "Ailurus fulgens",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "小熊猫科",
+    "range": "尼泊尔、印度、不丹和西藏南部（尼泊尔为分布区最西端）",
+    "env": "温带森林",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以竹叶为主",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详",
+    "src": [
+      [
+        "Habitat suitability and corridors for the Himalayan red panda in western Nepal（Ecol. Evol.，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8093741"
+      ],
+      [
+        "Red pandas on the move（Wildlife Biology 2024，南昆士兰大学）",
+        "https://research.usq.edu.au/download/c1136e10573890e5092614475e61ff914f0a8e3af01e20933edc92ffe09491eb/2027294/Wildlife%20Biology%20-%202024%20-%20Bista%20-%20Red%20pandas%20on%20the%20move%20%20weather%20and%20disturbance%20effects%20on%20habitat%20specialists.pdf"
+      ]
+    ],
+    "upd": "2026-12-24"
+  },
+  {
+    "aid": "MAM-288",
+    "cn": "喜马拉雅塔尔羊",
+    "alias": "",
+    "en": "Himalayan tahr",
+    "sci": "Hemitragus jemlahicus",
+    "cls": "哺乳纲",
+    "ord": "偶蹄目",
+    "fam": "牛科",
+    "range": "原产印度和尼泊尔的喜马拉雅山脉中段；已被引入新西兰南阿尔卑斯山",
+    "env": "高山和亚高山",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "高山草本、雪草丛和灌木",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详",
+    "src": [
+      [
+        "Tahr and conservation（新西兰保护部）",
+        "https://www.doc.govt.nz/parks-and-recreation/things-to-do/hunting/what-to-hunt/tahr/tahr-and-conservation/"
+      ],
+      [
+        "Long-term impacts of Himalayan tahr in New Zealand's Southern Alps（Biol. Invasions 2016）",
+        "https://www.doc.govt.nz:443/globalassets/documents/conservation/threats-and-impacts/animal-pests/tahr/long-term-impacts-of-himalayan-tahr-in-southern-alps.pdf"
+      ]
+    ],
+    "upd": "2026-12-24"
+  },
+  {
+    "aid": "AVE-149",
+    "cn": "棕尾虹雉",
+    "alias": "",
+    "en": "Himalayan monal",
+    "sci": "Lophophorus impejanus",
+    "cls": "鸟纲",
+    "ord": "鸡形目",
+    "fam": "雉科",
+    "range": "喜马拉雅山脉，从阿富汗到不丹、印度和西藏",
+    "env": "夏季在草地觅食，冬季进入森林避寒",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "根、昆虫和种子",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详",
+    "src": [
+      [
+        "Himalayan Monal（加拿大新斯科舍野生动物园）",
+        "https://wildlifepark.novascotia.ca/animals/himalayan-monal.asp"
+      ],
+      [
+        "Himalayan Monal（新斯科舍野生动物园）",
+        "https://wildlifepark.novascotia.ca/node/1131"
+      ]
+    ],
+    "upd": "2026-12-24"
+  },
+  {
+    "aid": "REP-149",
+    "cn": "红尾沙蜥",
+    "alias": "",
+    "en": "Red-tailed toad-headed lizard",
+    "sci": "Phrynocephalus erythrurus",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "鬣蜥科",
+    "range": "青藏高原特有，主要在羌塘高原",
+    "env": "海拔4500–5300米",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详",
+    "src": [
+      [
+        "Locomotor performance of Phrynocephalus erythrurus（J. Comp. Physiol. B 2021）",
+        "https://link.springer.com/article/10.1007/s00360-021-01391-9"
+      ],
+      [
+        "Metabolic characteristics and response to high altitude in Phrynocephalus erythrurus（PLoS ONE 2013）",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3737200/"
+      ]
+    ],
+    "upd": "2026-12-24"
+  },
+  {
+    "aid": "FIS-147",
+    "cn": "西藏高原鳅",
+    "alias": "",
+    "en": "Tibetan loach",
+    "sci": "Triplophysa tibetana",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲤形目",
+    "fam": "条鳅科",
+    "range": "青藏高原",
+    "env": "高原水体",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详",
+    "src": [
+      [
+        "Whole-genome analysis of the Triplophysa radiation（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10297026"
+      ],
+      [
+        "Mitogenomic perspectives on the origin of Tibetan loaches（Sci. Rep. 2016）",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4945904/"
+      ]
+    ],
+    "upd": "2026-12-24"
+  },
+  {
+    "aid": "AMP-147",
+    "cn": "喜马拉雅疣螈（暂译）",
+    "alias": "",
+    "en": "Himalayan newt",
+    "sci": "Tylototriton verrucosus",
+    "cls": "两栖纲",
+    "ord": "有尾目",
+    "fam": "蝾螈科",
+    "range": "东喜马拉雅（印度大吉岭、不丹等地）",
+    "env": "丘陵湿地，季风期多在水中",
+    "size": "雄性体长14–17厘米",
+    "life": "资料不详",
+    "diet": "以昆虫为主",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详",
+    "src": [
+      [
+        "Tylototriton verrucosus（AmphibiaWeb）",
+        "https://amphibiaweb.org/species/4309"
+      ],
+      [
+        "Status Survey of Himalayan Salamander in Darjeeling Hills（印度动物调查局 2007）",
+        "https://zsi.gov.in/PDFVolumes/sse/007/index.pdf"
+      ]
+    ],
+    "upd": "2026-12-24"
+  },
+  {
+    "aid": "INS-149",
+    "cn": "黑大蜜蜂",
+    "alias": "",
+    "en": "Himalayan giant honey bee",
+    "sci": "Apis laboriosa",
+    "cls": "昆虫纲",
+    "ord": "膜翅目",
+    "fam": "蜜蜂科",
+    "range": "主要在兴都库什-喜马拉雅地区，北至印度北部边境和中国南部",
+    "env": "在难以到达的悬崖上筑巢",
+    "size": "世界上最大的蜜蜂，工蜂平均体长略超过3厘米",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详",
+    "src": [
+      [
+        "Himalayan Giant Honey Bee, Apis laboriosa（佛罗里达大学 IFAS）",
+        "https://ask.ifas.ufl.edu/publication/IN1348"
+      ],
+      [
+        "Geographical distribution of the giant honey bee Apis laboriosa（ZooKeys 2020）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7390808"
+      ]
+    ],
+    "upd": "2026-12-24"
+  },
+  {
+    "aid": "XIP-002",
+    "cn": "中国鲎",
+    "alias": "",
+    "en": "Tri-spine horseshoe crab",
+    "sci": "Tachypleus tridentatus",
+    "cls": "肢口纲",
+    "ord": "剑尾目",
+    "fam": "鲎科",
+    "range": "亚洲沿海（研究地点包括中国福建、广西和香港）",
+    "env": "潮间带；幼鲎依赖海草床等育幼生境",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "濒危（EN）",
+    "cn_protect": "国家二级",
+    "src": [
+      [
+        "Chemically mediated rheotaxis of endangered tri-spine horseshoe crab（PeerJ 2022）",
+        "https://peerj.com/articles/14465"
+      ],
+      [
+        "Ocean acidification effects on juvenile Tachypleus tridentatus（Front. Physiol. 2021）",
+        "https://www.frontiersin.org/articles/10.3389/fphys.2021.813582/full"
+      ]
+    ],
+    "upd": "2026-12-24"
   }
 ]

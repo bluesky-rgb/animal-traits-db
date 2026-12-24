@@ -647,6 +647,10 @@
         [
           "第147批：新增 8 种（日本：日本睡鼠、日本鬣羚、铜长尾雉、日本石龟、香鱼、森树蛙、源氏萤、甘氏巨螯蟹），32 条特点",
           true
+        ],
+        [
+          "第148批：新增 8 种（喜马拉雅与中国：喜马拉雅小熊猫、喜马拉雅塔尔羊、棕尾虹雉、红尾沙蜥、西藏高原鳅、喜马拉雅疣螈、黑大蜜蜂、中国鲎），32 条特点",
+          true
         ]
       ]
     },
@@ -720,7 +724,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 286,
+      "target": 288,
       "batch": 1,
       "candidates": [
         [
@@ -1866,6 +1870,14 @@
         [
           "日本鬣羚",
           "Capricornis crispus"
+        ],
+        [
+          "喜马拉雅小熊猫",
+          "Ailurus fulgens"
+        ],
+        [
+          "喜马拉雅塔尔羊",
+          "Hemitragus jemlahicus"
         ]
       ]
     },
@@ -1874,7 +1886,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 148,
+      "target": 149,
       "batch": 2,
       "candidates": [
         [
@@ -2464,6 +2476,10 @@
         [
           "铜长尾雉",
           "Syrmaticus soemmerringii"
+        ],
+        [
+          "棕尾虹雉",
+          "Lophophorus impejanus"
         ]
       ]
     },
@@ -2472,7 +2488,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 148,
+      "target": 149,
       "batch": 2,
       "candidates": [
         [
@@ -3062,6 +3078,10 @@
         [
           "日本石龟",
           "Mauremys japonica"
+        ],
+        [
+          "红尾沙蜥",
+          "Phrynocephalus erythrurus"
         ]
       ]
     },
@@ -3075,7 +3095,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 146,
+      "target": 147,
       "batch": 3,
       "candidates": [
         [
@@ -3661,6 +3681,10 @@
         [
           "香鱼",
           "Plecoglossus altivelis"
+        ],
+        [
+          "西藏高原鳅",
+          "Triplophysa tibetana"
         ]
       ]
     },
@@ -3669,7 +3693,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 145,
+      "target": 146,
       "batch": 3,
       "candidates": [
         [
@@ -4251,6 +4275,10 @@
         [
           "森树蛙",
           "Zhangixalus arboreus"
+        ],
+        [
+          "喜马拉雅疣螈（暂译）",
+          "Tylototriton verrucosus"
         ]
       ]
     },
@@ -4259,7 +4287,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 148,
+      "target": 149,
       "batch": 4,
       "candidates": [
         [
@@ -4853,6 +4881,10 @@
         [
           "源氏萤",
           "Nipponoluciola cruciata"
+        ],
+        [
+          "黑大蜜蜂",
+          "Apis laboriosa"
         ]
       ]
     },
@@ -5010,7 +5042,7 @@
         "多足水螅纲（暂译）",
         "游线虫纲（暂译）"
       ],
-      "target": 147,
+      "target": 148,
       "batch": 5,
       "candidates": [
         [
@@ -5596,6 +5628,10 @@
         [
           "甘氏巨螯蟹",
           "Macrocheira kaempferi"
+        ],
+        [
+          "中国鲎",
+          "Tachypleus tridentatus"
         ]
       ]
     }
