@@ -32182,5 +32182,221 @@
       ]
     ],
     "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-273",
+    "cn": "阿拉伯羚羊",
+    "alias": "",
+    "en": "Arabian oryx",
+    "sci": "Oryx leucoryx",
+    "cls": "哺乳纲",
+    "ord": "偶蹄目",
+    "fam": "牛科",
+    "range": "阿拉伯半岛特有",
+    "env": "沙漠",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "The Arabian Oryx – A conservation success story（IUCN 红色名录 2011）",
+        "https://iucn.org/sites/default/files/import/downloads/arabian_oryx_factsheet.pdf"
+      ],
+      [
+        "The story of the recovery of the Arabian oryx（不列颠哥伦比亚大学）",
+        "https://cases.open.ubc.ca/?p=20831"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-274",
+    "cn": "狞猫",
+    "alias": "",
+    "en": "Caracal",
+    "sci": "Caracal caracal",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "猫科",
+    "range": "非洲大部、中亚和西南亚",
+    "env": "资料不详",
+    "size": "雌性约13千克以下，雄性可达20千克",
+    "life": "圈养可活约20年",
+    "diet": "严格肉食：啮齿类、兔、蹄兔、小型羚羊及多种鸟类",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Caracal（南非国家生物多样性研究所）",
+        "https://www.sanbi.org/animal-of-the-week/caracal/"
+      ],
+      [
+        "Caracal caracal（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Caracal_caracal"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AVE-142",
+    "cn": "纳马沙鸡",
+    "alias": "",
+    "en": "Namaqua sandgrouse",
+    "sci": "Pterocles namaqua",
+    "cls": "鸟纲",
+    "ord": "沙鸡目",
+    "fam": "沙鸡科",
+    "range": "南非、博茨瓦纳和纳米比亚",
+    "env": "沙漠边缘",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "How the Namaqua sandgrouse defies the desert（英国皇家学会 2023）",
+        "https://royalsociety.org/blog/2023/05/how-the-namaqua-sandgrouse-defies-the-desert-with-its-water-carrying-capabilities/"
+      ],
+      [
+        "Scientists uncover the amazing way sandgrouse hold water in their feathers（麻省理工学院）",
+        "https://dmse.mit.edu/news/scientists-uncover-the-amazing-way-sandgrouse-hold-water-in-their-feathers"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "REP-142",
+    "cn": "埃及王者蜥",
+    "alias": "",
+    "en": "Egyptian spiny-tailed lizard",
+    "sci": "Uromastyx aegyptia",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "鬣蜥科",
+    "range": "中东的沙漠和半沙漠（研究地点包括沙特阿拉伯哈伊勒和北部地区、阿联酋）",
+    "env": "土质沙而紧实、便于挖洞的地区",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Egyptian Spiny-tailed Lizard（阿布扎比环境署）",
+        "https://ead.gov.ae/en/Discover-Our-Biodiversity/Amphibians-and-Reptiles/Egyptian-Spiny-tailed-Lizard"
+      ],
+      [
+        "Habitat selection by the Spiny-tailed lizard: A view from spatial analysis（Saudi J. Biol. Sci. 2021）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8381032"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "FIS-140",
+    "cn": "淡红墨头鱼",
+    "alias": "",
+    "en": "Doctor fish",
+    "sci": "Garra rufa",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲤形目",
+    "fam": "鲤科",
+    "range": "西亚（如土耳其锡瓦斯省坎加尔温泉）",
+    "env": "淡水，包括温泉",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Fish Pedicure: Review of Its Current Dermatology Applications（Cureus 2020）",
+        "https://pubmed.ncbi.nlm.nih.gov/32765982/"
+      ],
+      [
+        "Otolith and scale morphologies of doctor fish inhabiting Kangal thermal spring（2016，AGRIS）",
+        "https://agris.fao.org/search/en/records/66743ebfeb5a381a3380efaf"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AMP-140",
+    "cn": "大蒜蟾（暂译）",
+    "alias": "",
+    "en": "Common spadefoot",
+    "sci": "Pelobates fuscus",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "锄足蟾科",
+    "range": "中欧、东欧和东南欧的平原丘陵，以及西亚，向东到外乌拉尔南部和哈萨克斯坦北部、西西伯利亚",
+    "env": "沙质土壤的开阔地带或静水附近，也见于荒地、花园和农田",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详",
+    "src": [
+      [
+        "Pelobates fuscus（AmphibiaWeb）",
+        "https://amphibiaweb.org/species/5270"
+      ],
+      [
+        "Garlic toad（柏林自然博物馆 Naturblick）",
+        "https://naturblick.museumfuernaturkunde.berlin/species/portrait/17?lang=en"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "INS-142",
+    "cn": "东方胡蜂",
+    "alias": "",
+    "en": "Oriental hornet",
+    "sci": "Vespa orientalis",
+    "cls": "昆虫纲",
+    "ord": "膜翅目",
+    "fam": "胡蜂科",
+    "range": "资料不详",
+    "env": "地下筑巢",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详",
+    "src": [
+      [
+        "Solar energy harvesting in the epicuticle of the oriental hornet（Naturwissenschaften 2010）",
+        "https://pubmed.ncbi.nlm.nih.gov/21052618/"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "SLF-001",
+    "cn": "阿拉伯避日蛛（暂译）",
+    "alias": "",
+    "en": "Camel spider",
+    "sci": "Galeodes arabs",
+    "cls": "蛛形纲",
+    "ord": "避日目",
+    "fam": "Galeodidae（中文科名资料不详）",
+    "range": "资料不详",
+    "env": "沙漠",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Primary processing neuropils associated with the malleoli of camel spiders（Zool. Lett. 2019）",
+        "https://link.springer.com/10.1186/s40851-019-0137-z"
+      ]
+    ],
+    "upd": "2026-12-23"
   }
 ]

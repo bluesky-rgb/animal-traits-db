@@ -619,6 +619,10 @@
         [
           "第140批：新增 8 种（印度黑羚、懒熊、印度鸨、印度星龟、金色马希尔鱼、半蹼印度蛙、枯叶蛱蝶、刺背棘腹蛛），32 条特点",
           true
+        ],
+        [
+          "第141批：新增 8 种（阿拉伯羚羊、狞猫、纳马沙鸡、埃及王者蜥、淡红墨头鱼、大蒜蟾、东方胡蜂、阿拉伯避日蛛），32 条特点",
+          true
         ]
       ]
     },
@@ -692,7 +696,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 272,
+      "target": 274,
       "batch": 1,
       "candidates": [
         [
@@ -1782,6 +1786,14 @@
         [
           "懒熊",
           "Melursus ursinus"
+        ],
+        [
+          "阿拉伯羚羊",
+          "Oryx leucoryx"
+        ],
+        [
+          "狞猫",
+          "Caracal caracal"
         ]
       ]
     },
@@ -1790,7 +1802,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 141,
+      "target": 142,
       "batch": 2,
       "candidates": [
         [
@@ -2352,6 +2364,10 @@
         [
           "印度鸨",
           "Ardeotis nigriceps"
+        ],
+        [
+          "纳马沙鸡",
+          "Pterocles namaqua"
         ]
       ]
     },
@@ -2360,7 +2376,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 141,
+      "target": 142,
       "batch": 2,
       "candidates": [
         [
@@ -2922,6 +2938,10 @@
         [
           "印度星龟",
           "Geochelone elegans"
+        ],
+        [
+          "埃及王者蜥",
+          "Uromastyx aegyptia"
         ]
       ]
     },
@@ -2935,7 +2955,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 139,
+      "target": 140,
       "batch": 3,
       "candidates": [
         [
@@ -3493,6 +3513,10 @@
         [
           "金色马希尔鱼（暂译）",
           "Tor putitora"
+        ],
+        [
+          "淡红墨头鱼",
+          "Garra rufa"
         ]
       ]
     },
@@ -3501,7 +3525,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 138,
+      "target": 139,
       "batch": 3,
       "candidates": [
         [
@@ -4055,6 +4079,10 @@
         [
           "半蹼印度蛙（暂译）",
           "Indirana semipalmata"
+        ],
+        [
+          "大蒜蟾（暂译）",
+          "Pelobates fuscus"
         ]
       ]
     },
@@ -4063,7 +4091,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 141,
+      "target": 142,
       "batch": 4,
       "candidates": [
         [
@@ -4629,6 +4657,10 @@
         [
           "枯叶蛱蝶",
           "Kallima inachus"
+        ],
+        [
+          "东方胡蜂",
+          "Vespa orientalis"
         ]
       ]
     },
@@ -4786,7 +4818,7 @@
         "多足水螅纲（暂译）",
         "游线虫纲（暂译）"
       ],
-      "target": 140,
+      "target": 141,
       "batch": 5,
       "candidates": [
         [
@@ -5344,6 +5376,10 @@
         [
           "刺背棘腹蛛（暂译）",
           "Gasteracantha cancriformis"
+        ],
+        [
+          "阿拉伯避日蛛（暂译）",
+          "Galeodes arabs"
         ]
       ]
     }
