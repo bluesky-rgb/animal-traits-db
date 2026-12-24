@@ -101768,5 +101768,710 @@
     "st": "已核实",
     "note": "",
     "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4039",
+    "aid": "MAM-243",
+    "sys": "代谢",
+    "f": "只“浅浅地”蛰伏一下",
+    "d": "沙漠灰鼩只有约4克重。食物受限时，它会每天进入非常浅的蛰伏；研究者认为，这是在深度蛰伏的节能效果与保持正常体温时机能不受影响之间的一种折中。",
+    "h": "浅蛰伏",
+    "m": "体型极小、代谢率高，断食时能量吃紧",
+    "w": "资料不详",
+    "src": [
+      [
+        "Shallow daily torpor in desert shrews（J. Comp. Physiol.）",
+        "https://link.springer.com/article/10.1007/BF00689217",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4040",
+    "aid": "MAM-243",
+    "sys": "代谢",
+    "f": "一天吃下体重的四分之三",
+    "d": "圈养的沙漠灰鼩每天大约要吃掉相当于自身体重75%的食物，而且可以不喝水生存。",
+    "h": "资料不详",
+    "m": "体型小、散热快，耗能高",
+    "w": "资料不详",
+    "src": [
+      [
+        "Notiosorex crawfordi（得克萨斯理工大学）",
+        "https://www.depts.ttu.edu/nsrl/mammals-of-texas-online-edition/Accounts_Soricomorpha/Notiosorex_crawfordi.php",
+        "大学"
+      ],
+      [
+        "Shrews（亚利桑那-索诺拉沙漠博物馆）",
+        "https://desertmuseum.org/books/nhsd_shrews.php",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4041",
+    "aid": "MAM-243",
+    "sys": "生存",
+    "f": "从猎物身上取水",
+    "d": "沙漠灰鼩常见于水源附近，也会喝水，但它能从猎物身上获取水分；在低海拔地区，它会待在洞穴或石头下这类湿润的小生境里。",
+    "h": "资料不详",
+    "m": "荒漠中自由水稀缺",
+    "w": "资料不详",
+    "src": [
+      [
+        "Notiosorex crawfordi（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Notiosorex_crawfordi/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4042",
+    "aid": "MAM-243",
+    "sys": "生存",
+    "f": "和蝙蝠争“最小荒漠哺乳动物”",
+    "d": "沙漠灰鼩与一种伏翼蝙蝠争当最小的荒漠哺乳动物，成体只有3到5克，介于一枚美分硬币和一枚五美分硬币的重量之间。鼩鼱会把食物存放在巢中，为了保鲜，它们会咬碎猎物头部、咬掉腿，但不把猎物弄死。它夜间外出觅食，因此常成为猫头鹰和蛇等夜行捕食者的猎物。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Shrews（亚利桑那-索诺拉沙漠博物馆）",
+        "https://desertmuseum.org/books/nhsd_shrews.php",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4043",
+    "aid": "MAM-244",
+    "sys": "生存",
+    "f": "把尾巴当遮阳伞",
+    "d": "哈氏羚松鼠有一条蓬松的黑尾巴，常拱起搭在背上；尾巴经常举在头顶上方，像一把伞为身体遮阴。",
+    "h": "蓬松的尾巴",
+    "m": "索诺拉沙漠白天酷热",
+    "w": "随身携带的“遮阳伞”",
+    "src": [
+      [
+        "Animal Fact Sheet: Harris's Antelope Squirrel（亚利桑那-索诺拉沙漠博物馆）",
+        "https://desertmuseum.org/kids/oz/long-fact-sheets/Harris's Antelope ground Squirrel.php",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4044",
+    "aid": "MAM-244",
+    "sys": "代谢",
+    "f": "热到极限就去阴凉处“降温”",
+    "d": "哈氏羚松鼠会在高温下坚持外出收集食物，直到体温升到上限，再到阴凉处休息，等体温降下来后继续活动。",
+    "h": "耐受体温升高",
+    "m": "白天正是觅食的时间，同时也最热",
+    "w": "“冲出去—退回来”的热量管理",
+    "src": [
+      [
+        "Animal Fact Sheet: Harris's Antelope Squirrel（亚利桑那-索诺拉沙漠博物馆）",
+        "https://desertmuseum.org/kids/oz/long-fact-sheets/Harris's Antelope ground Squirrel.php",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4045",
+    "aid": "MAM-244",
+    "sys": "生存",
+    "f": "洞挖在灌木底下",
+    "d": "哈氏羚松鼠在石炭酸灌木、荷荷巴等灌木以及牧豆树、假紫荆树下挖地下洞穴居住，偏好有仙人掌和灌丛的多岩荒漠。它的天敌包括郊狼、鹰、蛇、短尾猫以及家猫和家犬。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Animal Fact Sheet: Harris's Antelope Squirrel（亚利桑那-索诺拉沙漠博物馆）",
+        "https://desertmuseum.org/kids/oz/long-fact-sheets/Harris's Antelope ground Squirrel.php",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4046",
+    "aid": "MAM-244",
+    "sys": "生存",
+    "f": "野外只活两到四年",
+    "d": "野生哈氏羚松鼠的寿命通常为2至4年，而在动物园中曾有个体活到11岁。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Animal Fact Sheet: Harris's Antelope Squirrel（亚利桑那-索诺拉沙漠博物馆）",
+        "https://desertmuseum.org/kids/oz/long-fact-sheets/Harris's Antelope ground Squirrel.php",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4047",
+    "aid": "AVE-127",
+    "sys": "代谢",
+    "f": "专门“剥皮”的消化道",
+    "d": "荒漠槲寄生果的果肉黏滑，能把种子粘到寄主植物上，但也让取食者难以处理。黑丝鹟的消化器官高度特化，能在消化道内迅速剥掉浆果的外皮：觅食时先把浆果装满嗉囊，再一颗颗送入砂囊；它的砂囊很小，平均只占体重的1.5%。",
+    "h": "特化的嗉囊与小砂囊",
+    "m": "以营养浓度低的浆果为主食",
+    "w": "专为槲寄生果设计的“剥皮机”",
+    "src": [
+      [
+        "Phainopepla 胃与砂囊研究（The Condor 1990）",
+        "https://sora.unm.edu/sites/default/files/journals/condor/v092n03/p0794-p0795.pdf",
+        "论文"
+      ],
+      [
+        "Digestive adaptations of Phainopepla nitens（The Condor 1975）",
+        "https://sora.unm.edu/sites/default/files/journals/condor/v077n02/p0169-p0174.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4048",
+    "aid": "AVE-127",
+    "sys": "生存",
+    "f": "一天吃一千颗槲寄生果，也为它播种",
+    "d": "黑丝鹟与寄生在西南荒漠树上的槲寄生关系密切，一天可吃多达约1000颗槲寄生果。浆果穿过消化道后，种子会粘在其他树的枝条上，长出新的槲寄生丛。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "鸟与植物的互惠",
+    "src": [
+      [
+        "Phainopepla（大峡谷-帕拉善特国家纪念区）",
+        "https://www.nps.gov/para/learn/nature/phainopepla.htm",
+        "政府机构"
+      ],
+      [
+        "Phainopepla（美国鸟类保护协会）",
+        "https://abcbirds.org/bird/phainopepla/",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4049",
+    "aid": "AVE-127",
+    "sys": "繁殖",
+    "f": "一年在两处繁殖？",
+    "d": "黑丝鹟每年迁移：春季在低海拔荒漠，夏季晚些时候转到开阔林地。美国鸟类保护协会称，它在两个不同季节、两种完全不同的生境中繁殖，行为也不同；科学家仍不确定是否是同一批个体每年在两地都繁殖。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Phainopepla（大峡谷-帕拉善特国家纪念区）",
+        "https://www.nps.gov/para/learn/nature/phainopepla.htm",
+        "政府机构"
+      ],
+      [
+        "Phainopepla（美国鸟类保护协会）",
+        "https://abcbirds.org/bird/phainopepla/",
+        "媒体"
+      ],
+      [
+        "Phainopepla（美国鸟类保护协会）",
+        "https://abcbirds.org/?p=35221",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4050",
+    "aid": "AVE-127",
+    "sys": "代谢",
+    "f": "一串串排出半消化的浆果",
+    "d": "1975年的研究让4只黑丝鹟连续72小时只吃荒漠槲寄生果和水，以测量消化效率。它们会把半消化的浆果以每串8到16颗的形式排出。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Digestive adaptations of Phainopepla nitens（The Condor 1975）",
+        "https://sora.unm.edu/sites/default/files/journals/condor/v077n02/p0169-p0174.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4051",
+    "aid": "REP-127",
+    "sys": "运动",
+    "f": "同体型荒漠蜥蜴中跑得最快",
+    "d": "斑马尾蜥是同等体型荒漠蜥蜴中奔跑最快的物种，在坚实地面上观察到的速度可达每秒4米，约为每秒50个体长。",
+    "h": "细长身体、长尾和细长腿",
+    "m": "开阔荒漠中逃避捕食者",
+    "w": "沙地“短跑冠军”",
+    "src": [
+      [
+        "Multi-functional foot use during running in the zebra-tailed lizard（J. Exp. Biol. 2012）",
+        "https://li.me.jhu.edu/wp-content/uploads/2012-JEB.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4052",
+    "aid": "REP-127",
+    "sys": "运动",
+    "f": "又大又长、富含肌腱的后脚",
+    "d": "斑马尾蜥有一对极大而细长、富含肌腱的后脚。研究者用高速摄像获取它在坚实和颗粒状地面上奔跑的三维运动学数据，以揭示腿、脚和地面力学如何共同造就其出色的运动能力。",
+    "h": "细长多腱的后脚",
+    "m": "沙地会在受力时“流动”",
+    "w": "资料不详",
+    "src": [
+      [
+        "Multi-functional foot use during running in the zebra-tailed lizard（J. Exp. Biol. 2012）",
+        "https://li.me.jhu.edu/wp-content/uploads/2012-JEB.pdf",
+        "论文"
+      ],
+      [
+        "Multi-functional foot use … zebra-tailed lizard（arXiv）",
+        "https://arxiv.org/abs/1303.7292v1",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4053",
+    "aid": "REP-127",
+    "sys": "运动",
+    "f": "用两条后腿冲刺",
+    "d": "辛辛那提大学的实验记录到，一只头体长6.7厘米、体重8克的斑马尾蜥在体温38–40°C时于跑步机上以两条后腿奔跑，相对跑带的速度达每秒5.3米。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Bruce Jayne 实验室：Callisaurus draconoides 视频资料（辛辛那提大学）",
+        "https://artsci.uc.edu/departments/biology/fac-staff/jayne/cdl530l.html",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4054",
+    "aid": "REP-127",
+    "sys": "皮肤与体色",
+    "f": "白色尾巴下的黑色条纹",
+    "d": "斑马尾蜥四肢修长，尾巴扁平；尾巴下侧为白色并有深色横带，腹部中段或之前有黑色斑纹。它是当地少数尾巴扁平的蜥蜴之一。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Callisaurus draconoides（美国地质调查局西部生态研究中心）",
+        "https://corpora.tika.apache.org/base/docs/govdocs1/570/570009.html",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4055",
+    "aid": "FIS-125",
+    "sys": "生存",
+    "f": "全世界的骨尾鲦都来自几十条鱼",
+    "d": "骨尾鲦是北美最濒危的鱼类之一，野外已知没有能自我繁衍的种群。生物学家发现见到的都是老鱼后，于1976–1988年和1988–1989年先后从莫哈韦湖捕获34条和16条成鱼送入孵化场；这些鱼的后代，加上少数残存于孵化场和野外的成鱼，构成了世界上已知的全部骨尾鲦。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Bonytail Chub（科罗拉多州公园与野生动物局）",
+        "https://cpw.state.co.us/species/bonytail-chub",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4056",
+    "aid": "FIS-125",
+    "sys": "生存",
+    "f": "小鱼放流几乎全军覆没",
+    "d": "自1980年起，研究者向莫哈韦湖放流小于10厘米的骨尾鲦，但此后25年的年度监测中很少再捕到。捕食，尤其是对小鱼的捕食，被认为是种群无法补充的主要原因；现在改为放流超过25厘米、植入标签的大鱼。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Bonytail status, distribution and conservation（美国渔业学会）",
+        "https://fisheries.org/?p=66933",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4057",
+    "aid": "FIS-125",
+    "sys": "运动",
+    "f": "背上的龙骨与近50年的寿命",
+    "d": "骨尾鲦和剃刀背亚口鱼都演化出独特的背部龙骨或驼峰，这在鱼类中很少见；它们的个体寿命接近50年。",
+    "h": "背部龙骨",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Bonytail and Razorback Sucker in the Colorado River Basin（美国地质调查局存档）",
+        "https://www.webharvest.gov/peth04/20041030230610/http://biology.usgs.gov/s%2Bt/noframe/r166.htm",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4058",
+    "aid": "FIS-125",
+    "sys": "繁殖",
+    "f": "在岩石浅滩上产卵",
+    "d": "与亲缘相近的其他鲦属鱼类一样，河流中的骨尾鲦可能在春季于岩石底质上产卵；在水库中曾观察到它在岩石浅滩和岸边产卵。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Bonytail（美国鱼类及野生动物管理局）",
+        "https://fws.gov/species/bonytail-gila-elegans",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4059",
+    "aid": "AMP-125",
+    "sys": "生存",
+    "f": "失去四成体内水分还能活",
+    "d": "红点蟾蜍非常适应干旱环境，能承受体内水分流失40%而存活。蟾蜍不喝水，水对荒漠里的蟾蜍是长期挑战；遗传分析显示红点蟾蜍有三个不同的线粒体谱系。",
+    "h": "资料不详",
+    "m": "荒漠水源稀少",
+    "w": "资料不详",
+    "src": [
+      [
+        "Red-Spotted Toad（大峡谷国家公园）",
+        "https://home.nps.gov/grca/learn/nature/red-spotted_toad.htm",
+        "政府机构"
+      ],
+      [
+        "Red-spotted toads pop up in the driest of environments（科罗拉多大学博尔德分校）",
+        "https://www.colorado.edu/asmagazine-archive/node/1975",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4060",
+    "aid": "AMP-125",
+    "sys": "繁殖",
+    "f": "当地唯一单个产卵的蟾蜍",
+    "d": "大多数蟾蜍把卵产成团或长串，而红点蟾蜍雌性单个产卵，是亚利桑那-索诺拉沙漠一带唯一这样做的本地蟾蜍。它主要在夏季降雨后于静水池中繁殖。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Red Spotted Toad（亚利桑那-索诺拉沙漠博物馆）",
+        "https://desertmuseum.org/books/nhsd_redspotted_toad.php",
+        "博物馆"
+      ],
+      [
+        "Red-Spotted Toad（大峡谷国家公园）",
+        "https://www.nps.gov/grca/learn/nature/Red-Spotted_Toad.htm",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4061",
+    "aid": "AMP-125",
+    "sys": "沟通",
+    "f": "叫声像蟋蟀",
+    "d": "雄性红点蟾蜍的叫声是一种高亢、悠长、富有音乐感的颤音，用来把雌性吸引到临时水塘和溪中水池，可能被误认为蟋蟀的声音。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Red Spotted Toad（亚利桑那-索诺拉沙漠博物馆）",
+        "https://desertmuseum.org/books/nhsd_redspotted_toad.php",
+        "博物馆"
+      ],
+      [
+        "Amphibians（通托国家纪念区）",
+        "https://home.nps.gov/tont/learn/nature/amphibians.htm",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4062",
+    "aid": "AMP-125",
+    "sys": "生存",
+    "f": "扁平身体塞进岩缝",
+    "d": "红点蟾蜍身体扁平，能挤进狭窄的岩缝；它偏好多岩地带，利用岩缝作为藏身处。",
+    "h": "扁平的身体",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Red Spotted Toad（亚利桑那-索诺拉沙漠博物馆）",
+        "https://desertmuseum.org/books/nhsd_redspotted_toad.php",
+        "博物馆"
+      ],
+      [
+        "Red-Spotted Toad（大峡谷国家公园）",
+        "https://www.nps.gov/grca/learn/nature/Red-Spotted_Toad.htm",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4063",
+    "aid": "INS-127",
+    "sys": "运动",
+    "f": "像蜂鸟一样悬停",
+    "d": "白线天蛾快速振翅，能像蜂鸟一样在空中悬停，边悬停边展开长长的喙管插入花中吸蜜。天蛾悬停或加速时振翅频率通常约每秒41次，会发出嗡嗡的扑翅声。",
+    "h": "高频振翅",
+    "m": "吸食花蜜时无处落脚",
+    "w": "被误认成蜂鸟的蛾",
+    "src": [
+      [
+        "White-lined Sphinx Moth, Hyles lineata（威斯康星大学推广中心）",
+        "https://hort.extension.wisc.edu/articles/white-lined-sphinx-moth-hyles-lineata/",
+        "大学"
+      ],
+      [
+        "White-lined sphinx moths’ flight, agility a marvel（科罗拉多大学博尔德分校）",
+        "https://www.colorado.edu/asmagazine/2019/05/30/white-lined-sphinx-moths-flight-agility-marvel",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4064",
+    "aid": "INS-127",
+    "sys": "代谢",
+    "f": "先“热身”才能起飞",
+    "d": "天蛾必须把体温升到约35–38°C才能飞行，它们靠增加肌肉活动来给自己加热，因此即使气温低至约10°C也能飞。白线天蛾既能吸食苹果花这类平展的花，也能把喙伸进矮牵牛、耧斗菜、忍冬等深管状花中。",
+    "h": "飞行肌产热预热",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "White-lined Sphinx Moth（威斯康星大学密尔沃基分校野外站）",
+        "https://uwm.edu/field-station/white-lined-sphinx-moth/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4065",
+    "aid": "INS-127",
+    "sys": "生存",
+    "f": "幼虫成群暴发后，成虫北上",
+    "d": "白线天蛾幼虫有时数量极多，会成群迁移觅食，吃光整株植物，甚至铺满路面。这种暴发在西部干旱地区尤其常见，产生的成虫会向北迁出、拓殖更北的地区。它一般一年至少两代，温暖地区更多。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "White-lined Sphinx Moth, Hyles lineata（威斯康星大学推广中心）",
+        "https://hort.extension.wisc.edu/articles/white-lined-sphinx-moth-hyles-lineata/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4066",
+    "aid": "INS-127",
+    "sys": "皮肤与体色",
+    "f": "幼虫颜色千变万化",
+    "d": "白线天蛾幼虫的颜色变化很大，从亮黄绿色到蓝黑色都有，身上有成列的白色到黄色斑点和脉纹；尾端的尾角为黄绿色或黑色。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "White-Lined Sphinx（密苏里自然保护部）",
+        "https://mdc.mo.gov/discover-nature/field-guide/white-lined-sphinx",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4067",
+    "aid": "CRU-010",
+    "sys": "遗传",
+    "f": "一两个基因就能让眼睛和色素消失",
+    "d": "研究者为欧洲栉水虱构建了全基因组连锁图谱，含117个标记，其中多数与色素、眼睛和附肢发育相关基因有关，并据此找到了控制若干色素性状和眼睛缺失的大效应位点，支持“少数几个基因即可介导显著形态变化”的预测。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "无脊椎动物版的“洞穴鱼”模型",
+    "src": [
+      [
+        "Genetic basis of eye and pigment loss in the cave crustacean Asellus aquaticus（PNAS 2011）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3078413",
+        "论文"
+      ],
+      [
+        "Genetic basis of eye and pigment loss … Asellus（多米尼加大学存档）",
+        "https://scholar.dominican.edu/all-faculty/277",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4068",
+    "aid": "CRU-010",
+    "sys": "遗传",
+    "f": "没眼睛和小眼睛是两回事",
+    "d": "研究意外发现，种群内的眼睛大小差异由多种机制造成：眼睛完全消失与眼睛变小有着不同的遗传基础。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "PNAS 2011 摘要（PubMed）",
+        "https://www.pubmed.gov/21422298/",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4069",
+    "aid": "CRU-010",
+    "sys": "繁殖",
+    "f": "差异在胚胎期就已出现",
+    "d": "对洞穴与地表个体胚胎发育的比较发现，色素、眼睛形成和第二触角节数的差异在胚胎发育结束时就都已出现。这一物种能在有限空间中实验室饲养，且洞穴型与地表型可以杂交，便于遗传研究。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Embryonic origin and genetic basis of cave associated phenotypes in Asellus aquaticus（Sci. Rep. 2018）",
+        "https://link.springer.com/10.1038/s41598-018-34405-8",
+        "论文"
+      ],
+      [
+        "Embryonic origin … Asellus aquaticus（PMC）",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6224564/",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4070",
+    "aid": "CRU-010",
+    "sys": "遗传",
+    "f": "不同洞穴，同一套“关灯”基因",
+    "d": "欧洲栉水虱的许多洞穴种群源于各自独立的迁入事件，独立演化出相似的洞穴性状。研究发现，两个不同洞穴种群的眼睛和色素缺失有共同的遗传基础。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "平行演化的实例",
+    "src": [
+      [
+        "Common genetic basis of eye and pigment loss in two distinct cave populations of Asellus aquaticus（Integr. Comp. Biol. 2018）",
+        "https://scholar.dominican.edu/natural-sciences-and-mathematics-faculty-scholarship/67",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
   }
 ]
