@@ -32854,5 +32854,229 @@
       ]
     ],
     "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-279",
+    "cn": "巨獭",
+    "alias": "",
+    "en": "Giant otter",
+    "sci": "Pteronura brasiliensis",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "鼬科",
+    "range": "南美洲（研究包括巴西潘塔纳尔）",
+    "env": "资料不详",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Territorial choruses of giant otter groups encode information on group identity（PLOS ONE 2017）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5638252"
+      ],
+      [
+        "Vocal repertoire of the social giant otter（巴西国家亚马孙研究所 INPA）",
+        "https://repositorio.inpa.gov.br/items/9e1bc764-f46b-4746-99f0-62322304b732/full"
+      ]
+    ],
+    "upd": "2026-12-24"
+  },
+  {
+    "aid": "MAM-280",
+    "cn": "亚马孙河豚",
+    "alias": "",
+    "en": "Amazon river dolphin",
+    "sci": "Inia geoffrensis",
+    "cls": "哺乳纲",
+    "ord": "鲸目",
+    "fam": "亚马孙河豚科",
+    "range": "亚马孙河和奥里诺科河流域",
+    "env": "河流，雨季进入被淹没的森林",
+    "size": "出生时体长约80厘米",
+    "life": "资料不详",
+    "diet": "多种鱼类（超过45种）",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Object carrying as socio-sexual display in an aquatic mammal（Biol. Lett. 2008）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2610054"
+      ],
+      [
+        "Amazon river dolphin（德国莱布尼茨淡水生态与内陆渔业研究所 IGB）",
+        "https://igb-berlin.de/en/node/11063"
+      ]
+    ],
+    "upd": "2026-12-24"
+  },
+  {
+    "aid": "AVE-145",
+    "cn": "圭亚那动冠伞鸟",
+    "alias": "",
+    "en": "Guianan cock-of-the-rock",
+    "sci": "Rupicola rupicola",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "伞鸟科",
+    "range": "南美洲北部的圭亚那地区，包括法属圭亚那、圭亚那、苏里南、委内瑞拉和巴西北部等地",
+    "env": "热带雨林",
+    "size": "体重200–230克",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Predation and antipredator behavior at Guianan cock-of-the-rock leks（The Auk）",
+        "https://sora.unm.edu/sites/default/files/journals/auk/v104n03/p0496-p0507.pdf"
+      ],
+      [
+        "Cock-of-the-rock（圣迭戈动物园）",
+        "https://animals.sandiegozoo.org/node/543"
+      ]
+    ],
+    "upd": "2026-12-24"
+  },
+  {
+    "aid": "REP-145",
+    "cn": "南美巨型侧颈龟",
+    "alias": "",
+    "en": "Giant South American river turtle",
+    "sci": "Podocnemis expansa",
+    "cls": "爬行纲",
+    "ord": "龟鳖目",
+    "fam": "南美侧颈龟科",
+    "range": "仅分布于亚马孙河流域",
+    "env": "河流与被淹没的森林；繁殖季在河岸沙滩筑巢",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Turtle vocalizations as the first evidence of posthatching parental care in chelonians（J. Comp. Psychol. 2013）",
+        "https://www.pubmed.gov/23088649/"
+      ],
+      [
+        "Talking Turtles（加州科学院）",
+        "https://blog.calacademy.org/explore-science/talking-turtles"
+      ]
+    ],
+    "upd": "2026-12-24"
+  },
+  {
+    "aid": "FIS-143",
+    "cn": "大盖巨脂鲤",
+    "alias": "",
+    "en": "Tambaqui",
+    "sci": "Colossoma macropomum",
+    "cls": "辐鳍鱼纲",
+    "ord": "脂鲤目",
+    "fam": "锯脂鲤科",
+    "range": "亚马孙地区",
+    "env": "湖泊和河流；洪水季进入被淹没的森林",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "主要吃果实",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Overharvested Amazon fish disperse seeds long distances（康奈尔大学）",
+        "https://news.cornell.edu/node/270199"
+      ],
+      [
+        "Extreme long-distance seed dispersal by fruit-eating fish（Proc. R. Soc. B，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3177626"
+      ]
+    ],
+    "upd": "2026-12-24"
+  },
+  {
+    "aid": "AMP-143",
+    "cn": "环纹管蚓螈（暂译）",
+    "alias": "",
+    "en": "Ringed caecilian",
+    "sci": "Siphonops annulatus",
+    "cls": "两栖纲",
+    "ord": "蚓螈目",
+    "fam": "Siphonopidae（中文科名资料不详）",
+    "range": "新热带区（研究在巴西）",
+    "env": "穴居",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "One hundred million years of skin feeding? Extended parental care in a Neotropical caecilian（Proc. R. Soc. B，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2610157"
+      ],
+      [
+        "Life history and reproduction of Siphonops annulatus（布坦坦研究所）",
+        "https://repositorio.butantan.gov.br/handle/butantan/2783"
+      ]
+    ],
+    "upd": "2026-12-24"
+  },
+  {
+    "aid": "INS-145",
+    "cn": "蓝翅巨蟌（暂译）",
+    "alias": "",
+    "en": "Giant damselfly",
+    "sci": "Megaloprepus caerulatus",
+    "cls": "昆虫纲",
+    "ord": "蜻蜓目",
+    "fam": "Pseudostigmatidae（中文科名资料不详）",
+    "range": "新热带区森林（研究在巴拿马和哥斯达黎加）",
+    "env": "热带湿润森林，幼虫生活在树洞积水中",
+    "size": "雄性腹长73–100毫米、翅长65–88毫米；雌性腹长64–85毫米、翅长54–75毫米",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Giant damselflies in a tropical forest: reproductive biology of Megaloprepus coerulatus（Advances in Odonatology 1984）",
+        "https://natuurtijdschriften.nl/pub/593046"
+      ],
+      [
+        "Differential habitat use by giant damselflies（史密森学会）",
+        "https://repository.si.edu/server/api/core/bitstreams/c8fc7aee-bca2-4659-b89b-b883ded2b887/content"
+      ]
+    ],
+    "upd": "2026-12-24"
+  },
+  {
+    "aid": "MOL-020",
+    "cn": "福寿螺",
+    "alias": "",
+    "en": "Channeled apple snail",
+    "sci": "Pomacea canaliculata",
+    "cls": "腹足纲",
+    "ord": "中腹足目",
+    "fam": "瓶螺科",
+    "range": "资料不详",
+    "env": "淡水，能生活在缺氧水体中",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Functional and evolutionary perspectives on gill structures of an obligate air-breathing, aquatic snail（PeerJ 2019）",
+        "https://www.peerj.com/articles/7342/"
+      ],
+      [
+        "Morphological grounds for the obligate aerial respiration of an aquatic snail（PeerJ 2021）",
+        "https://www.peerj.com/articles/10763/"
+      ]
+    ],
+    "upd": "2026-12-24"
   }
 ]

@@ -631,6 +631,10 @@
         [
           "第143批：新增 8 种（中亚与干旱带：盘羊、长爪沙鼠、蓑羽鹤、伊犁沙虎、小体鲟、新疆北鲵、掠食硕螽、沙漠鼠妇），32 条特点",
           true
+        ],
+        [
+          "第144批：新增 8 种（亚马孙：巨獭、亚马孙河豚、圭亚那动冠伞鸟、南美巨型侧颈龟、大盖巨脂鲤、环纹管蚓螈、蓝翅巨蟌、福寿螺），32 条特点",
+          true
         ]
       ]
     },
@@ -704,7 +708,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 278,
+      "target": 280,
       "batch": 1,
       "candidates": [
         [
@@ -1818,6 +1822,14 @@
         [
           "长爪沙鼠",
           "Meriones unguiculatus"
+        ],
+        [
+          "巨獭",
+          "Pteronura brasiliensis"
+        ],
+        [
+          "亚马孙河豚",
+          "Inia geoffrensis"
         ]
       ]
     },
@@ -1826,7 +1838,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 144,
+      "target": 145,
       "batch": 2,
       "candidates": [
         [
@@ -2400,6 +2412,10 @@
         [
           "蓑羽鹤",
           "Anthropoides virgo"
+        ],
+        [
+          "圭亚那动冠伞鸟",
+          "Rupicola rupicola"
         ]
       ]
     },
@@ -2408,7 +2424,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 144,
+      "target": 145,
       "batch": 2,
       "candidates": [
         [
@@ -2982,6 +2998,10 @@
         [
           "伊犁沙虎",
           "Teratoscincus scincus"
+        ],
+        [
+          "南美巨型侧颈龟",
+          "Podocnemis expansa"
         ]
       ]
     },
@@ -2995,7 +3015,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 142,
+      "target": 143,
       "batch": 3,
       "candidates": [
         [
@@ -3565,6 +3585,10 @@
         [
           "小体鲟",
           "Acipenser ruthenus"
+        ],
+        [
+          "大盖巨脂鲤",
+          "Colossoma macropomum"
         ]
       ]
     },
@@ -3573,7 +3597,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 141,
+      "target": 142,
       "batch": 3,
       "candidates": [
         [
@@ -4139,6 +4163,10 @@
         [
           "新疆北鲵",
           "Ranodon sibiricus"
+        ],
+        [
+          "环纹管蚓螈（暂译）",
+          "Siphonops annulatus"
         ]
       ]
     },
@@ -4147,7 +4175,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 144,
+      "target": 145,
       "batch": 4,
       "candidates": [
         [
@@ -4725,6 +4753,10 @@
         [
           "掠食硕螽（暂译）",
           "Saga pedo"
+        ],
+        [
+          "蓝翅巨蟌（暂译）",
+          "Megaloprepus caerulatus"
         ]
       ]
     },
@@ -4882,7 +4914,7 @@
         "多足水螅纲（暂译）",
         "游线虫纲（暂译）"
       ],
-      "target": 143,
+      "target": 144,
       "batch": 5,
       "candidates": [
         [
@@ -5452,6 +5484,10 @@
         [
           "沙漠鼠妇（暂译）",
           "Hemilepistus reaumuri"
+        ],
+        [
+          "福寿螺",
+          "Pomacea canaliculata"
         ]
       ]
     }
