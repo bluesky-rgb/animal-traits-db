@@ -587,6 +587,10 @@
         [
           "第132批：新增 8 种（中美刺豚鼠、狐鼬、长尾娇鹟、红尾蚺、阿氏溅水脂鲤、罗氏角斗士树蛙、透翅蝶、群居拟肥腹蛛），32 条特点",
           true
+        ],
+        [
+          "第133批：新增 8 种（马来熊、合趾猿、马来犀鸟、普通飞蜥、攀鲈、长鼻角蟾、同步萤、圣诞岛红蟹），32 条特点",
+          true
         ]
       ]
     },
@@ -660,7 +664,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 256,
+      "target": 258,
       "batch": 1,
       "candidates": [
         [
@@ -1686,6 +1690,14 @@
         [
           "狐鼬",
           "Eira barbara"
+        ],
+        [
+          "马来熊",
+          "Helarctos malayanus"
+        ],
+        [
+          "合趾猿",
+          "Symphalangus syndactylus"
         ]
       ]
     },
@@ -1694,7 +1706,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 133,
+      "target": 134,
       "batch": 2,
       "candidates": [
         [
@@ -2224,6 +2236,10 @@
         [
           "长尾娇鹟",
           "Chiroxiphia linearis"
+        ],
+        [
+          "马来犀鸟",
+          "Buceros rhinoceros"
         ]
       ]
     },
@@ -2232,7 +2248,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 133,
+      "target": 134,
       "batch": 2,
       "candidates": [
         [
@@ -2762,6 +2778,10 @@
         [
           "红尾蚺",
           "Boa constrictor"
+        ],
+        [
+          "普通飞蜥",
+          "Draco volans"
         ]
       ]
     },
@@ -2775,7 +2795,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 131,
+      "target": 132,
       "batch": 3,
       "candidates": [
         [
@@ -3301,6 +3321,10 @@
         [
           "阿氏溅水脂鲤（暂译）",
           "Copella arnoldi"
+        ],
+        [
+          "攀鲈",
+          "Anabas testudineus"
         ]
       ]
     },
@@ -3309,7 +3333,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 130,
+      "target": 131,
       "batch": 3,
       "candidates": [
         [
@@ -3831,6 +3855,10 @@
         [
           "罗氏角斗士树蛙（暂译）",
           "Boana rosenbergi"
+        ],
+        [
+          "长鼻角蟾（暂译）",
+          "Pelobatrachus nasutus"
         ]
       ]
     },
@@ -3839,7 +3867,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 133,
+      "target": 134,
       "batch": 4,
       "candidates": [
         [
@@ -4373,6 +4401,10 @@
         [
           "透翅蝶",
           "Greta oto"
+        ],
+        [
+          "同步萤（暂译）",
+          "Pteroptyx tener"
         ]
       ]
     },
@@ -4530,7 +4562,7 @@
         "多足水螅纲（暂译）",
         "游线虫纲（暂译）"
       ],
-      "target": 132,
+      "target": 133,
       "batch": 5,
       "candidates": [
         [
@@ -5056,6 +5088,10 @@
         [
           "群居拟肥腹蛛（暂译）",
           "Anelosimus eximius"
+        ],
+        [
+          "圣诞岛红蟹",
+          "Gecarcoidea natalis"
         ]
       ]
     }

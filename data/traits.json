@@ -106958,5 +106958,755 @@
     "st": "待核实",
     "note": "仅有媒体来源。",
     "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4263",
+    "aid": "MAM-257",
+    "sys": "沟通",
+    "f": "精确模仿同伴的表情",
+    "d": "研究者在群养的马来熊自发玩耍时记录面部表情，专门检验“精确面部模仿”。此前只有一项大猩猩研究证明动物能像人类一样精确模仿某一种表情的特定变体；这项研究发现马来熊也能做到。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Facial Complexity in Sun Bears: Exact Facial Mimicry and Social Sensitivity（Sci. Rep. 2019）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6428817",
+        "论文"
+      ],
+      [
+        "Facial Complexity in Sun Bears（Scientific Reports）",
+        "https://www.nature.com/articles/doi:10.1038/s41598-019-39932-6",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4264",
+    "aid": "MAM-257",
+    "sys": "沟通",
+    "f": "露齿与不露齿两种玩耍脸",
+    "d": "据《史密森尼》杂志报道，研究者在372次玩耍记录中发现两种主要表情：一种是抬起上唇和鼻子、露出上门齿，另一种不露牙；一只熊露齿时，同伴有82%的情况会做出相同动作。研究观察了婆罗洲马来熊保育中心的22只2到12岁、彼此无亲缘关系的熊。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Sun Bears Mimic Each Other's Facial Expressions（Smithsonian）",
+        "https://www.smithsonianmag.com/smart-news/sun-bears-mimic-each-others-facial-expressions-communicate-180971778/",
+        "媒体"
+      ],
+      [
+        "Sun bear mimic（Big Think）",
+        "https://bigthink.com/neuropsych/sun-bear-mimic/",
+        "媒体"
+      ]
+    ],
+    "st": "待核实",
+    "note": "具体数字目前来自媒体对论文的转述。",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4265",
+    "aid": "MAM-257",
+    "sys": "神经",
+    "f": "独居动物也有复杂表情",
+    "d": "人们普遍认为复杂沟通只出现在社会结构复杂的物种中（“社会复杂性假说”）。马来熊通常独居，研究者指出，它在这项研究中表现出的面部行为同样复杂，这与该假说的预期相反。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Facial Complexity in Sun Bears: Exact Facial Mimicry and Social Sensitivity（Sci. Rep. 2019）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6428817",
+        "论文"
+      ],
+      [
+        "The unlikely case of complex facial behaviour in sun bears（Springer Nature 研究者社区）",
+        "https://communities.springernature.com/posts/the-unlikely-case-of-complex-facial-behaviour-in-sun-bears",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4266",
+    "aid": "MAM-257",
+    "sys": "生存",
+    "f": "野外难以研究的熊",
+    "d": "由于这种动物行踪隐秘、野外难以研究，马来熊的许多基本生物学事实仍不清楚；已知它在热带雨林中吃杂食。《美国国家地理》称它是世界上最小的熊。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Facial Complexity in Sun Bears: Exact Facial Mimicry and Social Sensitivity（Sci. Rep. 2019）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6428817",
+        "论文"
+      ],
+      [
+        "Sun bears mimic each other's faces（National Geographic）",
+        "https://www.nationalgeographic.com/animals/2019/03/sun-bears-play-mimic-faces",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4267",
+    "aid": "MAM-258",
+    "sys": "沟通",
+    "f": "喉囊大得像脑袋",
+    "d": "合趾猿最具特色的结构是一个毛发稀疏、可以充气的大喉囊，完全鼓起时和它的头差不多大。",
+    "h": "可充气的喉囊",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Siamang（威斯康星大学国家灵长类研究中心 Primate Info Net）",
+        "https://primate.wisc.edu/primate-info-net/pin-factsheets/pin-factsheet-siamang/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4268",
+    "aid": "MAM-258",
+    "sys": "沟通",
+    "f": "夫妻合唱，越恩爱唱得越多",
+    "d": "合趾猿夫妻会唱响亮、悠长且配合默契的二重唱。研究者记录每天二重唱的频率和时长，以及互相理毛等三项公认的伴侣关系指标，发现二重唱与伴侣关系强度相关，为“二重唱巩固伴侣关系”的说法提供了支持。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "The relationship between duet songs and pair bonds in siamangs（Anim. Behav. 2000）",
+        "https://acnpsearch.tweb-dev.unibo.it/singlejournalindex/83236845",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4269",
+    "aid": "MAM-258",
+    "sys": "沟通",
+    "f": "换了伴侣，歌也要重新磨合",
+    "d": "1999年的研究分析了两对合趾猿在被迫交换伴侣后二重唱结构的变化，发现歌曲出现了许多明显改变。研究认为，这是首批满足“伴侣关系假说”前提条件的记录；同时，二重唱可能还有宣示领地和宣示配对等功能。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Duet songs of the siamang II: partner exchange（Behaviour 1999）",
+        "https://acnpsearch.tweb-dev.unibo.it/singlejournalindex/67164675",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4270",
+    "aid": "MAM-258",
+    "sys": "沟通",
+    "f": "响度近百分贝",
+    "d": "合趾猿叫声的平均最大强度达99分贝声压级，说明二重唱可以非常响亮。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Why do primates duet?（J. Comp. Physiol. A 2023）",
+        "https://link.springer.com/10.1007/s00359-023-01689-9",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4271",
+    "aid": "AVE-134",
+    "sys": "繁殖",
+    "f": "雌鸟把自己封进树洞",
+    "d": "孵卵的雌鸟通常被泥封在树洞巢里，只留一个小口让雄鸟递食。每窝一般产一到两枚卵，孵化期37到46天。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Rhinoceros Hornbill（砂拉越林业局）",
+        "https://forestry.sarawak.gov.my/web/subpage/webpage_view/854",
+        "政府机构"
+      ],
+      [
+        "Buceros rhinoceros（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Buceros_rhinoceros",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4272",
+    "aid": "AVE-134",
+    "sys": "繁殖",
+    "f": "出洞后再把孩子封回去",
+    "d": "卵孵化后，雌鸟还会在封闭的巢中再待大约5到7周；之后它破洞而出，但会把巢口重新封上，让雏鸟继续留在里面，并和雄鸟一起喂养，直到雏鸟离巢。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Buceros rhinoceros（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Buceros_rhinoceros",
+        "大学"
+      ],
+      [
+        "Rhinoceros Hornbill（砂拉越林业局）",
+        "https://forestry.sarawak.gov.my/web/subpage/webpage_view/854",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4273",
+    "aid": "AVE-134",
+    "sys": "沟通",
+    "f": "空心的盔突",
+    "d": "马来犀鸟的盔突是空心的，向上弯曲，通常呈深橙到红色。世界土地信托称，这个由角蛋白构成的空腔起到共鸣箱的作用，能放大叫声。",
+    "h": "盔突",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Buceros rhinoceros（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Buceros_rhinoceros",
+        "大学"
+      ],
+      [
+        "Rhinoceros Hornbill（世界土地信托）",
+        "https://www.worldlandtrust.org/species/rhinoceros-hornbill/",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4274",
+    "aid": "AVE-134",
+    "sys": "皮肤与体色",
+    "f": "看眼睛分雌雄",
+    "d": "马来犀鸟雌雄外形很相似，但虹膜颜色不同：雄鸟红色，雌鸟白色到蓝色。它体长约110厘米，尾羽白色，带一条宽黑带。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Rhinoceros Hornbill（砂拉越林业局）",
+        "https://forestry.sarawak.gov.my/web/subpage/webpage_view/854",
+        "政府机构"
+      ],
+      [
+        "Buceros rhinoceros（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Buceros_rhinoceros",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4275",
+    "aid": "REP-134",
+    "sys": "运动",
+    "f": "用肋骨撑开的“翅膀”",
+    "d": "飞蜥属以滑翔能力著称，它们的翼状皮膜（翼膜）由5到7根极度延长的胸肋支撑，由专门的肌肉张开。普通飞蜥是该属的模式种。",
+    "h": "延长的胸肋与翼膜",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "How lizards fly: A novel type of wing in animals（PLOS One 2017）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5728497",
+        "论文"
+      ],
+      [
+        "How lizards fly（bioRxiv 预印本）",
+        "https://www.biorxiv.org/content/10.1101/086496.full.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4276",
+    "aid": "REP-134",
+    "sys": "沟通",
+    "f": "翅膀也用来“炫耀”",
+    "d": "飞蜥张开翼膜不只是为了滑翔，也用于同类之间的展示交流；观察表明，展示时两侧翼膜同时张开。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "How lizards fly: A novel type of wing in animals（PLOS One 2017）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5728497",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4277",
+    "aid": "REP-134",
+    "sys": "运动",
+    "f": "前肢抓住翼膜前缘",
+    "d": "对同属杜氏飞蜥的研究发现，飞蜥滑翔时前肢始终抓着翼膜前缘，形成一种此前未知的复合翼，可通过单侧动作改变方向；研究者还检查了18种飞蜥的标本以佐证相关形态适应。普通飞蜥是否同样如此为推测。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "How lizards fly: A novel type of wing in animals（PLOS One 2017）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5728497",
+        "论文"
+      ],
+      [
+        "How lizards fly（bioRxiv 预印本）",
+        "https://www.biorxiv.org/content/10.1101/086496.full.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4278",
+    "aid": "REP-134",
+    "sys": "运动",
+    "f": "翅膀只能在背面平面内活动",
+    "d": "飞蜥的主翼是由肋间肌转动肋骨、横向撑开翼膜形成的，这限制了翅膀只能在身体背侧平面内活动。研究者据此推测，它们在滑翔中也会改变翼的弯度。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Draco gliding lizards and camber（PMC 论文）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8811005",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4279",
+    "aid": "FIS-132",
+    "sys": "代谢",
+    "f": "离水数日也能活",
+    "d": "攀鲈拥有辅助呼吸器官；只要呼吸器官保持湿润，它能在水外存活数天乃至数周。它能忍受极其恶劣的水质，主要生活在浑浊的静水中，旱季则钻进泥里。",
+    "h": "辅助呼吸器官",
+    "m": "浑浊缺氧的静水与旱季",
+    "w": "资料不详",
+    "src": [
+      [
+        "Anabas testudineus（FishBase）",
+        "https://www.fishbase.se/summary/Anabas-testudineus.html",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4280",
+    "aid": "FIS-132",
+    "sys": "运动",
+    "f": "在陆地上“走路”",
+    "d": "与大多数鱼不同，攀鲈不仅能在水中移动，也能在陆地上移动；它靠鳃上腔的三相换气循环呼吸，这一过程不需要水。它多在夜间或清晨的黑暗中进行陆上迁移。属名意为“向上攀爬”。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Behavior of climbing perch in a dry maze（J. Ichthyol. 2021）",
+        "https://link.springer.com/article/10.1134/S003294522105012X",
+        "论文"
+      ],
+      [
+        "Anabas testudineus（FishBase）",
+        "https://www.fishbase.se/summary/Anabas-testudineus.html",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4281",
+    "aid": "FIS-132",
+    "sys": "运动",
+    "f": "随洪水进出泛滥区",
+    "d": "据报道，攀鲈在汛期会从湄公河干流或其他常年水体横向迁移到被淹没的区域，旱季开始时再返回常年水体；旱季它们待在有淹没林木和灌丛的水塘里。",
+    "h": "资料不详",
+    "m": "季节性洪水",
+    "w": "资料不详",
+    "src": [
+      [
+        "Anabas testudineus（FishBase）",
+        "https://www.fishbase.se/summary/Anabas-testudineus.html",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4282",
+    "aid": "FIS-132",
+    "sys": "遗传",
+    "f": "可能是多个物种",
+    "d": "攀鲈很可能是一个物种复合体，即这个学名实际上可能涵盖了几个不同的物种。已有染色体水平的基因组组装，含23条染色体。美国鱼类及野生动物管理局的评估引用文献，认为攀鲈属是最耐受恶劣环境的鱼类之一。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Anabas testudineus（Ensembl）",
+        "https://ensembl.org/Anabas_testudineus/Info/Annotation",
+        "科研机构"
+      ],
+      [
+        "Climbing Perch Ecological Risk Screening Summary（美国鱼类及野生动物管理局）",
+        "https://www.fws.gov/sites/default/files/documents/Ecological-Risk-Screening-Summary-Climbing-Perch.pdf",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4283",
+    "aid": "AMP-132",
+    "sys": "皮肤与体色",
+    "f": "长得像一片枯叶",
+    "d": "长鼻角蟾背部呈灰、褐、赤褐等色，皮肤形态也像枯叶，只要不动，在森林落叶层中几乎无法发现。它的吻部尖、眼上方有角状皮褶，进一步增强了伪装。",
+    "h": "角状皮褶与枯叶状皮肤",
+    "m": "资料不详",
+    "w": "活的落叶",
+    "src": [
+      [
+        "Megophrys nasuta（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/site/accounts/information/Megophrys_nasuta.html",
+        "大学"
+      ],
+      [
+        "Megophrys nasuta（新加坡国家公园局）",
+        "https://nparks.gov.sg/florafaunaweb/fauna/1/2/1236",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4284",
+    "aid": "AMP-132",
+    "sys": "代谢",
+    "f": "一动不动地伏击",
+    "d": "长鼻角蟾生性隐秘，静静藏在落叶中，等猎物经过时再出击。新加坡的研究者指出，它会蹲伏身体以更好地融入落叶层，而背部疣粒的数量、形状和位置因个体而异，可以用来识别个体。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Megophrys nasuta（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/site/accounts/information/Megophrys_nasuta.html",
+        "大学"
+      ],
+      [
+        "Megophrys nasuta（新加坡生物多样性在线）",
+        "https://singapore.biodiversity.online/taxo4254/mainSpace/Megophrys%20nasuta.html",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4285",
+    "aid": "AMP-132",
+    "sys": "代谢",
+    "f": "蝌蚪长着漏斗嘴",
+    "d": "长鼻角蟾的蝌蚪身体细长，嘴部是巨大的漏斗形口盘，取食时口盘朝上、与水面对齐，身体垂挂在水中，专门吃水面上的微生物。休息时口盘边缘向内卷，两角竖起像“角”。",
+    "h": "漏斗状口盘",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Megophrys nasuta（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/site/accounts/information/Megophrys_nasuta.html",
+        "大学"
+      ],
+      [
+        "Pelobatrachus nasutus tadpole（Frogs of Borneo）",
+        "https://www.frogsofborneo.org/tadpoles/pelobatrachus-nasutus",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4286",
+    "aid": "AMP-132",
+    "sys": "繁殖",
+    "f": "蝌蚪需要安静的溪流角落",
+    "d": "由于这种取食方式，长鼻角蟾的蝌蚪需要水流缓慢、有落叶漂积的溪流段，如支汊。已知的角蟾类蝌蚪都能自由游动，并具有适合水面取食的漏斗状口器。它的卵大而少。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Pelobatrachus nasutus tadpole（Frogs of Borneo）",
+        "https://www.frogsofborneo.org/tadpoles/pelobatrachus-nasutus",
+        "科研机构"
+      ],
+      [
+        "Larval identity of Megophrys longipes（Raffles Bull. Zool. 1998，新加坡国立大学）",
+        "https://lkcnhm.nus.edu.sg/app/uploads/2017/06/46rbz471-475.pdf",
+        "论文"
+      ],
+      [
+        "Megophrys nasuta（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/site/accounts/information/Megophrys_nasuta.html",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4287",
+    "aid": "INS-134",
+    "sys": "沟通",
+    "f": "一棵树上同步闪光",
+    "d": "萤属 Pteroptyx 的特点是大群聚集并同步闪光，同步萤（暂译）是沙巴记录到的五种聚集型萤火虫之一。所有同步闪光都发生在红树林潮汐河岸的树木或灌丛上。",
+    "h": "发光器",
+    "m": "资料不详",
+    "w": "会眨眼的圣诞树",
+    "src": [
+      [
+        "Studies on congregating fireflies in Sabah, Malaysia: a review（马来西亚沙巴大学）",
+        "https://jurcon.ums.edu.my/ojums/index.php/jtbc/article/view/394/300",
+        "大学"
+      ],
+      [
+        "Studies on congregating fireflies in Sabah: a review（2016，AGRIS）",
+        "https://agris.fao.org/search/en/records/647473a42d3f560f80ab92c1",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4288",
+    "aid": "INS-134",
+    "sys": "繁殖",
+    "f": "在“展示树”上求偶",
+    "d": "这些萤火虫在河边的红树林树木上聚集，夜间同步闪光以求偶；交配成功后，雌虫飞往泥岸。研究者会标记沿河的主要“展示树”并鉴定树种。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Habitat of congregating Pteroptyx fireflies in Peninsular Malaysia（CORE）",
+        "https://core.ac.uk/download/153802297.pdf",
+        "论文"
+      ],
+      [
+        "Diversity of Pteroptyx fireflies and their display trees at Klias Peninsula（2017，AGRIS）",
+        "https://agris.fao.org/search/zh/records/647473a42d3f560f80ab92be",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4289",
+    "aid": "INS-134",
+    "sys": "沟通",
+    "f": "两百多年的观察记录",
+    "d": "1966年发表在《自然》上的综述指出，关于东南亚萤火虫同步节律闪光的报道已持续两百多年；早期记录描述了曼谷以南湄南河沿岸成排的红树（海桑属）上，每片叶子都有萤火虫同时闪烁，大约两秒三次。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Biology of synchronous flashing of fireflies（Nature 1966，Buck & Buck）",
+        "https://www.nature.com/articles/211562a0.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4290",
+    "aid": "INS-134",
+    "sys": "生存",
+    "f": "红树林消失的指示物",
+    "d": "聚集型萤火虫唯一的栖息地是红树林，而红树林正因基础设施开发和砍伐迅速减少。在沙巴，观萤旅游对红树林生态系统没有负面影响，还能为当地带来收入，因此研究者建议把它们作为红树林保护的伞护种。新加坡国家公园局指出，同属的萤火虫幼虫似乎以红树林蜗牛的幼体为食。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Studies on congregating fireflies in Sabah: a review（2016，AGRIS）",
+        "https://agris.fao.org/search/en/records/647473a42d3f560f80ab92c1",
+        "论文"
+      ],
+      [
+        "Pteroptyx valida（新加坡国家公园局）",
+        "https://www.nparks.gov.sg/florafaunaweb/fauna/3/7/377",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4291",
+    "aid": "CRU-014",
+    "sys": "繁殖",
+    "f": "按月相算好产卵日",
+    "d": "圣诞岛红蟹迁徙的确切时间和速度由月相决定：它们总是在下弦月期间、黎明前退潮的高潮时产卵。如果雨季开始得太晚、赶不上产卵日，一些蟹会留在洞里，下个月再迁徙。",
+    "h": "资料不详",
+    "m": "幼体需要在海中发育",
+    "w": "资料不详",
+    "src": [
+      [
+        "Red crab migration（圣诞岛国家公园，澳大利亚公园局）",
+        "https://christmasislandnationalpark.gov.au/discover/highlights/red-crab-migration/",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4292",
+    "aid": "CRU-014",
+    "sys": "运动",
+    "f": "第一场大雨后集体下海",
+    "d": "每年雨季的第一场大雨会触发数千万只红蟹从森林走向海岸，进行交配和产卵；这一过程由月相、潮汐和天气共同决定。1979年11月至1983年5月，研究者曾在高原和海岸多处监测它们的繁殖迁徙。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Christmas cheer as the red crabs march begins（澳大利亚气候变化、能源、环境与水资源部）",
+        "https://minister.dcceew.gov.au/plibersek/media-releases/christmas-cheer-red-crabs-march-begins",
+        "政府机构"
+      ],
+      [
+        "The Breeding Behaviour and Migrations of the Terrestrial Crab Gecarcoidea natalis（Aust. J. Zool. 1985）",
+        "https://connectsci.au/zo/article/33/2/127/42637/The-Breeding-Behaviour-and-Migrations-of-the",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4293",
+    "aid": "CRU-014",
+    "sys": "繁殖",
+    "f": "十年才有一两次“大丰收”",
+    "d": "大多数年份，几乎没有幼蟹从海里回到岛上；但每十年会有一两次大量幼体存活，使种群得以维持。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Red crab migration（圣诞岛国家公园，澳大利亚公园局）",
+        "https://christmasislandnationalpark.gov.au/discover/highlights/red-crab-migration/",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4294",
+    "aid": "CRU-014",
+    "sys": "生存",
+    "f": "岛上的“关键种”",
+    "d": "红蟹只分布在圣诞岛，估计约有4500万只，生活在雨林、海岸台地和城镇花园中。澳大利亚政府称它是岛上的关键种，岛上社区每年都会协助它们的迁徙。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Red Land Crab（澳大利亚博物馆）",
+        "https://australian.museum/learn/animals/crustaceans/red-land-crab-gecarcoide-natalis/",
+        "博物馆"
+      ],
+      [
+        "Christmas cheer as the red crabs march begins（澳大利亚气候变化、能源、环境与水资源部）",
+        "https://minister.dcceew.gov.au/plibersek/media-releases/christmas-cheer-red-crabs-march-begins",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
   }
 ]

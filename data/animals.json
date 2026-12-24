@@ -30398,5 +30398,225 @@
       ]
     ],
     "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-257",
+    "cn": "马来熊",
+    "alias": "",
+    "en": "Sun bear",
+    "sci": "Helarctos malayanus",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "熊科",
+    "range": "东南亚",
+    "env": "热带雨林",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "杂食",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详",
+    "src": [
+      [
+        "Facial Complexity in Sun Bears: Exact Facial Mimicry and Social Sensitivity（Sci. Rep. 2019）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6428817"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-258",
+    "cn": "合趾猿",
+    "alias": "",
+    "en": "Siamang",
+    "sci": "Symphalangus syndactylus",
+    "cls": "哺乳纲",
+    "ord": "灵长目",
+    "fam": "长臂猿科",
+    "range": "资料不详",
+    "env": "森林树冠",
+    "size": "体重约11.9千克（雄）、10.7千克（雌）",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Siamang（威斯康星大学国家灵长类研究中心 Primate Info Net）",
+        "https://primate.wisc.edu/primate-info-net/pin-factsheets/pin-factsheet-siamang/"
+      ],
+      [
+        "The relationship between duet songs and pair bonds in siamangs（Anim. Behav. 2000）",
+        "https://acnpsearch.tweb-dev.unibo.it/singlejournalindex/83236845"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AVE-134",
+    "cn": "马来犀鸟",
+    "alias": "",
+    "en": "Rhinoceros hornbill",
+    "sci": "Buceros rhinoceros",
+    "cls": "鸟纲",
+    "ord": "犀鸟目",
+    "fam": "犀鸟科",
+    "range": "东南亚：马来半岛（马来西亚、泰国南部和缅甸）以及苏门答腊、爪哇和婆罗洲",
+    "env": "热带森林",
+    "size": "体长约110厘米",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Buceros rhinoceros（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Buceros_rhinoceros"
+      ],
+      [
+        "Rhinoceros Hornbill（砂拉越林业局）",
+        "https://forestry.sarawak.gov.my/web/subpage/webpage_view/854"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "REP-134",
+    "cn": "普通飞蜥",
+    "alias": "",
+    "en": "Common flying dragon",
+    "sci": "Draco volans",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "鬣蜥科",
+    "range": "资料不详",
+    "env": "树栖",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "How lizards fly: A novel type of wing in animals（PLOS One 2017）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5728497"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "FIS-132",
+    "cn": "攀鲈",
+    "alias": "",
+    "en": "Climbing perch",
+    "sci": "Anabas testudineus",
+    "cls": "辐鳍鱼纲",
+    "ord": "攀鲈目",
+    "fam": "攀鲈科",
+    "range": "亚洲：印度至华莱士线，包括中国",
+    "env": "淡水和半咸水，常见于植被茂密、浑浊的静水；水温22–30°C",
+    "size": "最大全长25厘米，常见12.5厘米",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详",
+    "src": [
+      [
+        "Anabas testudineus, Climbing perch（FishBase）",
+        "https://www.fishbase.org/summary/495"
+      ],
+      [
+        "Climbing Perch Ecological Risk Screening Summary（美国鱼类及野生动物管理局）",
+        "https://www.fws.gov/sites/default/files/documents/Ecological-Risk-Screening-Summary-Climbing-Perch.pdf"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AMP-132",
+    "cn": "长鼻角蟾（暂译）",
+    "alias": "学名异名 Megophrys nasuta",
+    "en": "Long-nosed horned frog",
+    "sci": "Pelobatrachus nasutus",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "角蟾科",
+    "range": "资料不详；新加坡仅见于中央自然保护区",
+    "env": "雨林地面落叶层",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Megophrys nasuta（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Megophrys_nasuta"
+      ],
+      [
+        "Megophrys nasuta（新加坡国家公园局）",
+        "https://nparks.gov.sg/florafaunaweb/fauna/1/2/1236"
+      ],
+      [
+        "Pelobatrachus nasutus tadpole（Frogs of Borneo）",
+        "https://www.frogsofborneo.org/tadpoles/pelobatrachus-nasutus"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "INS-134",
+    "cn": "同步萤（暂译）",
+    "alias": "",
+    "en": "Synchronous firefly",
+    "sci": "Pteroptyx tener",
+    "cls": "昆虫纲",
+    "ord": "鞘翅目",
+    "fam": "萤科",
+    "range": "东南亚（如马来西亚沙巴的克里亚斯半岛）",
+    "env": "潮汐河流沿岸的红树林",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详",
+    "src": [
+      [
+        "Studies on congregating fireflies in Sabah, Malaysia: a review（马来西亚沙巴大学）",
+        "https://jurcon.ums.edu.my/ojums/index.php/jtbc/article/view/394/300"
+      ],
+      [
+        "Diversity of Pteroptyx fireflies and their display trees at Klias Peninsula（2017，AGRIS）",
+        "https://agris.fao.org/search/zh/records/647473a42d3f560f80ab92be"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "CRU-014",
+    "cn": "圣诞岛红蟹",
+    "alias": "",
+    "en": "Christmas Island red crab",
+    "sci": "Gecarcoidea natalis",
+    "cls": "软甲纲",
+    "ord": "十足目",
+    "fam": "地蟹科",
+    "range": "仅见于澳大利亚印度洋领地圣诞岛",
+    "env": "雨林、海岸台地和城镇花园",
+    "size": "最大约12厘米",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Red Land Crab（澳大利亚博物馆）",
+        "https://australian.museum/learn/animals/crustaceans/red-land-crab-gecarcoide-natalis/"
+      ],
+      [
+        "Red crab migration（圣诞岛国家公园，澳大利亚公园局）",
+        "https://christmasislandnationalpark.gov.au/discover/highlights/red-crab-migration/"
+      ]
+    ],
+    "upd": "2026-12-23"
   }
 ]
