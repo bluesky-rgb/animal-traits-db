@@ -101028,5 +101028,745 @@
     "st": "已核实",
     "note": "",
     "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4007",
+    "aid": "MAM-241",
+    "sys": "代谢",
+    "f": "能吃下让实验鼠生病的有毒灌木",
+    "d": "莫哈韦沙漠的荒漠林鼠可以大量取食石炭酸灌木，最多可占食物的75%。这种灌木的树脂含有多种植物次生化合物，荒漠林鼠能耐受的剂量会让实验室啮齿类出现肾囊肿甚至死亡。研究者还发现，环境温度会影响它对这些化合物的耐受程度。",
+    "h": "高效的解毒代谢",
+    "m": "石炭酸灌木是荒漠中广布的优势灌木",
+    "w": "吃“毒草”为生的林鼠",
+    "src": [
+      [
+        "Temperature-dependent toxicity in the desert woodrat（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4721095",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4008",
+    "aid": "MAM-241",
+    "sys": "遗传",
+    "f": "靠“多拷贝”解毒基因提高处理量",
+    "d": "研究比较了曾独立接触石炭酸灌木的两种林鼠和从未接触过的种群，发现在这种灌木入侵美国西南部之前，林鼠编码相关解毒酶的基因较少；后来解毒基因发生了复制，增加了解毒酶的产量，从而能排出更多毒素。两种林鼠转吃石炭酸灌木，是在末次冰盛期结束时（约1.9万至1.5万年前）各自独立发生的。",
+    "h": "解毒酶基因拷贝数增加",
+    "m": "气候变化导致植被更替，旧食物刺柏被石炭酸灌木取代",
+    "w": "以数量取胜的解毒策略",
+    "src": [
+      [
+        "Woodrats use quantity over quality as a detox plan（犹他大学）",
+        "https://attheu.utah.edu/facultystaff/woodrats-use-quantity-over-quality-as-a-detox-plan/",
+        "大学"
+      ],
+      [
+        "Woodrat dietary adaptation to creosote（密歇根大学期刊研讨资料）",
+        "https://public.websites.umich.edu/~zhanglab/clubPaper/01_24_2025.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4009",
+    "aid": "MAM-241",
+    "sys": "代谢",
+    "f": "比近亲多撑20%",
+    "d": "研究者从约900千米范围内13个有或没有石炭酸灌木的地点采集林鼠，用添加树脂的饲料做取食实验。荒漠林鼠坚持的时间比布氏林鼠长20%；而且无论采自灌木分布区内还是附近，两种林鼠的耐受力都相近，说明耐受力并不以曾接触这种植物为前提。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Toxin tolerance across landscapes（美国国家科学基金会）",
+        "https://par.nsf.gov/biblio/10380740",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4010",
+    "aid": "MAM-241",
+    "sys": "生存",
+    "f": "吃刺柏的种群碰上石炭酸灌木会“吃不消”",
+    "d": "莫哈韦沙漠的荒漠林鼠种群已适应以石炭酸灌木为食，能比以刺柏为食、从未接触过该灌木的大盆地种群吃下更多。研究显示，未接触过的种群对石炭酸灌木的基因表达反应呈现极度的生理应激。林鼠巢穴堆积物化石记录显示，布氏林鼠比荒漠林鼠早约7000年接触到石炭酸灌木。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Biotransformation mechanisms related to diet switching in woodrats（BMC Ecology 2014）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4153740",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4011",
+    "aid": "MAM-242",
+    "sys": "代谢",
+    "f": "尾巴是储存脂肪的“油罐”",
+    "d": "跳囊鼠属的脂肪储存在尾巴里，暗色跳囊鼠尾巴中段明显膨大。Bird and Hike 称，尾巴作为储脂器官在北美哺乳动物中独一无二。动物多样性网提到，它在冬季冬眠后才恢复活动。",
+    "h": "尾部储脂",
+    "m": "荒漠种子供应不稳定，冬季需休眠",
+    "w": "随身携带的能量库",
+    "src": [
+      [
+        "Microdipodops pallidus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Microdipodops_pallidus",
+        "大学"
+      ],
+      [
+        "Microdipodops megacephalus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Microdipodops_megacephalus",
+        "大学"
+      ],
+      [
+        "Dark Kangaroo Mouse（Bird and Hike）",
+        "https://birdandhike.com/Wildlife/Mamm/06Rod/04_Het/Microd_meg/_Mic_meg.htm",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4012",
+    "aid": "MAM-242",
+    "sys": "感官",
+    "f": "脑袋大是因为“耳室”大",
+    "d": "暗色跳囊鼠外形更像小型的丝毛囊鼠，但头部格外大，这是因为其听泡极度膨大。",
+    "h": "极度膨大的听泡",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Microdipodops megacephalus（哺乳动物手册第6卷，Plazi）",
+        "https://tb.plazi.org/GgServer/html/3C3D87A68753B1081B3957EFFAE5FE4F",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4013",
+    "aid": "MAM-242",
+    "sys": "运动",
+    "f": "只用后腿跳",
+    "d": "跳囊鼠完全以双足跳跃移动，尾巴用于保持平衡，前腿被认为用来辅助转向。它们后腿长、前腿短；后脚底长有毛，可以增加脚的面积。",
+    "h": "长后肢和毛脚",
+    "m": "松软沙地",
+    "w": "沙地上的“袖珍袋鼠”",
+    "src": [
+      [
+        "Microdipodops pallidus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Microdipodops_pallidus",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4014",
+    "aid": "MAM-242",
+    "sys": "生存",
+    "f": "在沙丘里挖地道",
+    "d": "暗色跳囊鼠只分布在北美西部的大盆地荒漠，生活在富含松散沙砾的干旱地带，在沙丘中挖出地下通道系统，以躲避捕食者和极端温度。其深褐至黑色的毛色可将它与近缘的淡色跳囊鼠区分开。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Microdipodops megacephalus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Microdipodops_megacephalus",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4015",
+    "aid": "AVE-126",
+    "sys": "运动",
+    "f": "颈椎接得更高，脑袋更扁",
+    "d": "峡谷鹪鹩的脊柱与头骨的连接点比大多数鸟类更高、更靠后，加上头骨略扁，使它能把细长的喙伸进狭窄的岩缝里探取蜘蛛和昆虫。早年的约塞米蒂自然志也指出，它和岩鹪鹩一样身体较扁，便于钻过水平的岩缝。",
+    "h": "特化的颈椎-头骨连接与扁平头骨",
+    "m": "岩缝深而窄",
+    "w": "岩壁上的“外科医生”",
+    "src": [
+      [
+        "Canyon Wren（康奈尔鸟类学实验室）",
+        "https://allaboutbirds.org/guide/Canyon_Wren",
+        "大学"
+      ],
+      [
+        "Canyon Wren（得克萨斯繁殖鸟类图集，得州农工大学）",
+        "https://txtbba.tamu.edu/?p=1028",
+        "大学"
+      ],
+      [
+        "Animal Life in the Yosemite: Cañon Wren（美国国家公园管理局）",
+        "https://www.nps.gov/parkhistory/online_books/grpo/birds179.htm",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4016",
+    "aid": "AVE-126",
+    "sys": "沟通",
+    "f": "像跌下深谷般的歌声",
+    "d": "峡谷鹪鹩的歌声是一串甜美、层层下降的哨音，在峡谷岩壁间回荡，是北美西部最容易认出的鸟鸣之一。研究发现，与其他鹪鹩相比，它的鸣唱曲库相对较小，个体之间的曲库重叠程度很高。美国鸟类保护协会提到，雌鸟唱得少得多，通常是回应雄鸟，歌声嗡嗡作响、音调上升。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Canyon Wren（康奈尔鸟类学实验室）",
+        "https://allaboutbirds.org/guide/Canyon_Wren",
+        "大学"
+      ],
+      [
+        "Song repertoires of the Canyon Wren（The Condor 2013）",
+        "https://academic.oup.com/condor/article/115/4/874/5152841",
+        "论文"
+      ],
+      [
+        "Canyon Wren（美国鸟类保护协会）",
+        "https://abcbirds.org/bird/canyon-wren",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4017",
+    "aid": "AVE-126",
+    "sys": "代谢",
+    "f": "据说从不喝水",
+    "d": "美国鸟类保护协会称，峡谷鹪鹩虽常在水边出现，但未见其饮水；它像其他干旱地区的鸟类一样，从昆虫猎物中获取所需的全部水分。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Canyon Wren（美国鸟类保护协会）",
+        "https://abcbirds.org/?p=19716",
+        "媒体"
+      ]
+    ],
+    "st": "待核实",
+    "note": "“不饮水”的说法目前仅见于美国鸟类保护协会，待补充原始文献。",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4018",
+    "aid": "AVE-126",
+    "sys": "繁殖",
+    "f": "全年相守的岩缝夫妻",
+    "d": "峡谷鹪鹩实行单配制，配偶全年在一起，配对关系可能维持不止一个繁殖季。它在岩洞、岩缝、悬崖或陡岸筑巢，巢常有突出的岩檐遮挡；杯状巢由雌雄共同筑造。雏鸟约10日龄后就能跟着亲鸟觅食、自己吃东西。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Catherpes mexicanus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Catherpes_mexicanus",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4019",
+    "aid": "REP-126",
+    "sys": "繁殖",
+    "f": "胎生，为家庭生活打下基础",
+    "d": "沙夜蜥是胎生的，直接产下幼蜥而非产卵。研究者指出，约有20种蜥蜴被认为会组成家庭群体，其中只有两种是卵生的；胎生对合作行为的演化至关重要。",
+    "h": "胎生",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Family ties bind desert lizards in social groups（加州大学圣克鲁兹分校）",
+        "https://news.ucsc.edu/?p=37441",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4020",
+    "aid": "REP-126",
+    "sys": "沟通",
+    "f": "和父母兄弟姐妹一起住好几年",
+    "d": "加州大学圣克鲁兹分校的研究者对冬季聚集的沙夜蜥群体做了大量遗传分析，发现幼蜥出生后会和母亲、父亲以及兄弟姐妹一起生活数年。这种社会行为模式通常被认为是哺乳动物和鸟类才有的。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "会“过家庭生活”的蜥蜴",
+    "src": [
+      [
+        "Family ties bind desert lizards in social groups（加州大学圣克鲁兹分校）",
+        "https://news.ucsc.edu/?p=37441",
+        "大学"
+      ],
+      [
+        "Family ties bind desert lizards in social groups（ScienceDaily）",
+        "https://www.sciencedaily.com/releases/2010/10/101006120140.htm",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4021",
+    "aid": "REP-126",
+    "sys": "生存",
+    "f": "冬天挤在倒下的约书亚树下",
+    "d": "每年冬天，老少沙夜蜥都会挤在倒伏的约书亚树和其他荒漠植物残体下。研究者在5年间追踪了莫哈韦沙漠中2100多只成年和幼年个体。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Family ties bind desert lizards in social groups（加州大学圣克鲁兹分校）",
+        "https://news.ucsc.edu/?p=37441",
+        "大学"
+      ],
+      [
+        "Lizards Have Family Values（NBC News）",
+        "https://www.nbcnews.com/news/amp/wbna39573706",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4022",
+    "aid": "REP-126",
+    "sys": "感官",
+    "f": "名叫“夜蜥”，其实不是夜行性",
+    "d": "据媒体报道，研究者戴维斯表示“夜蜥”这个名字其实是误称：它们白天也躲在倒木下的黑暗处，竖直的瞳孔帮助它们在这种弱光环境中看得更清楚。",
+    "h": "竖直瞳孔",
+    "m": "倒木下光线昏暗",
+    "w": "资料不详",
+    "src": [
+      [
+        "Lizards that live in families discovered（NBC News）",
+        "https://www.nbcnews.com/id/wbna39574731",
+        "媒体"
+      ],
+      [
+        "Hey Lizard Face, Want to Join My Social Group?（Live Science）",
+        "https://www.livescience.com/8722-hey-lizard-face-join-social-group.html",
+        "媒体"
+      ]
+    ],
+    "st": "待核实",
+    "note": "活动节律的说法目前仅见于媒体报道。",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4023",
+    "aid": "FIS-124",
+    "sys": "生存",
+    "f": "被冷水困在温泉里",
+    "d": "白河泉鳉分布于内华达东南部长约325千米的古白河水系沿线一串孤立的温泉中，这些泉被认为已相互隔离约1万年。有资料称，它是“温泉特有种”，冷水构成屏障，使它无法离开原本所在的温泉。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "被温度划定边界的“孤岛”鱼",
+    "src": [
+      [
+        "Taxonomic status and morphology of isolated populations of the White River springfish（1981）",
+        "https://dnrweblink.state.co.us/CWCB/0/doc/133304/Page1.aspx",
+        "论文"
+      ],
+      [
+        "White River Springfish（Encyclopedia.com）",
+        "https://encyclopedia.com/environment/science-magazines/white-river-springfish-hiko-white-river-springfish",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4024",
+    "aid": "FIS-124",
+    "sys": "代谢",
+    "f": "鳃的大小随温泉含氧量而变",
+    "d": "白河泉鳉各温泉种群所处的水温和最低溶氧差异很大。其中一个亚种栖息的温泉水温33.3–37.0°C，泉口溶氧仅0.7–2.0 ppm，那里除它之外通常没有其他鱼。研究者比较了不同温泉种群的鳃丝数量和长度，认为鳃表面积的差异源于各种群在溶氧不同的温泉中的演化。",
+    "h": "鳃表面积的种群差异",
+    "m": "温泉水温高、溶氧低",
+    "w": "资料不详",
+    "src": [
+      [
+        "同上，第18页",
+        "https://dnrweblink.state.co.us/CWCB/0/doc/133304/Page18.aspx",
+        "论文"
+      ],
+      [
+        "Taxonomic status and morphology of isolated populations of the White River springfish（1981）",
+        "https://dnrweblink.state.co.us/CWCB/0/doc/133304/Page1.aspx",
+        "论文"
+      ],
+      [
+        "同上，第10页",
+        "https://dnrweblink.state.co.us/CWCB/0/doc/133304/Page10.aspx",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4025",
+    "aid": "FIS-124",
+    "sys": "遗传",
+    "f": "一个物种，五个亚种",
+    "d": "白河泉鳉最初于1893年被描述为沙漠鳉的一个亚种。1981年，研究者根据隔离种群的形态差异描述了它的五个亚种，分别分布在不同的温泉群中。",
+    "h": "资料不详",
+    "m": "长期隔离导致种群分化，为推测",
+    "w": "资料不详",
+    "src": [
+      [
+        "同上，第4页",
+        "https://dnrweblink.state.co.us/CWCB/0/doc/133304/Page4.aspx",
+        "论文"
+      ],
+      [
+        "Crenichthys baileyi（FishBase）",
+        "https://www.fishbase.se/summary/Crenichthys-baileyi.html",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4026",
+    "aid": "FIS-124",
+    "sys": "代谢",
+    "f": "暖泉鱼与冷泉鱼的代谢比较",
+    "d": "早期研究者在内华达对水温不同的泉中的鳉类做了呼吸代谢的野外研究，涉及沙漠鳉属和泉鳉属的暖泉与冷泉种群。结果显示，两个属的暖泉鱼在其习惯的温度下，都比冷泉鱼在其习惯温度下更快衰竭。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Studies of the respiratory metabolism of warm and cool spring fishes（Sumner & Lanham）",
+        "https://archive.org/download/biostor-7388/biostor-7388.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4027",
+    "aid": "AMP-124",
+    "sys": "运动",
+    "f": "能爬上18米高的树",
+    "d": "树栖攀螈的趾端扩大、趾长，尾巴有一定的缠绕抓握能力，是蝾螈中最出色的攀爬者之一，曾在离地约18米（60英尺）高处被发现。",
+    "h": "扩大的趾端和可抓握的尾",
+    "m": "资料不详",
+    "w": "爬树的蝾螈",
+    "src": [
+      [
+        "Aneides lugubris（AmphibiaWeb，加州大学伯克利分校）",
+        "https://amphibiaweb.org/species/3938",
+        "大学"
+      ],
+      [
+        "Aneides lugubris（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Aneides_lugubris",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4028",
+    "aid": "AMP-124",
+    "sys": "代谢",
+    "f": "大三角头和强壮的颌肌",
+    "d": "树栖攀螈体型粗壮，头大而呈三角形，颌部肌肉发达，成年雄性尤其明显。美国国家野生动物联合会称，它用舌头捕捉猎物，再用有力的颌和锋利的牙齿压碎。",
+    "h": "发达的颌肌",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Aneides lugubris（AmphibiaWeb，加州大学伯克利分校）",
+        "https://amphibiaweb.org/species/3938",
+        "大学"
+      ],
+      [
+        "Arboreal Salamander（美国国家野生动物联合会）",
+        "https://nwf.org/Educational-Resources/Wildlife-Guide/Amphibians/Arboreal-Salamander",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4029",
+    "aid": "AMP-124",
+    "sys": "繁殖",
+    "f": "在树洞或朽木里产卵",
+    "d": "树栖攀螈在晚春或初夏繁殖，雌性在朽木或树洞等潮湿的凹处产下12到24枚卵。美国国家野生动物联合会称，它不经过水生幼体阶段，孵出的就是小螈。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Aneides lugubris（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Aneides_lugubris",
+        "大学"
+      ],
+      [
+        "Arboreal Salamander（美国国家野生动物联合会）",
+        "https://nwf.org/Educational-Resources/Wildlife-Guide/Amphibians/Arboreal-Salamander",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4030",
+    "aid": "AMP-124",
+    "sys": "生存",
+    "f": "白天和旱季都躲起来",
+    "d": "树栖攀螈喜欢潮湿的落叶层，白天躲藏、夜间觅食，旱季也会隐藏起来。",
+    "h": "资料不详",
+    "m": "避免失水，为推测",
+    "w": "资料不详",
+    "src": [
+      [
+        "Aneides lugubris（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Aneides_lugubris",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4031",
+    "aid": "INS-126",
+    "sys": "生存",
+    "f": "尾部的“呼吸管”",
+    "d": "螳蝎蝽属腹部末端有一根长呼吸管，由两半紧贴而成，像一根管子从水面吸入空气，常被误认为是螫针。在低氧的死水中，它需要更频繁地浮上水面，可能每隔几分钟一次。",
+    "h": "两半合成的呼吸管",
+    "m": "资料不详",
+    "w": "自带“潜水通气管”",
+    "src": [
+      [
+        "Water Scorpions, Water Stick-Insects Ranatra spp.（佛罗里达大学 EDIS）",
+        "https://edis.ifas.ufl.edu/publication/IN1308/pdf",
+        "大学"
+      ],
+      [
+        "Water Scorpions, Water Stick-Insects（佛罗里达大学 Ask IFAS）",
+        "https://ask.ifas.ufl.edu/publication/IN1308",
+        "大学"
+      ],
+      [
+        "Water stick insect（野生动物信托）",
+        "https://wildlifetrusts.org/node/771",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4032",
+    "aid": "INS-126",
+    "sys": "生存",
+    "f": "在比海水还咸的水里也能找到",
+    "d": "在克里米亚，线形螳蝎蝽是在超盐水体（盐度超过24克/升，比海水还咸）中发现的最大动物。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Water Scorpions, Water Stick-Insects Ranatra spp.（佛罗里达大学 EDIS）",
+        "https://edis.ifas.ufl.edu/publication/IN1308/pdf",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4033",
+    "aid": "INS-126",
+    "sys": "运动",
+    "f": "像螳螂一样伏击",
+    "d": "螳蝎蝽属是伏击型捕食者，大部分时间在水中等待猎物。它的前腿是特化的捕捉足，先抓住猎物再用管状口器刺入；能抓到多远完全受限于前腿长度。它常与叶片平行地贴在叶背下，用第二、第三对腿抓住植物隐藏。",
+    "h": "捕捉足",
+    "m": "资料不详",
+    "w": "水下的“螳螂”",
+    "src": [
+      [
+        "Water Scorpions, Water Stick-Insects（佛罗里达大学 Ask IFAS）",
+        "https://ask.ifas.ufl.edu/publication/IN1308",
+        "大学"
+      ],
+      [
+        "Water Scorpions, Water Stick-Insects（佛罗里达大学 Ask IFAS）",
+        "https://ask.ifas.ufl.edu/publication/in1308",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4034",
+    "aid": "INS-126",
+    "sys": "繁殖",
+    "f": "卵上长着“通气角”",
+    "d": "螳蝎蝽属的卵前端有角状突起，像气门一样伸出水面呼吸；卵在夏初孵化。在水下蜕皮的若虫会立即浮上水面换气。",
+    "h": "卵的呼吸角",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Water Scorpions, Water Stick-Insects（佛罗里达大学 Ask IFAS）",
+        "https://ask.ifas.ufl.edu/publication/in1308",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4035",
+    "aid": "DEM-002",
+    "sys": "繁殖",
+    "f": "秋天做好“种子”过冬",
+    "d": "湖针海绵广泛分布于欧洲河流湖泊，是北半球温带分布最广的淡水海绵之一。它在秋季通过无性生殖产生称为“芽球”的滞育休眠体，用来越冬。",
+    "h": "芽球",
+    "m": "淡水环境季节变化剧烈",
+    "w": "海绵的“种子”",
+    "src": [
+      [
+        "Spongilla lacustris 芽球细菌传递研究（PMC 2024）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11162577",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4036",
+    "aid": "DEM-002",
+    "sys": "生存",
+    "f": "体内住着绿藻",
+    "d": "淡水海绵与绿藻的细胞内共生早在1882年就已被发现，而许多相关报道都来自湖针海绵。研究显示，湖针海绵等体内的共生藻会影响芽球的萌发率。",
+    "h": "细胞内共生绿藻",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Algal symbionts of the freshwater sponge Ephydatia muelleri（Symbiosis 2023）",
+        "https://link.springer.com/10.1007/s13199-023-00934-8",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4037",
+    "aid": "DEM-002",
+    "sys": "代谢",
+    "f": "两种“虫绿藻”",
+    "d": "淡水海绵中的共生球状绿藻通常称为“虫绿藻”，按形态可分为两类：一类小于3微米、无蛋白核，另一类为4–6微米、具蛋白核的小球藻样藻类。较早期的报道中，这类共生体主要见于湖针海绵等少数种类。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Green algal endosymbionts of freshwater sponges（Symbiosis 2020）",
+        "https://link.springer.com/content/pdf/10.1007/s13199-020-00711-x.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4038",
+    "aid": "DEM-002",
+    "sys": "生存",
+    "f": "芽球表面的细菌伴随新海绵长大",
+    "d": "对湖针海绵从芽球开始的早期无性生长阶段的研究表明，芽球表面附着的细菌群落对整个“海绵共生功能体”的稳定很重要，而在最初阶段几乎不从水中招募自由生活的细菌。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Bacterial transmission modes in early asexual stages of Spongilla lacustris（INRAE HAL）",
+        "https://hal.inrae.fr/hal-04618298v1/document",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
   }
 ]

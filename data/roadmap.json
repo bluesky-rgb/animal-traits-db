@@ -555,6 +555,10 @@
         [
           "第124批：新增 8 种（苍白蝠、哥伦比亚高原囊鼠、灰头岭雀、长鼻豹蜥、沙漠鳉、加州细螈、普通仰泳蝽、桃花水母），32 条特点",
           true
+        ],
+        [
+          "第125批：新增 8 种（荒漠林鼠、暗色跳囊鼠、峡谷鹪鹩、沙夜蜥、白河泉鳉、树栖攀螈、线形螳蝎蝽、湖针海绵），32 条特点",
+          true
         ]
       ]
     },
@@ -628,7 +632,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 240,
+      "target": 242,
       "batch": 1,
       "candidates": [
         [
@@ -1590,6 +1594,14 @@
         [
           "哥伦比亚高原囊鼠（暂译）",
           "Perognathus parvus"
+        ],
+        [
+          "荒漠林鼠",
+          "Neotoma lepida"
+        ],
+        [
+          "暗色跳囊鼠（暂译）",
+          "Microdipodops megacephalus"
         ]
       ]
     },
@@ -1598,7 +1610,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 125,
+      "target": 126,
       "batch": 2,
       "candidates": [
         [
@@ -2096,6 +2108,10 @@
         [
           "灰头岭雀",
           "Leucosticte tephrocotis"
+        ],
+        [
+          "峡谷鹪鹩",
+          "Catherpes mexicanus"
         ]
       ]
     },
@@ -2104,7 +2120,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 125,
+      "target": 126,
       "batch": 2,
       "candidates": [
         [
@@ -2602,6 +2618,10 @@
         [
           "长鼻豹蜥",
           "Gambelia wislizenii"
+        ],
+        [
+          "沙夜蜥（暂译）",
+          "Xantusia vigilis"
         ]
       ]
     },
@@ -2615,7 +2635,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 123,
+      "target": 124,
       "batch": 3,
       "candidates": [
         [
@@ -3109,6 +3129,10 @@
         [
           "沙漠鳉",
           "Cyprinodon macularius"
+        ],
+        [
+          "白河泉鳉（暂译）",
+          "Crenichthys baileyi"
         ]
       ]
     },
@@ -3117,7 +3141,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 122,
+      "target": 123,
       "batch": 3,
       "candidates": [
         [
@@ -3607,6 +3631,10 @@
         [
           "加州细螈（暂译）",
           "Batrachoseps attenuatus"
+        ],
+        [
+          "树栖攀螈（暂译）",
+          "Aneides lugubris"
         ]
       ]
     },
@@ -3615,7 +3643,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 125,
+      "target": 126,
       "batch": 4,
       "candidates": [
         [
@@ -4117,6 +4145,10 @@
         [
           "普通仰泳蝽（暂译）",
           "Notonecta glauca"
+        ],
+        [
+          "线形螳蝎蝽（暂译）",
+          "Ranatra linearis"
         ]
       ]
     },
@@ -4274,7 +4306,7 @@
         "多足水螅纲（暂译）",
         "游线虫纲（暂译）"
       ],
-      "target": 124,
+      "target": 125,
       "batch": 5,
       "candidates": [
         [
@@ -4768,6 +4800,10 @@
         [
           "桃花水母",
           "Craspedacusta sowerbii"
+        ],
+        [
+          "湖针海绵",
+          "Spongilla lacustris"
         ]
       ]
     }

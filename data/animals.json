@@ -28514,5 +28514,249 @@
       ]
     ],
     "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-241",
+    "cn": "荒漠林鼠",
+    "alias": "",
+    "en": "Desert woodrat",
+    "sci": "Neotoma lepida",
+    "cls": "哺乳纲",
+    "ord": "啮齿目",
+    "fam": "仓鼠科",
+    "range": "美国西南部荒漠（莫哈韦沙漠和大盆地等）",
+    "env": "荒漠灌丛；有的种群生活在石炭酸灌木区，有的生活在刺柏林",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "植食性；莫哈韦种群的食物中石炭酸灌木可占75%，大盆地种群以刺柏为食",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Temperature-dependent toxicity in the desert woodrat（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4721095"
+      ],
+      [
+        "Toxin tolerance across landscapes（美国国家科学基金会）",
+        "https://par.nsf.gov/biblio/10380740"
+      ],
+      [
+        "Woodrats use quantity over quality as a detox plan（犹他大学）",
+        "https://attheu.utah.edu/facultystaff/woodrats-use-quantity-over-quality-as-a-detox-plan/"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-242",
+    "cn": "暗色跳囊鼠（暂译）",
+    "alias": "",
+    "en": "Dark kangaroo mouse",
+    "sci": "Microdipodops megacephalus",
+    "cls": "哺乳纲",
+    "ord": "啮齿目",
+    "fam": "异鼠科",
+    "range": "北美西部大盆地荒漠（内华达及周边的俄勒冈东南部、犹他西北部、加州东缘等）",
+    "env": "富含松散沙砾的干旱荒漠和沙丘，海拔约1200–2050米",
+    "size": "头体长约7.6厘米，尾长约10厘米",
+    "life": "资料不详",
+    "diet": "以种子为主",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Microdipodops megacephalus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Microdipodops_megacephalus"
+      ],
+      [
+        "Microdipodops megacephalus（哺乳动物手册第6卷，Plazi）",
+        "https://tb.plazi.org/GgServer/html/3C3D87A68753B1081B3957EFFAE5FE4F"
+      ],
+      [
+        "Dark Kangaroo Mouse（Bird and Hike）",
+        "https://birdandhike.com/Wildlife/Mamm/06Rod/04_Het/Microd_meg/_Mic_meg.htm"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AVE-126",
+    "cn": "峡谷鹪鹩",
+    "alias": "",
+    "en": "Canyon wren",
+    "sci": "Catherpes mexicanus",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "鹪鹩科",
+    "range": "从不列颠哥伦比亚南部经美国西部到墨西哥，全年留居",
+    "env": "有悬崖、陡峭峡谷、岩石露头和巨石堆的干旱地带",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "昆虫和蜘蛛",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Canyon Wren（康奈尔鸟类学实验室）",
+        "https://allaboutbirds.org/guide/Canyon_Wren"
+      ],
+      [
+        "Catherpes mexicanus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Catherpes_mexicanus"
+      ],
+      [
+        "Canyon Wren（得克萨斯繁殖鸟类图集，得州农工大学）",
+        "https://txtbba.tamu.edu/?p=1028"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "REP-126",
+    "cn": "沙夜蜥（暂译）",
+    "alias": "",
+    "en": "Desert night lizard",
+    "sci": "Xantusia vigilis",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "夜蜥科",
+    "range": "美国西南部莫哈韦沙漠等地",
+    "env": "倒伏的约书亚树等荒漠植物残体下",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Family ties bind desert lizards in social groups（加州大学圣克鲁兹分校）",
+        "https://news.ucsc.edu/?p=37441"
+      ],
+      [
+        "Family ties bind desert lizards in social groups（ScienceDaily）",
+        "https://www.sciencedaily.com/releases/2010/10/101006120140.htm"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "FIS-124",
+    "cn": "白河泉鳉（暂译）",
+    "alias": "学名异名 Cyprinodon macularius baileyi",
+    "en": "White River springfish",
+    "sci": "Crenichthys baileyi",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲤齿目",
+    "fam": "谷鳉科",
+    "range": "美国内华达东南部，仅见于古白河水系沿线一串孤立的温泉",
+    "env": "温泉及其出流",
+    "size": "最大全长9厘米，常见约3.8厘米",
+    "life": "资料不详",
+    "diet": "可能为机会主义取食，约一半是植物（主要为丝状藻），辅以碎屑和摇蚊等",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Crenichthys baileyi（FishBase）",
+        "https://www.fishbase.se/summary/Crenichthys-baileyi.html"
+      ],
+      [
+        "Taxonomic status and morphology of isolated populations of the White River springfish（1981）",
+        "https://dnrweblink.state.co.us/CWCB/0/doc/133304/Page1.aspx"
+      ],
+      [
+        "White River Springfish（Encyclopedia.com）",
+        "https://encyclopedia.com/environment/science-magazines/white-river-springfish-hiko-white-river-springfish"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AMP-124",
+    "cn": "树栖攀螈（暂译）",
+    "alias": "",
+    "en": "Arboreal salamander",
+    "sci": "Aneides lugubris",
+    "cls": "两栖纲",
+    "ord": "有尾目",
+    "fam": "无肺螈科",
+    "range": "加州沿海（洪堡县）至下加利福尼亚及墨西哥西北一隅",
+    "env": "沿海栎林等，喜湿润的落叶层和树洞",
+    "size": "头体长65–100毫米",
+    "life": "资料不详",
+    "diet": "昆虫等陆生无脊椎动物",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Aneides lugubris（AmphibiaWeb，加州大学伯克利分校）",
+        "https://amphibiaweb.org/species/3938"
+      ],
+      [
+        "Aneides lugubris（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Aneides_lugubris"
+      ],
+      [
+        "Arboreal Salamander（美国国家野生动物联合会）",
+        "https://nwf.org/Educational-Resources/Wildlife-Guide/Amphibians/Arboreal-Salamander"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "INS-126",
+    "cn": "线形螳蝎蝽（暂译）",
+    "alias": "",
+    "en": "Water stick insect",
+    "sci": "Ranatra linearis",
+    "cls": "昆虫纲",
+    "ord": "半翅目",
+    "fam": "蝎蝽科",
+    "range": "资料不详（英格兰中南部和威尔士有分布，克里米亚有记录）",
+    "env": "湖泊、池塘的芦苇和水草间，淡水或微咸水",
+    "size": "体长约5厘米",
+    "life": "资料不详",
+    "diet": "捕食性，伏击水中小动物",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详",
+    "src": [
+      [
+        "Water Scorpions, Water Stick-Insects Ranatra spp.（佛罗里达大学 EDIS）",
+        "https://edis.ifas.ufl.edu/publication/IN1308/pdf"
+      ],
+      [
+        "Water stick insect（野生动物信托）",
+        "https://wildlifetrusts.org/node/771"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "DEM-002",
+    "cn": "湖针海绵",
+    "alias": "",
+    "en": "Freshwater sponge",
+    "sci": "Spongilla lacustris",
+    "cls": "寻常海绵纲",
+    "ord": "针海绵目",
+    "fam": "针海绵科",
+    "range": "北半球温带广布，欧洲河流湖泊中常见",
+    "env": "淡水河流和湖泊",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "滤食",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详",
+    "src": [
+      [
+        "Spongilla lacustris 芽球细菌传递研究（PMC 2024）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11162577"
+      ],
+      [
+        "Algal symbionts of the freshwater sponge Ephydatia muelleri（Symbiosis 2023）",
+        "https://link.springer.com/10.1007/s13199-023-00934-8"
+      ]
+    ],
+    "upd": "2026-12-23"
   }
 ]
