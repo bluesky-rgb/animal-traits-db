@@ -102473,5 +102473,785 @@
     "st": "已核实",
     "note": "",
     "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4071",
+    "aid": "MAM-245",
+    "sys": "沟通",
+    "f": "人耳能听见的回声定位",
+    "d": "大多数蝙蝠的回声定位叫声超出人耳听觉范围，但斑点蝠的叫声频率低至约12–6千赫，人能直接听到，有时在约250米外仍清晰可闻，研究者因此可以靠耳朵探测它。俄勒冈的资料记录其叫声为15–8千赫、强度中等（80–90分贝），推测它是飞得快、飞得高的觅食者。",
+    "h": "低频回声定位叫声",
+    "m": "资料不详",
+    "w": "能被人“听见”的蝙蝠",
+    "src": [
+      [
+        "Spotted Bat（怀俄明州狩猎与渔业部）",
+        "https://wgfd.wyo.gov/media/1425/download",
+        "政府机构"
+      ],
+      [
+        "Bats of the United States and Canada: Spotted Bat（约翰斯·霍普金斯大学出版社）",
+        "https://muse.jhu.edu/books/9781421403007/9781421403007-69.pdf",
+        "论文"
+      ],
+      [
+        "Spotted Bat（俄勒冈州保护策略）",
+        "https://swap.oregon.gov/?p=1097",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4072",
+    "aid": "MAM-245",
+    "sys": "感官",
+    "f": "低频“声呐”专挑听不见它的大蛾子",
+    "d": "斑点蝠用约9–12千赫的很低频率定位猎物。这样的频率限制它只能捕捉大型飞虫，它似乎专门捕食无法察觉这类叫声的大型蛾类。人们观察到它只吃猎物的腹部，会把翅膀和头部去掉丢弃。",
+    "h": "低频叫声",
+    "m": "许多蛾类能听到高频蝙蝠叫声",
+    "w": "绕开猎物“预警系统”的频段，为推测",
+    "src": [
+      [
+        "Euderma maculatum（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Euderma_maculatum",
+        "大学"
+      ],
+      [
+        "Spotted Bat（科罗拉多州公园与野生动物局）",
+        "https://cpw.state.co.us/species/spotted-bat",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4073",
+    "aid": "MAM-245",
+    "sys": "皮肤与体色",
+    "f": "黑底三白斑配粉色大耳",
+    "d": "斑点蝠背部黑色，双肩和臀部各有一个约15毫米的大白斑，耳基部也有白斑；粉红色的耳朵几乎与身体一样长，半透明、无毛，在额前由小膜相连。它因这身花色有时被称为“花斑蝠”，是科罗拉多最稀有的蝙蝠。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Spotted Bat（俄勒冈州保护策略）",
+        "https://swap.oregon.gov/?p=1097",
+        "政府机构"
+      ],
+      [
+        "Euderma maculatum（哺乳动物手册第9卷，Plazi）",
+        "https://publication.plazi.org/GgServer/html/4C3D87E8FF8E6A31FF8397AA1716B97E",
+        "论文"
+      ],
+      [
+        "Spotted Bat（科罗拉多州公园与野生动物局）",
+        "https://cpw.state.co.us/species/spotted-bat",
+        "政府机构"
+      ],
+      [
+        "Spotted Bat（怀俄明州狩猎与渔业部）",
+        "https://wgfd.wyo.gov/media/1425/download",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4074",
+    "aid": "MAM-245",
+    "sys": "繁殖",
+    "f": "一胎一只，幼崽没有斑",
+    "d": "斑点蝠雌性通常在6月前后产下一只幼崽，体重约为母亲的20%。刚出生的幼崽没有成体的斑点，耳朵也未发育完全；7月可捕到幼体。它们整夜在离地5–10米的开阔地觅食，多数捕获记录在午夜之后。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Euderma maculatum（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Euderma_maculatum",
+        "大学"
+      ],
+      [
+        "Spotted bat（科罗拉多州立大学自然遗产项目）",
+        "https://cnhp.colostate.edu/cbwg/bat-list/euderma-maculatum/",
+        "大学"
+      ],
+      [
+        "Euderma maculatum（哺乳动物手册第9卷，Plazi）",
+        "https://publication.plazi.org/GgServer/html/4C3D87E8FF8E6A31FF8397AA1716B97E",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4075",
+    "aid": "MAM-246",
+    "sys": "感官",
+    "f": "比其他棉尾兔耳朵大得多",
+    "d": "沙漠棉尾兔与其他棉尾兔相似，但耳朵大得多；它是索诺拉沙漠中唯一的棉尾兔。",
+    "h": "大耳朵",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Rabbits and Hares（亚利桑那-索诺拉沙漠博物馆）",
+        "https://desertmuseum.org/books/nhsd_rabbits.php",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4076",
+    "aid": "MAM-246",
+    "sys": "生存",
+    "f": "大多活不过第一年",
+    "d": "沙漠棉尾兔可能是荒漠哺乳动物中最常被看到的。它被蛇、郊狼、猫头鹰等各种捕食者捕食，大多数在出生第一年内就被吃掉。已知的捕食者还包括金雕、白尾鹞、斯氏鵟、大角鸮、仓鸮、灰狐和牛蛇。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Rabbits and Hares（亚利桑那-索诺拉沙漠博物馆）",
+        "https://desertmuseum.org/books/nhsd_rabbits.php",
+        "博物馆"
+      ],
+      [
+        "Sylvilagus audubonii（得克萨斯理工大学）",
+        "https://www.depts.ttu.edu/nsrl/mammals-of-texas-online-edition/Accounts_Lagomorpha/Sylvilagus_audubonii.php",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4077",
+    "aid": "MAM-246",
+    "sys": "繁殖",
+    "f": "兔宝宝生下来又瞎又光",
+    "d": "棉尾兔属于真兔，幼崽出生时眼睛未睁、身上无毛、无法自理；而长耳大野兔的幼崽一出生就有毛、睁着眼，几小时后就能活动。沙漠棉尾兔会借用其他动物的洞穴，也会自己刨出梨形浅洞，洞内铺干草，并在产仔前填满兔毛。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Rabbits and Hares（亚利桑那-索诺拉沙漠博物馆）",
+        "https://desertmuseum.org/books/nhsd_rabbits.php",
+        "博物馆"
+      ],
+      [
+        "Desert Cottontail（得克萨斯州公园与野生动物部）",
+        "https://tpwd.texas.gov/huntwild/wild/species/cotton",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4078",
+    "aid": "MAM-246",
+    "sys": "代谢",
+    "f": "两种粪粒",
+    "d": "和其他棉尾兔一样，沙漠棉尾兔会排出两种粪粒。它多在晨昏和夜间活动，但白天也可能活动；家域一般约8英亩（约3公顷）。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Desert Cottontail（得克萨斯州公园与野生动物部）",
+        "https://tpwd.texas.gov/huntwild/wild/species/cotton",
+        "政府机构"
+      ],
+      [
+        "Sylvilagus audubonii（得克萨斯理工大学）",
+        "https://www.depts.ttu.edu/nsrl/mammals-of-texas-online-edition/Accounts_Lagomorpha/Sylvilagus_audubonii.php",
+        "大学"
+      ],
+      [
+        "Sylvilagus audubonii（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Sylvilagus_audubonii",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4079",
+    "aid": "AVE-128",
+    "sys": "生存",
+    "f": "专门盖“过夜房”",
+    "d": "黄头攀雀除了繁殖巢，还会单独建造保温的过夜巢，靠它熬过寒冷的冬夜。过夜巢是繁殖巢的缩小版，可在一年中任何时候建造；即便如此，它在冬夜里平均仍会失去约7%的体重。这些枝条交织的巢可在灌木上留存数年，容易让人高估其种群数量。",
+    "h": "资料不详",
+    "m": "荒漠冬夜寒冷，体型极小散热快",
+    "w": "资料不详",
+    "src": [
+      [
+        "Verdin（得克萨斯繁殖鸟类图集，得州农工大学）",
+        "https://txtbba.tamu.edu/?p=806",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4080",
+    "aid": "AVE-128",
+    "sys": "代谢",
+    "f": "北美最小的鸟之一",
+    "d": "黄头攀雀是北美最小的鸟类之一，冬季傍晚平均仅约6.9克，比雄性蓝喉宝石蜂鸟还轻。图森鸟类联盟称，它高度适应荒漠植被，能从食物中获取所需的全部水分。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Verdin（得克萨斯繁殖鸟类图集，得州农工大学）",
+        "https://txtbba.tamu.edu/species-accounts/verdin/",
+        "大学"
+      ],
+      [
+        "Verdin（图森鸟类联盟）",
+        "https://tucsonbirds.org/bird_profile/verdin",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4081",
+    "aid": "AVE-128",
+    "sys": "繁殖",
+    "f": "球形巢，一年造好几个",
+    "d": "黄头攀雀会建造独特的球形巢，往往一年建好几个，全年用来过夜。巢通常建在离地不到约1.8米的灌木上，配偶常在附近同时建多个巢，有些专作过夜用；雌雄都参与筑巢、孵卵和育雏。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Verdin（康奈尔鸟类学实验室）",
+        "https://allaboutbirds.org/guide/Verdin/overview",
+        "大学"
+      ],
+      [
+        "Verdin 生活史（康奈尔鸟类学实验室）",
+        "https://www.allaboutbirds.org/guide/Verdin/food",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4082",
+    "aid": "AVE-128",
+    "sys": "遗传",
+    "f": "新大陆唯一的攀雀",
+    "d": "黄头攀雀是攀雀科在新大陆唯一的成员，该科与山雀科亲缘相近。遗传、形态和取食行为研究都支持把它归入攀雀科。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Verdin（得克萨斯繁殖鸟类图集，得州农工大学）",
+        "https://txtbba.tamu.edu/?p=806",
+        "大学"
+      ],
+      [
+        "Verdin（康奈尔鸟类学实验室）",
+        "https://allaboutbirds.org/guide/Verdin/overview",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4083",
+    "aid": "REP-128",
+    "sys": "运动",
+    "f": "在沙里“游泳”",
+    "d": "科切拉谷缨趾蜥靠“游”进或钻到沙下躲避高温，夏季只在清晨和傍晚活动。缨趾蜥属后趾上有突出的鳞片形成“缨”，帮助它们停留在沙面上并轻松穿行于沙中。",
+    "h": "后趾缨状鳞片",
+    "m": "高温、松软的风积沙地",
+    "w": "沙海中的游泳者",
+    "src": [
+      [
+        "Coachella Valley fringe-toed lizard（美国鱼类及野生动物管理局）",
+        "https://fws.gov/species/coachella-valley-fringe-toed-lizard-uma-inornata",
+        "政府机构"
+      ],
+      [
+        "Taxon of the week: fringe-toed lizards（加州鱼类及野生动物部）",
+        "https://wildlife.ca.gov/Data/CNDDB/News/taxon-of-the-week-fringe-toed-lizards",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4084",
+    "aid": "REP-128",
+    "sys": "感官",
+    "f": "耳朵盖鳞片，鼻孔防沙",
+    "d": "科切拉谷缨趾蜥耳朵上覆有加长的鳞片，可以挡住沙子；鼻孔经过特化，能在沙下呼吸而不吸入沙粒。",
+    "h": "耳鳞与特化鼻孔",
+    "m": "需要钻入沙中",
+    "w": "资料不详",
+    "src": [
+      [
+        "Coachella Valley fringe-toed lizard（美国鱼类及野生动物管理局）",
+        "https://fws.gov/node/29505",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4085",
+    "aid": "REP-128",
+    "sys": "生存",
+    "f": "只认特定粒径的风吹沙",
+    "d": "研究证实，科切拉谷缨趾蜥需要粒径在0.1到1毫米之间的沙粒，强烈偏好深而松软的沙地，避开植物密集的区域。白天在热沙上休息时，它会把脚趾、身体和尾巴抬离地面。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Uma inornata（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Uma_inornata/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4086",
+    "aid": "REP-128",
+    "sys": "遗传",
+    "f": "沙丘被隔断，基因也被隔断",
+    "d": "科切拉谷缨趾蜥是联邦受威胁物种，只生活在科切拉谷的风积沙丘中。1996–2017年的采样显示，其遗传多样性和种群间的遗传连通性都在下降，与孤立沙丘系统之间个体移动和基因流减少相符。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Sampling across 20 years reveals loss of diversity … Uma inornata（美国地质调查局）",
+        "https://www.usgs.gov/publications/sampling-across-20-years-1996-2017-reveals-loss-diversity-and-genetic-connectivity",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4087",
+    "aid": "FIS-126",
+    "sys": "运动",
+    "f": "春天游进支流产卵",
+    "d": "在被大幅改造的河网中，法兰绒口亚口鱼会到支流产卵，那里可能比干流提供更好的产卵生境。对圣胡安河支流麦克艾尔莫溪的追踪显示，在支流附近10千米内标记的鱼中，有56%次年春天进入该支流产卵，标记地点越远，比例越低；到达时间由流量和水温共同决定。",
+    "h": "资料不详",
+    "m": "干流生境退化（底质淤积、水温改变、与泛滥平原断开）",
+    "w": "资料不详",
+    "src": [
+      [
+        "Migration timing and tributary use of spawning flannelmouth sucker（美国地质调查局）",
+        "https://www.usgs.gov/publications/migration-timing-and-tributary-use-spawning-flannelmouth-sucker-catostomus-latipinnis",
+        "政府机构"
+      ],
+      [
+        "Migration timing … flannelmouth sucker（USGS 出版物库）",
+        "https://pubs.usgs.gov/publication/70247370",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4088",
+    "aid": "FIS-126",
+    "sys": "繁殖",
+    "f": "一雌配多雄的“群婚”",
+    "d": "1990年代在大峡谷两条小支流中首次发表的观察记录显示，法兰绒口亚口鱼的产卵行为是混交的：一条雌鱼产卵时通常有两条或更多雄鱼相伴，两次产卵之间有时还会更换伙伴；一处产卵点常有多条雌鱼产卵。它们选择粒径16–32毫米的砾石，在约10–25厘米深的水中产卵。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Spawning ecology of flannelmouth sucker in two small tributaries（美国地质调查局）",
+        "https://www.usgs.gov/publications/spawning-ecology-flannelmouth-sucker-catostomus-lattipinnis-catostomidae-two-small",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4089",
+    "aid": "FIS-126",
+    "sys": "运动",
+    "f": "年年回到同一条支流",
+    "d": "利用2013–2023年的标签检测数据，研究者估算了每年从干流洄游到支流产卵的比例。个体表现出对支流的忠诚：每年相对到达时间保持一致，在春季流量较大、支流停留时间较长的年份相关性最高。",
+    "h": "资料不详",
+    "m": "熟悉的支流可节省探索新地点的时间和能量",
+    "w": "资料不详",
+    "src": [
+      [
+        "Individual return patterns of spawning flannelmouth sucker（Sci. Rep. 2024，USGS）",
+        "https://www.usgs.gov/publications/individual-return-patterns-spawning-flannelmouth-sucker-catostomus-latipinnis-a-desert",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4090",
+    "aid": "FIS-126",
+    "sys": "生存",
+    "f": "低流量会挡住去产卵场的路",
+    "d": "在怀俄明西南部的研究中，法兰绒口亚口鱼成鱼春季会向上游支流产卵洄游，洄游时间受水温和流量影响，低流量可能限制它们到达首选的产卵生境。大峡谷的研究还发现，1992–1993年产卵的鱼比1981年同一河段的产卵鱼平均大53毫米，说明种群的体长结构发生了变化。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Seasonal movements between mainstem and tributaries（美国地质调查局）",
+        "https://www.usgs.gov/publications/seasonal-movements-between-mainstem-and-tributaries-may-facilitate-persistence",
+        "政府机构"
+      ],
+      [
+        "Spawning ecology of flannelmouth sucker（USGS 出版物库）",
+        "https://pubs.usgs.gov/publication/70021359",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4091",
+    "aid": "AMP-126",
+    "sys": "运动",
+    "f": "后脚上长着“铲子”",
+    "d": "大盆地锄足蟾的名字来自后脚上一块锋利的黑色“铲”，像刀刃一样帮它快速挖土。它倒退着往下挖，松土落下覆盖身体并填满洞口。它也会使用小型哺乳动物现成的洞。",
+    "h": "后脚角质铲",
+    "m": "干旱环境需要地下避难所",
+    "w": "随身带铲的挖掘者",
+    "src": [
+      [
+        "Adaptations to an Arid Environment in the Great Basin Spadefoot（俄勒冈大学课程博客）",
+        "https://blogs.uoregon.edu/bi468titus/?p=537",
+        "大学"
+      ],
+      [
+        "Great Basin Spadefoot（怀俄明州狩猎与渔业部）",
+        "https://wgfd.wyo.gov/media/1468/download",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4092",
+    "aid": "AMP-126",
+    "sys": "生存",
+    "f": "一年大部分时间待在地下",
+    "d": "大盆地锄足蟾一年中大部分时间待在不同深度的地洞里，只在夜间或下雨后出来；炎热干燥的夏季它在地下夏眠，秋雨后可能再次出现。穴居、零星繁殖和快速变态共同使它能在干旱环境中生存。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Adaptations to an Arid Environment in the Great Basin Spadefoot（俄勒冈大学课程博客）",
+        "https://blogs.uoregon.edu/bi468titus/?p=537",
+        "大学"
+      ],
+      [
+        "Adaptations to an Arid Environment in the Great Basin Spadefoot（俄勒冈大学）",
+        "https://pages.uoregon.edu/titus/herp/documents/daggett.html",
+        "大学"
+      ],
+      [
+        "Great Basin Spadefoot（怀俄明州狩猎与渔业部）",
+        "https://wgfd.wyo.gov/media/1468/download",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4093",
+    "aid": "AMP-126",
+    "sys": "繁殖",
+    "f": "一个月左右完成变态",
+    "d": "大盆地锄足蟾是爆发式的机会主义繁殖者，能适应高原荒漠不可预测的季节。实验室中，它在23°C下从卵到完全变态需36天，但幼蟾28天多一点就能离水；条件不合适时它可能当年不繁殖。快速发育帮助它赶在临时水体干涸前完成变态。",
+    "h": "资料不详",
+    "m": "繁殖水体常是临时性的",
+    "w": "资料不详",
+    "src": [
+      [
+        "Spea intermontana（AmphibiaWeb，加州大学伯克利分校）",
+        "https://amphibiaweb.org/species/5280",
+        "大学"
+      ],
+      [
+        "Great Basin spadefoot COSEWIC assessment（加拿大政府）",
+        "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/great-basin-spadefoot/chapter-6.html",
+        "政府机构"
+      ],
+      [
+        "Spea intermontana（美国林务局 FEIS）",
+        "https://www.fs.usda.gov/database/feis/animals/amphibian/spin/all.html",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4094",
+    "aid": "AMP-126",
+    "sys": "沟通",
+    "f": "像打呼噜的“哇—哇—哇”",
+    "d": "雄性大盆地锄足蟾的求偶叫声是单调、刺耳、像打鼾一样的“哇—哇—哇”，在很远处都能听到，也有人形容为低沉的嘎嘎声。俄勒冈大学的资料还提到，它是锄足蟾中少数即使没有降雨也会利用山溪洪水繁殖的种类。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Great Basin spadefoot（华盛顿州鱼类及野生动物部）",
+        "https://wdfw.wa.gov/species-habitats/species/spea-intermontana",
+        "政府机构"
+      ],
+      [
+        "Adaptations to an Arid Environment in the Great Basin Spadefoot（俄勒冈大学）",
+        "https://pages.uoregon.edu/titus/herp/documents/daggett.html",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4095",
+    "aid": "INS-128",
+    "sys": "代谢",
+    "f": "已知最耐尼古丁的生物",
+    "d": "烟草天蛾是已知对尼古丁耐受力最强的生物，长期被用作研究昆虫尼古丁毒性和耐受性的模型。尽管研究了五十年，它的超强耐受力究竟来自细胞色素P450的氧化解毒还是快速排泄，仍没有定论。",
+    "h": "资料不详",
+    "m": "以产尼古丁的烟草属植物为食",
+    "w": "资料不详",
+    "src": [
+      [
+        "Nicotine oxidation in Manduca sexta（PLOS One 2014）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3995989",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4096",
+    "aid": "INS-128",
+    "sys": "代谢",
+    "f": "吃过尼古丁后，清除速度大幅提升",
+    "d": "1994年的研究发现，摄入的尼古丁大部分被迅速排出，而且并非以原形，几乎全部是代谢产物。给从未吃过尼古丁的幼虫注射尼古丁，15分钟后仍有三分之一在血淋巴中循环；而先前吃过含尼古丁食物的幼虫已清除或代谢了97%。吃过尼古丁的五龄幼虫中肠的细胞色素P450活性被诱导，对随后注射的尼古丁耐受力也更强。",
+    "h": "可诱导的中肠细胞色素P450",
+    "m": "资料不详",
+    "w": "可“训练”的解毒系统",
+    "src": [
+      [
+        "Metabolic fate of nicotine in Manduca sexta（FAO AGRIS）",
+        "https://agris.fao.org/search/fr/records/65df049263b8185d9caa5cbc",
+        "论文"
+      ],
+      [
+        "Metabolic fate of nicotine in Manduca sexta（FAO AGRIS）",
+        "https://agris.fao.org/search/zh/records/65df049263b8185d9caa5cbc",
+        "论文"
+      ],
+      [
+        "Metabolic fate of the allelochemical nicotine in the tobacco hornworm（FAO AGRIS）",
+        "https://agris.fao.org/search/en/records/65df049263b8185d9caa5cbc",
+        "论文"
+      ],
+      [
+        "Induction of cytochrome P-450 by dietary nicotine in Manduca sexta（J. Chem. Ecol.）",
+        "https://dx.doi.org/10.1007/BF00980591",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4097",
+    "aid": "INS-128",
+    "sys": "防御",
+    "f": "把吃下的尼古丁变成护身手段",
+    "d": "在野外，吃转基因无尼古丁烟草的烟草天蛾幼虫夜间消失得更多，因为一种狼蛛会专挑它们捕食。研究描述了幼虫如何利用摄入的尼古丁进行自我防御的独特机制。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Manduca sexta co-opts ingested nicotine（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3910579",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4098",
+    "aid": "INS-128",
+    "sys": "繁殖",
+    "f": "化蛹前的“漫游期”",
+    "d": "烟草天蛾幼虫需要大量食物才能启动并完成变态，取食量在化蛹前的最后几龄尤其大。末龄幼虫会进入“漫游期”，离开取食地点去寻找适合长时间变态的安全位置。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Tobacco hornworm growth and wandering behavior（加州大学伯克利分校）",
+        "https://nature.berkeley.edu/classes/es196/projects/2024final/EliasT_2024.pdf",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4099",
+    "aid": "CRU-011",
+    "sys": "繁殖",
+    "f": "抱着雌虾好几周",
+    "d": "蚤状钩虾的雄性会在雌性两次蜕皮之间一直抓住她，直到她蜕皮后可以交配，这种“交配前守护”可持续数周。研究发现，未被抱住的雌性蜕皮间隔更长；配对越早、守护越久，雌性的蜕皮间隔越短，而产卵数不受影响。",
+    "h": "资料不详",
+    "m": "雌性只在蜕皮后短时间内可受精",
+    "w": "资料不详",
+    "src": [
+      [
+        "Does foreplay matter? Gammarus pulex females（Biol. Lett. 2010）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3097851",
+        "论文"
+      ],
+      [
+        "Does foreplay matter?（HAL 摘要）",
+        "https://hal.archives-ouvertes.fr/hal-00593452",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4100",
+    "aid": "CRU-011",
+    "sys": "代谢",
+    "f": "被抱着游，双方都省力？",
+    "d": "交配前守护常被当作两性冲突的典型例子。2017年的研究检验了“雌性被伴侣带着游、由雄性独自承担游泳成本”的假说，结论是：在蚤状钩虾中，雌雄双方都能从守护中获得能量上的好处，单身反而吃亏。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "The curse of being single: Gammarus pulex（Animal Behaviour 2017）",
+        "https://research.dial.uclouvain.be/entities/publication/3c30d380-4a75-487d-b199-857faf79a9fa",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4101",
+    "aid": "CRU-011",
+    "sys": "繁殖",
+    "f": "大钳子并不是抱对必需的",
+    "d": "雄性蚤状钩虾的后腮足明显增大，曾被认为用于抓住并制服雌性、与其他雄性打斗或向雌性示意。切除实验显示，这对后腮足对建立或维持交配前守护既非必需、也没有优势，无论是否有完整雄性竞争。",
+    "h": "增大的后腮足",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Function of male posterior gnathopods in Gammarus pulex（Behav. Ecol. Sociobiol.）",
+        "https://link.springer.com/doi/10.1007/s00265-005-0925-7",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4102",
+    "aid": "CRU-011",
+    "sys": "代谢",
+    "f": "河流里的落叶“粉碎机”",
+    "d": "蚤状钩虾常被归为“撕食者”功能摄食类群，据报道能依靠腐烂的外来落叶及其上的微生物群落为生，其体内也鉴定出了纤维素酶。但综述指出，钩虾属实际利用的食物范围比过去认为的宽得多，也会捕食和取食动物性食物。",
+    "h": "纤维素酶",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "The trophic ecology of freshwater Gammarus spp.",
+        "https://typeset.io/pdf/the-trophic-ecology-of-freshwater-gammarus-spp-crustacea-1rq8xl53p6.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
   }
 ]

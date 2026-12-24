@@ -28998,5 +28998,253 @@
       ]
     ],
     "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-245",
+    "cn": "斑点蝠",
+    "alias": "",
+    "en": "Spotted bat",
+    "sci": "Euderma maculatum",
+    "cls": "哺乳纲",
+    "ord": "翼手目",
+    "fam": "蝙蝠科",
+    "range": "北美西部，从不列颠哥伦比亚中南部到墨西哥南部",
+    "env": "崎岖多岩的半干旱和干旱地带，从西黄松林到灌丛和开阔荒漠",
+    "size": "体重16–20克，翼展34–36厘米，耳长约45–50毫米",
+    "life": "资料不详",
+    "diet": "以大型蛾类为主，也吃甲虫、螽斯和蚱蜢",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Spotted Bat（科罗拉多州公园与野生动物局）",
+        "https://cpw.state.co.us/species/spotted-bat"
+      ],
+      [
+        "Spotted Bat（怀俄明州狩猎与渔业部）",
+        "https://wgfd.wyo.gov/media/1425/download"
+      ],
+      [
+        "Euderma maculatum（哺乳动物手册第9卷，Plazi）",
+        "https://publication.plazi.org/GgServer/html/4C3D87E8FF8E6A31FF8397AA1716B97E"
+      ],
+      [
+        "Bats of the United States and Canada: Spotted Bat（约翰斯·霍普金斯大学出版社）",
+        "https://muse.jhu.edu/books/9781421403007/9781421403007-69.pdf"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-246",
+    "cn": "沙漠棉尾兔",
+    "alias": "",
+    "en": "Desert cottontail",
+    "sci": "Sylvilagus audubonii",
+    "cls": "哺乳纲",
+    "ord": "兔形目",
+    "fam": "兔科",
+    "range": "从加州到得克萨斯西半部，北至蒙大拿东部和北达科他西南部",
+    "env": "以干旱地区为主，也见于林地和草地，海拔从海平面到约1800米",
+    "size": "体重约900克",
+    "life": "资料不详",
+    "diet": "植食性",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Sylvilagus audubonii（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Sylvilagus_audubonii"
+      ],
+      [
+        "Desert Cottontail（得克萨斯州公园与野生动物部）",
+        "https://tpwd.texas.gov/huntwild/wild/species/cotton"
+      ],
+      [
+        "Rabbits and Hares（亚利桑那-索诺拉沙漠博物馆）",
+        "https://desertmuseum.org/books/nhsd_rabbits.php"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AVE-128",
+    "cn": "黄头攀雀",
+    "alias": "",
+    "en": "Verdin",
+    "sci": "Auriparus flaviceps",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "攀雀科",
+    "range": "美国西南部荒漠及墨西哥，全年留居",
+    "env": "有带刺树木的荒漠灌丛或灌木丛，常沿干河床分布",
+    "size": "平均约6.9克",
+    "life": "资料不详",
+    "diet": "昆虫和蜘蛛，也吃果实和花蜜",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Verdin（康奈尔鸟类学实验室）",
+        "https://allaboutbirds.org/guide/Verdin/overview"
+      ],
+      [
+        "Verdin（得克萨斯繁殖鸟类图集，得州农工大学）",
+        "https://txtbba.tamu.edu/?p=806"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "REP-128",
+    "cn": "科切拉谷缨趾蜥（暂译）",
+    "alias": "",
+    "en": "Coachella Valley fringe-toed lizard",
+    "sci": "Uma inornata",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "角蜥科",
+    "range": "美国加州河滨县科切拉谷特有",
+    "env": "植被稀疏的风积沙地",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Coachella Valley fringe-toed lizard（美国鱼类及野生动物管理局）",
+        "https://fws.gov/node/29505"
+      ],
+      [
+        "Uma inornata（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Uma_inornata/"
+      ],
+      [
+        "Sampling across 20 years reveals loss of diversity … Uma inornata（美国地质调查局）",
+        "https://www.usgs.gov/publications/sampling-across-20-years-1996-2017-reveals-loss-diversity-and-genetic-connectivity"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "FIS-126",
+    "cn": "法兰绒口亚口鱼（暂译）",
+    "alias": "",
+    "en": "Flannelmouth sucker",
+    "sci": "Catostomus latipinnis",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲤形目",
+    "fam": "亚口鱼科",
+    "range": "美国科罗拉多河流域",
+    "env": "大河干流及其支流",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Migration timing and tributary use of spawning flannelmouth sucker（美国地质调查局）",
+        "https://www.usgs.gov/publications/migration-timing-and-tributary-use-spawning-flannelmouth-sucker-catostomus-latipinnis"
+      ],
+      [
+        "Spawning ecology of flannelmouth sucker in two small tributaries（美国地质调查局）",
+        "https://www.usgs.gov/publications/spawning-ecology-flannelmouth-sucker-catostomus-lattipinnis-catostomidae-two-small"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AMP-126",
+    "cn": "大盆地锄足蟾",
+    "alias": "学名异名 Scaphiopus intermontanus",
+    "en": "Great Basin spadefoot",
+    "sci": "Spea intermontana",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "北美锄足蟾科",
+    "range": "美国西部大盆地一带和加拿大不列颠哥伦比亚南部",
+    "env": "蒿属灌丛平地、半荒漠灌丛、丛生禾草草原和西黄松林，需要松软的沙质土",
+    "size": "约3.2–6.7厘米",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Spea intermontana（美国林务局 FEIS）",
+        "https://www.fs.usda.gov/database/feis/animals/amphibian/spin/all.html"
+      ],
+      [
+        "Great Basin spadefoot COSEWIC assessment（加拿大政府）",
+        "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/great-basin-spadefoot/chapter-6.html"
+      ],
+      [
+        "Spea intermontana（AmphibiaWeb，加州大学伯克利分校）",
+        "https://amphibiaweb.org/species/5280"
+      ],
+      [
+        "Great Basin Spadefoot（BioKIDS，密歇根大学）",
+        "https://biokids.umich.edu/critters/Spea_intermontana"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "INS-128",
+    "cn": "烟草天蛾",
+    "alias": "",
+    "en": "Tobacco hornworm",
+    "sci": "Manduca sexta",
+    "cls": "昆虫纲",
+    "ord": "鳞翅目",
+    "fam": "天蛾科",
+    "range": "资料不详（美洲）",
+    "env": "烟草、番茄、曼陀罗等茄科植物上",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "幼虫取食茄科植物，主要是烟草、番茄和曼陀罗",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Nicotine oxidation in Manduca sexta（PLOS One 2014）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3995989"
+      ],
+      [
+        "Metabolic fate of the allelochemical nicotine in the tobacco hornworm（FAO AGRIS）",
+        "https://agris.fao.org/search/en/records/65df049263b8185d9caa5cbc"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "CRU-011",
+    "cn": "蚤状钩虾",
+    "alias": "",
+    "en": "Freshwater shrimp",
+    "sci": "Gammarus pulex",
+    "cls": "软甲纲",
+    "ord": "端足目",
+    "fam": "钩虾科",
+    "range": "欧洲大部",
+    "env": "淡水溪流等",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以腐烂的落叶及其上的微生物为主，也有肉食行为",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Does foreplay matter? Gammarus pulex females may benefit from long-lasting precopulatory mate guarding（Biol. Lett. 2010）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3097851"
+      ],
+      [
+        "The trophic ecology of freshwater Gammarus spp.",
+        "https://typeset.io/pdf/the-trophic-ecology-of-freshwater-gammarus-spp-crustacea-1rq8xl53p6.pdf"
+      ]
+    ],
+    "upd": "2026-12-23"
   }
 ]

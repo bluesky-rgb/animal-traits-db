@@ -563,6 +563,10 @@
         [
           "第126批：新增 8 种（沙漠灰鼩、哈氏羚松鼠、黑丝鹟、斑马尾蜥、骨尾鲦、红点蟾蜍、白线天蛾、欧洲栉水虱），32 条特点",
           true
+        ],
+        [
+          "第127批：新增 8 种（斑点蝠、沙漠棉尾兔、黄头攀雀、科切拉谷缨趾蜥、法兰绒口亚口鱼、大盆地锄足蟾、烟草天蛾、蚤状钩虾），32 条特点",
+          true
         ]
       ]
     },
@@ -636,7 +640,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 244,
+      "target": 246,
       "batch": 1,
       "candidates": [
         [
@@ -1614,6 +1618,14 @@
         [
           "哈氏羚松鼠",
           "Ammospermophilus harrisii"
+        ],
+        [
+          "斑点蝠",
+          "Euderma maculatum"
+        ],
+        [
+          "沙漠棉尾兔",
+          "Sylvilagus audubonii"
         ]
       ]
     },
@@ -1622,7 +1634,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 127,
+      "target": 128,
       "batch": 2,
       "candidates": [
         [
@@ -2128,6 +2140,10 @@
         [
           "黑丝鹟",
           "Phainopepla nitens"
+        ],
+        [
+          "黄头攀雀",
+          "Auriparus flaviceps"
         ]
       ]
     },
@@ -2136,7 +2152,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 127,
+      "target": 128,
       "batch": 2,
       "candidates": [
         [
@@ -2642,6 +2658,10 @@
         [
           "斑马尾蜥（暂译）",
           "Callisaurus draconoides"
+        ],
+        [
+          "科切拉谷缨趾蜥（暂译）",
+          "Uma inornata"
         ]
       ]
     },
@@ -2655,7 +2675,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 125,
+      "target": 126,
       "batch": 3,
       "candidates": [
         [
@@ -3157,6 +3177,10 @@
         [
           "骨尾鲦（暂译）",
           "Gila elegans"
+        ],
+        [
+          "法兰绒口亚口鱼（暂译）",
+          "Catostomus latipinnis"
         ]
       ]
     },
@@ -3165,7 +3189,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 124,
+      "target": 125,
       "batch": 3,
       "candidates": [
         [
@@ -3663,6 +3687,10 @@
         [
           "红点蟾蜍",
           "Anaxyrus punctatus"
+        ],
+        [
+          "大盆地锄足蟾",
+          "Spea intermontana"
         ]
       ]
     },
@@ -3671,7 +3699,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 127,
+      "target": 128,
       "batch": 4,
       "candidates": [
         [
@@ -4181,6 +4209,10 @@
         [
           "白线天蛾",
           "Hyles lineata"
+        ],
+        [
+          "烟草天蛾",
+          "Manduca sexta"
         ]
       ]
     },
@@ -4338,7 +4370,7 @@
         "多足水螅纲（暂译）",
         "游线虫纲（暂译）"
       ],
-      "target": 126,
+      "target": 127,
       "batch": 5,
       "candidates": [
         [
@@ -4840,6 +4872,10 @@
         [
           "欧洲栉水虱（暂译）",
           "Asellus aquaticus"
+        ],
+        [
+          "蚤状钩虾",
+          "Gammarus pulex"
         ]
       ]
     }
