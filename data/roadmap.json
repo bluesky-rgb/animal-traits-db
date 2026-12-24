@@ -611,6 +611,10 @@
         [
           "第138批：新增 8 种（北极环颈旅鼠、威德尔海豹、岩雷鸟、胎生蜥蜴、博氏肩孔南极鱼、西伯利亚小鲵、南极蠓、南极大磷虾），32 条特点",
           true
+        ],
+        [
+          "第139批：新增 8 种（柯氏喙鲸、短肢领航鲸、黄蹼洋海燕、肯氏丽龟、皇带鱼、黄条背蟾蜍、海潮摇蚊、幽灵蛸），32 条特点",
+          true
         ]
       ]
     },
@@ -684,7 +688,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 268,
+      "target": 270,
       "batch": 1,
       "candidates": [
         [
@@ -1758,6 +1762,14 @@
         [
           "威德尔海豹",
           "Leptonychotes weddellii"
+        ],
+        [
+          "柯氏喙鲸",
+          "Ziphius cavirostris"
+        ],
+        [
+          "短肢领航鲸",
+          "Globicephala macrorhynchus"
         ]
       ]
     },
@@ -1766,7 +1778,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 139,
+      "target": 140,
       "batch": 2,
       "candidates": [
         [
@@ -2320,6 +2332,10 @@
         [
           "岩雷鸟",
           "Lagopus muta"
+        ],
+        [
+          "黄蹼洋海燕",
+          "Oceanites oceanicus"
         ]
       ]
     },
@@ -2328,7 +2344,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 139,
+      "target": 140,
       "batch": 2,
       "candidates": [
         [
@@ -2882,6 +2898,10 @@
         [
           "胎生蜥蜴",
           "Zootoca vivipara"
+        ],
+        [
+          "肯氏丽龟",
+          "Lepidochelys kempii"
         ]
       ]
     },
@@ -2895,7 +2915,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 137,
+      "target": 138,
       "batch": 3,
       "candidates": [
         [
@@ -3445,6 +3465,10 @@
         [
           "博氏肩孔南极鱼（暂译）",
           "Pagothenia borchgrevinki"
+        ],
+        [
+          "皇带鱼",
+          "Regalecus glesne"
         ]
       ]
     },
@@ -3453,7 +3477,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 136,
+      "target": 137,
       "batch": 3,
       "candidates": [
         [
@@ -3999,6 +4023,10 @@
         [
           "西伯利亚小鲵",
           "Salamandrella keyserlingii"
+        ],
+        [
+          "黄条背蟾蜍",
+          "Epidalea calamita"
         ]
       ]
     },
@@ -4007,7 +4035,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 139,
+      "target": 140,
       "batch": 4,
       "candidates": [
         [
@@ -4565,6 +4593,10 @@
         [
           "南极蠓",
           "Belgica antarctica"
+        ],
+        [
+          "海潮摇蚊（暂译）",
+          "Clunio marinus"
         ]
       ]
     },
@@ -4722,7 +4754,7 @@
         "多足水螅纲（暂译）",
         "游线虫纲（暂译）"
       ],
-      "target": 138,
+      "target": 139,
       "batch": 5,
       "candidates": [
         [
@@ -5272,6 +5304,10 @@
         [
           "南极大磷虾",
           "Euphausia superba"
+        ],
+        [
+          "幽灵蛸",
+          "Vampyroteuthis infernalis"
         ]
       ]
     }

@@ -31742,5 +31742,225 @@
       ]
     ],
     "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-269",
+    "cn": "柯氏喙鲸",
+    "alias": "",
+    "en": "Cuvier's beaked whale",
+    "sci": "Ziphius cavirostris",
+    "cls": "哺乳纲",
+    "ord": "鲸目",
+    "fam": "喙鲸科",
+    "range": "广布全球大洋（研究地点包括南加州近海和北卡罗来纳州哈特拉斯角）",
+    "env": "远洋深水区",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详",
+    "src": [
+      [
+        "First long-term behavioral records from Cuvier's beaked whales reveal record-breaking dives（PLOS One 2014）",
+        "https://pubmed.ncbi.nlm.nih.gov/24670984/"
+      ],
+      [
+        "Longest dive by a mammal（吉尼斯世界纪录）",
+        "https://www.guinnessworldrecords.com/world-records/341455-longest-dive-by-a-mammal"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-270",
+    "cn": "短肢领航鲸",
+    "alias": "",
+    "en": "Short-finned pilot whale",
+    "sci": "Globicephala macrorhynchus",
+    "cls": "哺乳纲",
+    "ord": "鲸目",
+    "fam": "海豚科",
+    "range": "世界各地（研究地点包括加那利群岛特内里费岛附近）",
+    "env": "深水海域",
+    "size": "体长约4–6米",
+    "life": "资料不详",
+    "diet": "深水大型鱿鱼等",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详",
+    "src": [
+      [
+        "Cheetahs of the deep sea: deep foraging sprints in short-finned pilot whales（J. Anim. Ecol. 2008，圣安德鲁斯大学）",
+        "https://research-portal.st-andrews.ac.uk/en/publications/cheetahs-of-the-deep-sea-deep-foraging-sprints-in-short-finned-pi/"
+      ],
+      [
+        "Cheetahs of the Deep（伍兹霍尔海洋研究所）",
+        "https://www.whoi.edu/press-room/news-release/cheetahs-of-the-deep"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AVE-140",
+    "cn": "黄蹼洋海燕",
+    "alias": "",
+    "en": "Wilson's storm petrel",
+    "sci": "Oceanites oceanicus",
+    "cls": "鸟纲",
+    "ord": "鹱形目",
+    "fam": "Oceanitidae（中文科名资料不详）",
+    "range": "南大洋等海域",
+    "env": "远洋",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详",
+    "src": [
+      [
+        "Dimethyl sulphide as a foraging cue for Antarctic Procellariiform seabirds（Nature 1995）",
+        "https://link.springer.com/article/10.1038/376680ao"
+      ],
+      [
+        "Algae Gas Produces a 'Smellscape' for Seabirds（加州大学戴维斯分校）",
+        "https://www.ucdavis.edu/news/algae-gas-produces-smellscape-seabirds"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "REP-140",
+    "cn": "肯氏丽龟",
+    "alias": "",
+    "en": "Kemp's ridley sea turtle",
+    "sci": "Lepidochelys kempii",
+    "cls": "爬行纲",
+    "ord": "龟鳖目",
+    "fam": "海龟科",
+    "range": "墨西哥湾；95%的筑巢在墨西哥塔毛利帕斯州，北到美国得克萨斯南部",
+    "env": "海洋，在海滩上筑巢",
+    "size": "背甲长约60–70厘米",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Kemp's ridley（美国国家公园管理局 Padre Island）",
+        "https://home.nps.gov/pais/learn/nature/kridley.htm"
+      ],
+      [
+        "Kemp's Ridley Turtle（美国国家海洋渔业局）",
+        "https://www.fisheries.noaa.gov/species/kemps-ridley-turtle?page=1"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "FIS-138",
+    "cn": "皇带鱼",
+    "alias": "",
+    "en": "Giant oarfish",
+    "sci": "Regalecus glesne",
+    "cls": "辐鳍鱼纲",
+    "ord": "月鱼目",
+    "fam": "皇带鱼科",
+    "range": "世界各大洋",
+    "env": "大洋中层",
+    "size": "最长报告约11米（36英尺）",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详",
+    "src": [
+      [
+        "Oarfish（佛罗里达自然历史博物馆）",
+        "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/oarfish/"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AMP-138",
+    "cn": "黄条背蟾蜍",
+    "alias": "",
+    "en": "Natterjack toad",
+    "sci": "Epidalea calamita",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "蟾蜍科",
+    "range": "欧洲17国的沙地和石南荒原；在英国主要局限于少数海岸沙丘和石南荒原",
+    "env": "海岸沙丘、沙质石南荒原和沼泽中的浅水池",
+    "size": "体长6–8厘米，体重4–19克",
+    "life": "平均10–15年",
+    "diet": "昆虫等",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Natterjack toad（英国野生动物信托）",
+        "https://wildlifetrusts.org/node/52"
+      ],
+      [
+        "Epidalea calamita（荷兰自然生物多样性中心）",
+        "https://reptiles-and-amphibians.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=98977"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "INS-140",
+    "cn": "海潮摇蚊（暂译）",
+    "alias": "",
+    "en": "Marine midge",
+    "sci": "Clunio marinus",
+    "cls": "昆虫纲",
+    "ord": "双翅目",
+    "fam": "摇蚊科",
+    "range": "大西洋沿岸潮间带",
+    "env": "潮间带",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "The genomic basis of circadian and circalunar timing adaptations in a midge（Nature 2016）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5133387"
+      ],
+      [
+        "Moonstruck Midges（马克斯·普朗克进化生物学研究所）",
+        "https://www.evolbio.mpg.de/3882475/research_report_26451913?c=15534"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "MOL-018",
+    "cn": "幽灵蛸",
+    "alias": "",
+    "en": "Vampire squid",
+    "sci": "Vampyroteuthis infernalis",
+    "cls": "头足纲",
+    "ord": "幽灵蛸目",
+    "fam": "幽灵蛸科",
+    "range": "全球热带和温带海域",
+    "env": "中层海域600–900米，尤其常见于氧最小带",
+    "size": "全长约30厘米",
+    "life": "资料不详",
+    "diet": "海洋雪（下沉的有机碎屑），也吃小型浮游动物",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详",
+    "src": [
+      [
+        "Vampire squid: detritivores in the oxygen minimum zone（Proc. R. Soc. B 2012）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3479720"
+      ],
+      [
+        "Vampire squid（蒙特雷湾水族馆研究所 MBARI）",
+        "https://www.mbari.org/?p=83322"
+      ]
+    ],
+    "upd": "2026-12-23"
   }
 ]
