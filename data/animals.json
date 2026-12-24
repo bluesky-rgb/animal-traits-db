@@ -31518,5 +31518,229 @@
       ]
     ],
     "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-267",
+    "cn": "北极环颈旅鼠",
+    "alias": "",
+    "en": "Northern collared lemming",
+    "sci": "Dicrostonyx groenlandicus",
+    "cls": "哺乳纲",
+    "ord": "啮齿目",
+    "fam": "仓鼠科",
+    "range": "北美北极地区（含格陵兰、阿拉斯加等地）",
+    "env": "平坦或起伏、较干燥多石的冻原丘地，覆盖柳和仙女木等",
+    "size": "体重约40克，体长约120毫米",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Nearctic Collared Lemming（哺乳动物手册，Zenodo）",
+        "https://zenodo.org/record/6706592"
+      ],
+      [
+        "Lemmings（阿拉斯加渔猎部）",
+        "https://adfg.alaska.gov/static/education/wns/lemmings.pdf"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-268",
+    "cn": "威德尔海豹",
+    "alias": "",
+    "en": "Weddell seal",
+    "sci": "Leptonychotes weddellii",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "海豹科",
+    "range": "环南极分布",
+    "env": "靠近南极大陆的固定冰区，只深入南大洋15–20千米觅食",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以南极鳕等鱼类为主",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Weddell seal（澳大利亚南极局）",
+        "https://www.antarctica.gov.au/about-antarctica/animals/seals/weddell-seal/"
+      ],
+      [
+        "Weddell seal（OBIS-SEAMAP，杜克大学）",
+        "https://seamap.env.duke.edu/species/180669/html"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AVE-139",
+    "cn": "岩雷鸟",
+    "alias": "",
+    "en": "Rock ptarmigan",
+    "sci": "Lagopus muta",
+    "cls": "鸟纲",
+    "ord": "鸡形目",
+    "fam": "雉科",
+    "range": "环北极及亚北极地区；在有陆地的最北端也有繁殖",
+    "env": "冻原多岩干燥地带，冬季在林线附近灌丛坡地",
+    "size": "体长约33–41厘米",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详",
+    "src": [
+      [
+        "Rock Ptarmigan（康奈尔鸟类学实验室 All About Birds）",
+        "https://allaboutbirds.org/guide/Rock_Ptarmigan"
+      ],
+      [
+        "Lagopus muta（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Lagopus_muta"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "REP-139",
+    "cn": "胎生蜥蜴",
+    "alias": "学名异名 Lacerta vivipara",
+    "en": "Common lizard",
+    "sci": "Zootoca vivipara",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "蜥蜴科",
+    "range": "几乎遍布欧亚大陆北部，包括古北界亚北极地区",
+    "env": "潮湿基质中越冬",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详",
+    "src": [
+      [
+        "How the most northern lizard, Zootoca vivipara, overwinters in Siberia（Polar Biology 2016）",
+        "https://link.springer.com/doi/10.1007/s00300-016-1916-z"
+      ],
+      [
+        "Differential reproductive investment in oviparous and viviparous common lizards（Oecologia 2019）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6535419"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "FIS-137",
+    "cn": "博氏肩孔南极鱼（暂译）",
+    "alias": "",
+    "en": "Bald notothen",
+    "sci": "Pagothenia borchgrevinki",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲈形目",
+    "fam": "南极鱼科",
+    "range": "南大洋（如罗斯海麦克默多湾）",
+    "env": "冰下层（贴着海冰底面生活）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Antarctic notothenioid antifreeze and McMurdo Sound（PNAS 2014）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4209995"
+      ],
+      [
+        "How do Antarctic notothenioid fishes cope with internal ice?（Antarctic Science 2011，肯特大学）",
+        "https://kar.kent.ac.uk/45232/"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AMP-137",
+    "cn": "西伯利亚小鲵",
+    "alias": "",
+    "en": "Siberian salamander",
+    "sci": "Salamandrella keyserlingii",
+    "cls": "两栖纲",
+    "ord": "有尾目",
+    "fam": "小鲵科",
+    "range": "东北亚（含西伯利亚）",
+    "env": "西伯利亚北方森林，冬季在冻土中越冬",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详",
+    "src": [
+      [
+        "Biochemical Response to Freezing in the Siberian Salamander（Biology 2021）",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8614755/"
+      ],
+      [
+        "Most cold-tolerant amphibian（吉尼斯世界纪录）",
+        "https://www.guinnessworldrecords.com/world-records/73803-most-cold-resistant-amphibian"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "INS-139",
+    "cn": "南极蠓",
+    "alias": "",
+    "en": "Antarctic midge",
+    "sci": "Belgica antarctica",
+    "cls": "昆虫纲",
+    "ord": "双翅目",
+    "fam": "摇蚊科",
+    "range": "南极特有",
+    "env": "南极陆地",
+    "size": "成虫约3毫米",
+    "life": "生命周期约两年，成虫只活7–10天",
+    "diet": "幼虫吃细菌、碎屑和藻类",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Antarctic midge genome（Nature Communications 2014）",
+        "https://link.springer.com/article/10.1038/ncomms5611"
+      ],
+      [
+        "Good things in small packages（美国南极计划 Antarctic Sun）",
+        "https://antarcticsun.usap.gov/science/contenthandler.cfm?id=4077"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "CRU-015",
+    "cn": "南极大磷虾",
+    "alias": "",
+    "en": "Antarctic krill",
+    "sci": "Euphausia superba",
+    "cls": "软甲纲",
+    "ord": "磷虾目",
+    "fam": "磷虾科",
+    "range": "南大洋，南极锋以南",
+    "env": "大洋；也与海冰下生境及海底有关联",
+    "size": "体长约5厘米",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Antarctic krill swarm vertical velocity（Proc. R. Soc. B，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5745410"
+      ],
+      [
+        "The role of krill in biogeochemical cycles（Nature Communications 2019）",
+        "https://link.springer.com/10.1038/s41467-019-12668-7"
+      ]
+    ],
+    "upd": "2026-12-23"
   }
 ]

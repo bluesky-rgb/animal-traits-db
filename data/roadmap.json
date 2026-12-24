@@ -607,6 +607,10 @@
         [
           "第137批：新增 8 种（新西兰小短尾蝠、新西兰海狮、南岛秧鸡、宝石绿守宫、南乳鱼、霍氏滑跖蟾、新西兰光蕈蚊、奥古斯塔巨蜗牛），32 条特点",
           true
+        ],
+        [
+          "第138批：新增 8 种（北极环颈旅鼠、威德尔海豹、岩雷鸟、胎生蜥蜴、博氏肩孔南极鱼、西伯利亚小鲵、南极蠓、南极大磷虾），32 条特点",
+          true
         ]
       ]
     },
@@ -680,7 +684,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 266,
+      "target": 268,
       "batch": 1,
       "candidates": [
         [
@@ -1746,6 +1750,14 @@
         [
           "新西兰海狮",
           "Phocarctos hookeri"
+        ],
+        [
+          "北极环颈旅鼠",
+          "Dicrostonyx groenlandicus"
+        ],
+        [
+          "威德尔海豹",
+          "Leptonychotes weddellii"
         ]
       ]
     },
@@ -1754,7 +1766,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 138,
+      "target": 139,
       "batch": 2,
       "candidates": [
         [
@@ -2304,6 +2316,10 @@
         [
           "南岛秧鸡",
           "Porphyrio hochstetteri"
+        ],
+        [
+          "岩雷鸟",
+          "Lagopus muta"
         ]
       ]
     },
@@ -2312,7 +2328,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 138,
+      "target": 139,
       "batch": 2,
       "candidates": [
         [
@@ -2862,6 +2878,10 @@
         [
           "宝石绿守宫（暂译）",
           "Naultinus gemmeus"
+        ],
+        [
+          "胎生蜥蜴",
+          "Zootoca vivipara"
         ]
       ]
     },
@@ -2875,7 +2895,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 136,
+      "target": 137,
       "batch": 3,
       "candidates": [
         [
@@ -3421,6 +3441,10 @@
         [
           "南乳鱼",
           "Galaxias maculatus"
+        ],
+        [
+          "博氏肩孔南极鱼（暂译）",
+          "Pagothenia borchgrevinki"
         ]
       ]
     },
@@ -3429,7 +3453,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 135,
+      "target": 136,
       "batch": 3,
       "candidates": [
         [
@@ -3971,6 +3995,10 @@
         [
           "霍氏滑跖蟾（暂译）",
           "Leiopelma hochstetteri"
+        ],
+        [
+          "西伯利亚小鲵",
+          "Salamandrella keyserlingii"
         ]
       ]
     },
@@ -3979,7 +4007,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 138,
+      "target": 139,
       "batch": 4,
       "candidates": [
         [
@@ -4533,6 +4561,10 @@
         [
           "新西兰光蕈蚊",
           "Arachnocampa luminosa"
+        ],
+        [
+          "南极蠓",
+          "Belgica antarctica"
         ]
       ]
     },
@@ -4690,7 +4722,7 @@
         "多足水螅纲（暂译）",
         "游线虫纲（暂译）"
       ],
-      "target": 137,
+      "target": 138,
       "batch": 5,
       "candidates": [
         [
@@ -5236,6 +5268,10 @@
         [
           "奥古斯塔巨蜗牛（暂译）",
           "Powelliphanta augusta"
+        ],
+        [
+          "南极大磷虾",
+          "Euphausia superba"
         ]
       ]
     }
