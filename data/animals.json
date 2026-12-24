@@ -28270,5 +28270,249 @@
       ]
     ],
     "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-239",
+    "cn": "苍白蝠",
+    "alias": "",
+    "en": "Pallid bat",
+    "sci": "Antrozous pallidus",
+    "cls": "哺乳纲",
+    "ord": "翼手目",
+    "fam": "蝙蝠科",
+    "range": "北美西部，从不列颠哥伦比亚南部经蒙大拿到墨西哥中部，东至得克萨斯和俄克拉何马",
+    "env": "干旱荒漠和半干旱地带，白天栖于岩缝、建筑等处",
+    "size": "资料不详",
+    "life": "野外至少9年，圈养最长11年",
+    "diet": "以地面活动的节肢动物为主，如蛾类、直翅目昆虫、甲虫和蜈蚣",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Antrozous pallidus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Antrozous_pallidus"
+      ],
+      [
+        "Pallid Bat（白沙国家公园）",
+        "https://www.nps.gov/whsa/learn/nature/pallid-bat.htm"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-240",
+    "cn": "哥伦比亚高原囊鼠（暂译）",
+    "alias": "",
+    "en": "Columbia Plateau pocket mouse",
+    "sci": "Perognathus parvus",
+    "cls": "哺乳纲",
+    "ord": "啮齿目",
+    "fam": "异鼠科",
+    "range": "北美西部：不列颠哥伦比亚南部的干旱草地至美国哥伦比亚盆地一带",
+    "env": "蒿属灌丛、滨藜、肉叶刺茎藜等灌丛草地，干旱谷底和开阔山坡",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以种子为主",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Perognathus parvus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Perognathus_parvus"
+      ],
+      [
+        "Perognathus parvus（不列颠哥伦比亚省物种与生态系统资源）",
+        "https://a100.gov.bc.ca/pub/eswp/speciesSummary.do%3Bjsessionid=7A2196A187FFF5463713B8D84FCDE3C1?id=16091"
+      ],
+      [
+        "Cheatgrass dominates cheek pouch contents of the Great Basin pocket mouse（Western North American Naturalist）",
+        "https://scholarsarchive.byu.edu/wnan/vol73/iss2/4/"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AVE-125",
+    "cn": "灰头岭雀",
+    "alias": "",
+    "en": "Gray-crowned rosy-finch",
+    "sci": "Leucosticte tephrocotis",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "燕雀科",
+    "range": "阿拉斯加、加拿大西部和美国西北部；冬季下到较低海拔",
+    "env": "林线以上的高山地带，以及阿留申群岛、普里比洛夫群岛的岩石生境",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "种子和昆虫",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Gray-crowned Rosy-Finch（康奈尔鸟类学实验室）",
+        "https://www.allaboutbirds.org/guide/Gray-crowned_Rosy-Finch/food"
+      ],
+      [
+        "Gray-crowned Rosy-Finch（eBird，康奈尔鸟类学实验室）",
+        "https://ebird.org/species/gcrfin/"
+      ],
+      [
+        "The Buccal Food-carrying Pouches of the Rosy Finch（The Condor）",
+        "https://sora.unm.edu/sites/default/files/journals/condor/v043n01/p0072-p0073.pdf"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "REP-125",
+    "cn": "长鼻豹蜥",
+    "alias": "",
+    "en": "Long-nosed leopard lizard",
+    "sci": "Gambelia wislizenii",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "环颈蜥科",
+    "range": "美国西部（北至爱达荷、俄勒冈）至墨西哥北部（下加利福尼亚、索诺拉、科阿韦拉、萨卡特卡斯）",
+    "env": "有部分植被遮蔽又有大片空地可供奔跑的荒漠和半荒漠",
+    "size": "头体长8.3–14.6厘米，尾长可近体长两倍；雌性大于雄性",
+    "life": "资料不详",
+    "diet": "较小的蜥蜴、昆虫和小型啮齿类，也吃少量植物",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Long-nosed Leopard Lizard（白沙国家公园）",
+        "https://www.nps.gov/whsa/learn/nature/long-nosed-leopard-lizard.htm"
+      ],
+      [
+        "Gambelia wislizenii（DigiMorph，得克萨斯大学奥斯汀分校）",
+        "https://www2.geo.utexas.edu/specimens/Gambelia_wislizenii"
+      ],
+      [
+        "Long-nosed Leopard Lizard（科罗拉多州公园与野生动物局）",
+        "https://cpw.state.co.us/species/long-nosed-leopard-lizard"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "FIS-123",
+    "cn": "沙漠鳉",
+    "alias": "",
+    "en": "Desert pupfish",
+    "sci": "Cyprinodon macularius",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲤齿目",
+    "fam": "鳉科",
+    "range": "美国加州索尔顿湖周边（索尔顿洼地唯一的特有鱼类）及科罗拉多河下游一带；另有人工避难池塘种群",
+    "env": "孤立的炎热荒漠泉水、咸水沼泽和灌渠等极端水体",
+    "size": "通常不到7.6厘米",
+    "life": "通常1年，最长3年",
+    "diet": "水生昆虫、甲壳类、桡足类、水生植物、碎屑和螺类，也会吃自己的卵和幼鱼",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Desert Pupfish（加州农药管理局）",
+        "https://cdpr.ca.gov/wp-content/uploads/2025/01/desert_pupfish.pdf"
+      ],
+      [
+        "Desert Pupfish（加州鱼类及野生动物部）",
+        "https://www.wildlife.ca.gov/Regions/6/DesertFishes/DesertPupfish.aspx"
+      ],
+      [
+        "Desert pupfish 文献综述（加州水资源控制委员会）",
+        "https://www.waterboards.ca.gov/waterrights/water_issues/programs/hearings/iid_sdcwa/dow/exhibits/dow_31.pdf"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AMP-123",
+    "cn": "加州细螈（暂译）",
+    "alias": "",
+    "en": "California slender salamander",
+    "sci": "Batrachoseps attenuatus",
+    "cls": "两栖纲",
+    "ord": "有尾目",
+    "fam": "无肺螈科",
+    "range": "加州中部向北至俄勒冈南部",
+    "env": "草地、灌丛和森林等陆地生境",
+    "size": "尾巴约占全长的55%–65%",
+    "life": "资料不详",
+    "diet": "资料不详；采取静候伏击的捕食方式",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Batrachoseps attenuatus（AmphibiaWeb，加州大学伯克利分校）",
+        "https://amphibiaweb.org/species/3941"
+      ],
+      [
+        "Batrachoseps attenuatus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Batrachoseps_attenuatus"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "INS-125",
+    "cn": "普通仰泳蝽（暂译）",
+    "alias": "",
+    "en": "Common backswimmer",
+    "sci": "Notonecta glauca",
+    "cls": "昆虫纲",
+    "ord": "半翅目",
+    "fam": "仰泳蝽科",
+    "range": "资料不详（研究多在欧洲）",
+    "env": "静水水体，倒悬在水面下",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "捕食性",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详",
+    "src": [
+      [
+        "Underwater air-retaining surface of the backswimmer Notonecta（Beilstein J. Nanotechnol. 2018）",
+        "https://www.beilstein-journals.org/bjnano/articles/9/282"
+      ],
+      [
+        "Lang 1980: Surface wave discrimination … Notonecta glauca（Naturalis 文献库）",
+        "https://catpalhet.linnaeus.naturalis.nl/linnaeus_ng/app/views/literature2/reference.php?id=3998"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "HYD-004",
+    "cn": "桃花水母",
+    "alias": "学名异名 Craspedacusta sowerbyi",
+    "en": "Freshwater jellyfish",
+    "sci": "Craspedacusta sowerbii",
+    "cls": "水螅纲",
+    "ord": "淡水水母目",
+    "fam": "笠水母科",
+    "range": "原产中国长江流域；已随水生植物贸易扩散到除南极洲外的各大洲",
+    "env": "水质清洁、无水流的池塘、湖泊、水库和采石坑",
+    "size": "水母体伞径约5–25毫米；水螅体约1–2毫米",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详（未能核对2021年名录原文）",
+    "src": [
+      [
+        "Craspedacusta sowerbii 入侵史（史密森环境研究中心）",
+        "https://invasions.si.edu/nemesis/calnemo/species_summary/50776"
+      ],
+      [
+        "Freshwater Jellyfish（密苏里自然保护部）",
+        "https://mdc.mo.gov/discover-nature/field-guide/freshwater-jellyfish"
+      ],
+      [
+        "Freshwater Jellyfish（宾州州立大学海洋基金）",
+        "https://seagrant.psu.edu/?p=14931"
+      ]
+    ],
+    "upd": "2026-12-23"
   }
 ]

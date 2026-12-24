@@ -100273,5 +100273,760 @@
     "st": "已核实",
     "note": "",
     "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3975",
+    "aid": "MAM-239",
+    "sys": "感官",
+    "f": "靠“偷听”猎物的脚步声捕食",
+    "d": "苍白蝠属于“拾取型”蝙蝠：它主要靠聆听猎物自己发出的声响来定位并捕捉地面上的猎物，回声定位则留作一般导航和避障之用。它常低空飞行、侧耳倾听，然后俯冲抓取地面、树干或建筑侧面上的猎物。拾取型捕食在多个蝙蝠科中都有出现，提示这是一种趋同演化的策略。",
+    "h": "大耳朵与精确的被动声源定位",
+    "m": "地面猎物不在空中，回声难以分辨",
+    "w": "以耳代“声呐”的猎手",
+    "src": [
+      [
+        "Pallid Bat（白沙国家公园）",
+        "https://www.nps.gov/whsa/learn/nature/pallid-bat.htm",
+        "政府机构"
+      ],
+      [
+        "Accurate sound localization behavior in a gleaning bat（Sci. Rep. 2018）",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6128894/",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3976",
+    "aid": "MAM-239",
+    "sys": "感官",
+    "f": "压低“声呐”音量，免得被猎物听见",
+    "d": "研究发现，苍白蝠使用的回声定位叫声音量相对较低，其听觉皮层也有与之相匹配的神经适应。研究者认为，这种行为与神经上的配套适应能降低被猎物察觉的概率。",
+    "h": "低强度回声定位叫声与相应的神经调谐",
+    "m": "许多猎物能听到蝙蝠的超声",
+    "w": "资料不详",
+    "src": [
+      [
+        "Matched Behavioral and Neural Adaptations for Low Sound Level Echolocation（eNeuro 2017）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5334453",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3977",
+    "aid": "MAM-239",
+    "sys": "代谢",
+    "f": "从不在空中抓虫",
+    "d": "野外研究中，飞行的苍白蝠定位并捕捉地面上的猎物；搜寻时会发出回声定位叫声，但在接近和攻击时从不发声，研究者也从未见过它捕捉飞行猎物。它主要吃中到大型蛾类，也吃直翅目昆虫、甲虫、脉翅目昆虫和蜈蚣，有一次还吃了一只囊鼠。它循着猎物在地面发出的窸窣声定位，对录音回放的声音也有反应；中等大小的猎物捕捉耗时最短。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Feeding behavior of Antrozous pallidus in the field（Bell 1982）",
+        "https://link.springer.com/doi/10.1007/BF00299688",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3978",
+    "aid": "MAM-239",
+    "sys": "沟通",
+    "f": "回巢前在洞口盘旋呼唤同伴",
+    "d": "苍白蝠高度群居。返回白天栖所时，它们会在入口附近盘旋并鸣叫15到45分钟，召唤同伴回巢。它在地面爬行也很灵活。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Antrozous pallidus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Antrozous_pallidus",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3979",
+    "aid": "MAM-240",
+    "sys": "代谢",
+    "f": "带毛衬里的外置“口袋”",
+    "d": "这种囊鼠用前爪在沙土里刨找种子，然后把种子塞进开口在嘴巴两侧、内衬毛发的外颊囊中带走。",
+    "h": "开口在口外的毛衬颊囊",
+    "m": "种子分散、需要集中搬运",
+    "w": "可随身携带的“粮袋”",
+    "src": [
+      [
+        "Perognathus parvus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Perognathus_parvus",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3980",
+    "aid": "MAM-240",
+    "sys": "运动",
+    "f": "四条腿着地走，前爪负责挖",
+    "d": "与靠后腿跳跃的更格卢鼠不同，它的后肢与前肢长度相近，平时四足着地移动：后腿负责支撑，前爪带爪刨开沙土寻找种子。它后脚掌有毛，尾巴长且上下两色，夜间活动。",
+    "h": "前后肢长度相近",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Perognathus parvus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Perognathus_parvus",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3981",
+    "aid": "MAM-240",
+    "sys": "生存",
+    "f": "颊囊里装满了外来的旱雀麦",
+    "d": "研究者分析了哥伦比亚盆地北部48个样点的颊囊内容物，发现无论在新、旧退耕还草地还是原生灌丛草原，外来入侵的旱雀麦种子都占了大多数；原生灌丛草原中采集的种子属数更多，雌性采集的种子属数多于雄性，且随着秋季推进采集的种类增加。旱雀麦已成为它在当地秋季最常采集的食物。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Cheatgrass dominates cheek pouch contents（Western North American Naturalist）",
+        "https://scholarsarchive.byu.edu/wnan/vol73/iss2/4/",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3982",
+    "aid": "MAM-240",
+    "sys": "遗传",
+    "f": "一个名字，几种老鼠",
+    "d": "2014年一项研究揭示了“大盆地囊鼠”物种群内部的隐存分化，并修订了物种划分。不列颠哥伦比亚省据此把 Perognathus parvus 的英文名改为“哥伦比亚高原囊鼠”；美国林务局也于2018年把大盆地囊鼠改用学名 Perognathus mollipilosus，并注明过去把 P. parvus 用于它属于误用。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Perognathus parvus（不列颠哥伦比亚省物种与生态系统资源）",
+        "https://a100.gov.bc.ca/pub/eswp/speciesSummary.do%3Bjsessionid=7A2196A187FFF5463713B8D84FCDE3C1?id=16091",
+        "政府机构"
+      ],
+      [
+        "Perognathus mollipilosus（美国林务局 FEIS）",
+        "https://www.fs.usda.gov/database/feis/animals/mammal/pemo/all.html",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3983",
+    "aid": "AVE-125",
+    "sys": "繁殖",
+    "f": "嘴里自带运食“口袋”",
+    "d": "岭雀育雏时靠口腔内的食物运输囊携带大量食物。1941年《秃鹰》期刊的一篇短文解剖了一只采自加州沙斯塔山的灰头岭雀雌鸟，描述了其双叶的喉囊：装满时可从羽毛外看到下垂的一块裸皮。",
+    "h": "成对的喉囊",
+    "m": "高山繁殖地离觅食地可能较远，为推测",
+    "w": "资料不详",
+    "src": [
+      [
+        "The Buccal Food-carrying Pouches of the Rosy Finch（The Condor）",
+        "https://sora.unm.edu/sites/default/files/journals/condor/v043n01/p0072-p0073.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3984",
+    "aid": "AVE-125",
+    "sys": "生存",
+    "f": "在冰川与碎石坡边筑巢",
+    "d": "灰头岭雀生活在林线以上的高山地带以及阿拉斯加阿留申和普里比洛夫群岛的岩石环境中，在冰川、碎石坡、乱石堆和悬崖附近的极高海拔处筑巢；冬季则下到较低海拔，常与其他岭雀混群。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Gray-crowned Rosy-Finch（康奈尔鸟类学实验室）",
+        "https://www.allaboutbirds.org/guide/Gray-crowned_Rosy-Finch/food",
+        "大学"
+      ],
+      [
+        "Gray-crowned Rosy-Finch（eBird，康奈尔鸟类学实验室）",
+        "https://ebird.org/species/gcrfin/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3985",
+    "aid": "AVE-125",
+    "sys": "代谢",
+    "f": "在雪地上捡风吹来的“外卖”",
+    "d": "灰头岭雀吃种子和昆虫，常在开阔地面上忙碌觅食，在雪地、冰川、碎石坡上跳跃，搜寻被风吹来的昆虫和种子。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Gray-crowned Rosy-Finch（康奈尔鸟类学实验室）",
+        "https://www.allaboutbirds.org/guide/Gray-crowned_Rosy-Finch/food",
+        "大学"
+      ],
+      [
+        "Gray-crowned Rosy-Finch（eBird，康奈尔鸟类学实验室）",
+        "https://ebird.org/species/gcrfin/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3986",
+    "aid": "AVE-125",
+    "sys": "繁殖",
+    "f": "偏远到连种群趋势都不清楚",
+    "d": "灰头岭雀似乎是单配制，雏鸟出壳时无助，覆有长而蓬松的灰色绒羽。由于繁殖地极其偏远，其种群趋势尚不清楚；与其他北极、亚北极和高山物种一样，气候变化可能是它面临的主要保护问题。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Gray-crowned Rosy-Finch（康奈尔鸟类学实验室）",
+        "https://www.allaboutbirds.org/guide/Gray-crowned_Rosy-Finch/food",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3987",
+    "aid": "REP-125",
+    "sys": "皮肤与体色",
+    "f": "豹纹可以“调暗”",
+    "d": "长鼻豹蜥像豹子一样全身布满深色斑点，但它能变成深褐或深灰的暗色型，使斑点几乎消失，浅色线纹则更加显眼。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Long-nosed Leopard Lizard（白沙国家公园）",
+        "https://www.nps.gov/whsa/learn/nature/long-nosed-leopard-lizard.htm",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3988",
+    "aid": "REP-125",
+    "sys": "繁殖",
+    "f": "雌性在繁殖季长出橙红色斑",
+    "d": "繁殖期的雌性长鼻豹蜥体侧会出现红色或橙色斑纹。蜥蜴中雌性婚色很少见，且与激素水平升高和行为变化有关；不同物种中，雌性婚色有的表示可接受交配，有的则表示已怀卵的雌性拒绝求偶。研究者以长鼻豹蜥检验了三种关于其功能的假说。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Long-nosed Leopard Lizard（白沙国家公园）",
+        "https://www.nps.gov/whsa/learn/nature/long-nosed-leopard-lizard.htm",
+        "政府机构"
+      ],
+      [
+        "Female breeding coloration as a signal for mate selection（SICB 会议摘要）",
+        "https://sicb.org/?p=34415",
+        "论文"
+      ],
+      [
+        "The function of orange breeding coloration … long-nosed leopard lizard（俄勒冈州立大学学位论文）",
+        "https://ir.library.oregonstate.edu/concern/file_sets/0r967712q?locale=es",
+        "大学"
+      ],
+      [
+        "Long-nosed Leopard Lizard（科罗拉多州公园与野生动物局）",
+        "https://cpw.state.co.us/species/long-nosed-leopard-lizard",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3989",
+    "aid": "REP-125",
+    "sys": "运动",
+    "f": "用两条后腿奔跑逃命",
+    "d": "长鼻豹蜥是兼性双足行走者，逃避捕食者时能只用后腿奔跑。它偏好有一些植被遮蔽、同时有大片空地可供奔跑的生境；受威胁时也会跑到遮蔽物下，把身体压平贴地“定住”。",
+    "h": "长后肢与长尾",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Gambelia wislizenii（DigiMorph，得克萨斯大学奥斯汀分校）",
+        "https://www2.geo.utexas.edu/specimens/Gambelia_wislizenii",
+        "大学"
+      ],
+      [
+        "Long-nosed Leopard Lizard（科罗拉多州公园与野生动物局）",
+        "https://cpw.state.co.us/species/long-nosed-leopard-lizard",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3990",
+    "aid": "REP-125",
+    "sys": "生存",
+    "f": "已知最大的家域",
+    "d": "在其分布区东缘科罗拉多州的远古峡谷国家纪念区，研究者测得的长鼻豹蜥家域是迄今记录中最大的；它们偏好以大蒿或犹他刺柏为主的景观，并出现在灌丛盖度适中的地方。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Habitat use and home range of long-nosed leopard lizards（Herpetol. Conserv. Biol. 2011）",
+        "https://sites.warnercnr.colostate.edu/rschorr/wp-content/uploads/sites/139/2020/02/2011-Schorr-et-al-long-nosed-leopard-lizard.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3991",
+    "aid": "FIS-123",
+    "sys": "生存",
+    "f": "耐热、耐盐、耐缺氧的极端生存者",
+    "d": "沙漠鳉极能耐受高温、低溶氧和高盐度，因此常见于孤立的炎热荒漠泉水、咸水沼泽等极端环境。加州鱼类及野生动物部记录其可耐受低至约0.1 ppm的溶氧和约4°C的低温，能承受盐度的快速变化和每日约22–27°C的水温波动，遇到不利条件时常钻进底质躲避。",
+    "h": "资料不详",
+    "m": "荒漠水体温度、盐度变化剧烈",
+    "w": "资料不详",
+    "src": [
+      [
+        "Desert Pupfish（加州农药管理局）",
+        "https://cdpr.ca.gov/wp-content/uploads/2025/01/desert_pupfish.pdf",
+        "政府机构"
+      ],
+      [
+        "Desert Pupfish（加州鱼类及野生动物部）",
+        "https://www.wildlife.ca.gov/Regions/6/DesertFishes/DesertPupfish.aspx",
+        "政府机构"
+      ],
+      [
+        "Desert Pupfish 生境（加州鱼类及野生动物部）",
+        "https://wildlife.ca.gov/Regions/6/Desert-Fishes/Desert-Pupfish",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3992",
+    "aid": "FIS-123",
+    "sys": "代谢",
+    "f": "在两倍于海水的盐度中产卵",
+    "d": "成年沙漠鳉的广盐性不如幼鱼，但已知可在盐度高达70‰（约为海水两倍）的水中产卵；刚孵出的幼鱼耐盐范围很宽，加上极强的耐温能力，使它被认为适合用作淡水和海水污染的比较生物检测。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Laboratory rearing of the desert pupfish（Fishery Bulletin 1971）",
+        "https://fisherybulletin.nmfs.noaa.gov/sites/default/files/pdf-content/1971/691/crear.pdf",
+        "论文"
+      ],
+      [
+        "Desert pupfish natural history（生物多样性中心）",
+        "https://www.biologicaldiversity.org/species/fish/desert_pupfish/natural_history.html",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3993",
+    "aid": "FIS-123",
+    "sys": "繁殖",
+    "f": "水温超过20°C就开始繁殖",
+    "d": "沙漠鳉在4月至10月间、水温超过20°C时产卵。准备产卵的雌鱼会离开鱼群去找雄鱼。生物多样性中心称它发育迅速，一年最多可繁殖三代。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Desert Pupfish（加州农药管理局）",
+        "https://cdpr.ca.gov/wp-content/uploads/2025/01/desert_pupfish.pdf",
+        "政府机构"
+      ],
+      [
+        "Desert pupfish natural history（生物多样性中心）",
+        "https://www.biologicaldiversity.org/species/fish/desert_pupfish/natural_history.html",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3994",
+    "aid": "FIS-123",
+    "sys": "皮肤与体色",
+    "f": "繁殖期的蓝身黄尾雄鱼",
+    "d": "繁殖季雄性沙漠鳉会变成亮蓝色、尾鳍柠檬黄，并具强烈领域性，守卫的领地通常为1至2平方米。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Desert Pupfish（加州鱼类及野生动物部）",
+        "https://www.wildlife.ca.gov/Regions/6/DesertFishes/DesertPupfish.aspx",
+        "政府机构"
+      ],
+      [
+        "Desert Pupfish（加州农药管理局）",
+        "https://cdpr.ca.gov/wp-content/uploads/2025/01/desert_pupfish.pdf",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3995",
+    "aid": "AMP-123",
+    "sys": "防御",
+    "f": "尾巴可以在任意一节断开",
+    "d": "受到威胁时，细螈属物种可以在尾巴的任意一节主动断尾，之后再长出新尾。",
+    "h": "可在任意节段断裂的尾",
+    "m": "资料不详",
+    "w": "以尾换命",
+    "src": [
+      [
+        "Batrachoseps attenuatus（AmphibiaWeb，加州大学伯克利分校）",
+        "https://amphibiaweb.org/species/3941",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3996",
+    "aid": "AMP-123",
+    "sys": "运动",
+    "f": "像弹簧一样把自己弹出去",
+    "d": "被触碰时，加州细螈会迅速盘起又弹开，像弹簧一样把自己甩出去，有时可弹出60厘米远。",
+    "h": "细长的身体和长尾",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Batrachoseps attenuatus（AmphibiaWeb，加州大学伯克利分校）",
+        "https://amphibiaweb.org/species/3941",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3997",
+    "aid": "AMP-123",
+    "sys": "再生",
+    "f": "重新长尾要一到三年，还会错过繁殖季",
+    "d": "加州细螈的尾巴约占全长的55%–65%，断尾后需1至3年才能重新长好。动物多样性网指出，再生尾巴会让它错过交配季，只能再等一年才产卵。",
+    "h": "资料不详",
+    "m": "再生消耗的能量挤占了繁殖投入，为推测",
+    "w": "断尾保命的代价",
+    "src": [
+      [
+        "Batrachoseps attenuatus（AmphibiaWeb，加州大学伯克利分校）",
+        "https://amphibiaweb.org/species/3941",
+        "大学"
+      ],
+      [
+        "Batrachoseps attenuatus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Batrachoseps_attenuatus",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3998",
+    "aid": "AMP-123",
+    "sys": "生存",
+    "f": "静候伏击，偶尔为食大打出手",
+    "d": "加州细螈觅食时常保持不动，等猎物靠近再偷袭。在细螈密度高的地方，如果有猎物出现，它们之间会发生争斗，表现出攻击性。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Batrachoseps attenuatus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Batrachoseps_attenuatus",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-3999",
+    "aid": "INS-125",
+    "sys": "生存",
+    "f": "前翅上披着一层“空气外衣”",
+    "d": "潜入水中的仰泳蝽以能在前翅（半鞘翅）表面保持一层空气而闻名。研究者用多种显微技术观察了普通仰泳蝽前翅的精细结构：表面有两类刚毛，一类末端呈棒状、指向后方，一类呈针状；棒状刚毛能托住水滴，防止翅面被浸湿。",
+    "h": "两类特化刚毛",
+    "m": "资料不详",
+    "w": "水下“防水外套”",
+    "src": [
+      [
+        "A new bioinspired method for pressure and flow sensing … backswimmer Notonecta（Beilstein J. Nanotechnol. 2018）",
+        "https://www.beilstein-journals.org/bjnano/articles/9/282",
+        "论文"
+      ],
+      [
+        "A new bioinspired method … Notonecta（PMC 全文）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6296424",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4000",
+    "aid": "INS-125",
+    "sys": "感官",
+    "f": "用空气层“感知”路过的猎物",
+    "d": "2018年的研究考察了普通仰泳蝽和斑仰泳蝽前翅刚毛的微形态与神经分布，提出仰泳蝽能通过感受水下空气层的体积变化来探测压力变化和水流，例如猎物游过时引起的压力变化，并做了仿生原理验证。研究者指出，此前几乎从未有人证明空气层参与感觉功能。",
+    "h": "有神经支配的机械感受刚毛",
+    "m": "资料不详",
+    "w": "空气层兼作“压力传感器”，为推测",
+    "src": [
+      [
+        "A new bioinspired method for pressure and flow sensing … backswimmer Notonecta（Beilstein J. Nanotechnol. 2018）",
+        "https://www.beilstein-journals.org/bjnano/articles/9/282",
+        "论文"
+      ],
+      [
+        "Beilstein J. Nanotechnol. 2018, 9, 3039–3047（卡尔斯鲁厄理工学院仓储）",
+        "https://publikationen.bibliothek.kit.edu/1000089027/21238509",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4001",
+    "aid": "INS-125",
+    "sys": "感官",
+    "f": "从水面波纹分辨猎物和同类",
+    "d": "Lang 1980年发表的研究专门考察了普通仰泳蝽如何依据水面波动来区分猎物和非猎物。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Lang 1980: Surface wave discrimination between prey and non prey by Notonecta glauca（Naturalis 文献库）",
+        "https://catpalhet.linnaeus.naturalis.nl/linnaeus_ng/app/views/literature2/reference.php?id=3998",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4002",
+    "aid": "INS-125",
+    "sys": "皮肤与体色",
+    "f": "水下闪着银光",
+    "d": "普通仰泳蝽前翅表面的银色光泽，来自空气与水交界面上的光全反射。这种稳定的空气层被认为在减阻船体涂层等仿生技术中有很大应用潜力。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Beilstein J. Nanotechnol. 2018, 9, 3039–3047（卡尔斯鲁厄理工学院仓储）",
+        "https://publikationen.bibliothek.kit.edu/1000089027/21238509",
+        "论文"
+      ],
+      [
+        "A new bioinspired method for pressure and flow sensing … backswimmer Notonecta（Beilstein J. Nanotechnol. 2018）",
+        "https://www.beilstein-journals.org/bjnano/articles/9/282",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4003",
+    "aid": "HYD-004",
+    "sys": "生存",
+    "f": "从长江走向全世界",
+    "d": "桃花水母被认为原产中国长江流域，但它的水母体最早是1880年在伦敦摄政公园的睡莲池中被描述的。此后它被带到除南极洲外的各大洲，推测是随水生植物运输传播。它是唯一一种既广泛分布于全球淡水、又有明显水母体阶段的水螅类。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "搭着水草“环游世界”",
+    "src": [
+      [
+        "Craspedacusta sowerbii 入侵史（史密森环境研究中心）",
+        "https://invasions.si.edu/nemesis/calnemo/species_summary/50776",
+        "科研机构"
+      ],
+      [
+        "Freshwater Jellyfish（密苏里自然保护部）",
+        "https://mdc.mo.gov/node/219226",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4004",
+    "aid": "HYD-004",
+    "sys": "繁殖",
+    "f": "水螅体和水母体互相“生”出对方",
+    "d": "桃花水母有水螅体和水母体两种形态，二者互相产生。一年中大部分时间它只以不起眼的固着水螅体或休眠体形式存在；水螅体长约1毫米，可收缩到一半或伸长到约2毫米，无触手，常附着在硬物上形成群落。水母体在水螅体上球状膨大的生殖体中发育，成熟后脱离出来。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Freshwater Jellyfish（密苏里自然保护部）",
+        "https://mdc.mo.gov/node/219226",
+        "政府机构"
+      ],
+      [
+        "Craspedacusta sowerbii 入侵史（史密森环境研究中心）",
+        "https://invasions.si.edu/nemesis/calnemo/species_summary/50776",
+        "科研机构"
+      ],
+      [
+        "Freshwater Jellyfish（宾州州立大学海洋基金）",
+        "https://seagrant.psu.edu/?p=6104",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4005",
+    "aid": "HYD-004",
+    "sys": "生存",
+    "f": "不利时缩成休眠体",
+    "d": "条件适宜时，水螅体会产生水母体；遇到低水温或长期饥饿等不利条件时，水螅体会收缩成一团坚实的休眠体，待条件好转再重新发育为水螅体。慕尼黑大学研究者指出，水螅体极其耐受恶劣条件，能靠休眠阶段熬过一切，这正是它成为高度入侵物种的原因。其生活史还包括扩散阶段（芽体）和休眠阶段（足囊）。",
+    "h": "休眠体（足囊）",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Freshwater Jellyfish（宾州州立大学海洋基金）",
+        "https://seagrant.psu.edu/?p=6104",
+        "大学"
+      ],
+      [
+        "Freshwater jellyfish from China: widely distributed, mostly invisible（慕尼黑大学）",
+        "https://lmu.de/en/about-lmu/structure/central-university-administration/communications-and-media-relations/press-room/press-release/freshwater-jellyfish-from-china-widely-distributed-mostly-invisible.html",
+        "大学"
+      ],
+      [
+        "Life Cycle Transitions in the Freshwater Jellyfish Craspedacusta sowerbii（Biology 2024）",
+        "https://par.nsf.gov/servlets/purl/10586713",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4006",
+    "aid": "HYD-004",
+    "sys": "代谢",
+    "f": "水暖到约25°C才出现水母",
+    "d": "慕尼黑大学研究者介绍，在温暖的夏季、水温达到约25°C时，桃花水母才会出现约2–3厘米的水母体。中国学者的实验显示，水母体对渗透压变化很敏感。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Freshwater jellyfish from China: widely distributed, mostly invisible（慕尼黑大学）",
+        "https://lmu.de/en/about-lmu/structure/central-university-administration/communications-and-media-relations/press-room/press-release/freshwater-jellyfish-from-china-widely-distributed-mostly-invisible.html",
+        "大学"
+      ],
+      [
+        "Effects of osmotic pressure, temperature and stocking density on Craspedacusta sowerbii（Zool. Res.）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4876829",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
   }
 ]

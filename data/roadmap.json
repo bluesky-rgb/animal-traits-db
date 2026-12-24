@@ -551,6 +551,10 @@
         [
           "第123批：新增 8 种（西部斑臭鼬、理氏地松鼠、北美白眉山雀、西部带纹睑虎、驼背鲦、长趾钝口螈、北美负子蝽、阿兹特克钩虾），32 条特点",
           true
+        ],
+        [
+          "第124批：新增 8 种（苍白蝠、哥伦比亚高原囊鼠、灰头岭雀、长鼻豹蜥、沙漠鳉、加州细螈、普通仰泳蝽、桃花水母），32 条特点",
+          true
         ]
       ]
     },
@@ -624,7 +628,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 238,
+      "target": 240,
       "batch": 1,
       "candidates": [
         [
@@ -1578,6 +1582,14 @@
         [
           "理氏地松鼠",
           "Urocitellus richardsonii"
+        ],
+        [
+          "苍白蝠",
+          "Antrozous pallidus"
+        ],
+        [
+          "哥伦比亚高原囊鼠（暂译）",
+          "Perognathus parvus"
         ]
       ]
     },
@@ -1586,7 +1598,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 124,
+      "target": 125,
       "batch": 2,
       "candidates": [
         [
@@ -2080,6 +2092,10 @@
         [
           "北美白眉山雀",
           "Poecile gambeli"
+        ],
+        [
+          "灰头岭雀",
+          "Leucosticte tephrocotis"
         ]
       ]
     },
@@ -2088,7 +2104,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 124,
+      "target": 125,
       "batch": 2,
       "candidates": [
         [
@@ -2582,6 +2598,10 @@
         [
           "西部带纹睑虎（暂译）",
           "Coleonyx variegatus"
+        ],
+        [
+          "长鼻豹蜥",
+          "Gambelia wislizenii"
         ]
       ]
     },
@@ -2595,7 +2615,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 122,
+      "target": 123,
       "batch": 3,
       "candidates": [
         [
@@ -3085,6 +3105,10 @@
         [
           "驼背鲦（暂译）",
           "Gila cypha"
+        ],
+        [
+          "沙漠鳉",
+          "Cyprinodon macularius"
         ]
       ]
     },
@@ -3093,7 +3117,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 121,
+      "target": 122,
       "batch": 3,
       "candidates": [
         [
@@ -3579,6 +3603,10 @@
         [
           "长趾钝口螈",
           "Ambystoma macrodactylum"
+        ],
+        [
+          "加州细螈（暂译）",
+          "Batrachoseps attenuatus"
         ]
       ]
     },
@@ -3587,7 +3615,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 124,
+      "target": 125,
       "batch": 4,
       "candidates": [
         [
@@ -4085,6 +4113,10 @@
         [
           "北美负子蝽（暂译）",
           "Belostoma flumineum"
+        ],
+        [
+          "普通仰泳蝽（暂译）",
+          "Notonecta glauca"
         ]
       ]
     },
@@ -4242,7 +4274,7 @@
         "多足水螅纲（暂译）",
         "游线虫纲（暂译）"
       ],
-      "target": 123,
+      "target": 124,
       "batch": 5,
       "candidates": [
         [
@@ -4732,6 +4764,10 @@
         [
           "阿兹特克钩虾（暂译）",
           "Hyalella azteca"
+        ],
+        [
+          "桃花水母",
+          "Craspedacusta sowerbii"
         ]
       ]
     }
