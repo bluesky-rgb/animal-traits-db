@@ -567,6 +567,10 @@
         [
           "第127批：新增 8 种（斑点蝠、沙漠棉尾兔、黄头攀雀、科切拉谷缨趾蜥、法兰绒口亚口鱼、大盆地锄足蟾、烟草天蛾、蚤状钩虾），32 条特点",
           true
+        ],
+        [
+          "第128批：新增 8 种（艾氏大耳蝠、圆尾地松鼠、娇鸺鹠、西部铲鼻蛇、帕朗普泉鳉、库氏锄足蟾、阿帕奇荒漠蝉、春池仙女虾），32 条特点",
+          true
         ]
       ]
     },
@@ -640,7 +644,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 246,
+      "target": 248,
       "batch": 1,
       "candidates": [
         [
@@ -1626,6 +1630,14 @@
         [
           "沙漠棉尾兔",
           "Sylvilagus audubonii"
+        ],
+        [
+          "艾氏大耳蝠",
+          "Idionycteris phyllotis"
+        ],
+        [
+          "圆尾地松鼠",
+          "Xerospermophilus tereticaudus"
         ]
       ]
     },
@@ -1634,7 +1646,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 128,
+      "target": 129,
       "batch": 2,
       "candidates": [
         [
@@ -2144,6 +2156,10 @@
         [
           "黄头攀雀",
           "Auriparus flaviceps"
+        ],
+        [
+          "娇鸺鹠",
+          "Micrathene whitneyi"
         ]
       ]
     },
@@ -2152,7 +2168,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 128,
+      "target": 129,
       "batch": 2,
       "candidates": [
         [
@@ -2662,6 +2678,10 @@
         [
           "科切拉谷缨趾蜥（暂译）",
           "Uma inornata"
+        ],
+        [
+          "西部铲鼻蛇（暂译）",
+          "Chionactis occipitalis"
         ]
       ]
     },
@@ -2675,7 +2695,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 126,
+      "target": 127,
       "batch": 3,
       "candidates": [
         [
@@ -3181,6 +3201,10 @@
         [
           "法兰绒口亚口鱼（暂译）",
           "Catostomus latipinnis"
+        ],
+        [
+          "帕朗普泉鳉（暂译）",
+          "Empetrichthys latos"
         ]
       ]
     },
@@ -3189,7 +3213,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 125,
+      "target": 126,
       "batch": 3,
       "candidates": [
         [
@@ -3691,6 +3715,10 @@
         [
           "大盆地锄足蟾",
           "Spea intermontana"
+        ],
+        [
+          "库氏锄足蟾",
+          "Scaphiopus couchii"
         ]
       ]
     },
@@ -3699,7 +3727,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 128,
+      "target": 129,
       "batch": 4,
       "candidates": [
         [
@@ -4213,6 +4241,10 @@
         [
           "烟草天蛾",
           "Manduca sexta"
+        ],
+        [
+          "阿帕奇荒漠蝉（暂译）",
+          "Diceroprocta apache"
         ]
       ]
     },
@@ -4370,7 +4402,7 @@
         "多足水螅纲（暂译）",
         "游线虫纲（暂译）"
       ],
-      "target": 127,
+      "target": 128,
       "batch": 5,
       "candidates": [
         [
@@ -4876,6 +4908,10 @@
         [
           "蚤状钩虾",
           "Gammarus pulex"
+        ],
+        [
+          "春池仙女虾（暂译）",
+          "Branchinecta lynchi"
         ]
       ]
     }

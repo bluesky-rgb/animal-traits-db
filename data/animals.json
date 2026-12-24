@@ -29246,5 +29246,245 @@
       ]
     ],
     "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-247",
+    "cn": "艾氏大耳蝠",
+    "alias": "学名异名 Corynorhinus phyllotis",
+    "en": "Allen's big-eared bat",
+    "sci": "Idionycteris phyllotis",
+    "cls": "哺乳纲",
+    "ord": "翼手目",
+    "fam": "蝙蝠科",
+    "range": "美国西南部山区至墨西哥中部",
+    "env": "山地松栎林中的洞穴，也见于灌丛、西黄松林、矮松-刺柏林和河岸杨树林",
+    "size": "体重8–16克，耳长34–43毫米，翼展302–344毫米",
+    "life": "资料不详",
+    "diet": "以蛾类为主，也吃甲虫和蚂蚁",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Idionycteris phyllotis（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Idionycteris_phyllotis"
+      ],
+      [
+        "Idionycteris phyllotis（哺乳动物手册第9卷，Plazi）",
+        "https://publication.plazi.org/GgServer/html/4C3D87E8FF896A37FA569CBC18D1BFDB"
+      ],
+      [
+        "Allen's big-eared bat（科罗拉多州立大学）",
+        "https://cnhp.colostate.edu/cbwg/bat-list/idionycteris-phyllotis/"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-248",
+    "cn": "圆尾地松鼠",
+    "alias": "学名异名 Spermophilus tereticaudus",
+    "en": "Round-tailed ground squirrel",
+    "sci": "Xerospermophilus tereticaudus",
+    "cls": "哺乳纲",
+    "ord": "啮齿目",
+    "fam": "松鼠科",
+    "range": "美国西南部（亚利桑那、加州等）和墨西哥北部的莫哈韦、尤马和科罗拉多沙漠",
+    "env": "下索诺拉生命带的沙质干旱地区，石炭酸灌丛等",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "种子、植物，偶尔吃昆虫",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Spermophilus tereticaudus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Spermophilus_tereticaudus/"
+      ],
+      [
+        "Ground Squirrels（亚利桑那-索诺拉沙漠博物馆）",
+        "https://desertmuseum.org/books/nhsd_squirrels.php"
+      ],
+      [
+        "Xerospermophilus tereticaudus（哺乳动物手册第6卷，Plazi）",
+        "https://treatment.plazi.org/GgServer/html/064D0660FFA8ED55FAC3FD86F6B2FB67"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AVE-129",
+    "cn": "娇鸺鹠",
+    "alias": "",
+    "en": "Elf owl",
+    "sci": "Micrathene whitneyi",
+    "cls": "鸟纲",
+    "ord": "鸮形目",
+    "fam": "鸱鸮科",
+    "range": "美墨边境一带（夏季繁殖）至墨西哥；北部种群冬季南迁墨西哥",
+    "env": "巨人柱仙人掌荒漠、干旱荆棘林、松栎林和河岸林",
+    "size": "体长约12.4–15厘米，翼展约33厘米",
+    "life": "资料不详",
+    "diet": "以昆虫和其他节肢动物为主",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Elf Owl（康奈尔鸟类学实验室）",
+        "https://www.allaboutbirds.org/guide/elf_owl"
+      ],
+      [
+        "Micrathene whitneyi（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Micrathene_whitneyi/"
+      ],
+      [
+        "Elf Owl（得克萨斯州公园与野生动物部）",
+        "https://tpwd.texas.gov/huntwild/wild/species/elfowl"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "REP-129",
+    "cn": "西部铲鼻蛇（暂译）",
+    "alias": "",
+    "en": "Western shovel-nosed snake",
+    "sci": "Chionactis occipitalis",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "游蛇科",
+    "range": "加州东南部、内华达南部、亚利桑那西南及中部、下加利福尼亚东北部和墨西哥索诺拉西北部",
+    "env": "松软沙地：干河床、沙丘、沙质平地及岩坡间的沙地，植被稀疏",
+    "size": "25–43厘米",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Mohave Shovel-nosed Snake（亚利桑那-索诺拉沙漠博物馆）",
+        "https://desertmuseum.org/books/nhsd_shovelnose_snake.php"
+      ],
+      [
+        "Mechanical diffraction reveals the role of passive dynamics in a slithering snake（PNAS 2019）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6421434"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "FIS-127",
+    "cn": "帕朗普泉鳉（暂译）",
+    "alias": "",
+    "en": "Pahrump poolfish",
+    "sci": "Empetrichthys latos",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲤齿目",
+    "fam": "谷鳉科",
+    "range": "原产美国内华达帕朗普谷曼斯泉；野外原生境已消失，现存于三处避难水体",
+    "env": "温暖的碱性泉水；现为人工避难池塘",
+    "size": "约8厘米",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Pahrump poolfish 降级提案撤回（美国联邦公报 2004）",
+        "https://www.govinfo.gov/content/pkg/FR-2004-04-02/pdf/04-7412.pdf"
+      ],
+      [
+        "Pahrump poolfish 资料（美国鱼类及野生动物管理局，内华达水资源听证证据）",
+        "https://tools.water.nv.gov/Hearings/past/Spring%20Valley%202006/exhibits/USFWS/FWS-2063.pdf"
+      ],
+      [
+        "Perilous persistence of the Pahrump poolfish（荒漠鱼类委员会）",
+        "https://desertfishes.org/meeting/proceedings/abstracts/vol-xxxvii/032-perilous-persistence-of-the-pahrump-poolfish/"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AMP-127",
+    "cn": "库氏锄足蟾",
+    "alias": "",
+    "en": "Couch's spadefoot",
+    "sci": "Scaphiopus couchii",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "北美锄足蟾科",
+    "range": "美国西南部（加州东南部经亚利桑那南部、新墨西哥南部到得克萨斯大部和俄克拉何马西南）至墨西哥北部",
+    "env": "荒漠，依赖夏季雨后形成的临时水塘繁殖",
+    "size": "约8厘米",
+    "life": "资料不详",
+    "diet": "昆虫（雨季常吃同时出飞的白蚁）",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Couch's spadefoot（亚利桑那-索诺拉沙漠博物馆）",
+        "https://desertmuseum.org/books/nhsd_spadefoot.php"
+      ],
+      [
+        "Amphibians（巨人柱国家公园）",
+        "https://www.nps.gov/sagu/learn/nature/amphibians.htm"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "INS-129",
+    "cn": "阿帕奇荒漠蝉（暂译）",
+    "alias": "",
+    "en": "Apache cicada",
+    "sci": "Diceroprocta apache",
+    "cls": "昆虫纲",
+    "ord": "半翅目",
+    "fam": "蝉科",
+    "range": "美国西南部荒漠",
+    "env": "荒漠中的树木",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "吸食植物汁液",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Regional differences in cuticular permeability in the desert cicada Diceroprocta apache（J. Exp. Biol. 1989）",
+        "https://www.sciencegate.app/document/10.1242/jeb.141.1.219"
+      ],
+      [
+        "Energy dependent facilitation of transcuticular water flux in Diceroprocta apache（J. Exp. Biol.）",
+        "https://cob.silverchair.com/jeb/article/131/1/439/5303/Energy-Dependent-Facilitation-of-Transcuticular"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "BRA-004",
+    "cn": "春池仙女虾（暂译）",
+    "alias": "",
+    "en": "Vernal pool fairy shrimp",
+    "sci": "Branchinecta lynchi",
+    "cls": "鳃足纲",
+    "ord": "无甲目",
+    "fam": "Branchinectidae（中文科名资料不详）",
+    "range": "美国加州（中央谷地、中部海岸、南加州共32个县）和俄勒冈南部杰克逊县",
+    "env": "季节性春池，只在冷水池中出现",
+    "size": "约0.3–3.8厘米",
+    "life": "平均约91天",
+    "diet": "滤食和悬浮物取食",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Vernal pool fairy shrimp（美国鱼类及野生动物管理局）",
+        "https://www.fws.gov/species/vernal-pool-fairy-shrimp-branchinecta-lynchi"
+      ],
+      [
+        "Vernal pool fairy shrimp（美国鱼类及野生动物管理局 ECOS）",
+        "https://ecos.fws.gov/ecp/species/498"
+      ]
+    ],
+    "upd": "2026-12-23"
   }
 ]

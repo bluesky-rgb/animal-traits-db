@@ -103253,5 +103253,760 @@
     "st": "已核实",
     "note": "",
     "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4103",
+    "aid": "MAM-247",
+    "sys": "皮肤与体色",
+    "f": "额前伸出两片“耳垂”",
+    "d": "艾氏大耳蝠最显著的特征是一对大耳朵（34–43毫米），耳基部前方各伸出一片小叶，盖过前额。正是这对额前小叶，把它与外形相近的斑点蝠属和大耳蝠属区分开。",
+    "h": "耳基部的额前小叶",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Idionycteris phyllotis（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Idionycteris_phyllotis",
+        "大学"
+      ],
+      [
+        "Idionycteris phyllotis（哺乳动物手册第9卷，Plazi）",
+        "https://publication.plazi.org/GgServer/html/4C3D87E8FF896A37FA569CBC18D1BFDB",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4104",
+    "aid": "MAM-247",
+    "sys": "感官",
+    "f": "从表面“摘取”飞蛾",
+    "d": "艾氏大耳蝠是食虫蝙蝠，主要靠从物体表面拾取蛾类等静止的昆虫为食；它似乎是蛾类专食者，也吃各种甲虫和蚂蚁。",
+    "h": "大耳与长耳屏",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Idionycteris phyllotis（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Idionycteris_phyllotis",
+        "大学"
+      ],
+      [
+        "Allen's big-eared bat（科罗拉多州立大学）",
+        "https://cnhp.colostate.edu/cbwg/bat-list/idionycteris-phyllotis/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4105",
+    "aid": "MAM-247",
+    "sys": "沟通",
+    "f": "凭独特叫声首次在科罗拉多被发现",
+    "d": "2009年，研究者在科罗拉多蒙特罗斯县的拉萨尔溪附近录到与艾氏大耳蝠一致的回声定位叫声，根据叫声特征和飞行行为，确认这是该物种在科罗拉多的首次记录。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Allen's big-eared bat documented in Colorado（美国地质调查局）",
+        "https://www.usgs.gov/publications/allens-big-eared-bat-idionycteris-phyllotis-documented-colorado-based-recordings-its",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4106",
+    "aid": "MAM-247",
+    "sys": "遗传",
+    "f": "几经改属的“独苗”",
+    "d": "艾氏大耳蝠最早被描述为大耳蝠属的一种，后依据形态和染色体特征被移入单种属 Idionycteris；它还曾被并入斑点蝠属，但多个线粒体和核基因的分子重建支持其独立成属。它的染色体组成（2n=30，FN=50）与斑点蝠最相近。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Idionycteris phyllotis（哺乳动物手册第9卷，Plazi）",
+        "https://publication.plazi.org/GgServer/html/4C3D87E8FF896A37FA569CBC18D1BFDB",
+        "论文"
+      ],
+      [
+        "Idionycteris phyllotis（哺乳动物手册第9卷，Plazi）",
+        "https://tb.plazi.org/GgServer/html/4C3D87E8FF896A37FA569CBC18D1BFDB",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4107",
+    "aid": "MAM-248",
+    "sys": "生存",
+    "f": "冬天冬眠，夏旱再夏眠",
+    "d": "在其大部分分布区，圆尾地松鼠冬季冬眠，夏季干旱时还会夏眠。它只在一天中较凉爽的早晚活动，夏季最热的时候躲在地下或荫凉的植物下。",
+    "h": "资料不详",
+    "m": "荒漠冬冷夏旱",
+    "w": "一年两次“停机”",
+    "src": [
+      [
+        "Ground Squirrels（亚利桑那-索诺拉沙漠博物馆）",
+        "https://desertmuseum.org/books/nhsd_squirrels.php",
+        "博物馆"
+      ],
+      [
+        "Round-tailed Ground Squirrel（加州政府物种资料）",
+        "https://corpora.tika.apache.org/base/docs/govdocs1/644/644078.html",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4108",
+    "aid": "MAM-248",
+    "sys": "繁殖",
+    "f": "赶在冬雨带来的短暂丰收期繁殖",
+    "d": "圆尾地松鼠的繁殖时间恰好配合莫哈韦和索诺拉沙漠短暂的冬雨期，雄性先结束冬眠。繁殖季从1月中旬雄性睾丸增大开始，3月中旬至4月下旬可见怀孕的雌性。",
+    "h": "资料不详",
+    "m": "冬雨后植物短暂萌发",
+    "w": "资料不详",
+    "src": [
+      [
+        "Xerospermophilus tereticaudus（哺乳动物手册第6卷，Plazi）",
+        "https://treatment.plazi.org/GgServer/html/064D0660FFA8ED55FAC3FD86F6B2FB67",
+        "论文"
+      ],
+      [
+        "Spermophilus tereticaudus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Spermophilus_tereticaudus/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4109",
+    "aid": "MAM-248",
+    "sys": "皮肤与体色",
+    "f": "一年换两次毛",
+    "d": "圆尾地松鼠每年蜕毛两次，春秋各一次；夏毛比冬毛更浅、更亮。它所在的栖息地温差极大，有记录显示一周内气温从-5°C到39°C。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Spermophilus tereticaudus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Spermophilus_tereticaudus/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4110",
+    "aid": "MAM-248",
+    "sys": "沟通",
+    "f": "像小型草原犬鼠，却并非近亲",
+    "d": "圆尾地松鼠是群居动物，外形像小型草原犬鼠，也有一些相似的习性，但二者并没有亲缘关系。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Ground Squirrels（亚利桑那-索诺拉沙漠博物馆）",
+        "https://desertmuseum.org/books/nhsd_squirrels.php",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4111",
+    "aid": "AVE-129",
+    "sys": "生存",
+    "f": "世界上最小的猫头鹰",
+    "d": "娇鸺鹠是世界上最小的猫头鹰，也是康奈尔鸟类学实验室所称的世界最小猛禽，体长仅约15厘米，大小相当于一只麻雀。因为体型小，它主要以甲虫、蛾类等昆虫为食。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Elf Owl（康奈尔鸟类学实验室）",
+        "https://www.allaboutbirds.org/guide/elf_owl",
+        "大学"
+      ],
+      [
+        "Elf Owl（巨人柱国家公园存档）",
+        "https://webarchive.library.unt.edu/eot2008/20081101200848/http://www.nps.gov/sagu/naturescience/elf-owl.htm",
+        "政府机构"
+      ],
+      [
+        "Elf Owl（得克萨斯州公园与野生动物部）",
+        "https://tpwd.texas.gov/huntwild/wild/species/elfowl",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4112",
+    "aid": "AVE-129",
+    "sys": "繁殖",
+    "f": "住进啄木鸟留下的仙人掌洞",
+    "d": "娇鸺鹠在巨人柱仙人掌等柱状仙人掌、亚利桑那悬铃木等树木，甚至龙舌兰和丝兰的花茎上的旧啄木鸟洞中筑巢。这些树洞能帮它避暑、挡雨、躲避天敌。",
+    "h": "资料不详",
+    "m": "荒漠中天然遮蔽稀少",
+    "w": "资料不详",
+    "src": [
+      [
+        "Micrathene whitneyi（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Micrathene_whitneyi/",
+        "大学"
+      ],
+      [
+        "Elf Owl（康奈尔鸟类学实验室）",
+        "https://www.allaboutbirds.org/guide/elf_owl",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4113",
+    "aid": "AVE-129",
+    "sys": "运动",
+    "f": "冬天飞去墨西哥",
+    "d": "娇鸺鹠的食物几乎全是昆虫等无脊椎动物，天冷后难以找到，因此它在10月底前南迁到墨西哥南部，次年3月回到索诺拉沙漠繁殖；在美国境内它是严格的夏候鸟。",
+    "h": "资料不详",
+    "m": "冬季昆虫稀少",
+    "w": "资料不详",
+    "src": [
+      [
+        "Elf Owl（巨人柱国家公园存档）",
+        "https://webarchive.library.unt.edu/eot2008/20081101200848/http://www.nps.gov/sagu/naturescience/elf-owl.htm",
+        "政府机构"
+      ],
+      [
+        "Elf Owl（奥杜邦学会）",
+        "https://www.audubon.org/birds/elf-owl",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4114",
+    "aid": "AVE-129",
+    "sys": "防御",
+    "f": "用翅膀遮住浅色腹部",
+    "d": "受到威胁时，娇鸺鹠倾向于飞走，或用一只翅膀遮住浅色的下体把自己藏起来。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Elf Owl（得克萨斯州公园与野生动物部）",
+        "https://tpwd.texas.gov/huntwild/wild/species/elfowl",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4115",
+    "aid": "REP-129",
+    "sys": "运动",
+    "f": "铲形吻端与内凹的下颌",
+    "d": "西部铲鼻蛇的吻端扁平呈铲状，下颌深深内凹。资料指出，光滑的鳞片、内凹的下颌、发达的鼻孔瓣和有棱角的腹部，都是它“沙中游泳”的适应——它在沙中扭动穿行，而不是挖隧道。",
+    "h": "铲形吻、内凹下颌、鼻孔瓣",
+    "m": "松软沙地",
+    "w": "沙中的“游泳健将”",
+    "src": [
+      [
+        "Mohave Shovel-nosed Snake（亚利桑那-索诺拉沙漠博物馆）",
+        "https://desertmuseum.org/books/nhsd_shovelnose_snake.php",
+        "博物馆"
+      ],
+      [
+        "Chionactis occipitalis（卡贝萨普列塔自然史协会，摘自 Stebbins 野外指南）",
+        "https://cabezaprieta.org/reptile_page.php?id=1295",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4116",
+    "aid": "REP-129",
+    "sys": "运动",
+    "f": "整齐划一的“蛇形波”",
+    "d": "西部铲鼻蛇在均质沙面上以高度刻板的从头到尾的行波快速移动，身体曲率在时间和身长上都近似正弦变化。研究者把它放到嵌有立柱的模拟沙地中，统计数百次试验后发现了多峰的“散射”模式，类似光的衍射。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "像光一样“衍射”的蛇",
+    "src": [
+      [
+        "Mechanical diffraction reveals the role of passive dynamics in a slithering snake（PNAS 2019）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6421434",
+        "论文"
+      ],
+      [
+        "Mechanical diffraction … slithering snake（NSF 摘要）",
+        "https://par.nsf.gov/biblio/10095040-mechanical-diffraction-reveals-role-passive-dynamics-slithering-snake",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4117",
+    "aid": "REP-129",
+    "sys": "神经",
+    "f": "撞到障碍也不改动作",
+    "d": "研究认为，西部铲鼻蛇遇到障碍时并不主动调整肌肉活动，而是依靠单侧激活的肌肉让身体被障碍物被动地弯曲变形，这种“开环”控制让它只需很少的感知就能稳健穿越。这些原理有助于改进蛇形机器人。",
+    "h": "单侧肌肉激活",
+    "m": "资料不详",
+    "w": "把计算交给身体的“机械智能”",
+    "src": [
+      [
+        "Living Machines 2020（佐治亚理工学院）",
+        "https://crablab.gatech.edu/pages/publications/pdf/LivingMachines2020[3462].pdf",
+        "论文"
+      ],
+      [
+        "Mechanical diffraction reveals the role of passive dynamics in a slithering snake（PNAS 2019）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6421434",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4118",
+    "aid": "REP-129",
+    "sys": "运动",
+    "f": "专家与“外行”在沙上的差别",
+    "d": "2020年的研究比较了多种非沙地专家蛇与沙地专家西部铲鼻蛇在沙面上的运动，发现那些身体侧滑严重的蛇容易失败；机器人实验显示，重复经过已被扰动的沙会降低运动表现。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Memory effects in snake locomotion on sand（eLife 2020，NSF 存档）",
+        "https://par.nsf.gov/servlets/purl/10174659",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4119",
+    "aid": "FIS-127",
+    "sys": "生存",
+    "f": "家乡泉水干了，只能活在“避难所”",
+    "d": "帕朗普泉鳉原本只生活在内华达帕朗普谷曼斯牧场上的一眼孤立温泉——曼斯泉。1975年它从这唯一的天然栖息地消失；此前，各级机构和学术单位已把它移植到内华达多处地点。如今它只生存在三处截然不同的避难水体中。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Pahrump poolfish 降级提案撤回（美国联邦公报 2004）",
+        "https://www.govinfo.gov/content/pkg/FR-2004-04-02/pdf/04-7412.pdf",
+        "政府机构"
+      ],
+      [
+        "Pahrump poolfish 资料（美国鱼类及野生动物管理局，内华达水资源听证证据）",
+        "https://tools.water.nv.gov/Hearings/past/Spring%20Valley%202006/exhibits/USFWS/FWS-2063.pdf",
+        "政府机构"
+      ],
+      [
+        "Perilous persistence of the Pahrump poolfish（荒漠鱼类委员会）",
+        "https://desertfishes.org/meeting/proceedings/abstracts/vol-xxxvii/032-perilous-persistence-of-the-pahrump-poolfish/",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4120",
+    "aid": "FIS-127",
+    "sys": "遗传",
+    "f": "同属的亲戚都灭绝了",
+    "d": "帕朗普泉鳉原本有三个亚种，分别生活在帕朗普谷的不同泉中；帕朗普牧场亚种和雷克拉夫特牧场亚种都已灭绝。Encyclopedia.com 称，同属的另一种灰草甸泉鳉在1940年代后期灭绝，使它成为该属唯一幸存的物种。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Pahrump poolfish 资料（美国鱼类及野生动物管理局，内华达水资源听证证据）",
+        "https://tools.water.nv.gov/Hearings/past/Spring%20Valley%202006/exhibits/USFWS/FWS-2063.pdf",
+        "政府机构"
+      ],
+      [
+        "Pahrump Poolfish（Encyclopedia.com）",
+        "https://www.encyclopedia.com/environment/science-magazines/pahrump-poolfish",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4121",
+    "aid": "FIS-127",
+    "sys": "生存",
+    "f": "两次从崩溃中恢复",
+    "d": "对1937–1975年生活史资料的分析显示，帕朗普泉鳉曾两次在种群崩溃后恢复数量。第一次崩溃发生在1961年11月有人放入少量金鱼、当地孩子又为把泉变成游泳池而清除水草之后。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Retrospective evaluation … Pahrump poolfish（文献摘要）",
+        "https://katalog.lib.cas.cz/KNAV/EdsRecord/edsair,edsair.doi...........d05c714d75e47195c215914dfe5638cf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4122",
+    "aid": "FIS-127",
+    "sys": "生存",
+    "f": "外来螯虾和食蚊鱼的双重打击",
+    "d": "研究记录了一个帕朗普泉鳉种群在先后引入克氏原螯虾和食蚊鱼后迅速衰退。围隔实验显示，螯虾主要影响成鱼存活，食蚊鱼主要影响幼鱼的产生。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Pahrump poolfish decline after crayfish and mosquitofish introduction（Fishes 2025）",
+        "https://mdpi.com/2410-3888/10/5/216",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4123",
+    "aid": "AMP-127",
+    "sys": "繁殖",
+    "f": "已知发育最快的蛙类",
+    "d": "库氏锄足蟾在雨后形成的临时荒漠水塘中繁殖。研究称它的发育速度是已知无尾两栖类中最快的：食物充足时，蝌蚪8到16天就能完成变态，快速发育最大程度提高了在水塘干涸前完成发育的机会，代价是变态时体型很小。",
+    "h": "资料不详",
+    "m": "水塘存在时间短且难以预测",
+    "w": "与干涸赛跑",
+    "src": [
+      [
+        "Endocrine basis of species differences in larval period（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5648835/figure/Fig1",
+        "论文"
+      ],
+      [
+        "Developmental Plasticity of Scaphiopus couchii Tadpoles in an Unpredictable Environment（Newman）",
+        "https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_journals_218992160",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4124",
+    "aid": "AMP-127",
+    "sys": "代谢",
+    "f": "激素水平高而恒定，几乎不会“加速”",
+    "d": "研究发现，库氏锄足蟾体内甲状腺激素和皮质酮的组织含量较高而恒定，这是它发育可塑性极低的激素基础；与之相比，欧洲的锄足蟾蝌蚪能长到16克以上、需要长达6个月才变态，而库氏锄足蟾蝌蚪只有1.5–2克。",
+    "h": "高水平且恒定的甲状腺激素与皮质酮",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Endocrine basis of species differences in larval period（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5648835/figure/Fig1",
+        "论文"
+      ],
+      [
+        "Developmental rate in spadefoot toads（PMC 2019）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6686947",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4125",
+    "aid": "AMP-127",
+    "sys": "生存",
+    "f": "听到雷雨声才出洞",
+    "d": "库氏锄足蟾一年大部分时间在地下几英尺深处休眠，以躲避极端温度和干燥。夏季暴雨时，雷声和雨声会促使它离开洞穴；一出地面就立刻开始进食，常吃同时在雨季出飞的白蚁。",
+    "h": "资料不详",
+    "m": "荒漠夏季季风雨短暂",
+    "w": "资料不详",
+    "src": [
+      [
+        "Amphibians（巨人柱国家公园）",
+        "https://www.nps.gov/sagu/learn/nature/amphibians.htm",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4126",
+    "aid": "AMP-127",
+    "sys": "运动",
+    "f": "镰刀形的“铲”",
+    "d": "库氏锄足蟾每只后脚基部都有一块深色、镰刀形的角质“铲”，用于挖洞；它的瞳孔竖直。锄足蟾并不是真正的蟾蜍。",
+    "h": "后脚镰刀状角质铲",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Couch's spadefoot（亚利桑那-索诺拉沙漠博物馆）",
+        "https://desertmuseum.org/books/nhsd_spadefoot.php",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4127",
+    "aid": "INS-129",
+    "sys": "代谢",
+    "f": "会“出汗”的蝉",
+    "d": "阿帕奇荒漠蝉背面有大孔（直径7–8微米），集中在胸部中线一条带上，腹部中线也均匀分布。测量证实，这些大孔正是水分到达体表的通道；开始主动排水的温度，恰好对应蝉必须转移到更凉爽小环境以免体温达到致死水平的温度点。",
+    "h": "背部大孔",
+    "m": "荒漠夏季高温",
+    "w": "昆虫版“蒸发冷却器”",
+    "src": [
+      [
+        "Regional differences in cuticular permeability in the desert cicada（J. Exp. Biol. 1989）",
+        "https://www.sciencegate.app/document/10.1242/jeb.141.1.219",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4128",
+    "aid": "INS-129",
+    "sys": "代谢",
+    "f": "主动把血里的水送上体表",
+    "d": "研究者检验了蝉是否主动促进经表皮的水分流动，并用显微镜观察了胸部背面三条孔道带。沙漠博物馆的介绍指出，荒漠蝉在快过热时会从血液中提取水分，经大导管送到胸部表面蒸发。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Energy dependent facilitation of transcuticular water flux（J. Exp. Biol.）",
+        "https://cob.silverchair.com/jeb/article/131/1/439/5303/Energy-Dependent-Facilitation-of-Transcuticular",
+        "论文"
+      ],
+      [
+        "Keepin' Cool and Dodgin' Spines（亚利桑那-索诺拉沙漠博物馆）",
+        "https://www.desertmuseum.org/members/sonorensis/week2.php",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4129",
+    "aid": "INS-129",
+    "sys": "生存",
+    "f": "趁天敌被热趴下时活动",
+    "d": "蒸发冷却让少数荒漠蝉能在鸟类、蜥蜴、小型哺乳动物和蝉泥蜂都被高温限制活动时照常活动。亚利桑那大学的昆虫学家解释说，蝉之所以在最热的时段活跃，是因为它们“能”。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Keepin' Cool and Dodgin' Spines（亚利桑那-索诺拉沙漠博物馆）",
+        "https://www.desertmuseum.org/members/sonorensis/week2.php?print=y",
+        "博物馆"
+      ],
+      [
+        "What's the buzz? 10 things about cicadas（亚利桑那大学）",
+        "https://news.arizona.edu/news/whats-buzz-10-things-you-probably-didnt-know-about-cicadas",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4130",
+    "aid": "INS-129",
+    "sys": "代谢",
+    "f": "降温要付出水和能量",
+    "d": "后续研究专门测定了荒漠蝉蒸发冷却的热效率以及水分和代谢成本；更早的研究也记录了它对温度的反应。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Cicada thermoregulation（Springer 专著章节参考文献）",
+        "https://rd.springer.com/chapter/10.1007/978-3-662-10340-1_13",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4131",
+    "aid": "BRA-004",
+    "sys": "生存",
+    "f": "干燥的“休眠卵”等下一场雨",
+    "d": "春池干涸时，春池仙女虾的卵也随之干燥，成为休眠卵（囊胞），留在干燥池底，直到降雨使春池重新积水才开始孵化。由于有些水池并非每年都能积水，春池鳃足类采取“风险分散”策略，让一部分囊胞多年保持休眠。",
+    "h": "耐旱囊胞",
+    "m": "春池时有时无",
+    "w": "资料不详",
+    "src": [
+      [
+        "Vernal pool fairy shrimp（美国鱼类及野生动物管理局）",
+        "https://www.fws.gov/species/vernal-pool-fairy-shrimp-branchinecta-lynchi",
+        "政府机构"
+      ],
+      [
+        "Range-wide phylogeographic structure of the vernal pool fairy shrimp（PLOS One 2017）",
+        "https://escholarship.org/content/qt99b7m56s/qt99b7m56s.pdf?t=rxlud8",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4132",
+    "aid": "BRA-004",
+    "sys": "繁殖",
+    "f": "18天成熟，一生约3个月",
+    "d": "春池仙女虾大多数年份从11月开始出现在春池中，到5月初完成整个生活史；孵出后平均18天成熟、40天开始繁殖，平均寿命约91天。实验室培养显示，在加州特有的几种大型鳃足类中，它的成熟速度仅次于一种尚未命名的仙女虾。",
+    "h": "资料不详",
+    "m": "赶在池水干涸前完成繁殖",
+    "w": "资料不详",
+    "src": [
+      [
+        "Vernal pool fairy shrimp（美国鱼类及野生动物管理局）",
+        "https://www.fws.gov/species/vernal-pool-fairy-shrimp-branchinecta-lynchi",
+        "政府机构"
+      ],
+      [
+        "Biogeography of eight large branchiopods endemic to California（Helm 1998）",
+        "https://www.energy.gov/documents/helm-1998-biogeography-8-large-branchiopods-endemic-ca",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4133",
+    "aid": "BRA-004",
+    "sys": "生存",
+    "f": "再小的水洼也能用",
+    "d": "春池仙女虾能利用极小或边缘化的春池，从深仅3厘米、面积0.56平方米的小水坑到10公顷的水池都可以，只要积水时间足够让它孵化、成熟和繁殖即可。它只出现在冷水池中；加州农药管理局资料称，水温需保持在约24°C以下。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Vernal pool fairy shrimp（美国鱼类及野生动物管理局 ECOS）",
+        "https://ecos.fws.gov/ecp/species/498",
+        "政府机构"
+      ],
+      [
+        "Vernal pool shrimps（加州农药管理局）",
+        "https://cdpr.ca.gov/wp-content/uploads/2025/01/vernal_pool_shrimps.pdf",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4134",
+    "aid": "BRA-004",
+    "sys": "遗传",
+    "f": "每个池子都是一座“孤岛”",
+    "d": "每个春池仙女虾种群都局限于各自水文上相互隔离的春池。研究者开展了全分布区的系统地理学研究，以指导这一受威胁物种的易地移植和重新引入。它于1994年被列为美国联邦受威胁物种。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Range-wide phylogeographic structure of the vernal pool fairy shrimp（PLOS One 2017）",
+        "https://escholarship.org/content/qt99b7m56s/qt99b7m56s.pdf?t=rxlud8",
+        "论文"
+      ],
+      [
+        "Vernal pool fairy shrimp（美国鱼类及野生动物管理局）",
+        "https://www.fws.gov/species/vernal-pool-fairy-shrimp-branchinecta-lynchi",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
   }
 ]
