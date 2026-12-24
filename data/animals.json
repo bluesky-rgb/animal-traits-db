@@ -30850,5 +30850,229 @@
       ]
     ],
     "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-261",
+    "cn": "低地条纹马岛猬",
+    "alias": "",
+    "en": "Lowland streaked tenrec",
+    "sci": "Hemicentetes semispinosus",
+    "cls": "哺乳纲",
+    "ord": "非洲猬目",
+    "fam": "马岛猬科",
+    "range": "马达加斯加特有",
+    "env": "雨林及农田",
+    "size": "资料不详",
+    "life": "圈养可活30个月",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Hemicentetes semispinosus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Hemicentetes_semispinosus/"
+      ],
+      [
+        "A Quill Vibrating Mechanism for a Sounding Apparatus in the Streaked Tenrec（Zool. Sci. 2010）",
+        "https://bioone.org/journals/Zoological-Science/volume-27/issue-5/zsj.27.427/A-Quill-Vibrating-Mechanism-for-a-Sounding-Apparatus-in-the/10.2108/zsj.27.427.short"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-262",
+    "cn": "马岛獴",
+    "alias": "",
+    "en": "Fossa",
+    "sci": "Cryptoprocta ferox",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "食蚁狸科",
+    "range": "马达加斯加特有",
+    "env": "资料不详",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Transient Masculinization in the Fossa, Cryptoprocta ferox（Biol. Reprod. 2002）",
+        "https://bioone.org/journals/Biology-of-Reproduction/volume-66/issue-3/biolreprod66.3.610/Transient-Masculinization-in-the-Fossa-Cryptoprocta-ferox-Carnivora-Viverridae1/10.1095/biolreprod66.3.610.full"
+      ],
+      [
+        "Transient Masculinization in the Fossa（阿伯丁大学）",
+        "https://abdn.elsevierpure.com/en/publications/transient-masculinization-in-the-fossa-icryptoprocta-feroxi-carni/"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AVE-136",
+    "cn": "鹃三宝鸟",
+    "alias": "",
+    "en": "Cuckoo-roller",
+    "sci": "Leptosomus discolor",
+    "cls": "鸟纲",
+    "ord": "鹃三宝鸟目",
+    "fam": "鹃三宝鸟科",
+    "range": "马达加斯加等地",
+    "env": "热带和亚热带森林、园地乃至农田",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以大型无脊椎动物为主",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Leptosomidae Cuckoo-roller（Birds of the World / HBW）",
+        "https://www.hbw.com/node/52277"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "REP-136",
+    "cn": "流苏叶尾守宫（暂译）",
+    "alias": "",
+    "en": "Common leaf-tailed gecko",
+    "sci": "Uroplatus fimbriatus",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "壁虎科",
+    "range": "马达加斯加东部",
+    "env": "树栖",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Featured Creature: Leaf-Tailed Gecko（PBS Nature）",
+        "https://www.pbs.org/wnet/nature/blog/inside-nature-featured-creature-leaf-tailed-gecko"
+      ],
+      [
+        "New leaf-tailed gecko is a master of disguise（慕尼黑大学）",
+        "https://lmu.de/en/newsroom/news-overview/news/master-of-disguise-new-species-of-leaf-tailed-gecko-discovered-in-madagascar.html"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "FIS-134",
+    "cn": "波伦副丽鱼（暂译）",
+    "alias": "",
+    "en": "Black diamond cichlid",
+    "sci": "Paratilapia polleni",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲈形目",
+    "fam": "慈鲷科",
+    "range": "马达加斯加（南纬13°–26°）",
+    "env": "淡水，底栖；水温24–28°C",
+    "size": "最大全长28厘米",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Paratilapia polleni（FishBase）",
+        "https://fishbase.mnhn.fr/summary/8786"
+      ],
+      [
+        "The parental care behaviour of Paratilapia polleni（Environ. Biol. Fishes 1992，密歇根大学存档）",
+        "https://deepblue.lib.umich.edu/handle/2027.42/42636?show=full"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AMP-134",
+    "cn": "番茄蛙",
+    "alias": "",
+    "en": "Tomato frog",
+    "sci": "Dyscophus antongilii",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "姬蛙科",
+    "range": "马达加斯加东北部，如安通吉尔湾、马鲁安采特拉一带",
+    "env": "多在落叶和泥中，在淡水池塘繁殖",
+    "size": "体长约60–90毫米，雌性略大",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Dyscophus antongilii（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Dyscophus_antongilii/"
+      ],
+      [
+        "Tomato frog（史密森国家动物园）",
+        "https://www.nationalzoo.si.edu/animals/tomato-frog"
+      ],
+      [
+        "Dyscophus antongilii（AmphibiaWeb）",
+        "https://amphibiaweb.org/species/5530"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "INS-136",
+    "cn": "马达加斯加发声蟑螂",
+    "alias": "",
+    "en": "Madagascar hissing cockroach",
+    "sci": "Gromphadorhina portentosa",
+    "cls": "昆虫纲",
+    "ord": "蜚蠊目",
+    "fam": "硕蠊科",
+    "range": "马达加斯加",
+    "env": "资料不详",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Sound production in the cockroach Gromphadorhina portentosa（Behav. Ecol. Sociobiol.）",
+        "https://link.springer.com/content/pdf/10.1007%2FBF00292773.pdf"
+      ],
+      [
+        "The mating behavior of Gromphadorhina portentosa（Psyche 1968，BioStor）",
+        "https://archive.org/download/biostor-174008/biostor-174008.pdf"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "DIP-003",
+    "cn": "树栖巨球马陆（暂译）",
+    "alias": "",
+    "en": "Giant pill-millipede",
+    "sci": "Zoosphaerium arborealis",
+    "cls": "倍足纲",
+    "ord": "Sphaerotheriida（中文目名未统一）",
+    "fam": "Arthrosphaeridae（中文科名未统一）",
+    "range": "马达加斯加托利亚拉省曼德纳、圣卢斯等地",
+    "env": "滨海森林的落叶层和树上，许多藏在露兜树的枯茎里",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Zoosphaerium arborealis Wesener & Sierwald, 2005（Plazi）",
+        "https://publication.plazi.org/GgServer/html/03DF6C009D20BA13CF6DFD49FA43741B"
+      ],
+      [
+        "New giant pill-millipede species from the littoral forest of Madagascar（Zootaxa 1097）",
+        "https://www.mapress.com/zootaxa/2005f/z01097p060f.pdf"
+      ]
+    ],
+    "upd": "2026-12-23"
   }
 ]
