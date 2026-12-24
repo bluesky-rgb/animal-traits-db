@@ -571,6 +571,10 @@
         [
           "第128批：新增 8 种（艾氏大耳蝠、圆尾地松鼠、娇鸺鹠、西部铲鼻蛇、帕朗普泉鳉、库氏锄足蟾、阿帕奇荒漠蝉、春池仙女虾），32 条特点",
           true
+        ],
+        [
+          "第129批：新增 8 种（领西猯、白鼻浣熊、走鹃、沙漠地鼠龟、吉拉鳉、加州拟蝗蛙、会聚长足瓢虫、西部海蟑螂），32 条特点",
+          true
         ]
       ]
     },
@@ -644,7 +648,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 248,
+      "target": 250,
       "batch": 1,
       "candidates": [
         [
@@ -1638,6 +1642,14 @@
         [
           "圆尾地松鼠",
           "Xerospermophilus tereticaudus"
+        ],
+        [
+          "领西猯",
+          "Pecari tajacu"
+        ],
+        [
+          "白鼻浣熊",
+          "Nasua narica"
         ]
       ]
     },
@@ -1646,7 +1658,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 129,
+      "target": 130,
       "batch": 2,
       "candidates": [
         [
@@ -2160,6 +2172,10 @@
         [
           "娇鸺鹠",
           "Micrathene whitneyi"
+        ],
+        [
+          "走鹃",
+          "Geococcyx californianus"
         ]
       ]
     },
@@ -2168,7 +2184,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 129,
+      "target": 130,
       "batch": 2,
       "candidates": [
         [
@@ -2682,6 +2698,10 @@
         [
           "西部铲鼻蛇（暂译）",
           "Chionactis occipitalis"
+        ],
+        [
+          "沙漠地鼠龟",
+          "Gopherus agassizii"
         ]
       ]
     },
@@ -2695,7 +2715,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 127,
+      "target": 128,
       "batch": 3,
       "candidates": [
         [
@@ -3205,6 +3225,10 @@
         [
           "帕朗普泉鳉（暂译）",
           "Empetrichthys latos"
+        ],
+        [
+          "吉拉鳉（暂译）",
+          "Poeciliopsis occidentalis"
         ]
       ]
     },
@@ -3213,7 +3237,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 126,
+      "target": 127,
       "batch": 3,
       "candidates": [
         [
@@ -3719,6 +3743,10 @@
         [
           "库氏锄足蟾",
           "Scaphiopus couchii"
+        ],
+        [
+          "加州拟蝗蛙（暂译）",
+          "Pseudacris cadaverina"
         ]
       ]
     },
@@ -3727,7 +3755,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 129,
+      "target": 130,
       "batch": 4,
       "candidates": [
         [
@@ -4245,6 +4273,10 @@
         [
           "阿帕奇荒漠蝉（暂译）",
           "Diceroprocta apache"
+        ],
+        [
+          "会聚长足瓢虫（暂译）",
+          "Hippodamia convergens"
         ]
       ]
     },
@@ -4402,7 +4434,7 @@
         "多足水螅纲（暂译）",
         "游线虫纲（暂译）"
       ],
-      "target": 128,
+      "target": 129,
       "batch": 5,
       "candidates": [
         [
@@ -4912,6 +4944,10 @@
         [
           "春池仙女虾（暂译）",
           "Branchinecta lynchi"
+        ],
+        [
+          "西部海蟑螂（暂译）",
+          "Ligia occidentalis"
         ]
       ]
     }

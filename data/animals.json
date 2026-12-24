@@ -29486,5 +29486,237 @@
       ]
     ],
     "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-249",
+    "cn": "领西猯",
+    "alias": "学名异名 Tayassu tajacu",
+    "en": "Collared peccary",
+    "sci": "Pecari tajacu",
+    "cls": "哺乳纲",
+    "ord": "偶蹄目",
+    "fam": "西猯科",
+    "range": "美洲：美国西南部（亚利桑那、新墨西哥、得克萨斯）经中美洲至南美洲",
+    "env": "海拔0–3000米；在美国多见于仙人掌丰富的灌丛半荒漠、灌丛和岩石峡谷",
+    "size": "体重13–25千克",
+    "life": "野外约10年",
+    "diet": "杂食：仙人掌果、根、牧豆荚、草本植物和昆虫",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Pecari tajacu（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Pecari_tajacu/"
+      ],
+      [
+        "Pecari tajacu（得克萨斯理工大学）",
+        "https://www.depts.ttu.edu/nsrl/mammals-of-texas-online-edition/Accounts_Artiodactyla/Pecari_tajacu.php"
+      ],
+      [
+        "Collared Peccary（得州农工大学 AgriLife 推广中心）",
+        "https://agrilifeextension.tamu.edu/wp-content/uploads/2025/07/Javelinas-2024.pdf"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-250",
+    "cn": "白鼻浣熊",
+    "alias": "",
+    "en": "White-nosed coati",
+    "sci": "Nasua narica",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "浣熊科",
+    "range": "从美国亚利桑那东南部经墨西哥、中美洲到哥伦比亚西部和厄瓜多尔",
+    "env": "从热带低地到干燥的高海拔森林",
+    "size": "全长80–130厘米，尾巴超过一半",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Nasua narica（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Nasua_narica"
+      ],
+      [
+        "White-nosed coati（史密森国家动物园）",
+        "https://nationalzoo.si.edu/animals/white-nosed-coati"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AVE-130",
+    "cn": "走鹃",
+    "alias": "",
+    "en": "Greater roadrunner",
+    "sci": "Geococcyx californianus",
+    "cls": "鸟纲",
+    "ord": "鹃形目",
+    "fam": "杜鹃科",
+    "range": "美国西南部和墨西哥；向南至墨西哥南部被小走鹃取代",
+    "env": "荒漠、灌丛等干旱开阔地带",
+    "size": "资料不详",
+    "life": "环志记录最长至少7年",
+    "diet": "杂食偏肉食：蜥蜴、小鼠、鸟类、昆虫等",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Geococcyx californianus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Geococcyx_californianus/"
+      ],
+      [
+        "Greater Roadrunner（康奈尔鸟类学实验室）",
+        "https://allaboutbirds.org/guide/Greater_Roadrunner/overview"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "REP-130",
+    "cn": "沙漠地鼠龟",
+    "alias": "",
+    "en": "Mojave desert tortoise",
+    "sci": "Gopherus agassizii",
+    "cls": "爬行纲",
+    "ord": "龟鳖目",
+    "fam": "陆龟科",
+    "range": "莫哈韦沙漠及科罗拉多沙漠北部",
+    "env": "海拔约300–1200米的荒漠谷地，多在石炭酸灌丛中",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "草类和野花等植物",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Desert Tortoise（莫哈韦国家保护区）",
+        "https://www.nps.gov/moja/learn/nature/desert-tortoise.htm"
+      ],
+      [
+        "Desert Tortoise（圣地亚哥动物园）",
+        "https://animals.sandiegozoo.org/node/116"
+      ],
+      [
+        "Masters of desert survival: tortoises（加州大学河滨分校）",
+        "https://palmdesert.ucr.edu/calnatblog/2024/06/03/masters-desert-survival-unique-lives-tortoises"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "FIS-128",
+    "cn": "吉拉鳉（暂译）",
+    "alias": "",
+    "en": "Gila topminnow",
+    "sci": "Poeciliopsis occidentalis",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲤齿目",
+    "fam": "花鳉科",
+    "range": "美国亚利桑那和墨西哥的吉拉河流域",
+    "env": "泉水、沼泽和小溪，尤以温泉或自流泉补给的沼泽最多",
+    "size": "通常不到5厘米",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Conservation genetics of the Sonoran topminnow（PMC 2013）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3552399"
+      ],
+      [
+        "Gila topminnow interactions with western mosquitofish（美国林务局）",
+        "https://research.fs.usda.gov/download/treesearch/44448.pdf"
+      ],
+      [
+        "Gila Topminnow（Encyclopedia.com）",
+        "https://encyclopedia.com/environment/science-magazines/gila-topminnow-yaqui-topminnow"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AMP-128",
+    "cn": "加州拟蝗蛙（暂译）",
+    "alias": "学名异名 Hyla cadaverina",
+    "en": "California treefrog",
+    "sci": "Pseudacris cadaverina",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "雨蛙科",
+    "range": "南加州沿海：从圣路易斯奥比斯波县向南，东至约书亚树国家公园，南至下加利福尼亚北部",
+    "env": "多巨石和卵石的溪流沿岸",
+    "size": "头体长约2.5–5厘米",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "California Treefrog（圣莫尼卡山国家休闲区）",
+        "https://home.nps.gov/samo/learn/nature/californiatreefrog.htm"
+      ],
+      [
+        "Pseudacris cadaverina（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Pseudacris_cadaverina"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "INS-130",
+    "cn": "会聚长足瓢虫（暂译）",
+    "alias": "",
+    "en": "Convergent lady beetle",
+    "sci": "Hippodamia convergens",
+    "cls": "昆虫纲",
+    "ord": "鞘翅目",
+    "fam": "瓢虫科",
+    "range": "北美洲广布（加拿大南部至南美洲）",
+    "env": "多种生境，常见于有蚜虫的作物和花园",
+    "size": "体长约6毫米",
+    "life": "资料不详",
+    "diet": "捕食蚜虫等",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Convergent Lady Beetle（华盛顿州立大学）",
+        "https://smallgrains.wsu.edu/insect-resources/beneficial-insects/convergent-lady-beetle/"
+      ],
+      [
+        "Convergent lady beetles（华盛顿州立大学 HortSense）",
+        "https://hortsense.cahnrs.wsu.edu/fact-sheet/predatory-beetles-convergent-lady-beetles/"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "CRU-012",
+    "cn": "西部海蟑螂（暂译）",
+    "alias": "",
+    "en": "Western sea roach",
+    "sci": "Ligia occidentalis",
+    "cls": "软甲纲",
+    "ord": "等足目",
+    "fam": "海蟑螂科",
+    "range": "美国加州索诺马县至中美洲",
+    "env": "岩石潮间带上部，高潮线以上的岩缝和石下",
+    "size": "可达约2.5厘米",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Ligia occidentalis（沃拉沃拉大学海洋无脊椎动物）",
+        "https://inverts.wallawalla.edu/Arthropoda/Crustacea/Malacostraca/Eumalacostraca/Peracarida/Isopoda/Oniscoidea/Family_Ligiidae/Ligia_occidentalis.html"
+      ]
+    ],
+    "upd": "2026-12-23"
   }
 ]

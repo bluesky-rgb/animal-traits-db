@@ -104008,5 +104008,735 @@
     "st": "已核实",
     "note": "",
     "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4135",
+    "aid": "MAM-249",
+    "sys": "代谢",
+    "f": "连刺带肉吃仙人掌",
+    "d": "在得克萨斯，领西猯栖息在以仙人掌为显著植物的灌丛半荒漠中，常出没于茂密的仙人掌丛。它是杂食动物，吃仙人掌果、根、牧豆荚、草本植物和昆虫；得州农工大学指出它有复杂的胃和高效节水的肾脏。",
+    "h": "复杂的胃与节水肾脏",
+    "m": "荒漠水源稀缺",
+    "w": "资料不详",
+    "src": [
+      [
+        "Pecari tajacu（得克萨斯理工大学）",
+        "https://www.depts.ttu.edu/nsrl/mammals-of-texas-online-edition/Accounts_Artiodactyla/Pecari_tajacu.php",
+        "大学"
+      ],
+      [
+        "Collared Peccary（得州农工大学 AgriLife 推广中心）",
+        "https://agrilifeextension.tamu.edu/wp-content/uploads/2025/07/Javelinas-2024.pdf",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4136",
+    "aid": "MAM-249",
+    "sys": "沟通",
+    "f": "用臀部的麝香“签名”",
+    "d": "领西猯臀部有一个明显的麝香腺，散发麝香味，用来标记领地和与群体成员交流。同群个体会用头部和下颌侧面在别的个体的臭腺上蹭，以此识别自己群里的成员。",
+    "h": "臀部麝香腺",
+    "m": "资料不详",
+    "w": "气味“身份证”",
+    "src": [
+      [
+        "Pecari tajacu（得克萨斯理工大学）",
+        "https://www.depts.ttu.edu/nsrl/mammals-of-texas-online-edition/Accounts_Artiodactyla/Pecari_tajacu.php",
+        "大学"
+      ],
+      [
+        "Collared Peccary（得州农工大学 AgriLife 推广中心）",
+        "https://agrilifeextension.tamu.edu/wp-content/uploads/2025/07/Javelinas-2024.pdf",
+        "大学"
+      ],
+      [
+        "Tayassu tajacu（西印度大学特立尼达动物指南）",
+        "https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Tayassu_tajacu%20-%20Collared%20Peccary%20or%20Quenk.pdf",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4137",
+    "aid": "MAM-249",
+    "sys": "生存",
+    "f": "夏天夜里出，冬天白天出",
+    "d": "领西猯夏季夜间活动、冬季白天活动；在非森林生境中，它们多在晨昏成群移动。",
+    "h": "资料不详",
+    "m": "避开夏季白天的高温，为推测",
+    "w": "资料不详",
+    "src": [
+      [
+        "Pecari tajacu（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Pecari_tajacu/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4138",
+    "aid": "MAM-249",
+    "sys": "繁殖",
+    "f": "由一只雄性守护的小群",
+    "d": "领西猯的小群通常由1–2只雄性和1–3只不同年龄的雌性组成，其中一只优势雄性与雌性交配并保护整个群体，从而也保护了群中的幼崽；有些个体独立后仍留在原群中。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Pecari tajacu（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Pecari_tajacu/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4139",
+    "aid": "MAM-250",
+    "sys": "沟通",
+    "f": "雌性结群，雄性独居",
+    "d": "白鼻浣熊的雌性与幼崽（包括两岁以下的雄性）组成4到20只的群，群内雌性不一定有亲缘关系；成年雄性除繁殖季外独自生活。雄性用尿液或拖蹭腹部涂抹肛腺分泌物标记领地，雄性领地互不重叠，相遇时会打斗。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Nasua narica（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Nasua_narica",
+        "大学"
+      ],
+      [
+        "White-nosed coati（史密森国家动物园）",
+        "https://nationalzoo.si.edu/animals/white-nosed-coati",
+        "动物园/水族馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4140",
+    "aid": "MAM-250",
+    "sys": "遗传",
+    "f": "独居雄性曾被当成另一个物种",
+    "d": "“Coatimundi”在南美瓜拉尼语中意为“独居的浣熊”。这个名字源于早期生物学家把独居的雄性描述为一个单独的物种，因为雄性独居而且体型比雌性大，社会结构差异让人误判。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "White-nosed coati（史密森国家动物园）",
+        "https://nationalzoo.si.edu/animals/white-nosed-coati",
+        "动物园/水族馆"
+      ],
+      [
+        "Coati（圣地亚哥动物园）",
+        "https://animals.sandiegozoo.org/node/544",
+        "动物园/水族馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4141",
+    "aid": "MAM-250",
+    "sys": "运动",
+    "f": "竖起来的平衡尾",
+    "d": "白鼻浣熊头体长约66厘米，尾巴几乎与身体等长，上有黑色环纹；尾巴具一定缠绕能力，用于保持平衡，常竖直举在身体上方。",
+    "h": "半缠绕性长尾",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "White-nosed coati（史密森国家动物园）",
+        "https://nationalzoo.si.edu/node/9902",
+        "动物园/水族馆"
+      ],
+      [
+        "White-nosed coati（史密森国家动物园）",
+        "https://nationalzoo.si.edu/animals/white-nosed-coati",
+        "动物园/水族馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4142",
+    "aid": "MAM-250",
+    "sys": "繁殖",
+    "f": "四个月断奶，十五个月长成",
+    "d": "白鼻浣熊幼崽4个月断奶，15个月长到成年大小；雄性长到两岁前都可以留在雌性的群中。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "White-nosed coati（史密森国家动物园）",
+        "https://nationalzoo.si.edu/animals/white-nosed-coati",
+        "动物园/水族馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4143",
+    "aid": "AVE-130",
+    "sys": "运动",
+    "f": "擅跑的杜鹃",
+    "d": "走鹃属于杜鹃科，却以奔跑见长；美国国家野生动物联合会称其速度可超过每小时约40千米。康奈尔鸟类学实验室指出，真实的郊狼最高时速可达约69千米，是走鹃的两倍多。",
+    "h": "长腿",
+    "m": "开阔荒漠中追捕猎物",
+    "w": "地面上的短跑者",
+    "src": [
+      [
+        "Greater Roadrunner（美国国家野生动物联合会）",
+        "https://nwf.org/Educational-Resources/Wildlife-Guide/Birds/Greater-Roadrunner",
+        "媒体"
+      ],
+      [
+        "Greater Roadrunner（康奈尔鸟类学实验室）",
+        "https://allaboutbirds.org/guide/Greater_Roadrunner/overview",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4144",
+    "aid": "AVE-130",
+    "sys": "代谢",
+    "f": "像海鸟一样从眼前“排盐”",
+    "d": "和海鸟一样，走鹃通过每只眼睛前方的腺体分泌高浓度盐溶液，这比经肾脏和泌尿道排盐更省水。",
+    "h": "眼前盐腺",
+    "m": "荒漠缺水",
+    "w": "资料不详",
+    "src": [
+      [
+        "Greater Roadrunner（康奈尔鸟类学实验室）",
+        "https://allaboutbirds.org/guide/Greater_Roadrunner/overview",
+        "大学"
+      ],
+      [
+        "Geococcyx californianus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Geococcyx_californianus/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4145",
+    "aid": "AVE-130",
+    "sys": "代谢",
+    "f": "夜里降温，早上晒背",
+    "d": "走鹃夜间会进入低体温状态以节省能量；早晨或凉爽天气时，它会调整肩羽，让背部裸区的黑色皮肤吸收阳光为身体加温。阿肯色州的观察记录到它在气温-3.3°C的夜晚过后晒太阳，研究者认为这种“夜间低体温+晨间日光浴”的能力可能有助于解释它向东扩展分布。",
+    "h": "背部裸区黑色皮肤",
+    "m": "荒漠昼夜温差大",
+    "w": "太阳能“充电”",
+    "src": [
+      [
+        "Geococcyx californianus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Geococcyx_californianus/",
+        "大学"
+      ],
+      [
+        "Roadrunners sun-bathing after cold nights in Arkansas（研究简报）",
+        "https://core.ac.uk/download/154943005.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4146",
+    "aid": "AVE-130",
+    "sys": "生存",
+    "f": "吃蜥蜴、老鼠，也吃鸟",
+    "d": "走鹃既是捕食者也是猎物：它吃蜥蜴、小鼠、其他鸟类等多种小型脊椎动物以及昆虫和其他无脊椎动物。路边常有晒太阳的蜥蜴、蛇和被种子吸引来的老鼠和鸟，是它的好猎场。环志记录中最长寿的走鹃至少7岁。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Geococcyx californianus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Geococcyx_californianus/",
+        "大学"
+      ],
+      [
+        "Greater Roadrunner（康奈尔鸟类学实验室）",
+        "https://allaboutbirds.org/guide/Greater_Roadrunner/overview",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4147",
+    "aid": "REP-130",
+    "sys": "代谢",
+    "f": "膀胱就是“水箱”",
+    "d": "沙漠地鼠龟能在膀胱中储存相当于体重约40%的水，需要时再吸收利用。它前肢像铲子，长着结实的长爪便于挖掘，四肢上的大锥形鳞片既能防刮伤，也有助于保水。",
+    "h": "储水膀胱",
+    "m": "荒漠降雨稀少",
+    "w": "随身“水箱”",
+    "src": [
+      [
+        "Desert Tortoise（圣地亚哥动物园）",
+        "https://animals.sandiegozoo.org/node/116",
+        "动物园/水族馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4148",
+    "aid": "REP-130",
+    "sys": "生存",
+    "f": "一生95%的时间待在洞里",
+    "d": "沙漠地鼠龟一生约95%的时间待在洞穴中。长期干旱时，它躲进洞里降低代谢和失水，几乎不吃东西；成年个体失水极慢，可以一年以上不接触自由水，熬过荒年后，在雨水和植物充足的年份生长繁殖。加州大学河滨分校称它更像是“荒漠回避者”。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Desert Tortoise（莫哈韦国家保护区）",
+        "https://www.nps.gov/moja/learn/nature/desert-tortoise.htm",
+        "政府机构"
+      ],
+      [
+        "Masters of desert survival: tortoises（加州大学河滨分校）",
+        "https://palmdesert.ucr.edu/calnatblog/2024/06/03/masters-desert-survival-unique-lives-tortoises",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4149",
+    "aid": "REP-130",
+    "sys": "生存",
+    "f": "会挖坑接雨水",
+    "d": "1980年发表的研究记录了莫哈韦沙漠的沙漠地鼠龟饮水以及修筑集水坑的行为。",
+    "h": "资料不详",
+    "m": "雨水来得少而急",
+    "w": "资料不详",
+    "src": [
+      [
+        "Drinking and construction of water catchments by the desert tortoise（美国地质调查局）",
+        "https://www.usgs.gov/publications/drinking-and-construction-water-catchments-desert-tortoise-gopherus-agassizii-mojave",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4150",
+    "aid": "REP-130",
+    "sys": "生存",
+    "f": "洞穴扎堆分布",
+    "d": "研究者在莫哈韦沙漠中南部两个9平方千米的样地里沿624千米样线精确测绘，发现了98只沙漠地鼠龟和1463个洞穴。多种空间分析方法都证实，洞穴在多个尺度上呈聚集分布，地鼠龟与洞穴的位置显著正相关，因此洞穴可用于推断相对密度。该物种于1990年被列为美国联邦受威胁物种。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Spatial organization of desert tortoises and their burrows（美国地质调查局）",
+        "https://www.usgs.gov/publications/spatial-organization-desert-tortoises-and-their-burrows-a-landscape-scale",
+        "政府机构"
+      ],
+      [
+        "Desert Tortoise（莫哈韦国家保护区，完整版）",
+        "https://www.nps.gov/moja/learn/nature/desert-tortoise.htm?fullweb=1",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4151",
+    "aid": "FIS-128",
+    "sys": "繁殖",
+    "f": "胎生的小鱼",
+    "d": "吉拉鳉是花鳉科的小型胎生鱼，体长通常不到5厘米。Encyclopedia.com 称，它的孕期为24–28天，繁殖期雄鱼会变成乌黑色，鳍变成亮黄色，沿体侧中线出现金色光泽。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Conservation genetics of the Sonoran topminnow（PMC 2013）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3552399",
+        "论文"
+      ],
+      [
+        "Gila Topminnow（Encyclopedia.com）",
+        "https://encyclopedia.com/environment/science-magazines/gila-topminnow-yaqui-topminnow",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4152",
+    "aid": "FIS-128",
+    "sys": "生存",
+    "f": "被外来食蚊鱼逼到墙角",
+    "d": "外来的西部食蚊鱼对吉拉鳉影响巨大。在圣克鲁斯河流域，红岩峡谷和夏普泉的两个天然吉拉鳉种群已经消失；干旱和气候变化可能加剧了食蚊鱼的影响，加速了它们的衰退。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Gila topminnow interactions with western mosquitofish（美国林务局）",
+        "https://research.fs.usda.gov/download/treesearch/44448.pdf",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4153",
+    "aid": "FIS-128",
+    "sys": "遗传",
+    "f": "两种几乎一模一样的鱼",
+    "d": "吉拉鳉和亚基鳉都是联邦濒危的索诺拉鳉类，外形几乎完全相同，分布互不重叠：吉拉鳉在吉拉河流域，亚基鳉在亚基河流域。研究者对它们进行了二十多年的经验和实验研究，以指导保护遗传管理。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Conservation genetics of the Sonoran topminnow（PMC 2013）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3552399",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4154",
+    "aid": "FIS-128",
+    "sys": "遗传",
+    "f": "野生种群里发现了别的鱼的线粒体",
+    "d": "美国垦务局资助的遗传研究分析了亚利桑那吉拉鳉的避难、重建和自然种群，还在圣克鲁斯河的三个野生种群中发现了另一种花鳉——源头花鳉的线粒体DNA单倍型，其中两个靠近美墨边境。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Genetic characterization of Gila Topminnow populations（美国垦务局 2022）",
+        "https://www.usbr.gov/lc/phoenix/biology/azfish/pdf/DX1803_final_report_2022.pdf",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4155",
+    "aid": "AMP-128",
+    "sys": "皮肤与体色",
+    "f": "和岩石一个颜色",
+    "d": "加州拟蝗蛙体长约2.5–5厘米，皮肤粗糙，呈灰色或褐色并带深色斑块，与栖息环境的颜色相配；与下加州雨蛙不同，它没有深色的眼纹。",
+    "h": "资料不详",
+    "m": "多巨石的溪流环境",
+    "w": "资料不详",
+    "src": [
+      [
+        "California Treefrog（圣莫尼卡山国家休闲区）",
+        "https://home.nps.gov/samo/learn/nature/californiatreefrog.htm",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4156",
+    "aid": "AMP-128",
+    "sys": "生存",
+    "f": "白天躲在阴凉的石缝里",
+    "d": "春夏白天，加州拟蝗蛙常在水池边岩石和巨石的阴凉缝隙中躲避；成年蛙很少待在水里，只在繁殖或躲避捕食者时入水，之后很快回到陆地上。",
+    "h": "资料不详",
+    "m": "避免失水和过热，为推测",
+    "w": "资料不详",
+    "src": [
+      [
+        "Pseudacris cadaverina（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Pseudacris_cadaverina",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4157",
+    "aid": "AMP-128",
+    "sys": "繁殖",
+    "f": "黏在水下落叶上的卵",
+    "d": "加州拟蝗蛙的卵具有黏性，能附着在静水或缓流水池中被巨石和岩石包围的水下落叶和碎屑上。繁殖季它们常坐在干净的多石冲沟中平静的水池边。",
+    "h": "黏性卵",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Pseudacris cadaverina（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Pseudacris_cadaverina",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4158",
+    "aid": "AMP-128",
+    "sys": "生存",
+    "f": "断层造出的荒漠水源",
+    "d": "在约书亚树国家公园，加州拟蝗蛙分布有限，与其他种群隔离，被列为特别管理关注物种；它们只生活在公园北缘平托断层形成的多岩永久水源中。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Amphibians（约书亚树国家公园）",
+        "https://www.nps.gov/jotr/learn/nature/amphibians.htm",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4159",
+    "aid": "INS-130",
+    "sys": "生存",
+    "f": "在山里抱团过冬",
+    "d": "会聚长足瓢虫的成虫会在加州内华达山脉形成巨大的越冬聚集群，滞育中的成虫可在群中停留长达10个月。在美国西部，成虫通常迁往山谷或山麓，从5月到次年2月在远离食物的地方以大群形式休眠。这种行为让人能从内华达山脉大量采集瓢虫出售。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Simulated winter to summer transition in diapausing Hippodamia convergens（Physiol. Entomol. 1989）",
+        "https://www.zin.ru/ANIMALIA/COLEOPTERA/ADDPAGES/Andrey_Ukrainsky_Library/References_files/Bennett89.pdf",
+        "论文"
+      ],
+      [
+        "Convergent Lady Beetle（华盛顿州立大学）",
+        "https://smallgrains.wsu.edu/?p=180302",
+        "大学"
+      ],
+      [
+        "Convergent lady beetle migration and aggregation（加州大学 IPM）",
+        "https://ipm.ucanr.edu/PMG/FIG/neh-f8-2.html",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4160",
+    "aid": "INS-130",
+    "sys": "代谢",
+    "f": "挤得越多越省能",
+    "d": "2022年的研究用呼吸测量比较了1、10、25和50只一组的越冬瓢虫，发现聚集能降低冬季代谢率。",
+    "h": "资料不详",
+    "m": "越冬期间无法进食，节能至关重要",
+    "w": "抱团取“省”",
+    "src": [
+      [
+        "Aggregations reduce winter metabolic rates in Hippodamia convergens（2022，FAO AGRIS）",
+        "https://agris.fao.org/search/en/records/65df460263b8185d9cabeedb",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4161",
+    "aid": "INS-130",
+    "sys": "运动",
+    "f": "飞上山顶交配",
+    "d": "1957年的观察记录显示，7月初成千上万只瓢虫聚集在某座山峰顶上（相邻同样高的山峰却没有），许多在这次迁飞中交配，一两天后群体散开，大多飞回几英里外的草原，约五天后产卵；10月它们又回到山谷形成越冬群。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Entomology above timberline: ladybird beetles on mountain tops（Coleopterists Bull. 1957）",
+        "https://archive.org/download/biostor-282645/biostor-282645.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4162",
+    "aid": "INS-130",
+    "sys": "繁殖",
+    "f": "一只雌虫产几百粒卵",
+    "d": "会聚长足瓢虫鞘翅橙红色，通常有12到13个黑点；雌虫产卵200到500粒，5到7天孵化，卵常以15到30粒一批产在食物附近。它能根据蚜虫数量调整生活史。在美国中西部北部的湖岸也常见秋季和春季的瓢虫聚集，这些个体脂肪多、生殖不活跃、消化道空空。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Convergent lady beetles（华盛顿州立大学 HortSense）",
+        "https://hortsense.cahnrs.wsu.edu/fact-sheet/predatory-beetles-convergent-lady-beetles/",
+        "大学"
+      ],
+      [
+        "Convergent Lady Beetle（华盛顿州立大学）",
+        "https://smallgrains.wsu.edu/?p=180302",
+        "大学"
+      ],
+      [
+        "Lady beetle shore aggregations in the Upper Midwest（Lee 1980）",
+        "https://www.zin.ru/ANIMALIA/COLEOPTERA/ADDPAGES/Andrey_Ukrainsky_Library/References_files/Lee80b.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4163",
+    "aid": "CRU-012",
+    "sys": "生存",
+    "f": "白天躲缝，夜里下潮间带觅食",
+    "d": "西部海蟑螂在高潮时躲在潮间带上部的岩缝里或搁浅的巨藻下，傍晚尤其是低潮时在整个潮间带活动。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Ligia occidentalis（沃拉沃拉大学海洋无脊椎动物）",
+        "https://inverts.wallawalla.edu/Arthropoda/Crustacea/Malacostraca/Eumalacostraca/Peracarida/Isopoda/Oniscoidea/Family_Ligiidae/Ligia_occidentalis.html",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4164",
+    "aid": "CRU-012",
+    "sys": "代谢",
+    "f": "交替干湿来补水",
+    "d": "西部海蟑螂在干燥和潮湿环境之间交替，以补回蒸发损失的水分。海蟑螂属用腹肢呼吸，腹肢需保持湿润，因此它们必须浸水或把尾部伸进水里，让尾肢像毛细虹吸管一样吸水。",
+    "h": "尾肢毛细吸水",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Ligia pallasii（沃拉沃拉大学海洋无脊椎动物）",
+        "https://inverts.wallawalla.edu/Arthropoda/Crustacea/Malacostraca/Eumalacostraca/Peracarida/Isopoda/Oniscoidea/Family_Ligiidae/Ligia_%28Ligia%29_pallasii.html",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4165",
+    "aid": "CRU-012",
+    "sys": "皮肤与体色",
+    "f": "会变色调节冷热",
+    "d": "海蟑螂属能通过色素细胞改变体色，早在1960年就有研究专门记录了西部海蟑螂的色素细胞行为。后续研究讨论了变色、行为选择和活动规律如何共同调节海蟑螂在潮间带的水热平衡。",
+    "h": "色素细胞",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Colour change and hygrothermal balance in Ligia（Oecologia）",
+        "https://link.springer.com/article/10.1007/BF00379108",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4166",
+    "aid": "CRU-012",
+    "sys": "生存",
+    "f": "介于海洋与陆地之间",
+    "d": "海蟑螂属被视为陆生等足类，但尚未完全摆脱对海洋的依赖，常被看作从海洋向陆地过渡的“中间类型”。在加州中部与近亲帕氏海蟑螂分布重叠的地方，两者生态分隔：帕氏海蟑螂偏好海崖，西部海蟑螂偏好岩石海滩。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "活着的“登陆过渡”样本",
+    "src": [
+      [
+        "Ligia: intermediate in the transition from sea to land（俄勒冈大学）",
+        "https://scholarsbank.uoregon.edu/server/api/core/bitstreams/2b9add0a-4acf-4ee7-a491-7e34dbb40525/content",
+        "大学"
+      ],
+      [
+        "Ligia pallasii（沃拉沃拉大学海洋无脊椎动物）",
+        "https://inverts.wallawalla.edu/Arthropoda/Crustacea/Malacostraca/Eumalacostraca/Peracarida/Isopoda/Oniscoidea/Family_Ligiidae/Ligia_%28Ligia%29_pallasii.html",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
   }
 ]
