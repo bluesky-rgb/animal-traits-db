@@ -599,6 +599,10 @@
         [
           "第135批：新增 8 种（低地条纹马岛猬、马岛獴、鹃三宝鸟、流苏叶尾守宫、波伦副丽鱼、番茄蛙、马达加斯加发声蟑螂、树栖巨球马陆），32 条特点",
           true
+        ],
+        [
+          "第136批：新增 8 种（袋食蚁兽、蜜袋貂、华丽细尾鹩莺、东部长颈龟、澳洲肺鱼、十字蟾、巨古蜓、毛螲蟷），32 条特点",
+          true
         ]
       ]
     },
@@ -672,7 +676,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 262,
+      "target": 264,
       "batch": 1,
       "candidates": [
         [
@@ -1722,6 +1726,14 @@
         [
           "马岛獴",
           "Cryptoprocta ferox"
+        ],
+        [
+          "袋食蚁兽",
+          "Myrmecobius fasciatus"
+        ],
+        [
+          "蜜袋貂",
+          "Tarsipes rostratus"
         ]
       ]
     },
@@ -1730,7 +1742,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 136,
+      "target": 137,
       "batch": 2,
       "candidates": [
         [
@@ -2272,6 +2284,10 @@
         [
           "鹃三宝鸟",
           "Leptosomus discolor"
+        ],
+        [
+          "华丽细尾鹩莺",
+          "Malurus cyaneus"
         ]
       ]
     },
@@ -2280,7 +2296,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 136,
+      "target": 137,
       "batch": 2,
       "candidates": [
         [
@@ -2822,6 +2838,10 @@
         [
           "流苏叶尾守宫（暂译）",
           "Uroplatus fimbriatus"
+        ],
+        [
+          "东部长颈龟",
+          "Chelodina longicollis"
         ]
       ]
     },
@@ -2835,7 +2855,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 134,
+      "target": 135,
       "batch": 3,
       "candidates": [
         [
@@ -3373,6 +3393,10 @@
         [
           "波伦副丽鱼（暂译）",
           "Paratilapia polleni"
+        ],
+        [
+          "澳洲肺鱼",
+          "Neoceratodus forsteri"
         ]
       ]
     },
@@ -3381,7 +3405,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 133,
+      "target": 134,
       "batch": 3,
       "candidates": [
         [
@@ -3915,6 +3939,10 @@
         [
           "番茄蛙",
           "Dyscophus antongilii"
+        ],
+        [
+          "十字蟾（暂译）",
+          "Notaden bennettii"
         ]
       ]
     },
@@ -3923,7 +3951,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 136,
+      "target": 137,
       "batch": 4,
       "candidates": [
         [
@@ -4469,6 +4497,10 @@
         [
           "马达加斯加发声蟑螂",
           "Gromphadorhina portentosa"
+        ],
+        [
+          "巨古蜓（暂译）",
+          "Petalura gigantea"
         ]
       ]
     },
@@ -4626,7 +4658,7 @@
         "多足水螅纲（暂译）",
         "游线虫纲（暂译）"
       ],
-      "target": 135,
+      "target": 136,
       "batch": 5,
       "candidates": [
         [
@@ -5164,6 +5196,10 @@
         [
           "树栖巨球马陆（暂译）",
           "Zoosphaerium arborealis"
+        ],
+        [
+          "毛螲蟷（暂译）",
+          "Gaius villosus"
         ]
       ]
     }

@@ -109198,5 +109198,765 @@
     "st": "已核实",
     "note": "",
     "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4359",
+    "aid": "MAM-263",
+    "sys": "代谢",
+    "f": "只在白天活动的有袋类",
+    "d": "袋食蚁兽在有袋类中独一无二：完全昼行、只吃白蚁、半穴居。圈养研究显示它平均每天只有21.2%的时间活动，夏季活动时间更长；夏天中午至傍晚会有一段不活动期，冬天则集中在上午到下午活动。",
+    "h": "资料不详",
+    "m": "白蚁在温暖的白天最活跃",
+    "w": "资料不详",
+    "src": [
+      [
+        "Metabolic physiology of the numbat（J. Comp. Physiol. B 2002）",
+        "https://link.springer.com/doi/10.1007/s00360-002-0294-8",
+        "论文"
+      ],
+      [
+        "Influence of season and weather on activity patterns of the numbat（Aust. J. Zool. 2004）",
+        "https://connectsci.au/zo/article/52/5/475/43677/Influence-of-season-and-weather-on-activity",
+        "论文"
+      ],
+      [
+        "Numbat fauna profile（西澳大利亚生物多样性、保护与景点部）",
+        "https://library.dbca.wa.gov.au/FullTextFiles/925283.pdf",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4360",
+    "aid": "MAM-263",
+    "sys": "代谢",
+    "f": "低能量食谱下的省电策略",
+    "d": "白蚁是低能量食物。《宇宙》杂志的科普文章称，袋食蚁兽每天要吃约2万只白蚁，并靠皮毛保温、睡在隔热的巢里以及进入蛰伏来节省能量。研究者还专门测定了它对白蚁的消化率，以研究这种单一食谱如何决定它的水分平衡。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Numbat: iconic sun-seeker termite eater（Cosmos）",
+        "https://cosmosmagazine.com/nature/numbat-iconic-sun-seeker-termite-eater",
+        "媒体"
+      ],
+      [
+        "Termite digestibility and water economy index of numbats（西澳大学，CORE）",
+        "https://core.ac.uk/download/195659321.pdf",
+        "论文"
+      ]
+    ],
+    "st": "待核实",
+    "note": "每日白蚁数量与蛰伏省能目前来自科普媒体。",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4361",
+    "aid": "MAM-263",
+    "sys": "生存",
+    "f": "住在空心原木里",
+    "d": "袋食蚁兽以空心原木（有时是树洞）和地洞为避难所和巢穴，也会自己挖洞筑巢睡觉。它直到天亮很久后才出窝，并在黄昏前回到某个巢中。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Numbat fauna profile（西澳大利亚生物多样性、保护与景点部）",
+        "https://library.dbca.wa.gov.au/FullTextFiles/925283.pdf",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4362",
+    "aid": "MAM-263",
+    "sys": "生存",
+    "f": "晒太阳也会过热",
+    "d": "《宇宙》杂志报道，研究者在西澳德赖安德拉林地用热成像发现，天热时袋食蚁兽在直射阳光下只能活动约10分钟就会过热；研究强调遮荫是它栖息地的关键资源。",
+    "h": "资料不详",
+    "m": "气候变暖",
+    "w": "资料不详",
+    "src": [
+      [
+        "As the climate warms, endangered numbats are feeling the heat（Cosmos）",
+        "https://cosmosmagazine.com/nature/animals/as-the-climate-warms-endangered-numbats-are-feeling-the-heat",
+        "媒体"
+      ]
+    ],
+    "st": "待核实",
+    "note": "目前仅见于媒体对研究的报道。",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4363",
+    "aid": "MAM-264",
+    "sys": "代谢",
+    "f": "只喝花蜜吃花粉的有袋类",
+    "d": "蜜袋貂只吃本地开花植物的花蜜和花粉，所需水分全部来自食物；对一种不会飞的哺乳动物来说，这样的食性非常罕见。它舔进花朵内部，用带刷毛的舌头沾取花粉。",
+    "h": "刷状舌尖",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Honey Possum（西澳大利亚博物馆）",
+        "https://museum.wa.gov.au/catalogues/node/469072",
+        "博物馆"
+      ],
+      [
+        "Features of the honey possum（西澳大学）",
+        "https://www.uwa.edu.au/study/-/media/faculties/science/docs/features-of-the-honey-possum_w.docx",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4364",
+    "aid": "MAM-264",
+    "sys": "代谢",
+    "f": "代谢旺盛的小家伙",
+    "d": "蜜袋貂每天的能量消耗为25到30千焦，属于高代谢。它能伸缩的刷状舌与头一样长；除了增大的门齿外，牙齿严重退化。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Tarsipes rostratus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Tarsipes_rostratus",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4365",
+    "aid": "MAM-264",
+    "sys": "繁殖",
+    "f": "哺乳动物中最长的精子",
+    "d": "雄性蜜袋貂的睾丸相对身体非常大，超过体重的4%；它们的精子比任何其他哺乳动物都大。它没有固定的繁殖季，一年可产两窝，繁殖多在开花高峰期。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Tarsipes rostratus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Tarsipes_rostratus",
+        "大学"
+      ],
+      [
+        "Honey Possum（西澳大利亚博物馆）",
+        "https://museum.wa.gov.au/catalogues/node/469072",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4366",
+    "aid": "MAM-264",
+    "sys": "生存",
+    "f": "离不开多样的花",
+    "d": "由于食性高度特化，蜜袋貂只能生活在植物多样性高、全年都有花开的生境中，是许多海岸植物的重要传粉者。它主要在夜间活动，白天睡在草树里甚至旧鸟巢中，也能进入短暂的蛰伏。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Honey Possum（西澳大利亚博物馆）",
+        "https://museum.wa.gov.au/catalogues/node/469072",
+        "博物馆"
+      ],
+      [
+        "Features of the honey possum（西澳大学）",
+        "https://www.uwa.edu.au/study/-/media/faculties/science/docs/features-of-the-honey-possum_w.docx",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4367",
+    "aid": "AVE-137",
+    "sys": "沟通",
+    "f": "在蛋里就学会“口令”",
+    "d": "华丽细尾鹩莺雌鸟孵卵时会发出“孵卵叫声”，教胚胎一个声音口令——一个独特的音符。雏鸟孵出后把它融入乞食叫声，才能讨到食物。这是非人类动物感觉—运动胚胎学习的首个例子。",
+    "h": "资料不详",
+    "m": "杜鹃巢寄生",
+    "w": "资料不详",
+    "src": [
+      [
+        "Prenatal learning in an Australian songbird: habituation and individual discrimination（PMC 2014）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4240978",
+        "论文"
+      ],
+      [
+        "Wrens teach their eggs to sing（Nature 新闻 2012）",
+        "https://www.nature.com/news/wrens-teach-their-eggs-to-sing-1.11779",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4368",
+    "aid": "AVE-137",
+    "sys": "沟通",
+    "f": "一窝一个口令",
+    "d": "研究者分析整个繁殖周期的录音发现，同一个巢中的雏鸟乞食叫声相同，而且是该巢独有的。雌鸟也会把口令教给配偶。教学大约在产卵后10天开始，鹩莺胚胎约有5天时间学习，而杜鹃的胚胎来不及学好。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Wrens teach their eggs to sing（Nature 新闻 2012）",
+        "https://www.nature.com/news/wrens-teach-their-eggs-to-sing-1.11779",
+        "论文"
+      ],
+      [
+        "Fairy-wren babies need password for food（Cell Press）",
+        "https://www.eurekalert.org/news-releases/512698",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4369",
+    "aid": "AVE-137",
+    "sys": "防御",
+    "f": "听到杜鹃就加紧上课",
+    "d": "实验在巢附近播放杜鹃的鸣声后，孵卵的雌鸟会提高孵卵叫声的频率；而雌鸟叫得越频繁，胚胎学到的叫声与之越相似。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Female fairy-wrens increase incubation call rate in response to cuckoo song（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4046367",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4370",
+    "aid": "AVE-137",
+    "sys": "防御",
+    "f": "识破杜鹃雏鸟就弃巢",
+    "d": "据《美国国家地理》报道，2003年的研究发现，华丽细尾鹩莺会放弃40%只剩霍氏金鹃雏鸟的巢，说明它们能识别这些入侵者；口令机制正是它们识别的方法。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Fairy Wrens Teach Secret Passwords to Unborn Chicks（National Geographic）",
+        "https://www.nationalgeographic.com/science/article/fairy-wrens-teach-secret-passwords-to-their-unborn-chicks-to-tell-them-apart-from-cuckoo-impostors",
+        "媒体"
+      ]
+    ],
+    "st": "待核实",
+    "note": "弃巢比例目前来自媒体对早期研究的转述。",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4371",
+    "aid": "REP-137",
+    "sys": "运动",
+    "f": "水龟也爱走陆路",
+    "d": "东部长颈龟虽是淡水龟，却大量利用陆地：除了产卵，还在陆地上夏眠，并在湿地之间迁移。由于往返于多个湿地和夏眠地，它的家域约13.8公顷，移动距离约2.6千米，是活动范围很大的物种。",
+    "h": "资料不详",
+    "m": "临时性湿地会干涸",
+    "w": "资料不详",
+    "src": [
+      [
+        "The terrestrial ecology of Chelodina longicollis（堪培拉大学博士论文）",
+        "https://researchprofiles.canberra.edu.au/en/studentTheses/the-terrestrial-ecology-of-a-freshwater-turtle-chelodina-longicol/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4372",
+    "aid": "REP-137",
+    "sys": "代谢",
+    "f": "走还是睡：精打细算",
+    "d": "用双标水法测量发现，在陆地上迁移的东部长颈龟每天走23–34米，能耗为每千克每天46–99千焦。湿地干涸时，放弃迁移、就地夏眠的龟省下的能量足以支撑最长134天的夏眠。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Energy and Water Flux During Terrestrial Estivation and Overland Movement（堪培拉大学）",
+        "https://researchprofiles.canberra.edu.au/en/publications/energy-and-water-flux-during-terrestrial-estivation-and-overland-/",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4373",
+    "aid": "REP-137",
+    "sys": "防御",
+    "f": "被抓时喷出臭液",
+    "d": "东部长颈龟被拿起或受到打扰时会喷出刺鼻的液体。它的颈部很长，通常约为背甲长度的一半，脚有蹼，既能游泳又能挖掘。",
+    "h": "长颈与蹼足",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Eastern long-necked turtle（北部海滩议会）",
+        "https://www.northernbeaches.nsw.gov.au/environment/native-animals/eastern-long-necked-turtle",
+        "政府机构"
+      ],
+      [
+        "Eastern Snake-necked Turtle（澳大利亚博物馆）",
+        "https://australian.museum/Eastern-Snake-necked-Turtle",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4374",
+    "aid": "REP-137",
+    "sys": "代谢",
+    "f": "冰下过冬",
+    "d": "2024年的研究记录到一只成年雌性东部长颈龟在一条溪流中度过七个月，期间在冰下冬眠后仍被活着重新捕获，这是首次观察到澳大利亚蛇颈龟科物种在冰下冬眠。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Overwintering of Chelodina longicollis under ice（新英格兰大学 2024）",
+        "https://rune.une.edu.au/web/bitstream/1959.11/61918/1/openpublished/OverwinteringBowerNordberg2024JournalArticle.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4375",
+    "aid": "FIS-135",
+    "sys": "遗传",
+    "f": "动物界最大的基因组",
+    "d": "澳洲肺鱼的基因组约430亿个碱基对，是人类基因组的14倍，比此前的纪录保持者美西螈还大约30%。它的基因数量并不比其他脊椎动物多多少，膨大主要来自转座元件，而且这些元件仍然活跃，基因组还在继续扩张。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "The World's Largest Animal Genome（维尔茨堡大学）",
+        "https://www.biologie.uni-wuerzburg.de/en/aktuelles/news-archive/detail/news/the-worlds-largest-animal-genome/",
+        "大学"
+      ],
+      [
+        "Giant lungfish genome（Nature 2021）",
+        "https://link.springer.com/article/10.1038/s41586-021-03198-8",
+        "论文"
+      ],
+      [
+        "Giant lungfish genome（Oxford Nanopore 资源）",
+        "https://nanoporetech.com/resource-centre/giant-lungfish-genome",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4376",
+    "aid": "FIS-135",
+    "sys": "循环",
+    "f": "与人类同源的肺",
+    "d": "肺鱼和陆生脊椎动物一样能用肺呼吸空气，它们的肺与人类的肺同源。基因组显示，与专性呼吸空气有关的基因（如肺表面活性物质）进化加速并发生复制，探测空气中气味的嗅觉受体基因家族也扩张了。",
+    "h": "肺",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Giant lungfish genome（Nature 2021）",
+        "https://link.springer.com/article/10.1038/s41586-021-03198-8",
+        "论文"
+      ],
+      [
+        "Giant lungfish genome elucidates the conquest of land by vertebrates（Nature 2021）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7875771",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4377",
+    "aid": "FIS-135",
+    "sys": "运动",
+    "f": "鳍里藏着“四肢”的影子",
+    "d": "系统基因组分析确认肺鱼是四足动物现存最近的亲戚。澳洲肺鱼鳍中的骨骼排列与人类四肢非常相似，基因组也揭示了叶状鳍中获得类似四肢的基因表达。它的体形、大鳞和桨状鳍等祖先特征，使它比另外两支现存肺鱼更像已灭绝的“原型”肺鱼。",
+    "h": "叶状鳍",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Giant lungfish genome（Oxford Nanopore 资源）",
+        "https://nanoporetech.com/resource-centre/giant-lungfish-genome",
+        "科研机构"
+      ],
+      [
+        "The World's Largest Animal Genome（维尔茨堡大学）",
+        "https://www.biologie.uni-wuerzburg.de/en/aktuelles/news-archive/detail/news/the-worlds-largest-animal-genome/",
+        "大学"
+      ],
+      [
+        "Giant lungfish genome elucidates the conquest of land by vertebrates（Nature 2021）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7875771",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4378",
+    "aid": "FIS-135",
+    "sys": "生存",
+    "f": "活过百岁的“爷爷”",
+    "d": "研究者用专为澳洲肺鱼开发的表观遗传年龄时钟，测定了芝加哥谢德水族馆的“爷爷”：它1933年从澳大利亚送来，在那里生活了84年，2017年去世，死亡时约109岁（±6岁），证实澳洲肺鱼是真正的百岁物种。基因分析还显示它出生于昆士兰伯内特河，正是该种1870年被首次发现的地方。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Tell Us a Story Granddad（Front. Environ. Sci. 2022）",
+        "https://www.frontiersin.org/articles/10.3389/fenvs.2022.931467/full",
+        "论文"
+      ],
+      [
+        "Tell Us a Story Granddad（DOAJ 摘要）",
+        "https://doaj.org/article/4b8e7360f4364fb9aa589e1ef7024f3e",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4379",
+    "aid": "AMP-135",
+    "sys": "防御",
+    "f": "会分泌“青蛙胶水”",
+    "d": "十字蟾受到刺激时会分泌一种渗出物，迅速形成黏性弹性固体——“青蛙胶水”。这是一种以蛋白质为基础的“通吃型”压敏胶，即使在潮湿条件下也能起作用。",
+    "h": "背部皮肤腺体",
+    "m": "资料不详",
+    "w": "天然万能胶",
+    "src": [
+      [
+        "Characterization of a protein-based adhesive elastomer secreted by Notaden bennetti（Biomacromolecules 2005，澳大利亚国立大学）",
+        "https://researchportalplus.anu.edu.au/en/publications/characterization-of-a-protein-based-adhesive-elastomer-secreted-b/",
+        "论文"
+      ],
+      [
+        "Characterization of a protein-based adhesive elastomer（AGRIS）",
+        "https://agris.fao.org/search/en/records/671222907f591113e2a44b3d",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4380",
+    "aid": "AMP-135",
+    "sys": "防御",
+    "f": "胶水有多黏",
+    "d": "测试显示，湿胶的拉伸强度可达约78千帕，干胶的剪切强度约1.7兆帕；在水中的纳米力学测量也记录了它的黏附力、回弹性和弹性模量。湿胶含水量高达85%–90%，内部呈多孔结构。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Characterization of a protein-based adhesive elastomer（AGRIS）",
+        "https://agris.fao.org/search/en/records/671222907f591113e2a44b3d",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4381",
+    "aid": "AMP-135",
+    "sys": "代谢",
+    "f": "胶水几乎全是蛋白质",
+    "d": "干胶几乎不含糖类，主要由蛋白质组成，富含甘氨酸、脯氨酸和谷氨酸/谷氨酰胺，含有一些羟脯氨酸，但不含贻贝胶中常见的多巴。电泳显示其蛋白质分子量跨越13到400千道尔顿，其中最大的蛋白 Nb-1R 也最丰富，似乎是关键的结构成分。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Characterization of a protein-based adhesive elastomer（AGRIS）",
+        "https://agris.fao.org/search/en/records/671222907f591113e2a44b3d",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4382",
+    "aid": "AMP-135",
+    "sys": "防御",
+    "f": "和天鹅绒虫的胶相似",
+    "d": "2013年的研究发现，十字蟾背部的黏性分泌物和天鹅绒虫喷出的捕猎黏液在外观和手感上都很相似：两者都以蛋白质为主（占干重55%–60%），主要蛋白都非常大。研究团队也专门为蟾属的这种黏合剂写过综述章节。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "The adhesive skin exudate of Notaden bennetti frogs has similarities to velvet worm glue（Comp. Biochem. Physiol. B 2013，阿德莱德大学）",
+        "https://digital.library.adelaide.edu.au/items/8223eba5-e108-4e3c-9783-d95ba5b857dd",
+        "论文"
+      ],
+      [
+        "An adhesive secreted by Australian frogs of the Genus Notaden（Biological Adhesives 2006，阿德莱德大学）",
+        "https://digital.library.adelaide.edu.au/items/f974536e-7f55-4053-b5a2-d92fbcac2d53/full",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4383",
+    "aid": "INS-137",
+    "sys": "生存",
+    "f": "幼虫期长达30年",
+    "d": "巨古蜓的幼虫期异常漫长，至少10年，可达30年；而成虫只活一个夏天，10–11月羽化，飞到次年1月下旬。成虫飞行能力很差，不会轻易扩散。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Giant dragonfly - endangered species listing（新南威尔士州科学委员会）",
+        "https://www.environment.nsw.gov.au/Topics/Animals-and-plants/Threatened-species/NSW-Threatened-Species-Scientific-Committee/Determinations/Final-determinations/1996-1999/Giant-Dragonfly-Petalura-gigantea-endangered-species-listing",
+        "政府机构"
+      ],
+      [
+        "South-eastern Petaltail（澳大利亚博物馆，Google Arts & Culture）",
+        "https://artsandculture.google.com/asset/XgEa66IkAlXqqw",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4384",
+    "aid": "INS-137",
+    "sys": "运动",
+    "f": "不会游泳的蜻蜓幼虫",
+    "d": "与其他蜻蜓不同，巨古蜓幼虫似乎不会游泳，过着陆生生活。它们住在沼泽下长期使用、分成多个室的长洞穴里，在夜间或下雨时从陆地上的洞口出来，捕食昆虫和其他节肢动物。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Giant dragonfly - endangered species listing（新南威尔士州科学委员会）",
+        "https://www.environment.nsw.gov.au/Topics/Animals-and-plants/Threatened-species/NSW-Threatened-Species-Scientific-Committee/Determinations/Final-determinations/1996-1999/Giant-Dragonfly-Petalura-gigantea-endangered-species-listing",
+        "政府机构"
+      ],
+      [
+        "Giant dragonfly - endangered species listing（新南威尔士州科学委员会）",
+        "https://www.environment.nsw.gov.au/topics/animals-and-plants/threatened-species/nsw-threatened-species-scientific-committee/determinations/final-determinations/1996-1999/giant-dragonfly-petalura-gigantea-endangered-species-listing",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4385",
+    "aid": "INS-137",
+    "sys": "生存",
+    "f": "离不开地下水",
+    "d": "古蜓科多数种类的幼虫穴居，这在蜻蜓目中独一无二；每条洞穴在漫长的幼虫期里只住一只幼虫。2014年的研究发现，巨古蜓是专性依赖地下水、生活在泥炭沼泽中的物种，洞穴维护良好，有时结构复杂。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Larval burrow morphology and groundwater dependence in Petalura gigantea（Int. J. Odonatol. 2014）",
+        "https://worlddragonfly.org/?p=7758",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4386",
+    "aid": "INS-137",
+    "sys": "生存",
+    "f": "侏罗纪就有的古老家族",
+    "d": "巨古蜓是澳大利亚第三大的蜻蜓，翅展可超过12.5厘米，是古蜓科少数现存成员之一。澳大利亚博物馆指出，约1.9亿年前的侏罗纪，这个科的巨型蜻蜓就生活在沼泽中；如今现存10种，形态和习性几乎没变，其中5种在澳大利亚。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "活化石蜻蜓",
+    "src": [
+      [
+        "Giant Dragonfly profile（新南威尔士州 BioNet）",
+        "https://threatenedspecies.bionet.nsw.gov.au/profile.aspx?id=10600",
+        "政府机构"
+      ],
+      [
+        "Giant dragonfly - endangered species listing（新南威尔士州科学委员会）",
+        "https://www.environment.nsw.gov.au/topics/animals-and-plants/threatened-species/nsw-threatened-species-scientific-committee/determinations/final-determinations/1996-1999/giant-dragonfly-petalura-gigantea-endangered-species-listing",
+        "政府机构"
+      ],
+      [
+        "South-eastern Petaltail（澳大利亚博物馆，Google Arts & Culture）",
+        "https://artsandculture.google.com/asset/XgEa66IkAlXqqw",
+        "博物馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4387",
+    "aid": "ARA-016",
+    "sys": "生存",
+    "f": "活了43年的“16号”",
+    "d": "已知最长寿的蜘蛛是一只名为“16号”的雌性毛螲蟷，生活在西澳塔明附近的北邦古拉保护区。蛛形学家芭芭拉·约克·梅因于1974年3月首次记录到它，最后一次见到它活着约在2016年4月，因此它至少活了43年，比此前纪录（墨西哥一只26–28岁的捕鸟蛛）多出至少15年。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Oldest spider ever（吉尼斯世界纪录）",
+        "https://www.guinnessworldrecords.com/world-records/70987-oldest-spider",
+        "媒体"
+      ],
+      [
+        "World's 'oldest' spider discovered in Australian outback（科廷大学）",
+        "https://www.curtin.edu.au/news/media-release/worlds-oldest-spider-discovered-australian-outback/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4388",
+    "aid": "ARA-016",
+    "sys": "生存",
+    "f": "一生不离开一个洞",
+    "d": "雌性毛螲蟷是“宅女”，一辈子都不离开自己的洞穴。成年后如果洞穴受损，它很难重建或搬家，因此必须保护和维护好洞穴。这项研究最初正是为了解这类蜘蛛的定居习性和低代谢而开始的。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "World's 'oldest' spider discovered in Australian outback（科廷大学）",
+        "https://www.curtin.edu.au/news/media-release/worlds-oldest-spider-discovered-australian-outback/",
+        "大学"
+      ],
+      [
+        "World's Oldest Known Spider Dies at 43（National Geographic）",
+        "https://www.nationalgeographic.com/news/2018/04/worlds-oldest-spider-dies-trapdoor-spider-australia-43-animals-spd/",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4389",
+    "aid": "ARA-016",
+    "sys": "代谢",
+    "f": "伏击洞口的猎手",
+    "d": "《美国国家地理》报道，螲蟷类巧妙伪装洞口的活板门，并布下“绊线”，一旦有昆虫触动，就猛然跃出把猎物拖进洞里。",
+    "h": "活板门与绊线",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "World's oldest spider dies（National Geographic）",
+        "https://www.nationalgeographic.com/animals/article/worlds-oldest-spider-dies-trapdoor-spider-australia-43-animals-spd?loggedin=true",
+        "媒体"
+      ]
+    ],
+    "st": "待核实",
+    "note": "捕食方式目前来自媒体对螲蟷类的一般描述。",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4390",
+    "aid": "ARA-016",
+    "sys": "生存",
+    "f": "死于寄生蜂而非衰老",
+    "d": "吉尼斯世界纪录称，2016年10月31日研究者发现“16号”洞口的盖子有被寄生蜂刺穿的痕迹，推测它死于寄生蜂，而不是老死。研究者认为，这种蜘蛛代表了在古老地貌中生存的一种生活方式，后续研究将评估气候变化和森林砍伐对它的影响。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Oldest spider ever（吉尼斯世界纪录）",
+        "https://www.guinnessworldrecords.com/world-records/70987-oldest-spider",
+        "媒体"
+      ],
+      [
+        "World's 'oldest' spider discovered in Australian outback（科廷大学）",
+        "https://www.curtin.edu.au/news/media-release/worlds-oldest-spider-discovered-australian-outback/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
   }
 ]

@@ -31074,5 +31074,225 @@
       ]
     ],
     "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-263",
+    "cn": "袋食蚁兽",
+    "alias": "",
+    "en": "Numbat",
+    "sci": "Myrmecobius fasciatus",
+    "cls": "哺乳纲",
+    "ord": "袋鼬目",
+    "fam": "袋食蚁兽科",
+    "range": "澳大利亚；野生种群现仅存于西部少数地点（如德赖安德拉林地、珀鲁普自然保护区）",
+    "env": "林地和高大密灌丛，需要土中白蚁丰富、有中空原木和树枝作庇护",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "只吃白蚁",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Numbat fauna profile（西澳大利亚生物多样性、保护与景点部）",
+        "https://library.dbca.wa.gov.au/FullTextFiles/925283.pdf"
+      ],
+      [
+        "Metabolic physiology of the numbat（J. Comp. Physiol. B 2002）",
+        "https://link.springer.com/doi/10.1007/s00360-002-0294-8"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-264",
+    "cn": "蜜袋貂",
+    "alias": "",
+    "en": "Honey possum",
+    "sci": "Tarsipes rostratus",
+    "cls": "哺乳纲",
+    "ord": "双门齿目",
+    "fam": "蜜袋貂科",
+    "range": "仅见于西澳大利亚西南部",
+    "env": "沙质海岸石南灌丛和班克木林地，需要全年有花",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "只吃花蜜和花粉",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Honey Possum（西澳大利亚博物馆）",
+        "https://museum.wa.gov.au/catalogues/node/469072"
+      ],
+      [
+        "Tarsipes rostratus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Tarsipes_rostratus"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AVE-137",
+    "cn": "华丽细尾鹩莺",
+    "alias": "",
+    "en": "Superb fairy-wren",
+    "sci": "Malurus cyaneus",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "细尾鹩莺科",
+    "range": "澳大利亚",
+    "env": "资料不详",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Prenatal learning in an Australian songbird（PMC 2014）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4240978"
+      ],
+      [
+        "Wrens teach their eggs to sing（Nature 新闻 2012）",
+        "https://www.nature.com/news/wrens-teach-their-eggs-to-sing-1.11779"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "REP-137",
+    "cn": "东部长颈龟",
+    "alias": "",
+    "en": "Eastern long-necked turtle",
+    "sci": "Chelodina longicollis",
+    "cls": "爬行纲",
+    "ord": "龟鳖目",
+    "fam": "蛇颈龟科",
+    "range": "澳大利亚东部：昆士兰、新南威尔士、维多利亚和南澳东南部",
+    "env": "永久性和临时性淡水湿地，也大量利用陆地",
+    "size": "颈长约为背甲的一半",
+    "life": "资料不详",
+    "diet": "水生无脊椎动物、蝌蚪和小鱼",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Eastern Snake-necked Turtle（澳大利亚博物馆）",
+        "https://australian.museum/Eastern-Snake-necked-Turtle"
+      ],
+      [
+        "The terrestrial ecology of Chelodina longicollis（堪培拉大学博士论文）",
+        "https://researchprofiles.canberra.edu.au/en/studentTheses/the-terrestrial-ecology-of-a-freshwater-turtle-chelodina-longicol/"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "FIS-135",
+    "cn": "澳洲肺鱼",
+    "alias": "",
+    "en": "Australian lungfish",
+    "sci": "Neoceratodus forsteri",
+    "cls": "肺鱼纲",
+    "ord": "角齿鱼目",
+    "fam": "角齿鱼科",
+    "range": "澳大利亚（如昆士兰伯内特河）",
+    "env": "缓流河流和静水",
+    "size": "资料不详",
+    "life": "可超过100岁",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Giant lungfish genome elucidates the conquest of land by vertebrates（Nature 2021）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7875771"
+      ],
+      [
+        "Tell Us a Story Granddad: Age and Origin of an Iconic Australian Lungfish（Front. Environ. Sci. 2022）",
+        "https://www.frontiersin.org/articles/10.3389/fenvs.2022.931467/full"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AMP-135",
+    "cn": "十字蟾（暂译）",
+    "alias": "",
+    "en": "Crucifix toad",
+    "sci": "Notaden bennettii",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "Limnodynastidae（中文科名资料不详）",
+    "range": "澳大利亚",
+    "env": "资料不详",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Characterization of a protein-based adhesive elastomer secreted by Notaden bennetti（Biomacromolecules 2005，澳大利亚国立大学）",
+        "https://researchportalplus.anu.edu.au/en/publications/characterization-of-a-protein-based-adhesive-elastomer-secreted-b/"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "INS-137",
+    "cn": "巨古蜓（暂译）",
+    "alias": "",
+    "en": "Giant dragonfly",
+    "sci": "Petalura gigantea",
+    "cls": "昆虫纲",
+    "ord": "蜻蜓目",
+    "fam": "Petaluridae（中文科名资料不详）",
+    "range": "新南威尔士州东海岸，从维多利亚州边界到新州北部",
+    "env": "永久性沼泽和泥炭湿地",
+    "size": "雄性腹长65–75毫米、翅展110–120毫米；雌性腹长90–100毫米、翅展120–130毫米",
+    "life": "幼虫期至少10年，可达30年；成虫只活一个夏天",
+    "diet": "昆虫和其他节肢动物",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Giant dragonfly - endangered species listing（新南威尔士州科学委员会）",
+        "https://www.environment.nsw.gov.au/Topics/Animals-and-plants/Threatened-species/NSW-Threatened-Species-Scientific-Committee/Determinations/Final-determinations/1996-1999/Giant-Dragonfly-Petalura-gigantea-endangered-species-listing"
+      ],
+      [
+        "Giant Dragonfly profile（新南威尔士州 BioNet）",
+        "https://threatenedspecies.bionet.nsw.gov.au/profile.aspx?id=10600"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "ARA-016",
+    "cn": "毛螲蟷（暂译）",
+    "alias": "",
+    "en": "Trapdoor spider",
+    "sci": "Gaius villosus",
+    "cls": "蛛形纲",
+    "ord": "蜘蛛目",
+    "fam": "Idiopidae（中文科名资料不详）",
+    "range": "澳大利亚西南部特有（如塔明附近的北邦古拉保护区）",
+    "env": "原生灌木林地下洞穴",
+    "size": "资料不详",
+    "life": "已知最长寿个体至少43年",
+    "diet": "落到洞口附近的昆虫",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Oldest spider ever（吉尼斯世界纪录）",
+        "https://www.guinnessworldrecords.com/world-records/70987-oldest-spider"
+      ],
+      [
+        "World's 'oldest' spider discovered in Australian outback（科廷大学）",
+        "https://www.curtin.edu.au/news/media-release/worlds-oldest-spider-discovered-australian-outback/"
+      ]
+    ],
+    "upd": "2026-12-23"
   }
 ]
