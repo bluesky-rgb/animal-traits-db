@@ -639,6 +639,10 @@
         [
           "第145批：新增 8 种（安第斯与南美南部：小羊驼、智鲁负鼠、巨蜂鸟、贝氏树蜥、阿斯科坦山鳉、智利盔头蛙、格氏智利锹甲、普拉塔南美蟹），32 条特点",
           true
+        ],
+        [
+          "第146批：新增 8 种（中美洲与加勒比：中美貘、古巴硬毛鼠、吸蜜蜂鸟、巴哈马岩鬣蜥、食蚊鱼、科奎蛙、牙买加叩头虫、女王凤凰螺），32 条特点",
+          true
         ]
       ]
     },
@@ -712,7 +716,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 282,
+      "target": 284,
       "batch": 1,
       "candidates": [
         [
@@ -1842,6 +1846,14 @@
         [
           "智鲁负鼠",
           "Dromiciops gliroides"
+        ],
+        [
+          "中美貘",
+          "Tapirus bairdii"
+        ],
+        [
+          "古巴硬毛鼠",
+          "Capromys pilorides"
         ]
       ]
     },
@@ -1850,7 +1862,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 146,
+      "target": 147,
       "batch": 2,
       "candidates": [
         [
@@ -2432,6 +2444,10 @@
         [
           "巨蜂鸟",
           "Patagona gigas"
+        ],
+        [
+          "吸蜜蜂鸟",
+          "Mellisuga helenae"
         ]
       ]
     },
@@ -2440,7 +2456,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 146,
+      "target": 147,
       "batch": 2,
       "candidates": [
         [
@@ -3022,6 +3038,10 @@
         [
           "贝氏树蜥（暂译）",
           "Liolaemus bellii"
+        ],
+        [
+          "巴哈马岩鬣蜥（暂译）",
+          "Cyclura cychlura"
         ]
       ]
     },
@@ -3035,7 +3055,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 144,
+      "target": 145,
       "batch": 3,
       "candidates": [
         [
@@ -3613,6 +3633,10 @@
         [
           "阿斯科坦山鳉（暂译）",
           "Orestias ascotanensis"
+        ],
+        [
+          "食蚊鱼",
+          "Gambusia affinis"
         ]
       ]
     },
@@ -3621,7 +3645,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 143,
+      "target": 144,
       "batch": 3,
       "candidates": [
         [
@@ -4195,6 +4219,10 @@
         [
           "智利盔头蛙（暂译）",
           "Calyptocephalella gayi"
+        ],
+        [
+          "科奎蛙",
+          "Eleutherodactylus coqui"
         ]
       ]
     },
@@ -4203,7 +4231,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 146,
+      "target": 147,
       "batch": 4,
       "candidates": [
         [
@@ -4789,6 +4817,10 @@
         [
           "格氏智利锹甲（暂译）",
           "Chiasognathus grantii"
+        ],
+        [
+          "牙买加叩头虫（暂译）",
+          "Pyrophorus plagiophthalamus"
         ]
       ]
     },
@@ -4946,7 +4978,7 @@
         "多足水螅纲（暂译）",
         "游线虫纲（暂译）"
       ],
-      "target": 145,
+      "target": 146,
       "batch": 5,
       "candidates": [
         [
@@ -5524,6 +5556,10 @@
         [
           "普拉塔南美蟹（暂译）",
           "Aegla platensis"
+        ],
+        [
+          "女王凤凰螺",
+          "Aliger gigas"
         ]
       ]
     }

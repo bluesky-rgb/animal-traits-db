@@ -116773,5 +116773,745 @@
     "st": "已核实",
     "note": "",
     "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4679",
+    "aid": "MAM-283",
+    "sys": "生存",
+    "f": "百天才拍到一次",
+    "d": "在墨西哥南部的埃尔特里温福生物圈保护区，研究者用红外相机估计中美貘的相对丰度为每100个相机日1.3次，密度约每平方千米0.12只，并首次用随机相遇模型在无需识别个体的情况下估算密度。这里是该物种在墨西哥南部最后的据点之一。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Density, abundance and activity patterns of the endangered Tapirus bairdii（Trop. Conserv. Sci. 2014）",
+        "https://complete.bioone.org/journals/tropical-conservation-science/volume-7/issue-1/194008291400700102/Density-abundance-and-activity-patterns-of-the-endangered-Tapirus-Bairdii/10.1177/194008291400700102.full",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4680",
+    "aid": "MAM-283",
+    "sys": "运动",
+    "f": "四年追踪一只貘",
+    "d": "2011年5月至2015年9月，研究者在墨西哥卡拉克穆尔生物圈保护区反复用相机记录到同一只中美貘。按相机位点估算，它的家域约39.9平方千米，核心区约4.1平方千米，离最初记录地点最远10.5千米。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Insights into the multiannual home range of a Baird's tapir（Therya 2016）",
+        "https://www.redalyc.org/journal/4023/402345708006/html",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4681",
+    "aid": "MAM-283",
+    "sys": "生存",
+    "f": "躲开猎人",
+    "d": "中美貘濒危，主要原因是全分布区的栖息地丧失、破碎化和无节制的狩猎。2009–2013年在墨西哥奇马拉帕斯森林的相机调查发现，在没有狩猎的热带雨林中，旱季拍到中美貘的频率更高。",
+    "h": "资料不详",
+    "m": "狩猎压力",
+    "w": "资料不详",
+    "src": [
+      [
+        "Abundancia relativa del tapir centroamericano en Los Chimalapas（哥斯达黎加大学）",
+        "https://www.kerwa.ucr.ac.cr/items/c4f5a9b4-9785-4a15-b70c-cb7d9f95f242",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4682",
+    "aid": "MAM-283",
+    "sys": "遗传",
+    "f": "更新世巨兽的幸存者",
+    "d": "中美貘是熬过更新世灭绝的大型动物最后的代表之一，因其独特的形态和行为特征被视为“活化石”。另一项研究认为，由于它的生境偏好，它出现在受干扰和破碎化生境中的可能性可能比原先认为的更高。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Population size of Baird's tapir in the Sierra Madre de Chiapas（Oryx）",
+        "https://www.cambridge.org/core/product/D10914DA64F4FF2615E274F7AACDF562/core-reader",
+        "论文"
+      ],
+      [
+        "Factors influencing the occurrence of the Endangered Baird's tapir（Oryx）",
+        "https://www.cambridge.org/core/product/09406ECEB1D32393FDBC51CF3CB55FFD/core-reader",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4683",
+    "aid": "MAM-284",
+    "sys": "生存",
+    "f": "古巴最大的本土哺乳动物",
+    "d": "古巴硬毛鼠是古巴最大的本土哺乳动物。西印度群岛特有的硬毛鼠大多已因过度捕猎、外来物种和栖息地改变而稀少或灭绝，古巴硬毛鼠是少数例外：在关塔那摩湾它非常常见，即使在强力控制种群的地区，密度也常达每公顷1–5只。它也是唯一未被列入世界受威胁哺乳动物名单的硬毛鼠。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Population biology and monitoring of the Cuban hutia at Guantanamo Bay（Mammalia 2007，美国农业部）",
+        "https://digitalcommons.unl.edu/icwdm_usdanwrc/731/",
+        "政府机构"
+      ],
+      [
+        "Population biology and monitoring of the Cuban hutia（Mammalia 2007）",
+        "https://corpora.tika.apache.org/base/docs/govdocs1/508/508575.pdf",
+        "论文"
+      ],
+      [
+        "Microlivestock: Hutia（美国国家科学院出版社）",
+        "https://nap.nationalacademies.org/read/1831/chapter/27",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4684",
+    "aid": "MAM-284",
+    "sys": "代谢",
+    "f": "什么植物都能吃",
+    "d": "研究发现古巴硬毛鼠繁殖力强，能很好地利用大多数生境和植物性食物。它主要吃植物，植物学家记录到它对本土植被造成大量破坏，许多植物之后很少再生；在关塔那摩湾它还会啃咬电缆、损坏车辆。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Population biology and monitoring of the Cuban hutia at Guantanamo Bay（Mammalia 2007，美国农业部）",
+        "https://digitalcommons.unl.edu/icwdm_usdanwrc/731/",
+        "政府机构"
+      ],
+      [
+        "Assessment of potential Cuban hutia management at Guantanamo Bay（加州大学 eScholarship）",
+        "https://escholarship.org/uc/item/9992p8sp",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4685",
+    "aid": "MAM-284",
+    "sys": "沟通",
+    "f": "害羞却爱社交",
+    "d": "古巴硬毛鼠通常很害羞，多以两只左右的小群生活；虽然行为隐秘，同类之间却有多种固定的社交行为，气味标记就是其中之一。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Capromys pilorides（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Capromys_pilorides",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4686",
+    "aid": "MAM-284",
+    "sys": "运动",
+    "f": "大爪子爬树",
+    "d": "古巴硬毛鼠是硬毛鼠中最大的种，脚上有大爪子帮助攀爬；尾巴完全覆毛、颜色单一。据 Encyclopedia.com，它主要在白天活动、偏树栖，生活在扩展的家族群中，有时密度很高。",
+    "h": "大爪",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Capromys pilorides（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Capromys_pilorides",
+        "大学"
+      ],
+      [
+        "Hutias (Capromyidae)（Encyclopedia.com）",
+        "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/hutias-capromyidae",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4687",
+    "aid": "AVE-147",
+    "sys": "生存",
+    "f": "世界上最小的鸟",
+    "d": "吸蜜蜂鸟是世界上最小的鸟，大小与大型蜜蜂相当，雌鸟比雄鸟略大。吉尼斯世界纪录列出的雄鸟体长57毫米、体重约1.6克。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "会飞的蜜蜂",
+    "src": [
+      [
+        "Mellisuga helenae（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Mellisuga_helenae",
+        "大学"
+      ],
+      [
+        "Smallest bird（吉尼斯世界纪录）",
+        "https://www.guinnessworldrecords.com/world-records/smallest-bird",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4688",
+    "aid": "AVE-147",
+    "sys": "运动",
+    "f": "一生大部分时间在飞",
+    "d": "吸蜜蜂鸟一生中飞行时间所占的比例比其他任何物种都高。它的飞行肌经过特化，占体重的22%到34%，还有大型龙骨突和逐渐变尖的翅膀。",
+    "h": "飞行肌与龙骨突",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Mellisuga helenae（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Mellisuga_helenae",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4689",
+    "aid": "AVE-147",
+    "sys": "繁殖",
+    "f": "豌豆大的蛋",
+    "d": "吸蜜蜂鸟可在栖枝上交配，也可在悬停中交配；雌鸟通常产2枚豌豆大小的白色椭圆形蛋。据 Oddity Central 介绍的古巴野外研究，巢内径约25毫米，蛋平均长约11毫米、宽约8毫米。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Mellisuga helenae（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Mellisuga_helenae",
+        "大学"
+      ],
+      [
+        "World's smallest bird lays its eggs in a nest the size of a quarter（Oddity Central）",
+        "https://www.odditycentral.com/animals/worlds-smallest-bird-lays-its-eggs-in-a-nest-the-size-of-a-quarter.html",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4690",
+    "aid": "AVE-147",
+    "sys": "代谢",
+    "f": "每秒振翅80次",
+    "d": "据奥杜邦学会介绍，吸蜜蜂鸟体重不到2克，只有北美常见蜂鸟的一半，飞行时小翅膀每秒振动80次。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Get to Know the Bee Hummingbird（奥杜邦学会）",
+        "https://www.audubon.org/magazine/get-know-bee-hummingbird-worlds-smallest-bird",
+        "媒体"
+      ]
+    ],
+    "st": "待核实",
+    "note": "振翅频率目前仅有科普媒体来源。",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4691",
+    "aid": "REP-147",
+    "sys": "繁殖",
+    "f": "12岁才成年",
+    "d": "2001–2002年在巴哈马埃克苏马群岛北部的研究发现，艾伦礁岩鬣蜥（本种的一个亚种）要到吻肛长26–27厘米、体重约750克、约12岁时才性成熟，几乎是此前研究过的任何蜥蜴的两倍；雌性寿命似乎超过40年。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "慢慢长大的蜥蜴",
+    "src": [
+      [
+        "The nesting ecology of the Allen Cays rock iguana（Herpetol. Monogr. 2004）",
+        "https://bioone.org/journals/herpetological-monographs/volume-18/issue-1/0733-1347(2004)018%5B0001%3ATNEOTA%5D2.0.CO%3B2/THE-NESTING-ECOLOGY-OF-THE-ALLEN-CAYS-ROCK-IGUANA-span/10.1655/0733-1347(2004)018[0001:TNEOTA]2.0.CO;2.short",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4692",
+    "aid": "REP-147",
+    "sys": "繁殖",
+    "f": "土越湿，孵化越差",
+    "d": "同一研究中，卵到幼体出巢的存活率为78.9%，并与土壤湿度呈负相关。研究者比较其他岩鬣蜥后认为，移居更小的岛屿使成年雌性的体型减小。",
+    "h": "资料不详",
+    "m": "潮湿土壤",
+    "w": "资料不详",
+    "src": [
+      [
+        "The nesting ecology of the Allen Cays rock iguana（Herpetol. Monogr. 2004）",
+        "https://bioone.org/journals/herpetological-monographs/volume-18/issue-1/0733-1347(2004)018%5B0001%3ATNEOTA%5D2.0.CO%3B2/THE-NESTING-ECOLOGY-OF-THE-ALLEN-CAYS-ROCK-IGUANA-span/10.1655/0733-1347(2004)018[0001:TNEOTA]2.0.CO;2.short",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4693",
+    "aid": "REP-147",
+    "sys": "生存",
+    "f": "世界上最濒危的蜥蜴类群",
+    "d": "西印度群岛岩鬣蜥（Cyclura 属）是世界上最濒危的蜥蜴类群，多数类群只分布在少数几个甚至一个岛上。巴哈马岩鬣蜥有三个亚种，分别分布在安德罗斯岛、埃克苏马群岛北部和南部。",
+    "h": "资料不详",
+    "m": "小岛",
+    "w": "资料不详",
+    "src": [
+      [
+        "Contrasting Patterns of Movement across Life Stages in an Insular Iguana（J. Herpetol.）",
+        "https://complete.bioone.org/journals/journal-of-herpetology/volume-54/issue-1/18-113/Contrasting-Patterns-of-Movement-across-Life-Stages-in-an-Insular/10.1670/18-113.full",
+        "论文"
+      ],
+      [
+        "Conservation of an Endangered Bahamian Rock Iguana（洛马林达大学）",
+        "https://medicine.llu.edu/sites/medicine.llu.edu/files/docs/iguanas-2004-hayes-ch17.pdf",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4694",
+    "aid": "REP-147",
+    "sys": "代谢",
+    "f": "岛上的播种者",
+    "d": "岩鬣蜥是本土植物重要的种子传播者，它们的消失会对干燥热带森林和灌丛生境造成严重的生态后果。9种岩鬣蜥中有6种被列为极危。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "West Indian Rock Iguanas（Iguana 2004，堪萨斯大学）",
+        "https://journals.ku.edu/iguana/article/download/17151/15426/41562",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4695",
+    "aid": "FIS-145",
+    "sys": "繁殖",
+    "f": "雌鱼能储存精子",
+    "d": "研究者用遗传标记在自然种群和实验交配中都证实，食蚊鱼雌鱼会储存精子，并接受多次授精。研究者指出，储存精子能让雌鱼对精子进行交配后选择，并在再次交配前产下多窝后代。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Dispersal, Reproductive Strategies, and the Maintenance of Genetic Variability in Mosquitofish",
+        "https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_miscellaneous_14920664",
+        "论文"
+      ],
+      [
+        "Female Fitness as a Function of Stored Sperm in the Livebearing Western Mosquitofish（SICB 摘要）",
+        "https://sicb.org/?p=20450",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4696",
+    "aid": "FIS-145",
+    "sys": "运动",
+    "f": "外出扩散的多是“准妈妈”",
+    "d": "在一个高密度区域，扩散出去的食蚊鱼中有76%是成年雌鱼，其中46%处于繁殖后期。",
+    "h": "资料不详",
+    "m": "高密度",
+    "w": "资料不详",
+    "src": [
+      [
+        "Dispersal, Reproductive Strategies, and the Maintenance of Genetic Variability in Mosquitofish",
+        "https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_miscellaneous_14920664",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4697",
+    "aid": "FIS-145",
+    "sys": "繁殖",
+    "f": "卵细胞长出的“储精袋”",
+    "d": "花鳉科雌鱼体内有一种储精微囊，能把精子储存很久。2025年的组织学研究发现，食蚊鱼的储精微囊与未卵黄化卵母细胞长出的突起有关，从而揭示了这种结构的形成过程。",
+    "h": "储精微囊",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "The Morphogenesis of Sperm Storage Micropockets in the Western Mosquitofish（Animals 2025）",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11899314/",
+        "论文"
+      ],
+      [
+        "The Morphogenesis of Sperm Storage Micropockets（MDPI Animals 2025）",
+        "https://www.mdpi.com/2076-2615/15/5/707",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4698",
+    "aid": "FIS-145",
+    "sys": "生存",
+    "f": "入侵到最北端的耐寒性",
+    "d": "研究检验了美国马萨诸塞州科德角一个孤立引入种群的耐寒性——这是已知最北、最东的种群之一，结果发现耐寒性存在性别差异。",
+    "h": "资料不详",
+    "m": "寒冷",
+    "w": "资料不详",
+    "src": [
+      [
+        "Sex-Dependent Cold Tolerance at the Northern Invasive Range Limit of Gambusia affinis（Copeia，NSF PAR）",
+        "https://par.nsf.gov/servlets/purl/10219420",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4699",
+    "aid": "AMP-145",
+    "sys": "沟通",
+    "f": "“科”赶情敌，“奎”唤新娘",
+    "d": "雄蛙的叫声分两部分：前面的“科”是对其他雄蛙的防御和威胁，后面的“奎”用来吸引雌蛙。如果附近有其他雄蛙，叫的雄蛙会停止发出吸引雌蛙的部分。它响亮的求偶叫声让研究者得以研究声音通讯和求偶等社会行为。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "会叫自己名字的蛙",
+    "src": [
+      [
+        "Eleutherodactylus coqui（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Eleutherodactylus_coqui",
+        "大学"
+      ],
+      [
+        "The big potential of the small frog Eleutherodactylus coqui（eLife 2022）",
+        "https://elifesciences.org/articles/73401",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4700",
+    "aid": "AMP-145",
+    "sys": "繁殖",
+    "f": "跳过蝌蚪期",
+    "d": "与大多数蛙不同，科奎蛙跳过了自由游泳的蝌蚪阶段，卵直接发育成小蛙，产卵后约17–26天孵出。研究者把它的发育分为15个阶段，它因此成为研究直接发育的起源和后果的重要模式生物。",
+    "h": "资料不详",
+    "m": "陆地",
+    "w": "资料不详",
+    "src": [
+      [
+        "The big potential of the small frog Eleutherodactylus coqui（eLife 2022）",
+        "https://elifesciences.org/articles/73401",
+        "论文"
+      ],
+      [
+        "The big potential of the small frog（eLife 2022，PDF）",
+        "https://elifesciences.org/articles/73401.pdf",
+        "论文"
+      ],
+      [
+        "Eleutherodactylus coqui（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Eleutherodactylus_coqui",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4701",
+    "aid": "AMP-145",
+    "sys": "繁殖",
+    "f": "爸爸守窝",
+    "d": "科奎蛙的亲代照料完全由雄蛙承担：守在陆地产卵点照看卵和刚孵出的小蛙，主要行为是孵卵和防御来吃卵的同类。防御方式包括攻击性鸣叫、咬、持续撕咬、扭打和阻挡。照料从产卵持续到孵化，并常延续到孵化后几天，能显著提高后代存活率。",
+    "h": "资料不详",
+    "m": "同类食卵",
+    "w": "资料不详",
+    "src": [
+      [
+        "Male parental care and its adaptive significance in a neotropical frog（Anim. Behav. 1984，罗切斯特理工学院）",
+        "https://digitalarchive.rit.edu/xmlui/handle/1850/2542",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4702",
+    "aid": "AMP-145",
+    "sys": "遗传",
+    "f": "一盆花就能带来一个种群",
+    "d": "在无尾目中，直接发育至少独立演化了11次。科奎蛙是卵齿蟾科中已知同时有父亲照料卵和幼蛙的两个物种之一。研究者指出，一只在盆栽里孵卵的雄蛙就可能足以建立一个新种群。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "The big potential of the small frog（eLife 2022，图注）",
+        "https://elifesciences.org/articles/73401/figures",
+        "论文"
+      ],
+      [
+        "The big potential of the small frog（eLife 2022，PDF）",
+        "https://elifesciences.org/articles/73401.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4703",
+    "aid": "INS-147",
+    "sys": "皮肤与体色",
+    "f": "同一种虫，不同颜色的光",
+    "d": "牙买加叩头虫是所有发光生物中唯一表现出显著光色多态的：岛上个体腹部发光器的颜色从黄绿色到橙色不等，背部发光器从绿色到黄绿色。这种颜色差异的遗传基础是荧光素酶中特定的氨基酸替换。",
+    "h": "背部与腹部发光器",
+    "m": "资料不详",
+    "w": "会变色的灯笼",
+    "src": [
+      [
+        "Darwinian natural selection for orange bioluminescent color in a Jamaican click beetle（PNAS 2003，亚利桑那大学）",
+        "https://experts.arizona.edu/en/publications/darwinian-natural-selection-for-orange-bioluminescent-color-in-a-/",
+        "大学"
+      ],
+      [
+        "A new orange emitting luciferase from Pyrophorus angustus（Photochem. Photobiol. Sci. 2016）",
+        "https://pubs.rsc.org/en/content/articlehtml/2016/pp/c6pp00165c",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4704",
+    "aid": "INS-147",
+    "sys": "遗传",
+    "f": "自然选择偏爱橙光",
+    "d": "2003年的研究认为，自然选择在牙买加岛上造成了腹部光向更长波长（更橙）方向的长期适应性趋势；还有证据表明，一个较新出现的腹部橙光荧光素酶等位基因正在岛上确定性地扩散。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Darwinian natural selection for orange bioluminescent color in a Jamaican click beetle（PNAS 2003，亚利桑那大学）",
+        "https://experts.arizona.edu/en/publications/darwinian-natural-selection-for-orange-bioluminescent-color-in-a-/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4705",
+    "aid": "INS-147",
+    "sys": "沟通",
+    "f": "地上亮绿灯，飞起亮橙灯",
+    "d": "发光叩头虫的光色从绿色到橙色（最大波长534–594纳米），由胸部和腹部发光器发出，用于求偶。据 Pesquisa FAPESP 介绍，Pyrophorus 属叩头虫在地面时可见一对绿色发光器，橙色的腹部发光器只在飞行时才看得到。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Luciferase from Fulgeochlizus bruchi（Photochem. Photobiol. Sci. 2012）",
+        "https://pubs.rsc.org/en/content/articlelanding/2012/pp/c2pp25037c/unauth",
+        "论文"
+      ],
+      [
+        "Green, yellow, or red（Pesquisa FAPESP）",
+        "https://revistapesquisa.fapesp.br/en/green-yellow-or-red/",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4706",
+    "aid": "INS-147",
+    "sys": "遗传",
+    "f": "和萤火虫各自发明了发光",
+    "d": "对萤火虫和加勒比叩头虫 Ignelater luminosus 的基因组研究发现，虽然二者的发光生化几乎相同、发光器结构却完全不同，它们的荧光素酶基因也差别很大。分析支持萤火虫和叩头虫各自独立获得了发光能力。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Firefly genomes illuminate parallel origins of bioluminescence in beetles（eLife 2018）",
+        "https://pubmed.ncbi.nlm.nih.gov/30324905/",
+        "论文"
+      ],
+      [
+        "Firefly genomes illuminate parallel origins（eLife 2018，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6191289",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4707",
+    "aid": "MOL-021",
+    "sys": "繁殖",
+    "f": "得碰面才能交配",
+    "d": "女王凤凰螺和所有腹足类一样行动缓慢，繁殖需要直接的身体接触，因此成年个体的密度是决定交配成功和繁殖的重要因素。过度捕捞已使许多地区的种群减少，降低了繁殖率。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Exploitation Drives Changes in the Population Connectivity of Queen Conch（Front. Mar. Sci. 2022）",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2022.841027",
+        "论文"
+      ],
+      [
+        "Negative Consequences of Allee Effect are Compounded by Fishing Pressure on Queen Conch（GCFI 2011）",
+        "https://core.ac.uk/download/328802285.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4708",
+    "aid": "MOL-021",
+    "sys": "繁殖",
+    "f": "太稀就不繁殖",
+    "d": "女王凤凰螺在繁殖季可以频繁产卵，但需要一定的最低密度。经典研究发现，成螺密度低于每公顷56只时不交配、低于48只时不产卵，提示强烈的阿利效应；不过2023年的分析提醒，这些阈值高度依赖密度的测量方式，甚至可能是方法造成的假象。",
+    "h": "资料不详",
+    "m": "低密度",
+    "w": "资料不详",
+    "src": [
+      [
+        "Before Determining the Density Threshold for Queen Conch Reproduction, Define “Density”（GCFI 2023）",
+        "https://proceedings.gcfi.org/wp-content/uploads/2026/02/76-GCFI-PDF-7.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4709",
+    "aid": "MOL-021",
+    "sys": "生存",
+    "f": "多数种群低于繁殖门槛",
+    "d": "美国国家海洋和大气管理局2022年的状况评估审查了约40个辖区的资料，发现大多数密度估计都低于繁殖所需的最低阈值；多条证据表明，绝大多数种群已经下降，正遭受补充失败或阿利效应。在牙买加佩德罗浅滩，有效产卵群体不到成年总数的30%。",
+    "h": "资料不详",
+    "m": "过度捕捞",
+    "w": "资料不详",
+    "src": [
+      [
+        "Endangered Species Act status review report: Queen conch（美国国家海洋和大气管理局 2022）",
+        "https://repository.library.noaa.gov/view/noaa/43043/noaa_43043_DS1.pdf",
+        "政府机构"
+      ],
+      [
+        "Allee effect considerations: queen conch on the Pedro Bank, Jamaica（CSIRO Mar. Freshw. Res.）",
+        "https://publish.csiro.au/MF/MF22140",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4710",
+    "aid": "MOL-021",
+    "sys": "代谢",
+    "f": "海底的“割草机”",
+    "d": "女王凤凰螺是在海底啃食的植食者，以硅藻等为食。它已被人类采捕了数千年，是加勒比地区经济、社会和文化上最重要的渔业资源之一。管理建议优先保护高密度的繁殖群和关键繁殖生境。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Limiting factors for queen conch reproduction（PLOS ONE 2022）",
+        "https://doi.org/10.1371/journal.pone.0251219",
+        "论文"
+      ],
+      [
+        "Exploitation Drives Changes in the Population Connectivity of Queen Conch（Front. Mar. Sci. 2022）",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2022.841027",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
   }
 ]

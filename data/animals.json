@@ -33302,5 +33302,229 @@
       ]
     ],
     "upd": "2026-12-24"
+  },
+  {
+    "aid": "MAM-283",
+    "cn": "中美貘",
+    "alias": "",
+    "en": "Baird's tapir",
+    "sci": "Tapirus bairdii",
+    "cls": "哺乳纲",
+    "ord": "奇蹄目",
+    "fam": "貘科",
+    "range": "墨西哥东南部至厄瓜多尔瓜亚基尔湾（中美洲）",
+    "env": "森林",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "濒危（EN）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Density, abundance and activity patterns of the endangered Tapirus bairdii（Trop. Conserv. Sci. 2014）",
+        "https://complete.bioone.org/journals/tropical-conservation-science/volume-7/issue-1/194008291400700102/Density-abundance-and-activity-patterns-of-the-endangered-Tapirus-Bairdii/10.1177/194008291400700102.full"
+      ],
+      [
+        "Baird's tapir camera-trap records（史密森学会）",
+        "https://repository.si.edu/server/api/core/bitstreams/b366b4aa-7f91-492d-90aa-350a346c9ad4/content"
+      ]
+    ],
+    "upd": "2026-12-24"
+  },
+  {
+    "aid": "MAM-284",
+    "cn": "古巴硬毛鼠",
+    "alias": "",
+    "en": "Cuban hutia",
+    "sci": "Capromys pilorides",
+    "cls": "哺乳纲",
+    "ord": "啮齿目",
+    "fam": "硬毛鼠科",
+    "range": "仅见于古巴及附近若干小岛",
+    "env": "从山地云雾林到干旱的沿海半荒漠",
+    "size": "体长20–60厘米，体重1–9千克",
+    "life": "资料不详",
+    "diet": "以植物为主",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Capromys pilorides（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Capromys_pilorides"
+      ],
+      [
+        "Population biology and monitoring of the Cuban hutia at Guantanamo Bay（Mammalia 2007，美国农业部）",
+        "https://digitalcommons.unl.edu/icwdm_usdanwrc/731/"
+      ]
+    ],
+    "upd": "2026-12-24"
+  },
+  {
+    "aid": "AVE-147",
+    "cn": "吸蜜蜂鸟",
+    "alias": "",
+    "en": "Bee hummingbird",
+    "sci": "Mellisuga helenae",
+    "cls": "鸟纲",
+    "ord": "雨燕目",
+    "fam": "蜂鸟科",
+    "range": "古巴（包括青年岛）",
+    "env": "资料不详",
+    "size": "世界上最小的鸟",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Mellisuga helenae（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Mellisuga_helenae"
+      ],
+      [
+        "Smallest bird（吉尼斯世界纪录）",
+        "https://www.guinnessworldrecords.com/world-records/smallest-bird"
+      ]
+    ],
+    "upd": "2026-12-24"
+  },
+  {
+    "aid": "REP-147",
+    "cn": "巴哈马岩鬣蜥（暂译）",
+    "alias": "",
+    "en": "Northern Bahamian rock iguana",
+    "sci": "Cyclura cychlura",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "美洲鬣蜥科",
+    "range": "巴哈马（安德罗斯岛、埃克苏马群岛北部和南部）",
+    "env": "小岛",
+    "size": "性成熟时吻肛长26–27厘米、体重约750克",
+    "life": "雌性寿命似乎超过40年",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "The nesting ecology of the Allen Cays rock iguana（Herpetol. Monogr. 2004）",
+        "https://bioone.org/journals/herpetological-monographs/volume-18/issue-1/0733-1347(2004)018%5B0001%3ATNEOTA%5D2.0.CO%3B2/THE-NESTING-ECOLOGY-OF-THE-ALLEN-CAYS-ROCK-IGUANA-span/10.1655/0733-1347(2004)018[0001:TNEOTA]2.0.CO;2.short"
+      ],
+      [
+        "Conservation of an Endangered Bahamian Rock Iguana（洛马林达大学）",
+        "https://medicine.llu.edu/sites/medicine.llu.edu/files/docs/iguanas-2004-hayes-ch17.pdf"
+      ]
+    ],
+    "upd": "2026-12-24"
+  },
+  {
+    "aid": "FIS-145",
+    "cn": "食蚊鱼",
+    "alias": "",
+    "en": "Western mosquitofish",
+    "sci": "Gambusia affinis",
+    "cls": "辐鳍鱼纲",
+    "ord": "鳉形目",
+    "fam": "花鳉科",
+    "range": "资料不详",
+    "env": "淡水",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Dispersal, Reproductive Strategies, and the Maintenance of Genetic Variability in Mosquitofish",
+        "https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_miscellaneous_14920664"
+      ],
+      [
+        "The Morphogenesis of Sperm Storage Micropockets in the Western Mosquitofish（Animals 2025）",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11899314/"
+      ]
+    ],
+    "upd": "2026-12-24"
+  },
+  {
+    "aid": "AMP-145",
+    "cn": "科奎蛙",
+    "alias": "",
+    "en": "Common coquí",
+    "sci": "Eleutherodactylus coqui",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "卵齿蟾科",
+    "range": "原产波多黎各",
+    "env": "夜行，树栖攀爬",
+    "size": "资料不详",
+    "life": "野外最长约6年",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "The big potential of the small frog Eleutherodactylus coqui（eLife 2022）",
+        "https://elifesciences.org/articles/73401"
+      ],
+      [
+        "Eleutherodactylus coqui（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Eleutherodactylus_coqui"
+      ]
+    ],
+    "upd": "2026-12-24"
+  },
+  {
+    "aid": "INS-147",
+    "cn": "牙买加叩头虫（暂译）",
+    "alias": "",
+    "en": "Jamaican click beetle",
+    "sci": "Pyrophorus plagiophthalamus",
+    "cls": "昆虫纲",
+    "ord": "鞘翅目",
+    "fam": "叩甲科",
+    "range": "牙买加",
+    "env": "资料不详",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Darwinian natural selection for orange bioluminescent color in a Jamaican click beetle（PNAS 2003，亚利桑那大学）",
+        "https://experts.arizona.edu/en/publications/darwinian-natural-selection-for-orange-bioluminescent-color-in-a-/"
+      ],
+      [
+        "A new orange emitting luciferase from Pyrophorus angustus（Photochem. Photobiol. Sci. 2016）",
+        "https://pubs.rsc.org/en/content/articlehtml/2016/pp/c6pp00165c"
+      ]
+    ],
+    "upd": "2026-12-24"
+  },
+  {
+    "aid": "MOL-021",
+    "cn": "女王凤凰螺",
+    "alias": "学名异名 Strombus gigas、Lobatus gigas",
+    "en": "Queen conch",
+    "sci": "Aliger gigas",
+    "cls": "腹足纲",
+    "ord": "滨螺形目",
+    "fam": "凤螺科",
+    "range": "加勒比海、佛罗里达礁岛群、墨西哥湾及百慕大周边",
+    "env": "海底",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "底栖啃食的植食者",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Limiting factors for queen conch reproduction（PLOS ONE 2022）",
+        "https://doi.org/10.1371/journal.pone.0251219"
+      ],
+      [
+        "Endangered Species Act status review report: Queen conch（美国国家海洋和大气管理局 2022）",
+        "https://repository.library.noaa.gov/view/noaa/43043/noaa_43043_DS1.pdf"
+      ]
+    ],
+    "upd": "2026-12-24"
   }
 ]
