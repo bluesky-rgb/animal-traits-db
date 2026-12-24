@@ -29950,5 +29950,233 @@
       ]
     ],
     "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-253",
+    "cn": "北方小食蚁兽",
+    "alias": "",
+    "en": "Northern tamandua",
+    "sci": "Tamandua mexicana",
+    "cls": "哺乳纲",
+    "ord": "披毛目",
+    "fam": "食蚁兽科",
+    "range": "墨西哥南部经中美洲，南至秘鲁西北部和委内瑞拉西北部",
+    "env": "资料不详",
+    "size": "头体长约47–77厘米，尾长约40–67厘米，体重3–6千克",
+    "life": "资料不详",
+    "diet": "蚂蚁与白蚁",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Tamandua mexicana（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Tamandua_mexicana"
+      ],
+      [
+        "Tamandua mexicana（哺乳动物手册第8卷，Zenodo）",
+        "https://zenodo.org/records/6656544"
+      ],
+      [
+        "Northern tamandua（IUCN 食蚁兽、树懒与犰狳专家组）",
+        "https://xenarthrans.org/species/anteaters/northern-tamandua/"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-254",
+    "cn": "黑掌蛛猴",
+    "alias": "",
+    "en": "Geoffroy's spider monkey",
+    "sci": "Ateles geoffroyi",
+    "cls": "哺乳纲",
+    "ord": "灵长目",
+    "fam": "蛛猴科",
+    "range": "中美洲（研究地点包括墨西哥拉坎多纳雨林）",
+    "env": "热带森林",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以果实为主（蛛猴属多吃大种子果实）",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Sleeping sites and latrines of spider monkeys（PLOS One 2012）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3466201"
+      ],
+      [
+        "Seasonal changes in socio-spatial structure in spider monkeys（PLOS One 2016）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4900631"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AVE-132",
+    "cn": "凤尾绿咬鹃",
+    "alias": "",
+    "en": "Resplendent quetzal",
+    "sci": "Pharomachrus mocinno",
+    "cls": "鸟纲",
+    "ord": "咬鹃目",
+    "fam": "咬鹃科",
+    "range": "墨西哥南部至巴拿马",
+    "env": "中高海拔森林",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以樟科植物富含油脂的果实为主",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Fruits and the ecology of Resplendent Quetzals（The Auk，Wheelwright）",
+        "https://www.bowdoin.edu/faculty/n/nwheelwr/pdf/resplendent-quetzals.pdf"
+      ],
+      [
+        "Adult nest attendance and diet of nestling Resplendent Quetzals（美国地质调查局 2016）",
+        "https://pubs.usgs.gov/publication/70192092"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "REP-132",
+    "cn": "黑栉尾蜥",
+    "alias": "",
+    "en": "Black spiny-tailed iguana",
+    "sci": "Ctenosaura similis",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "美洲鬣蜥科",
+    "range": "墨西哥至巴拿马；已引入美国佛罗里达南部和多个加勒比岛屿",
+    "env": "资料不详；在佛罗里达见于海岸潮间带等处",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "幼体以动物为主，成体以植物为主，实际几乎什么都吃",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Ctenosaura similis diet and intertidal foraging（Reptiles & Amphibians，堪萨斯大学）",
+        "https://journals.ku.edu/reptilesandamphibians/article/download/13991/12916/29011"
+      ],
+      [
+        "Study sheds light on invasive iguana's big appetite（佛罗里达自然历史博物馆）",
+        "https://www.floridamuseum.ufl.edu/science/study-sheds-light-on-invasive-iguanas-big-appetite"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "FIS-130",
+    "cn": "银龙鱼",
+    "alias": "",
+    "en": "Silver arowana",
+    "sci": "Osteoglossum bicirrhosum",
+    "cls": "辐鳍鱼纲",
+    "ord": "骨舌鱼目",
+    "fam": "骨舌鱼科",
+    "range": "亚马孙河流域的泛滥平原",
+    "env": "热带淡水，水温24–30°C",
+    "size": "可超过100厘米",
+    "life": "资料不详",
+    "diet": "甲壳类、昆虫、小鱼和其他漂浮在水面的动物",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Silver arowana（史密森国家动物园）",
+        "https://www.nationalzoo.si.edu/animals/silver-arowana"
+      ],
+      [
+        "Osteoglossum bicirrhosum（FishBase）",
+        "https://fishbase.se/summary/SpeciesSummary.php?id=6234"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AMP-130",
+    "cn": "山鸡蛙（暂译）",
+    "alias": "",
+    "en": "Mountain chicken",
+    "sci": "Leptodactylus fallax",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "细趾蟾科",
+    "range": "仅见于加勒比东部的蒙特塞拉特岛和多米尼克岛",
+    "env": "偏好山地生境；雄蛙占据地洞作为巢穴",
+    "size": "成体平均头体长约135毫米",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Maternal Care and Obligatory Oophagy in Leptodactylus fallax（Copeia 2004）",
+        "https://bioone.org/journals/copeia/volume-2004/issue-1/CE-02-091R2/Maternal-Care-and-Obligatory-Oophagy-in-Leptodactylus-fallax--A/10.1643/CE-02-091R2.full"
+      ],
+      [
+        "Leptodactylus fallax（AmphibiaWeb，加州大学伯克利分校）",
+        "https://amphibiaweb.org/species/3322"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "INS-132",
+    "cn": "马蒂猫头鹰环蝶（暂译）",
+    "alias": "",
+    "en": "Owl butterfly",
+    "sci": "Caligo martia",
+    "cls": "昆虫纲",
+    "ord": "鳞翅目",
+    "fam": "蛱蝶科",
+    "range": "南美洲（研究地点为南美洲南部的雷斯廷加森林）",
+    "env": "森林",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "The large and central Caligo martia eyespot may reduce fatal attacks by birds（Peer Community Journal 2024）",
+        "https://peercommunityjournal.org/item/10_24072_pcjournal_442"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "CRU-013",
+    "cn": "加勒比陆寄居蟹（暂译）",
+    "alias": "",
+    "en": "Caribbean hermit crab",
+    "sci": "Coenobita clypeatus",
+    "cls": "软甲纲",
+    "ord": "十足目",
+    "fam": "陆寄居蟹科",
+    "range": "加勒比地区各岛屿",
+    "env": "半陆生，海岸及岛屿林地",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "杂食",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Social context of shell acquisition in Coenobita clypeatus（Behav. Ecol. 2010）",
+        "https://bennington.edu/doc/25216"
+      ],
+      [
+        "The Great Hermit Crab Migration（史密森海洋门户）",
+        "https://ocean.si.edu/node/107557"
+      ],
+      [
+        "On the ecology of Coenobita clypeatus in Curaçao（1973，Naturalis）",
+        "https://repository.naturalis.nl/pub/506107"
+      ]
+    ],
+    "upd": "2026-12-23"
   }
 ]

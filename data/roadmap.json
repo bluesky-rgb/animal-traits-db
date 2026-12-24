@@ -579,6 +579,10 @@
         [
           "第130批：新增 8 种（侏食蚁兽、霍氏二趾树懒、油鸱、眼镜凯门鳄、四眼鱼、绿黑箭毒蛙、迷惑兰花蜂、金丝蛛），32 条特点",
           true
+        ],
+        [
+          "第131批：新增 8 种（北方小食蚁兽、黑掌蛛猴、凤尾绿咬鹃、黑栉尾蜥、银龙鱼、山鸡蛙、马蒂猫头鹰环蝶、加勒比陆寄居蟹），32 条特点",
+          true
         ]
       ]
     },
@@ -652,7 +656,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 252,
+      "target": 254,
       "batch": 1,
       "candidates": [
         [
@@ -1662,6 +1666,14 @@
         [
           "霍氏二趾树懒",
           "Choloepus hoffmanni"
+        ],
+        [
+          "北方小食蚁兽",
+          "Tamandua mexicana"
+        ],
+        [
+          "黑掌蛛猴",
+          "Ateles geoffroyi"
         ]
       ]
     },
@@ -1670,7 +1682,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 131,
+      "target": 132,
       "batch": 2,
       "candidates": [
         [
@@ -2192,6 +2204,10 @@
         [
           "油鸱",
           "Steatornis caripensis"
+        ],
+        [
+          "凤尾绿咬鹃",
+          "Pharomachrus mocinno"
         ]
       ]
     },
@@ -2200,7 +2216,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 131,
+      "target": 132,
       "batch": 2,
       "candidates": [
         [
@@ -2722,6 +2738,10 @@
         [
           "眼镜凯门鳄",
           "Caiman crocodilus"
+        ],
+        [
+          "黑栉尾蜥",
+          "Ctenosaura similis"
         ]
       ]
     },
@@ -2735,7 +2755,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 129,
+      "target": 130,
       "batch": 3,
       "candidates": [
         [
@@ -3253,6 +3273,10 @@
         [
           "四眼鱼",
           "Anableps anableps"
+        ],
+        [
+          "银龙鱼",
+          "Osteoglossum bicirrhosum"
         ]
       ]
     },
@@ -3261,7 +3285,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 128,
+      "target": 129,
       "batch": 3,
       "candidates": [
         [
@@ -3775,6 +3799,10 @@
         [
           "绿黑箭毒蛙",
           "Dendrobates auratus"
+        ],
+        [
+          "山鸡蛙（暂译）",
+          "Leptodactylus fallax"
         ]
       ]
     },
@@ -3783,7 +3811,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 131,
+      "target": 132,
       "batch": 4,
       "candidates": [
         [
@@ -4309,6 +4337,10 @@
         [
           "迷惑兰花蜂（暂译）",
           "Euglossa dilemma"
+        ],
+        [
+          "马蒂猫头鹰环蝶（暂译）",
+          "Caligo martia"
         ]
       ]
     },
@@ -4466,7 +4498,7 @@
         "多足水螅纲（暂译）",
         "游线虫纲（暂译）"
       ],
-      "target": 130,
+      "target": 131,
       "batch": 5,
       "candidates": [
         [
@@ -4984,6 +5016,10 @@
         [
           "金丝蛛",
           "Trichonephila clavipes"
+        ],
+        [
+          "加勒比陆寄居蟹（暂译）",
+          "Coenobita clypeatus"
         ]
       ]
     }
