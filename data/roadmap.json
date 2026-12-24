@@ -643,6 +643,10 @@
         [
           "第146批：新增 8 种（中美洲与加勒比：中美貘、古巴硬毛鼠、吸蜜蜂鸟、巴哈马岩鬣蜥、食蚊鱼、科奎蛙、牙买加叩头虫、女王凤凰螺），32 条特点",
           true
+        ],
+        [
+          "第147批：新增 8 种（日本：日本睡鼠、日本鬣羚、铜长尾雉、日本石龟、香鱼、森树蛙、源氏萤、甘氏巨螯蟹），32 条特点",
+          true
         ]
       ]
     },
@@ -716,7 +720,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 284,
+      "target": 286,
       "batch": 1,
       "candidates": [
         [
@@ -1854,6 +1858,14 @@
         [
           "古巴硬毛鼠",
           "Capromys pilorides"
+        ],
+        [
+          "日本睡鼠",
+          "Glirulus japonicus"
+        ],
+        [
+          "日本鬣羚",
+          "Capricornis crispus"
         ]
       ]
     },
@@ -1862,7 +1874,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 147,
+      "target": 148,
       "batch": 2,
       "candidates": [
         [
@@ -2448,6 +2460,10 @@
         [
           "吸蜜蜂鸟",
           "Mellisuga helenae"
+        ],
+        [
+          "铜长尾雉",
+          "Syrmaticus soemmerringii"
         ]
       ]
     },
@@ -2456,7 +2472,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 147,
+      "target": 148,
       "batch": 2,
       "candidates": [
         [
@@ -3042,6 +3058,10 @@
         [
           "巴哈马岩鬣蜥（暂译）",
           "Cyclura cychlura"
+        ],
+        [
+          "日本石龟",
+          "Mauremys japonica"
         ]
       ]
     },
@@ -3055,7 +3075,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 145,
+      "target": 146,
       "batch": 3,
       "candidates": [
         [
@@ -3637,6 +3657,10 @@
         [
           "食蚊鱼",
           "Gambusia affinis"
+        ],
+        [
+          "香鱼",
+          "Plecoglossus altivelis"
         ]
       ]
     },
@@ -3645,7 +3669,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 144,
+      "target": 145,
       "batch": 3,
       "candidates": [
         [
@@ -4223,6 +4247,10 @@
         [
           "科奎蛙",
           "Eleutherodactylus coqui"
+        ],
+        [
+          "森树蛙",
+          "Zhangixalus arboreus"
         ]
       ]
     },
@@ -4231,7 +4259,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 147,
+      "target": 148,
       "batch": 4,
       "candidates": [
         [
@@ -4821,6 +4849,10 @@
         [
           "牙买加叩头虫（暂译）",
           "Pyrophorus plagiophthalamus"
+        ],
+        [
+          "源氏萤",
+          "Nipponoluciola cruciata"
         ]
       ]
     },
@@ -4978,7 +5010,7 @@
         "多足水螅纲（暂译）",
         "游线虫纲（暂译）"
       ],
-      "target": 146,
+      "target": 147,
       "batch": 5,
       "candidates": [
         [
@@ -5560,6 +5592,10 @@
         [
           "女王凤凰螺",
           "Aliger gigas"
+        ],
+        [
+          "甘氏巨螯蟹",
+          "Macrocheira kaempferi"
         ]
       ]
     }

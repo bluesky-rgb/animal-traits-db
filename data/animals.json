@@ -33526,5 +33526,229 @@
       ]
     ],
     "upd": "2026-12-24"
+  },
+  {
+    "aid": "MAM-285",
+    "cn": "日本睡鼠",
+    "alias": "",
+    "en": "Japanese dormouse",
+    "sci": "Glirulus japonicus",
+    "cls": "哺乳纲",
+    "ord": "啮齿目",
+    "fam": "睡鼠科",
+    "range": "日本本州、四国、九州及隐岐群岛的岛后岛",
+    "env": "森林（九州既有低海拔暖温带林，也有高海拔冷温带林）",
+    "size": "体长68–84毫米",
+    "life": "资料不详",
+    "diet": "杂食，吃树皮、花粉和昆虫",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "The Japanese dormouse in Kyushu（哺乳类科学 2011）",
+        "https://www.jstage.jst.go.jp/article/mammalianscience/51/2/51_2_287/_article"
+      ],
+      [
+        "Ecology of Japanese dormouse in central mountainous area（筑波大学，JpGU 2012）",
+        "https://www2.jpgu.org/meeting/2012/html5/PDF/A-HW28/AHW28-18_e.pdf"
+      ]
+    ],
+    "upd": "2026-12-24"
+  },
+  {
+    "aid": "MAM-286",
+    "cn": "日本鬣羚",
+    "alias": "",
+    "en": "Japanese serow",
+    "sci": "Capricornis crispus",
+    "cls": "哺乳纲",
+    "ord": "偶蹄目",
+    "fam": "牛科",
+    "range": "仅见于日本本州、四国和九州",
+    "env": "资料不详",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Capricornis crispus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Capricornis_crispus"
+      ],
+      [
+        "Capricornis crispus（Handbook of the Mammals of the World，Zenodo）",
+        "https://doi.org/10.5281/zenodo.6773138"
+      ]
+    ],
+    "upd": "2026-12-24"
+  },
+  {
+    "aid": "AVE-148",
+    "cn": "铜长尾雉",
+    "alias": "",
+    "en": "Copper pheasant",
+    "sci": "Syrmaticus soemmerringii",
+    "cls": "鸟纲",
+    "ord": "鸡形目",
+    "fam": "雉科",
+    "range": "日本特有",
+    "env": "森林",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Breeding Schedule and Mating System of the Copper Pheasant（山阶鸟类研究所 2011）",
+        "https://www.jstage.jst.go.jp/article/jyio/43/1/43_33/_article"
+      ],
+      [
+        "Population fluctuation and habitat preference of Ijima's Copper Pheasant（Ornithol. Sci. 2014）",
+        "https://www.jstage.jst.go.jp/article/osj/13/2/13_77/_article/-char/en"
+      ]
+    ],
+    "upd": "2026-12-24"
+  },
+  {
+    "aid": "REP-148",
+    "cn": "日本石龟",
+    "alias": "",
+    "en": "Japanese pond turtle",
+    "sci": "Mauremys japonica",
+    "cls": "爬行纲",
+    "ord": "龟鳖目",
+    "fam": "地龟科",
+    "range": "日本特有（本州、四国、九州）",
+    "env": "多见于山麓地带，低地少见",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Hybridization between Mauremys japonica and Mauremys reevesii（J. Herpetol.）",
+        "https://bioone.org/journals/Journal-of-Herpetology/volume-48/issue-4/11-320/Hybridization-between-Mauremys-japonica-and-Mauremys-reevesii-Inferred-by-Nuclear/10.1670/11-320.full"
+      ],
+      [
+        "Mauremys japonica habitat（Current Herpetology）",
+        "https://dx.doi.org/10.5358/hsj.39.147"
+      ]
+    ],
+    "upd": "2026-12-24"
+  },
+  {
+    "aid": "FIS-146",
+    "cn": "香鱼",
+    "alias": "",
+    "en": "Ayu sweetfish",
+    "sci": "Plecoglossus altivelis",
+    "cls": "辐鳍鱼纲",
+    "ord": "胡瓜鱼目",
+    "fam": "香鱼科",
+    "range": "日本列岛等地",
+    "env": "河流中游急流区；仔鱼期在海中",
+    "size": "资料不详",
+    "life": "一年生",
+    "diet": "啃食石头上的藻类（硅藻）",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详",
+    "src": [
+      [
+        "Territoriality and schooling of ayu（Sci. Rep. 2017）",
+        "https://link.springer.com/10.1038/s41598-017-16859-4"
+      ],
+      [
+        "The distributional ecology of the ayu in the marine life period（FAO AGRIS）",
+        "https://agris.fao.org/search/zh/records/647244ac53aa8c89630423a7"
+      ]
+    ],
+    "upd": "2026-12-24"
+  },
+  {
+    "aid": "AMP-146",
+    "cn": "森树蛙",
+    "alias": "学名异名 Rhacophorus arboreus",
+    "en": "Forest green tree frog",
+    "sci": "Zhangixalus arboreus",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "树蛙科",
+    "range": "日本森林中常见",
+    "env": "森林及池塘边",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Reproductive behavior of the foam-nesting treefrog Rhacophorus arboreus（Springer）",
+        "https://link.springer.com/article/10.1007/BF02514965"
+      ],
+      [
+        "Foam nest site and thermal function in Zhangixalus arboreus（Ecol. Evol.，PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10915495"
+      ]
+    ],
+    "upd": "2026-12-24"
+  },
+  {
+    "aid": "INS-148",
+    "cn": "源氏萤",
+    "alias": "学名异名 Luciola cruciata",
+    "en": "Genji firefly",
+    "sci": "Nipponoluciola cruciata",
+    "cls": "昆虫纲",
+    "ord": "鞘翅目",
+    "fam": "萤科",
+    "range": "日本本州、四国和九州",
+    "env": "水生萤火虫（幼虫生活在水中）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Population structure and phylogeography of the Genji firefly（Sci. Rep. 2020）",
+        "https://www.nature.com/articles/s41598-020-58324-9"
+      ],
+      [
+        "Male Morphological Dimorphism in the Genji Firefly（Preprints 2024）",
+        "https://www.preprints.org/manuscript/202406.1069"
+      ]
+    ],
+    "upd": "2026-12-24"
+  },
+  {
+    "aid": "CRU-018",
+    "cn": "甘氏巨螯蟹",
+    "alias": "",
+    "en": "Japanese spider crab",
+    "sci": "Macrocheira kaempferi",
+    "cls": "软甲纲",
+    "ord": "十足目",
+    "fam": "蜘蛛蟹科",
+    "range": "日本太平洋沿岸，从釜石至九州",
+    "env": "水深50–400米的海底",
+    "size": "大型雄蟹足展可达4米；最大头胸甲宽30厘米",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详",
+    "src": [
+      [
+        "Culture of the giant spider crab from egg to juvenile stage（Researches on Crustacea 1990）",
+        "https://www.jstage.jst.go.jp/article/rcustacea/19/0/19_KJ00003289206/_article/-char/en"
+      ],
+      [
+        "Macrocheira kaempferi（SeaLifeBase）",
+        "https://sealifebase.se/summary/81340"
+      ]
+    ],
+    "upd": "2026-12-24"
   }
 ]
