@@ -107708,5 +107708,750 @@
     "st": "已核实",
     "note": "",
     "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4295",
+    "aid": "MAM-259",
+    "sys": "沟通",
+    "f": "有“语法”和方言的歌",
+    "d": "此前，具有复杂句法的哺乳动物发声只在灵长类、鲸类和蝙蝠中研究过。研究发现蹄兔雄性的歌也有复杂句法，而且以色列不同地区的蹄兔“句法方言”明显不同：在短距离内，地点相距越远，句法差异越大，提示歌声可能是社会学习而来的（为推测）。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Syntactic structure and geographical dialects in the songs of male rock hyraxes（Proc. R. Soc. B 2012）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3385477",
+        "论文"
+      ],
+      [
+        "Animal behaviour: Hyrax song syntax（Nature 研究亮点 2012）",
+        "https://www.nature.com/articles/484418c",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4296",
+    "aid": "MAM-259",
+    "sys": "沟通",
+    "f": "歌曲有“高潮结尾”",
+    "d": "雄性蹄兔的歌由“哀号”“咔嗒”“喷鼻”三种元素组成，分成多个以停顿隔开的段落，强度逐渐升高。回放实验显示，雄性更愿意回应以高潮收尾的歌，说明这种递进模式对蹄兔的交流很重要。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "像一首渐强的乐曲",
+    "src": [
+      [
+        "The progression pattern of male hyrax songs and the role of climactic ending（Sci. Rep. 2017）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5459900",
+        "论文"
+      ],
+      [
+        "The progression pattern of male hyrax songs（Sci. Rep. 2017）",
+        "https://link.springer.com/10.1038/s41598-017-03035-x",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4297",
+    "aid": "MAM-259",
+    "sys": "沟通",
+    "f": "有观众时唱得更卖力",
+    "d": "雄性蹄兔的歌是对自身质量的诚实广告。研究者分析了11年的野外录音并结合回放实验，发现在打斗、警报叫声、捕食者出现或回应同类歌声之后，雄性的歌在结构和句法上都比自发演唱更复杂。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Male hyraxes increase song complexity and duration in the presence of alert individuals（康斯坦茨大学存档）",
+        "https://kops.uni-konstanz.de/entities/publication/5f0480ff-7d60-4324-b6c5-8208b6d3d5e6/full",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4298",
+    "aid": "MAM-259",
+    "sys": "沟通",
+    "f": "雌性叫声种类更多",
+    "d": "蹄兔的社会结构是雌性群居、单身雄性大多独居。研究发现两性的发声库不同：群居的雌性叫声种类更多，包含更多亲和性叫声；单身雄性的叫声以求偶广告歌为主。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Sex-specific vocal repertoire of rock hyraxes（PMC 论文）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6906988",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4299",
+    "aid": "MAM-260",
+    "sys": "运动",
+    "f": "需要“功率放大器”的跳跃",
+    "d": "塞内加尔婴猴以惊人的跳跃能力著称。对两只婴猴垂直跳跃的动力学分析证实，它们需要一种机械功率放大机制。跳跃所需的大部分功率来自股四头肌的股肌—肌腱系统，峰值功率很可能来自其复杂腱膜系统的弹性回弹。",
+    "h": "股肌腱膜的弹性储能",
+    "m": "资料不详",
+    "w": "像拉满再松开的弹簧",
+    "src": [
+      [
+        "Vertical jumping in Galago senegalensis（Phil. Trans. R. Soc. B 1998，安特卫普大学）",
+        "https://repository.uantwerpen.be/link/irua/95203",
+        "论文"
+      ],
+      [
+        "Vertical jumping in Galago senegalensis（Scilit 摘要）",
+        "https://scilit.com/publications/59dea42b6a1f9e93dd3838e64cfe030d",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4300",
+    "aid": "MAM-260",
+    "sys": "运动",
+    "f": "背部肌肉也帮着起跳",
+    "d": "塞内加尔婴猴是习惯性的树栖跳跃者，蹬离时脊柱会快速伸展。与行动缓慢的懒猴相比，它的背部轴上肌纤维更长、肌腱与肌纤维长度之比更高，这些特征与更大的肌肉伸缩幅度、更快的收缩速度和更强的弹性储能相关。",
+    "h": "较长的肌纤维与腱",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Epaxial muscle fiber architecture favors enhanced excursion and power in the leaper Galago senegalensis（J. Anat. 2015）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4580110",
+        "论文"
+      ],
+      [
+        "Epaxial muscle fiber architecture（bepress 摘要）",
+        "https://works.bepress.com/emranul-huq/4",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4301",
+    "aid": "MAM-260",
+    "sys": "运动",
+    "f": "没有预料中的“取舍”",
+    "d": "研究者原本预测，婴猴背部肌肉为了获得更长的纤维会牺牲生理横截面积（即力量），但结果两者没有差别；体型较小的婴猴背部肌肉的相对质量反而有偏大的趋势。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Epaxial muscle fiber architecture（bepress 摘要）",
+        "https://works.bepress.com/emranul-huq/4",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4302",
+    "aid": "MAM-260",
+    "sys": "运动",
+    "f": "机器人模仿的跳跃冠军",
+    "d": "按“垂直跳跃敏捷度”衡量，婴猴是动物中最高的，它会利用功率调节来跳跃。当时最好的机器人只有婴猴的55%；研究者用专门的腿部机构做出的跳跃机器人达到了婴猴的78%。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Robotic vertical jumping agility via series-elastic power modulation（Science Robotics 2016，NSF PAR）",
+        "https://par.nsf.gov/servlets/purl/10025797",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4303",
+    "aid": "AVE-135",
+    "sys": "繁殖",
+    "f": "鸟类中最大的巢",
+    "d": "锤头鹳建造的巢是所有鸟类中最大的：一个主要由树枝和泥巴筑成的巨大结构，通常建在树上，常用各种物品装饰。巢可达2米宽、2米高，呈圆顶状，侧面有一个小入口，一般建在结实的树上或悬崖边。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "鸟界的“城堡”",
+    "src": [
+      [
+        "Hamerkop Scopidae（Birds of the World / HBW）",
+        "https://www.hbw.com/family/hamerkop-scopidae",
+        "科研机构"
+      ],
+      [
+        "Hamerkop（南非国家生物多样性研究所）",
+        "https://www.sanbi.org/animal-of-the-week/hamerkop/",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4304",
+    "aid": "AVE-135",
+    "sys": "繁殖",
+    "f": "先搭平台，再封顶",
+    "d": "配对的锤头鹳先用树枝和泥巴搭一个平台，再砌墙、盖圆顶。底部有一个13–18厘米宽、抹了泥的入口，经一条长达60厘米的通道通往巢室，巢室大到足以容纳亲鸟和雏鸟。1930年的观察也记录到，巢壁的缝隙会填上泥巴，十分坚固。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Hamerkop（多伦多动物园）",
+        "https://secure.torontozoo.com/animals/Hamerkop",
+        "动物园/水族馆"
+      ],
+      [
+        "Hamerkop（多伦多动物园）",
+        "https://www.torontozoo.com/animals/Hamerkop",
+        "动物园/水族馆"
+      ],
+      [
+        "The Hammerhead Scopus umbretta（The Auk 1930）",
+        "https://sora.unm.edu/sites/default/files/journals/auk/v047n02/p0159-p0176.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4305",
+    "aid": "AVE-135",
+    "sys": "代谢",
+    "f": "爱吃爪蟾的鸟",
+    "d": "锤头鹳的喙侧扁，专门捕食小鱼和蛙类，尤其喜欢爪蟾；它也吃甲壳类、蠕虫，偶尔吃小鸟和小型哺乳动物。它走路和吞咽的样子像鹭，但没有鹭那样长的脖子。",
+    "h": "侧扁的喙",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Hamerkop Scopidae（Birds of the World / HBW）",
+        "https://www.hbw.com/family/hamerkop-scopidae",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4306",
+    "aid": "AVE-135",
+    "sys": "繁殖",
+    "f": "会飞了也回家睡觉",
+    "d": "锤头鹳每窝产3到7枚白色、表面带白垩质的卵。雏鸟约7周大时首次飞行，但之后一个多月里每晚仍会回到巢中过夜。它被认为是一夫一妻制，只有一次记录到“帮手”给巢运送树枝。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Hamerkop（多伦多动物园）",
+        "https://www.torontozoo.com/animals/Hamerkop",
+        "动物园/水族馆"
+      ],
+      [
+        "Hamerkop（南非国家生物多样性研究所）",
+        "https://www.sanbi.org/animal-of-the-week/hamerkop/",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4307",
+    "aid": "REP-135",
+    "sys": "防御",
+    "f": "把自己卡进岩缝",
+    "d": "饼干龟是住在岩缝里的小型龟，背腹扁平、壳软而有弹性，能把自己推入并卡紧在岩缝中以求保护，捕食者无法把它拉出来。",
+    "h": "扁平有弹性的壳",
+    "m": "岩石露头中的缝隙",
+    "w": "资料不详",
+    "src": [
+      [
+        "Conservation, management and control of trade in pancake tortoise（CITES NDF 案例，肯尼亚）",
+        "https://cites.org/sites/default/files/ndf_material/WG7-CS3.pdf",
+        "政府机构"
+      ],
+      [
+        "Pancake tortoise（贝尔法斯特动物园）",
+        "https://www.belfastcity.gov.uk/zoo/our-animals/reptiles/pancake-tortoise",
+        "动物园/水族馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4308",
+    "aid": "REP-135",
+    "sys": "皮肤与体色",
+    "f": "壳上终生留着“窗户”",
+    "d": "饼干龟背甲极度扁平、无棱无铰，两侧几乎平行。最独特的是它的背甲骨板之间保留着幼年时的窗状开口，一直到成年；腹甲也同样留有开口。壳上的花纹在干燥环境中起伪装作用。",
+    "h": "有窗状开口的骨质壳",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Malacochersus tornieri（Turtles of the World，荷兰自然生物多样性中心）",
+        "https://turtles.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=8187",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4309",
+    "aid": "REP-135",
+    "sys": "运动",
+    "f": "最快的陆龟",
+    "d": "多数陆龟的壳是坚实的结构，而饼干龟的壳有许多孔洞，轻巧灵活，让它成为最快的陆龟。遇到危险时，它不缩进壳里，而是迅速逃走；它还善于攀爬，能爬上近乎垂直的表面。",
+    "h": "轻薄的壳",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Pancake Tortoise（圣地亚哥动物园）",
+        "https://animals.sandiegozoo.org/node/407",
+        "动物园/水族馆"
+      ],
+      [
+        "Pancake tortoise（贝尔法斯特动物园）",
+        "https://www.belfastcity.gov.uk/zoo/our-animals/reptiles/pancake-tortoise",
+        "动物园/水族馆"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4310",
+    "aid": "REP-135",
+    "sys": "生存",
+    "f": "被天敌“逼”进岩缝",
+    "d": "饼干龟在形态、行为和生态上都与现存陆龟科其他成员截然不同。近期研究认为，强烈的捕食压力和竞争把它的祖先从一般陆龟的形态推向岩石地带，继而进入岩缝，最终演化出今天的特征。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "The Evolutionary Ecology of the African Pancake Tortoise（Tropical Natural History 2021，朱拉隆功大学）",
+        "https://li01.tci-thaijo.org/index.php/tnh/article/download/245151/170499",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4311",
+    "aid": "FIS-133",
+    "sys": "繁殖",
+    "f": "鱼类中的“杜鹃”",
+    "d": "1986年，研究者报道了鱼类中第一个真正的巢寄生例子：坦噶尼喀湖特有的多斑歧须鮠把后代交给口孵的慈鲷抚养。它是已知唯一的专性非鸟类脊椎动物巢寄生者，而它所在的科本身并没有亲代照料的传统。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "水下的杜鹃",
+    "src": [
+      [
+        "A brood parasitic catfish of mouthbrooding cichlid fishes in Lake Tanganyika（Nature 1986）",
+        "https://www.nature.com/articles/323058a0.pdf",
+        "论文"
+      ],
+      [
+        "Cuckoo catfish brood parasitism origin（Phil. Trans. R. Soc. B 2019）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6388028",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4312",
+    "aid": "FIS-133",
+    "sys": "繁殖",
+    "f": "混进慈鲷的卵里",
+    "d": "已知有7种雌性口孵的慈鲷是它的天然宿主。这些慈鲷雌鱼在水底产卵后用嘴收集卵，多斑歧须鮠的雌鱼趁机把卵产在旁边，于是慈鲷连同自己的卵一起把鲇鱼卵含进嘴里。2020年的研究发现，它也能寄生在开阔水域产卵的慈鲷。",
+    "h": "资料不详",
+    "m": "宿主的口孵习性",
+    "w": "资料不详",
+    "src": [
+      [
+        "Brood parasitism of an open-water spawning cichlid by the cuckoo catfish（J. Fish Biol. 2020）",
+        "https://ui.adsabs.harvard.edu/abs/2020JFBio..96.1538T",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4313",
+    "aid": "FIS-133",
+    "sys": "繁殖",
+    "f": "被吐出后还能“二次入侵”",
+    "d": "慈鲷有时会把多斑歧须鮠的卵选择性地吐掉。实验表明，在所有已知巢寄生者中独一无二，它的幼鱼能在宿主口外存活，并在孵化后期利用宿主收集走失后代的强烈本能，重新进入宿主口中。研究者据此提出巢寄生的另一种演化起源。",
+    "h": "资料不详",
+    "m": "宿主会拒绝寄生卵",
+    "w": "资料不详",
+    "src": [
+      [
+        "Parasitic cuckoo catfish exploit parental responses to lost offspring（圣安德鲁斯大学）",
+        "https://research-portal.st-andrews.ac.uk/en/publications/parasitic-cuckoo-catfish-exploit-parental-responses-to-lost-offsp/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4314",
+    "aid": "FIS-133",
+    "sys": "繁殖",
+    "f": "可能是群体产卵",
+    "d": "野外从未观察到多斑歧须鮠的自然产卵。2025年的研究用分子方法重建了寄生幼鱼的亲缘关系，发现同一窝中有来自多个亲本的后代，提示它们以群体方式产卵。另一种起源假说认为，这种巢寄生可能始于在慈鲷产卵时偷吃卵。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Mixed Parentage Broods Indicate Group Spawning in the Cuckoo Catfish（Mol. Ecol. 2025）",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11874674/",
+        "论文"
+      ],
+      [
+        "Cuckoo catfish brood parasitism origin（Phil. Trans. R. Soc. B 2019）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6388028",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4315",
+    "aid": "AMP-133",
+    "sys": "生存",
+    "f": "不躲不藏，趴在枯枝上过旱季",
+    "d": "这种小型芦苇蛙生活在季节性极热极干的非洲稀树草原。漫长的旱季里，它不钻进地下，而是毫无遮蔽地趴在干枯植物上夏眠，必须应对强烈的太阳辐射、蒸发失水和有限的能量储备。",
+    "h": "资料不详",
+    "m": "酷热干燥的旱季",
+    "w": "资料不详",
+    "src": [
+      [
+        "Adaptations of the reed frog Hyperolius viridiflavus to its arid environment I（Oecologia 1986，维尔茨堡大学）",
+        "https://opus.bibliothek.uni-wuerzburg.de/files/2718/Linsenmair_Adaptations_frog_01.pdf",
+        "论文"
+      ],
+      [
+        "… IV（Oecologia 1988，维尔茨堡大学）",
+        "https://opus.bibliothek.uni-wuerzburg.de/files/2650/Linsenmair_Adaptations_frog_04.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4316",
+    "aid": "AMP-133",
+    "sys": "皮肤与体色",
+    "f": "皮肤里的“反光板”",
+    "d": "变态后约8天，它的皮肤中就有一层完整的虹彩细胞。适应旱季时，背腹皮肤中的虹彩细胞数量增加4到6倍，形成4到6层，以更高的反射率应对强烈的太阳辐射；在接近或超过40°C时，它会变成亮白色。旱季状态下它仍能快速变色。",
+    "h": "多层虹彩细胞",
+    "m": "强烈的太阳辐射",
+    "w": "像涂了防晒的白漆",
+    "src": [
+      [
+        "Adaptations of the reed frog Hyperolius viridiflavus to its arid environment I（Oecologia 1986，维尔茨堡大学）",
+        "https://opus.bibliothek.uni-wuerzburg.de/files/2718/Linsenmair_Adaptations_frog_01.pdf",
+        "论文"
+      ],
+      [
+        "… VI. The iridophores in the skin as radiation reflectors（J. Comp. Physiol. B 1992）",
+        "https://link.springer.com/article/10.1007/BF00260758",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4317",
+    "aid": "AMP-133",
+    "sys": "代谢",
+    "f": "把废物存成反光的鸟嘌呤",
+    "d": "在干旱期，它把含氮废物以鸟嘌呤的形式沉积在虹彩细胞中，而不是以尿酸形式排出。研究认为，虹彩细胞不仅参与变色和反射辐射降温，也在旱季的渗透调节中发挥重要作用；否则体液渗透压会提前10到14天达到极限。",
+    "h": "虹彩细胞",
+    "m": "缺水时无法排尿",
+    "w": "资料不详",
+    "src": [
+      [
+        "… III. Nitrogen metabolism and osmoregulation（Oecologia 1988，维尔茨堡大学）",
+        "https://opus.bibliothek.uni-wuerzburg.de/files/6656/Linsenmair_Adaptations_03.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4318",
+    "aid": "AMP-133",
+    "sys": "生存",
+    "f": "幼蛙能熬过35天干旱",
+    "d": "在所有生活在干旱生境的两栖动物中，这类芦苇蛙被认为是最奇特的：幼蛙能耐受长达35天甚至更久的干旱期。它们的水分储备非常有限，因此靠蒸发散热的空间很小。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "… V. Iridophores and nitrogen metabolism（J. Comp. Physiol. B 1988，维尔茨堡大学）",
+        "https://opus.bibliothek.uni-wuerzburg.de/files/6657/Linsenmair_Adaptations_05.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4319",
+    "aid": "INS-135",
+    "sys": "生存",
+    "f": "失去蚁后就并入邻居",
+    "d": "研究者通过实验移除蚁后，结合群体遗传学和体表化学分析发现，莫氏行军蚁的群体在失去蚁后后，常常与邻近的同种群体合并。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Colony fusion and worker reproduction after queen loss in army ants（Proc. R. Soc. B 2010）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2842746",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4320",
+    "aid": "INS-135",
+    "sys": "运动",
+    "f": "地毯式扫荡的“蚁潮”",
+    "d": "行军蚁属一些种类会进行壮观的集群扫荡：数十万只蚂蚁形成密集的“地毯”，一天就能扫过1000平方米以上的区域，压倒大多数来不及躲开的无脊椎动物，偶尔也包括小型脊椎动物。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "会移动的地毯",
+    "src": [
+      [
+        "A molecular phylogeny of Dorylus army ants（BMC Evol. Biol. 2007）",
+        "https://link.springer.com/content/pdf/10.1186/1471-2148-7-56.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4321",
+    "aid": "INS-135",
+    "sys": "代谢",
+    "f": "蚯蚓是主食",
+    "d": "在肯尼亚山的山地森林中，蚯蚓是莫氏行军蚁的主要猎物。研究发现，一次扫荡后土层中的蚯蚓数量立即减少，但8天后就恢复到扫荡前水平；按生物量比较，扫荡没有显著影响。研究同时考虑了跟随蚁群觅食的鸟类的捕食。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Influence of driver ant swarm raids on earthworm prey densities in the Mount Kenya forest（Insectes Sociaux）",
+        "https://dx.doi.org/10.1007/s00040-009-0052-y",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4322",
+    "aid": "INS-135",
+    "sys": "繁殖",
+    "f": "处女蚁后从不离家",
+    "d": "肯尼亚有一片森林是莫氏行军蚁与近缘种同域分布的少数地点之一。雄蚁羽化后飞往别的群体，与那里的年轻蚁后在巢内交配；处女蚁后则从不离开出生的群体。非洲行军蚁亚属的蚁后是地球上最大的蚂蚁；它们的雄蚁体型粗壮，在非洲被称为“香肠蝇”。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Hybridization in East African swarm-raiding army ants（Front. Zool. 2011，维尔茨堡大学存档）",
+        "https://opus.bibliothek.uni-wuerzburg.de/files/6291/Kronauer104_1742_9994_8_20.pdf",
+        "论文"
+      ],
+      [
+        "Army ant mating systems（Evolution 2007，亚利桑那州立大学存档）",
+        "https://www.asu.edu/clas/sirgtools/evolution%202007.pdf",
+        "论文"
+      ],
+      [
+        "Our ants（洛克菲勒大学 Kronauer 实验室）",
+        "https://www.rockefeller.edu/research/kronauer-laboratory/160993-our-ants/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4323",
+    "aid": "MOL-016",
+    "sys": "繁殖",
+    "f": "一只就有两套生殖器官",
+    "d": "非洲大蜗牛是雌雄同体，每只都同时具有雌性和雄性生殖器官。交配一次后，每只蜗牛可产100到500枚卵。幼螺孵出后约6个月长成成体，没有其他腹足类那样的幼虫阶段。",
+    "h": "雌雄同体",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Giant African Snails Pest Alert（美国农业部）",
+        "https://www.aphis.usda.gov/sites/default/files/alert-gas.pdf",
+        "政府机构"
+      ],
+      [
+        "Achatina fulica（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/ACHATINA_FULICA/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4324",
+    "aid": "MOL-016",
+    "sys": "代谢",
+    "f": "什么植物都吃",
+    "d": "非洲大蜗牛是植食性动物，不挑寄主，已记录到取食至少500种植物，其中许多是作物；它似乎特别喜欢香蕉和木瓜，人们因此用这两种水果做诱饵。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Giant African Land Snail in Florida（佛罗里达大学 IFAS）",
+        "https://ask.ifas.ufl.edu/in904",
+        "大学"
+      ],
+      [
+        "Giant African Land Snail in Florida（佛罗里达大学 IFAS）",
+        "https://ask.ifas.ufl.edu/publication/IN904",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4325",
+    "aid": "MOL-016",
+    "sys": "生存",
+    "f": "天热天冷都能“休眠”",
+    "d": "天气干燥恶劣时，非洲大蜗牛会进入不活动的夏眠状态。它能靠冬眠熬过约2°C的低温，靠夏眠熬过约30°C的高温。它平时喜欢阴凉、隐蔽、潮湿的地方，也会爬上树和墙休息。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Giant African Land Snail in Florida（佛罗里达大学 IFAS）",
+        "https://ask.ifas.ufl.edu/publication/IN904",
+        "大学"
+      ],
+      [
+        "Achatina fulica（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/ACHATINA_FULICA/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4326",
+    "aid": "MOL-016",
+    "sys": "生存",
+    "f": "世界上最大的陆生蜗牛之一",
+    "d": "非洲大蜗牛壳高可达20厘米，约有成人拳头大，长成后壳有7到9个螺层。它适应力极强，能根据当地条件调整生活史。1966年，一名男孩从夏威夷带回3只到迈阿密，之后7年间发现了1.8万多只，花了10年、100万美元才根除。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Giant African Snails Pest Alert（美国农业部）",
+        "https://www.aphis.usda.gov/sites/default/files/alert-gas.pdf",
+        "政府机构"
+      ],
+      [
+        "Lissachatina fulica（美国农业部动植物卫生检验局）",
+        "https://www.aphis.usda.gov/sites/default/files/lissachatina-fulica.pdf",
+        "政府机构"
+      ],
+      [
+        "Giant African Land Snail in Florida（佛罗里达大学 IFAS）",
+        "https://ask.ifas.ufl.edu/publication/IN904",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
   }
 ]

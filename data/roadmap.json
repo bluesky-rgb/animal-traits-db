@@ -591,6 +591,10 @@
         [
           "第133批：新增 8 种（马来熊、合趾猿、马来犀鸟、普通飞蜥、攀鲈、长鼻角蟾、同步萤、圣诞岛红蟹），32 条特点",
           true
+        ],
+        [
+          "第134批：新增 8 种（蹄兔、塞内加尔婴猴、锤头鹳、饼干龟、多斑歧须鮠、绿黄芦苇蛙、莫氏行军蚁、非洲大蜗牛），32 条特点",
+          true
         ]
       ]
     },
@@ -664,7 +668,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 258,
+      "target": 260,
       "batch": 1,
       "candidates": [
         [
@@ -1698,6 +1702,14 @@
         [
           "合趾猿",
           "Symphalangus syndactylus"
+        ],
+        [
+          "蹄兔",
+          "Procavia capensis"
+        ],
+        [
+          "塞内加尔婴猴",
+          "Galago senegalensis"
         ]
       ]
     },
@@ -1706,7 +1718,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 134,
+      "target": 135,
       "batch": 2,
       "candidates": [
         [
@@ -2240,6 +2252,10 @@
         [
           "马来犀鸟",
           "Buceros rhinoceros"
+        ],
+        [
+          "锤头鹳",
+          "Scopus umbretta"
         ]
       ]
     },
@@ -2248,7 +2264,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 134,
+      "target": 135,
       "batch": 2,
       "candidates": [
         [
@@ -2782,6 +2798,10 @@
         [
           "普通飞蜥",
           "Draco volans"
+        ],
+        [
+          "饼干龟",
+          "Malacochersus tornieri"
         ]
       ]
     },
@@ -2795,7 +2815,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 132,
+      "target": 133,
       "batch": 3,
       "candidates": [
         [
@@ -3325,6 +3345,10 @@
         [
           "攀鲈",
           "Anabas testudineus"
+        ],
+        [
+          "多斑歧须鮠（暂译）",
+          "Synodontis multipunctatus"
         ]
       ]
     },
@@ -3333,7 +3357,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 131,
+      "target": 132,
       "batch": 3,
       "candidates": [
         [
@@ -3859,6 +3883,10 @@
         [
           "长鼻角蟾（暂译）",
           "Pelobatrachus nasutus"
+        ],
+        [
+          "绿黄芦苇蛙（暂译）",
+          "Hyperolius viridiflavus"
         ]
       ]
     },
@@ -3867,7 +3895,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 134,
+      "target": 135,
       "batch": 4,
       "candidates": [
         [
@@ -4405,6 +4433,10 @@
         [
           "同步萤（暂译）",
           "Pteroptyx tener"
+        ],
+        [
+          "莫氏行军蚁（暂译）",
+          "Dorylus molestus"
         ]
       ]
     },
@@ -4562,7 +4594,7 @@
         "多足水螅纲（暂译）",
         "游线虫纲（暂译）"
       ],
-      "target": 133,
+      "target": 134,
       "batch": 5,
       "candidates": [
         [
@@ -5092,6 +5124,10 @@
         [
           "圣诞岛红蟹",
           "Gecarcoidea natalis"
+        ],
+        [
+          "非洲大蜗牛",
+          "Lissachatina fulica"
         ]
       ]
     }

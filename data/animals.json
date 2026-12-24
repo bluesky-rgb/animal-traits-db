@@ -30618,5 +30618,237 @@
       ]
     ],
     "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-259",
+    "cn": "蹄兔",
+    "alias": "",
+    "en": "Rock hyrax",
+    "sci": "Procavia capensis",
+    "cls": "哺乳纲",
+    "ord": "蹄兔目",
+    "fam": "蹄兔科",
+    "range": "非洲和中东（研究多在以色列）",
+    "env": "岩石地带",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Syntactic structure and geographical dialects in the songs of male rock hyraxes（Proc. R. Soc. B 2012）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3385477"
+      ],
+      [
+        "The progression pattern of male hyrax songs（Sci. Rep. 2017）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5459900"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-260",
+    "cn": "塞内加尔婴猴",
+    "alias": "",
+    "en": "Senegal bushbaby",
+    "sci": "Galago senegalensis",
+    "cls": "哺乳纲",
+    "ord": "灵长目",
+    "fam": "婴猴科",
+    "range": "非洲",
+    "env": "树栖",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Vertical jumping in Galago senegalensis（Phil. Trans. R. Soc. B 1998，安特卫普大学）",
+        "https://repository.uantwerpen.be/link/irua/95203"
+      ],
+      [
+        "Epaxial muscle fiber architecture in the leaper Galago senegalensis（J. Anat. 2015）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4580110"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AVE-135",
+    "cn": "锤头鹳",
+    "alias": "",
+    "en": "Hamerkop",
+    "sci": "Scopus umbretta",
+    "cls": "鸟纲",
+    "ord": "鹈形目",
+    "fam": "锤头鹳科",
+    "range": "撒哈拉以南非洲、马达加斯加和阿拉伯半岛西南部",
+    "env": "资料不详",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "小鱼和蛙类，尤其爱吃爪蟾；也吃甲壳类和蠕虫",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Hamerkop（南非国家生物多样性研究所）",
+        "https://www.sanbi.org/animal-of-the-week/hamerkop/"
+      ],
+      [
+        "Hamerkop Scopidae（Birds of the World / HBW）",
+        "https://www.hbw.com/family/hamerkop-scopidae"
+      ],
+      [
+        "Hamerkop（多伦多动物园）",
+        "https://www.torontozoo.com/animals/Hamerkop"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "REP-135",
+    "cn": "饼干龟",
+    "alias": "",
+    "en": "Pancake tortoise",
+    "sci": "Malacochersus tornieri",
+    "cls": "爬行纲",
+    "ord": "龟鳖目",
+    "fam": "陆龟科",
+    "range": "东非：肯尼亚和坦桑尼亚",
+    "env": "干旱地区零散分布的岩石露头和岩丘",
+    "size": "背甲最长约17.8厘米",
+    "life": "资料不详",
+    "diet": "植食",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Malacochersus tornieri（Turtles of the World，荷兰自然生物多样性中心）",
+        "https://turtles.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=8187"
+      ],
+      [
+        "Conservation, management and control of trade in pancake tortoise（CITES NDF 案例，肯尼亚）",
+        "https://cites.org/sites/default/files/ndf_material/WG7-CS3.pdf"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "FIS-133",
+    "cn": "多斑歧须鮠（暂译）",
+    "alias": "",
+    "en": "Cuckoo catfish",
+    "sci": "Synodontis multipunctatus",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲇形目",
+    "fam": "歧须鮠科",
+    "range": "仅见于非洲坦噶尼喀湖",
+    "env": "湖泊",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "A brood parasitic catfish of mouthbrooding cichlid fishes in Lake Tanganyika（Nature 1986）",
+        "https://www.nature.com/articles/323058a0.pdf"
+      ],
+      [
+        "Early life-history features associated with brood parasitism in the cuckoo catfish（Phil. Trans. R. Soc. B 2019）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6388042"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AMP-133",
+    "cn": "绿黄芦苇蛙（暂译）",
+    "alias": "",
+    "en": "Common reed frog",
+    "sci": "Hyperolius viridiflavus",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "非洲树蛙科",
+    "range": "非洲季节性炎热干燥的稀树草原（研究包括西非）",
+    "env": "稀树草原；旱季暴露地趴在干枯植物上",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Adaptations of the reed frog Hyperolius viridiflavus to its arid environment I（Oecologia 1986，维尔茨堡大学）",
+        "https://opus.bibliothek.uni-wuerzburg.de/files/2718/Linsenmair_Adaptations_frog_01.pdf"
+      ],
+      [
+        "… VI. The iridophores in the skin as radiation reflectors（J. Comp. Physiol. B 1992）",
+        "https://link.springer.com/article/10.1007/BF00260758"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "INS-135",
+    "cn": "莫氏行军蚁（暂译）",
+    "alias": "",
+    "en": "Driver ant",
+    "sci": "Dorylus molestus",
+    "cls": "昆虫纲",
+    "ord": "膜翅目",
+    "fam": "蚁科",
+    "range": "东非（研究地点包括肯尼亚山森林）",
+    "env": "山地森林",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以蚯蚓为主要猎物",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Colony fusion and worker reproduction after queen loss in army ants（Proc. R. Soc. B 2010）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2842746"
+      ],
+      [
+        "Influence of driver ant swarm raids on earthworm prey densities in the Mount Kenya forest（Insectes Sociaux）",
+        "https://dx.doi.org/10.1007/s00040-009-0052-y"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "MOL-016",
+    "cn": "非洲大蜗牛",
+    "alias": "学名异名 Achatina fulica",
+    "en": "Giant African land snail",
+    "sci": "Lissachatina fulica",
+    "cls": "腹足纲",
+    "ord": "柄眼目",
+    "fam": "玛瑙螺科",
+    "range": "原产东非沿海及岛屿；已入侵多地",
+    "env": "农田、海岸、湿地、受干扰地带、森林、城市和河岸",
+    "size": "壳高可达20厘米，最大直径10厘米",
+    "life": "资料不详",
+    "diet": "植食，取食500多种植物",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详",
+    "src": [
+      [
+        "Lissachatina fulica（美国农业部动植物卫生检验局）",
+        "https://www.aphis.usda.gov/sites/default/files/lissachatina-fulica.pdf"
+      ],
+      [
+        "Giant African Land Snail in Florida（佛罗里达大学 IFAS）",
+        "https://ask.ifas.ufl.edu/publication/IN904"
+      ],
+      [
+        "Achatina fulica（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/ACHATINA_FULICA/"
+      ]
+    ],
+    "upd": "2026-12-23"
   }
 ]
