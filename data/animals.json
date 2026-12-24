@@ -33974,5 +33974,229 @@
       ]
     ],
     "upd": "2026-12-24"
+  },
+  {
+    "aid": "MAM-289",
+    "cn": "西部大猩猩",
+    "alias": "",
+    "en": "Western gorilla",
+    "sci": "Gorilla gorilla",
+    "cls": "哺乳纲",
+    "ord": "灵长目",
+    "fam": "人科",
+    "range": "中非西部（研究地点包括中非共和国和刚果共和国）",
+    "env": "低地森林",
+    "size": "现存体型最大的灵长类",
+    "life": "资料不详",
+    "diet": "季节性以果实为主",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Western Lowland Gorillas Change Their Activity Patterns in Response to Frugivory（Am. J. Primatol. 2009，马普进化人类学研究所）",
+        "https://www.eva.mpg.de/fileadmin/content_files/primatology/pdf/publications/Masi_Activity_patterns_gorillas_Bai_Hokou_2009.pdf"
+      ],
+      [
+        "Seasonal frugivory and group size in western gorillas（Sci. Rep. 2022）",
+        "https://link.springer.com/10.1038/s41598-022-13728-7"
+      ]
+    ],
+    "upd": "2026-12-24"
+  },
+  {
+    "aid": "MAM-290",
+    "cn": "山魈",
+    "alias": "",
+    "en": "Mandrill",
+    "sci": "Mandrillus sphinx",
+    "cls": "哺乳纲",
+    "ord": "灵长目",
+    "fam": "猴科",
+    "range": "中非雨林，从喀麦隆萨纳加河以南经赤道几内亚至加蓬等地",
+    "env": "雨林",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Hordes of mandrills: extreme group size and seasonal male presence（J. Zool. 2002，斯特灵大学）",
+        "https://www.stir.ac.uk/research/hub/file/650255"
+      ],
+      [
+        "Social correlates of testosterone and ornamentation in male mandrills（Horm. Behav. 2008，杜伦大学）",
+        "https://dro.dur.ac.uk/5092"
+      ]
+    ],
+    "upd": "2026-12-24"
+  },
+  {
+    "aid": "AVE-150",
+    "cn": "红冠蕉鹃",
+    "alias": "",
+    "en": "Red-crested turaco",
+    "sci": "Tauraco erythrolophus",
+    "cls": "鸟纲",
+    "ord": "蕉鹃目",
+    "fam": "蕉鹃科",
+    "range": "资料不详",
+    "env": "资料不详",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Avian coloration genomics review（NSF PAR）",
+        "https://par.nsf.gov/servlets/purl/10292466"
+      ],
+      [
+        "Turacoverdin reflectance spectra（The Auk 1992）",
+        "https://sora.unm.edu/sites/default/files/journals/auk/v109n02/p0293-p0301.pdf"
+      ]
+    ],
+    "upd": "2026-12-24"
+  },
+  {
+    "aid": "REP-150",
+    "cn": "侏儒鳄",
+    "alias": "",
+    "en": "Dwarf crocodile",
+    "sci": "Osteolaemus tetraspis",
+    "cls": "爬行纲",
+    "ord": "鳄目",
+    "fam": "鳄科",
+    "range": "非洲（研究地点包括喀麦隆和加蓬）",
+    "env": "雨林中的小溪、水潭和沼泽",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Dwarf Crocodile Fact Sheet（圣迭戈动物园野生动物联盟）",
+        "https://ielc.libguides.com/sdzg/factsheets/dwarf_crocodile/behavior"
+      ],
+      [
+        "Co-occurring cryptic species: the African dwarf crocodile in Cameroon（Oryx 2014）",
+        "https://cambridge.org/core/services/aop-cambridge-core/content/view/2BB427CB396C75F6A13D2B27B585A6CC/S0030605314000647a.pdf/cooccurring_cryptic_species_pose_challenges_for_conservation_a_case_study_of_the_african_dwarf_crocodile_osteolaemus_spp_in_cameroon.pdf"
+      ]
+    ],
+    "upd": "2026-12-24"
+  },
+  {
+    "aid": "FIS-148",
+    "cn": "齿蝶鱼",
+    "alias": "",
+    "en": "Freshwater butterflyfish",
+    "sci": "Pantodon buchholzi",
+    "cls": "辐鳍鱼纲",
+    "ord": "骨舌鱼目",
+    "fam": "齿蝶鱼科",
+    "range": "西非",
+    "env": "沼泽、小溪、回水区和河流平缓处的水面",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "陆生昆虫和水生昆虫幼虫",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Pantodon buchholzi（FishBase）",
+        "https://fishbase.mnhn.fr/summary/2075"
+      ],
+      [
+        "African butterfly fish（British Journal of Ophthalmology）",
+        "https://bjo.bmj.com/content/87/4/391"
+      ]
+    ],
+    "upd": "2026-12-24"
+  },
+  {
+    "aid": "AMP-148",
+    "cn": "膜趾蟾",
+    "alias": "",
+    "en": "Zaire dwarf clawed frog",
+    "sci": "Hymenochirus boettgeri",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "负子蟾科",
+    "range": "非洲；已被引入美国佛罗里达",
+    "env": "水生",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Suction Feeding in the Pipid Frog Hymenochirus boettgeri（Copeia 2003）",
+        "https://bioone.org/journals/copeia/volume-2003/issue-4/h203-048.1/Suction-Feeding-in-the-Pipid-Frog-Hymenochirus-boettgeri--Kinematic/10.1643/h203-048.1.full"
+      ],
+      [
+        "Hymenochirus boettgeri（AmphibiaWeb）",
+        "https://amphibiaweb.org/species/5238"
+      ]
+    ],
+    "upd": "2026-12-24"
+  },
+  {
+    "aid": "INS-150",
+    "cn": "大王花金龟",
+    "alias": "",
+    "en": "Goliath beetle",
+    "sci": "Goliathus goliatus",
+    "cls": "昆虫纲",
+    "ord": "鞘翅目",
+    "fam": "金龟科",
+    "range": "非洲（标本产自喀麦隆）",
+    "env": "热带森林",
+    "size": "成虫体长可达11厘米；幼虫可超过10厘米、重超过100克",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Immature stages of giants: Goliathus larvae indicate a predatory way of life（ZooKeys 2016）",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5090161/"
+      ],
+      [
+        "Goliathus goliatus（华西昆虫博物馆，Google Arts & Culture）",
+        "https://artsandculture.google.com/asset/goliathus-goliatus-zhao-li/DAFLMT0dwhGBiw"
+      ]
+    ],
+    "upd": "2026-12-24"
+  },
+  {
+    "aid": "ARA-018",
+    "cn": "帝王蝎",
+    "alias": "",
+    "en": "Emperor scorpion",
+    "sci": "Pandinus imperator",
+    "cls": "蛛形纲",
+    "ord": "蝎目",
+    "fam": "蝎科",
+    "range": "西非，主要在尼日利亚、多哥、塞拉利昂、加纳和刚果地区的森林",
+    "env": "热带雨林和走廊林，地栖",
+    "size": "资料不详",
+    "life": "圈养通常5–8年",
+    "diet": "主要吃昆虫等节肢动物，以白蚁最常见",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Pandinus imperator（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Pandinus_imperator/"
+      ],
+      [
+        "Brood care and family cohesion in the tropical scorpion Pandinus imperator（维尔茨堡大学）",
+        "https://opus.bibliothek.uni-wuerzburg.de/opus4-wuerzburg/files/3978/Mahsberg_Brood_care_family.pdf"
+      ]
+    ],
+    "upd": "2026-12-24"
   }
 ]

@@ -651,6 +651,10 @@
         [
           "第148批：新增 8 种（喜马拉雅与中国：喜马拉雅小熊猫、喜马拉雅塔尔羊、棕尾虹雉、红尾沙蜥、西藏高原鳅、喜马拉雅疣螈、黑大蜜蜂、中国鲎），32 条特点",
           true
+        ],
+        [
+          "第149批：新增 8 种（中西非雨林：西部大猩猩、山魈、红冠蕉鹃、侏儒鳄、齿蝶鱼、膜趾蟾、大王花金龟、帝王蝎），32 条特点",
+          true
         ]
       ]
     },
@@ -724,7 +728,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 288,
+      "target": 290,
       "batch": 1,
       "candidates": [
         [
@@ -1878,6 +1882,14 @@
         [
           "喜马拉雅塔尔羊",
           "Hemitragus jemlahicus"
+        ],
+        [
+          "西部大猩猩",
+          "Gorilla gorilla"
+        ],
+        [
+          "山魈",
+          "Mandrillus sphinx"
         ]
       ]
     },
@@ -1886,7 +1898,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 149,
+      "target": 150,
       "batch": 2,
       "candidates": [
         [
@@ -2480,6 +2492,10 @@
         [
           "棕尾虹雉",
           "Lophophorus impejanus"
+        ],
+        [
+          "红冠蕉鹃",
+          "Tauraco erythrolophus"
         ]
       ]
     },
@@ -2488,7 +2504,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 149,
+      "target": 150,
       "batch": 2,
       "candidates": [
         [
@@ -3082,6 +3098,10 @@
         [
           "红尾沙蜥",
           "Phrynocephalus erythrurus"
+        ],
+        [
+          "侏儒鳄",
+          "Osteolaemus tetraspis"
         ]
       ]
     },
@@ -3095,7 +3115,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 147,
+      "target": 148,
       "batch": 3,
       "candidates": [
         [
@@ -3685,6 +3705,10 @@
         [
           "西藏高原鳅",
           "Triplophysa tibetana"
+        ],
+        [
+          "齿蝶鱼",
+          "Pantodon buchholzi"
         ]
       ]
     },
@@ -3693,7 +3717,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 146,
+      "target": 147,
       "batch": 3,
       "candidates": [
         [
@@ -4279,6 +4303,10 @@
         [
           "喜马拉雅疣螈（暂译）",
           "Tylototriton verrucosus"
+        ],
+        [
+          "膜趾蟾",
+          "Hymenochirus boettgeri"
         ]
       ]
     },
@@ -4287,7 +4315,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 149,
+      "target": 150,
       "batch": 4,
       "candidates": [
         [
@@ -4885,6 +4913,10 @@
         [
           "黑大蜜蜂",
           "Apis laboriosa"
+        ],
+        [
+          "大王花金龟",
+          "Goliathus goliatus"
         ]
       ]
     },
@@ -5042,7 +5074,7 @@
         "多足水螅纲（暂译）",
         "游线虫纲（暂译）"
       ],
-      "target": 148,
+      "target": 149,
       "batch": 5,
       "candidates": [
         [
@@ -5632,6 +5664,10 @@
         [
           "中国鲎",
           "Tachypleus tridentatus"
+        ],
+        [
+          "帝王蝎",
+          "Pandinus imperator"
         ]
       ]
     }
