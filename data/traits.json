@@ -106213,5 +106213,750 @@
     "st": "已核实",
     "note": "",
     "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4231",
+    "aid": "MAM-255",
+    "sys": "生存",
+    "f": "食物越少，藏得越分散",
+    "d": "中美刺豚鼠把种子分散埋藏。在巴拿马巴罗科罗拉多岛的10块1公顷样地中，星果棕种子的多少相差100倍以上。研究发现，种子越少的样地，储藏点被偷的比例越高，刺豚鼠也会把种子运得更远、埋得更稀疏，完全符合“最优储藏间距”理论的预测。",
+    "h": "资料不详",
+    "m": "防止储粮被其他动物偷走",
+    "w": "资料不详",
+    "src": [
+      [
+        "Scatter hoarding by the Central American agouti（Animal Behaviour 2009，史密森热带研究所）",
+        "https://repository.si.edu/items/7accbfd0-e157-4936-9919-dbb701390d9d",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4232",
+    "aid": "MAM-255",
+    "sys": "生存",
+    "f": "把种子带离母树",
+    "d": "研究者用无线电追踪被刺豚鼠埋藏、再挖出重埋的星果棕种子，检验刺豚鼠是否会把种子带到同种成年树较少的地方。种子和幼苗在远离同种母树的地方存活率往往更高，这可能深刻影响植物群落的空间结构。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Directed dispersal by agoutis（Ecology Letters 2012，史密森存档）",
+        "https://repository.si.edu/server/api/core/bitstreams/c2aa7979-9ea1-4a52-9a64-ece7216a8f44/content",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4233",
+    "aid": "MAM-255",
+    "sys": "生存",
+    "f": "可能替代已消失的巨兽传播种子",
+    "d": "研究者用微型无线电发射器追踪被认为原本依靠大型动物传播的大种子。结果支持这一假说：分散储藏的啮齿动物（如中美刺豚鼠）的二次传播，帮助了这些大种子树种延续下来。刺豚鼠把种子埋在遍布森林土壤中的浅坑里，每个坑只放一颗或几颗。",
+    "h": "资料不详",
+    "m": "原本的大型传播者已经消失",
+    "w": "资料不详",
+    "src": [
+      [
+        "Secondary seed dispersal of megafaunal seeds by agoutis（PMC 论文）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3412018",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4234",
+    "aid": "MAM-255",
+    "sys": "运动",
+    "f": "每天走850米巡视家园",
+    "d": "2003年对巴罗科罗拉多岛12只刺豚鼠的追踪发现，雄性的家域约1.56–2.45公顷，雌性约1.34–1.97公顷，彼此重叠，密度约每平方千米100只。它们平均每天移动850米，覆盖约35%的家域，是以庇护所为中心的觅食者，会把种子运向地洞和树倒后的茂密植被。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Home-range use by the Central American agouti（J. Trop. Ecol. 2008，史密森）",
+        "https://repository.si.edu/items/5660661f-93b1-478b-9f83-27f533309e5b",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4235",
+    "aid": "MAM-256",
+    "sys": "神经",
+    "f": "摘下生果，藏起来等它熟",
+    "d": "研究者通过野外直接观察、相机陷阱和无线电追踪发现，狐鼬会摘下未成熟的果实藏起来，等以后再吃，这是首次报道非人类动物采收未成熟的果实。成熟果实会被许多动物争抢，狐鼬可能借此在激烈竞争开始前先确保食物。研究者认为这可能涉及对未来的计划（为推测）。",
+    "h": "资料不详",
+    "m": "成熟果实竞争激烈",
+    "w": "像人买青香蕉回家放熟",
+    "src": [
+      [
+        "Prospective thinking in a mustelid? Eira barbara cache unripe fruits（Naturwissenschaften 2011，麦考瑞大学）",
+        "https://researchers.mq.edu.au/en/publications/prospective-thinking-in-a-mustelid-eira-barbara-carnivora-cache-u/",
+        "论文"
+      ],
+      [
+        "Tayra (Bush Dog)（拉马尔大学伯利兹野外课程）",
+        "https://www.lamar.edu/arts-sciences/biology/study-abroad-belize/jungle-critters/jungle-critters-3/tayra-bush-dog.html",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4236",
+    "aid": "MAM-256",
+    "sys": "神经",
+    "f": "挑选恰好成熟度的果子",
+    "d": "狐鼬储藏本地的人心果类果实和外来的大蕉，这两种果实的形态和发育时间不同。这类采后会继续成熟的果实必须在发育成熟后才摘下，才能继续后熟；研究发现狐鼬能准确挑选处于这一阶段的果实来储藏。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Prospective thinking in a mustelid? Eira barbara cache unripe fruits（Naturwissenschaften 2011，麦考瑞大学）",
+        "https://researchers.mq.edu.au/en/publications/prospective-thinking-in-a-mustelid-eira-barbara-carnivora-cache-u/",
+        "论文"
+      ],
+      [
+        "Prospective thinking in a mustelid?（Naturwissenschaften 98:693–698，Peeref）",
+        "https://peeref.com/zh/works/13830203",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4237",
+    "aid": "MAM-256",
+    "sys": "代谢",
+    "f": "“喜欢甜食的家伙”",
+    "d": "秘鲁亚马孙的马特塞斯人称狐鼬为 batachued，意思是“喜欢甜食的家伙”，因为他们观察到狐鼬吃野生甜果以及田里成熟的大蕉和木瓜。马特塞斯人不吃狐鼬，并把它视为害兽。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Eira barbara（美国自然历史博物馆公报，Plazi）",
+        "https://tb.plazi.org/GgServer/html/03E587ECFF8DFF8F74E9F9C98143FEE0",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4238",
+    "aid": "MAM-256",
+    "sys": "生存",
+    "f": "曾被用来抓老鼠",
+    "d": "狐鼬是狐鼬属唯一的物种。中南美洲的原住民曾用它来控制鼠害；它可以被驯服。它有时会偷吃家禽和玉米，但造成的损失很小。圈养狐鼬可活18到22年，野外寿命不详。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Tayra (Bush Dog)（拉马尔大学伯利兹野外课程）",
+        "https://www.lamar.edu/arts-sciences/biology/study-abroad-belize/jungle-critters/jungle-critters-3/tayra-bush-dog.html",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4239",
+    "aid": "AVE-133",
+    "sys": "沟通",
+    "f": "两只雄鸟合唱一首歌",
+    "d": "长尾娇鹟的雄鸟组成合作搭档：一只占主导的“阿尔法”雄鸟和一只“贝塔”搭档，外加数量不等的附属雄鸟。每对搭档几乎同步地合唱一首歌，把雌鸟吸引到求偶场。研究发现，只有两只雄鸟音高匹配的程度与雌鸟来访率相关。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Song performance and courtship success in the long-tailed manakin（Behav. Ecol. Sociobiol.）",
+        "https://link.springer.com/doi/10.1007/s002650050188",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4240",
+    "aid": "AVE-133",
+    "sys": "沟通",
+    "f": "至少13种叫声",
+    "d": "在哥斯达黎加蒙特韦尔德的研究中，雄性长尾娇鹟至少发出13种不同的叫声。研究者认为，这么大的鸣声库可能与它们基于雄鸟间长期合作关系的独特社会系统有关。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Vocal repertoire of the Long-tailed Manakin（The Condor 1993）",
+        "https://sora.unm.edu/sites/default/files/journals/condor/v095n04/p0769-p0781.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4241",
+    "aid": "AVE-133",
+    "sys": "繁殖",
+    "f": "只有老大能交配",
+    "d": "长尾娇鹟的合作求偶表演最终只让阿尔法雄鸟交配，副手极少交配；以往研究表明贝塔雄鸟帮忙并不是为了帮助亲属。阿尔法雄鸟死后，贝塔通常接任阿尔法并继承表演场，再与另一只地位更低的雄鸟结成新搭档。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "排队等着当老大",
+    "src": [
+      [
+        "Cooperative display in Chiroxiphia manakins（NSF PAR）",
+        "https://par.nsf.gov/servlets/purl/10131461",
+        "论文"
+      ],
+      [
+        "Adaptive advantages of cooperative courtship for subordinate male manakins（American Naturalist 2007，DuVal）",
+        "https://www.bio.fsu.edu/duval/papers/DuVal_2007_AmNat_beta_cooperation_LTMA.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4242",
+    "aid": "AVE-133",
+    "sys": "运动",
+    "f": "双雄协同舞蹈",
+    "d": "娇鹟属雄鸟的求偶不仅有二重唱，还有两只雄鸟高度协调的舞蹈表演，这在鸟类中很不寻常。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Vocal repertoire of the Long-tailed Manakin（The Condor 1993）",
+        "https://sora.unm.edu/sites/default/files/journals/condor/v095n04/p0769-p0781.pdf",
+        "论文"
+      ],
+      [
+        "Cooperative display in Chiroxiphia manakins（NSF PAR）",
+        "https://par.nsf.gov/servlets/purl/10131461",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4243",
+    "aid": "REP-133",
+    "sys": "感官",
+    "f": "隔着身体“摸”猎物的心跳",
+    "d": "实验中，研究者给温热的大鼠尸体装上模拟心脏。红尾蚺能感知猎物的心跳，并据此调整绞杀的压力和时间：心脏跳动时，它绞得更久、总压力更大；中途让心脏停跳后，它就放弃绞杀。",
+    "h": "资料不详",
+    "m": "绞杀很耗能，必须恰到好处",
+    "w": "资料不详",
+    "src": [
+      [
+        "Snake modulates constriction in response to prey's heartbeat（Biol. Lett. 2012）",
+        "https://pubmed.ncbi.nlm.nih.gov/22258447/",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4244",
+    "aid": "REP-133",
+    "sys": "神经",
+    "f": "不用学就会看心跳",
+    "d": "《科学新闻》报道，从未接触过活猎物的实验室饲养个体，对模拟心跳的反应与野生个体相同，提示这种行为是天生的。研究者推测，感知心跳有助于它对付缺氧后仍能长时间存活的鬣蜥等大型冷血猎物。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Boas take pulse as they snuff it out（Science News）",
+        "https://sciencenews.org/?p=8288",
+        "媒体"
+      ]
+    ],
+    "st": "待核实",
+    "note": "先天性结论目前仅见于媒体报道。",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4245",
+    "aid": "REP-133",
+    "sys": "代谢",
+    "f": "换一段肋骨来呼吸",
+    "d": "蛇没有膈肌，完全靠肋骨运动呼吸。研究者用血压计袖带箍住红尾蚺身体的不同部位并用X光追踪肋骨：箍在身体前三分之一处时，它改用更靠后的肋骨呼吸；箍在后部时，则改用靠近头部的肋骨。研究认为，它能主动调用或关闭特定的辅助肌肉。",
+    "h": "能分段独立活动的肋骨",
+    "m": "绞杀和吞下大猎物时身体受压",
+    "w": "资料不详",
+    "src": [
+      [
+        "Modular lung ventilation in Boa constrictor（J. Exp. Biol. 2022）",
+        "https://cob.silverchair.com/jeb/article-pdf/2137226/jeb243119.pdf",
+        "论文"
+      ],
+      [
+        "How boas save themselves from suffocation（布朗大学）",
+        "https://www.brown.edu/news/2022-04-01/snakes",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4246",
+    "aid": "REP-133",
+    "sys": "循环",
+    "f": "肺的后端像风箱",
+    "d": "当红尾蚺肺前部的“血管区”受限时，肺后端的“囊状区”像风箱一样，把空气抽过前段肺，继续供氧。研究者推测，如果没有这种分段通气，绞杀和吞食大型猎物可能就不会演化出来，这也帮助了蛇类的辐射演化。",
+    "h": "肺后端的囊状区",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Modular lung ventilation in Boa constrictor（J. Exp. Biol. 2022）",
+        "https://cob.silverchair.com/jeb/article-pdf/2137226/jeb243119.pdf",
+        "论文"
+      ],
+      [
+        "How boas save themselves from suffocation（布朗大学）",
+        "https://www.brown.edu/news/2022-04-01/snakes",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4247",
+    "aid": "FIS-131",
+    "sys": "繁殖",
+    "f": "把卵产在水面上方的叶子背面",
+    "d": "阿氏溅水脂鲤把卵产在水面以上的叶片或其他物体的背面。同属其他种类会把卵产在靠近水面的叶子上，但仍在水下。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Copella arnoldi, Splash tetra（FishBase）",
+        "https://www.fishbase.org/summary/10741",
+        "科研机构"
+      ],
+      [
+        "Copella arnoldi（FishBase）",
+        "https://www.fishbase.se/summary/Copella-arnoldi.html",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4248",
+    "aid": "FIS-131",
+    "sys": "繁殖",
+    "f": "爸爸甩尾给卵“洒水”",
+    "d": "产卵后，成鱼（主要是雄鱼）留在水中，定期向卵溅水，直到卵孵化。雄鱼靠甩尾把水喷到卵上，保持卵湿润；仔鱼孵出后便落入水中。",
+    "h": "资料不详",
+    "m": "卵在空气中容易变干",
+    "w": "资料不详",
+    "src": [
+      [
+        "Copella arnoldi, Splash tetra（FishBase）",
+        "https://www.fishbase.org/summary/10741",
+        "科研机构"
+      ],
+      [
+        "Copella arnoldi（FishBase）",
+        "https://www.fishbase.se/summary/10741",
+        "科研机构"
+      ],
+      [
+        "Copella arnoldi（FishBase）",
+        "https://www.fishbase.se/summary/Copella-arnoldi.html",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4249",
+    "aid": "FIS-131",
+    "sys": "运动",
+    "f": "成双跃出水面产卵",
+    "d": "产卵过程会重复多次，直到产下数百枚卵。A-Z Animals 称，雌雄鱼同步跃出水面落到叶子上产卵受精，雌鱼每次产约5–8枚卵，然后落回水中。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Copella arnoldi（FishBase）",
+        "https://www.fishbase.se/summary/10741",
+        "科研机构"
+      ],
+      [
+        "The Incredible Leaping Fish That Lay Eggs Out of Water（A-Z Animals）",
+        "https://a-z-animals.com/articles/the-incredible-leaping-fish-that-lay-eggs-out-of-water/",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4250",
+    "aid": "FIS-131",
+    "sys": "代谢",
+    "f": "吃落水的虫子",
+    "d": "阿氏溅水脂鲤吃蠕虫、昆虫和甲壳类。FishBase 指出，同一地区还描述过两种近缘种，但它们的繁殖行为尚无记录，而这几种鱼的身份和亲缘关系也缺乏近期的分类修订。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Copella arnoldi, Splash tetra（FishBase）",
+        "https://www.fishbase.org/summary/10741",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4251",
+    "aid": "AMP-131",
+    "sys": "繁殖",
+    "f": "雄蛙先挖好“产房”",
+    "d": "罗氏角斗士树蛙会筑巢：雄蛙常花数小时建造巢池，建好后再鸣叫吸引雌蛙，通常在巢内鸣叫。雌蛙进巢后与雄蛙抱对，有时还会再整修巢池，然后把卵以单层的形式产在巢池水面上。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Boana rosenbergi（AmphibiaWeb，加州大学伯克利分校）",
+        "https://amphibiaweb.org/species/937",
+        "大学"
+      ],
+      [
+        "Plasticity and geographic variation in the reproductive ecology of gladiator frogs（Stapfia 88，Höbel）",
+        "https://www.zobodat.at/pdf/STAPFIA_0088_0329-0334.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4252",
+    "aid": "AMP-131",
+    "sys": "防御",
+    "f": "手上长着“角斗士”的刺",
+    "d": "罗氏角斗士树蛙的雄蛙之间常发生致命的打斗。角斗士蛙的打斗被认为是蛙类中最激烈的，因为雄蛙用前肢的拇前刺作为武器，有时会造成致命伤。打斗前会逐步升级，这在该种中已有记录。",
+    "h": "拇前刺",
+    "m": "争夺巢池",
+    "w": "资料不详",
+    "src": [
+      [
+        "Boana rosenbergi（AmphibiaWeb，加州大学伯克利分校）",
+        "https://amphibiaweb.org/species/937",
+        "大学"
+      ],
+      [
+        "Escalated aggressive behaviour and facultative parental care in Hyla faber（Amphibia-Reptilia 1998，圣保罗大学存档）",
+        "https://labvert.ib.usp.br/hyla-faber-aggressive-behavior.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4253",
+    "aid": "AMP-131",
+    "sys": "繁殖",
+    "f": "守卵直到蝌蚪孵出",
+    "d": "雄蛙护卵很常见：它坐在有卵的巢池旁，阻止其他蛙进入，持续几个晚上，直到蝌蚪孵出。对近缘种的研究认为，护卵的主要好处是防止其他雄蛙闯入，因为卵一旦沉底就会死亡。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Boana rosenbergi（AmphibiaWeb，加州大学伯克利分校）",
+        "https://amphibiaweb.org/species/937",
+        "大学"
+      ],
+      [
+        "Plasticity and geographic variation in the reproductive ecology of gladiator frogs（Stapfia 88，Höbel）",
+        "https://www.zobodat.at/pdf/STAPFIA_0088_0329-0334.pdf",
+        "论文"
+      ],
+      [
+        "Escalated aggressive behaviour and facultative parental care in Hyla faber（Amphibia-Reptilia 1998，圣保罗大学存档）",
+        "https://labvert.ib.usp.br/hyla-faber-aggressive-behavior.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4254",
+    "aid": "AMP-131",
+    "sys": "沟通",
+    "f": "听到对手就改变叫法",
+    "d": "在自然合唱和回放实验中，雄性罗氏角斗士树蛙能很快察觉声学环境的变化，并根据对手是否存在、竞争力强弱，按程度调整自己的鸣叫。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Socially mediated plasticity of chorusing behavior in Hypsiboas rosenbergi（acta ethologica 2015）",
+        "https://link.springer.com/10.1007/s10211-014-0199-z",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4255",
+    "aid": "INS-133",
+    "sys": "皮肤与体色",
+    "f": "几乎不反光的透明翅膀",
+    "d": "透翅蝶的翅膀是透明的，在整个可见光范围内雾度和反射率都非常低，即使从80°的大角度观察也是如此。这种全方位的抗反射效果来自覆盖在透明区域的微小纳米柱。",
+    "h": "翅膜上的纳米柱",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Nat. Commun. 2015 abstract（NASA ADS）",
+        "https://ui.adsabs.harvard.edu/abs/2015NatCo...6.6909S",
+        "论文"
+      ],
+      [
+        "The role of random nanostructures for the omnidirectional anti-reflection properties of the glasswing butterfly（Nat. Commun. 2015）",
+        "https://www.nature.com/ncomms/2015/150422/ncomms7909/abs/ncomms7909.html",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4256",
+    "aid": "INS-133",
+    "sys": "皮肤与体色",
+    "f": "乱中有序的纳米柱",
+    "d": "与自然界其他抗反射结构不同，透翅蝶的纳米柱排列不规则，高度和宽度随机分布。模拟表明，正是这种随机性造就了它出色的全方位抗反射性能。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "The role of random nanostructures for the omnidirectional anti-reflection properties of the glasswing butterfly（Nat. Commun. 2015）",
+        "https://www.nature.com/ncomms/2015/150422/ncomms7909/abs/ncomms7909.html",
+        "论文"
+      ],
+      [
+        "Nat. Commun. 2015 abstract（NASA ADS）",
+        "https://ui.adsabs.harvard.edu/abs/2015NatCo...6.6909S",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4257",
+    "aid": "INS-133",
+    "sys": "皮肤与体色",
+    "f": "纳米柱是蜡做的",
+    "d": "研究发现，透翅蝶翅膜上比光波长还小的纳米柱以蜡为主，成分包括长链正构烷烃，来源于翅上皮细胞及其微绒毛突起。用化学方法去除这些蜡质纳米柱后，翅膀的抗反射性能下降。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Developmental, cellular and biochemical basis of transparency in clearwing butterflies（J. Exp. Biol. 2021）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8340268",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4258",
+    "aid": "INS-133",
+    "sys": "皮肤与体色",
+    "f": "透明区的鳞片变成细毛",
+    "d": "在翅膀发育早期，透明区的鳞片前体细胞密度较低；鳞片生长时，透明区长出稀疏、细窄的刚毛状鳞片，而不透明区是扁平鳞片，两者的细胞骨架结构也不同。研究者认为透明翅膀可能是减少被捕食的伪装（为推测）。",
+    "h": "刚毛状鳞片",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Developmental, cellular and biochemical basis of transparency in clearwing butterflies（J. Exp. Biol. 2021）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8340268",
+        "论文"
+      ],
+      [
+        "Developmental basis of transparency in clearwing butterflies（加州理工学院存档）",
+        "https://resolver.caltech.edu/CaltechAUTHORS:20200706-143301403",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4259",
+    "aid": "ARA-015",
+    "sys": "沟通",
+    "f": "合作捕获大猎物",
+    "d": "群居拟肥腹蛛是合作型社会性蜘蛛，在这类蜘蛛中建造最大的网和群落。网越大，每只蜘蛛分到的捕食面积越小，但群落会合作捕获更大的昆虫：群落从不到100只增长到1万只时，捕获猎物的平均大小增加了20倍。",
+    "h": "资料不详",
+    "m": "群体越大人均猎物越少",
+    "w": "资料不详",
+    "src": [
+      [
+        "Cooperative capture of large prey solves scaling challenge faced by spider societies（PNAS 2008）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2575263",
+        "论文"
+      ],
+      [
+        "Spiders Who Eat Together, Stay Together（不列颠哥伦比亚大学）",
+        "https://science.ubc.ca/news/spiders-who-eat-together-stay-together-ubc-research",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4260",
+    "aid": "ARA-015",
+    "sys": "生存",
+    "f": "上万只蜘蛛住一张网",
+    "d": "群居拟肥腹蛛的群落可达数十到数千只，有的超过2万只。巢的底部是篮状结构，主要用于居住；上方的网主要用来拦截和捕获猎物。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Cooperative capture of large prey solves scaling challenge faced by spider societies（PNAS 2008）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2575263",
+        "论文"
+      ],
+      [
+        "Spiders Who Eat Together, Stay Together（不列颠哥伦比亚大学）",
+        "https://science.ubc.ca/news/spiders-who-eat-together-stay-together-ubc-research",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4261",
+    "aid": "ARA-015",
+    "sys": "感官",
+    "f": "同步行动，听清猎物",
+    "d": "《美国国家地理》报道，研究发现这种蜘蛛同步移动时捕获猎物最多：如果每只蜘蛛按不同节奏移动，网上的振动“噪音”会掩盖落网昆虫的信号。进攻时，它们交替“逼近”和“静止”，使大家同时发起攻击。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "These tiny spiders synchronize their movements to hunt（National Geographic）",
+        "https://www.nationalgeographic.com/animals/article/these-tiny-spiders-synchronize-their-movements-to-hunt",
+        "媒体"
+      ],
+      [
+        "Packs of hunting spiders are guided by web vibrations（Scientific American）",
+        "https://www.scientificamerican.com/article/packs-of-hunting-spiders-are-guided-by-web-vibrations/",
+        "媒体"
+      ]
+    ],
+    "st": "待核实",
+    "note": "同步捕猎研究目前仅引用了媒体报道，原始论文待补充。",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4262",
+    "aid": "ARA-015",
+    "sys": "防御",
+    "f": "合力制服比自己重得多的猎物",
+    "d": "群居拟肥腹蛛的网能拦下蛾子和蚱蜢等昆虫。《美国国家地理》援引研究者的话称，群体能捕获比单只蜘蛛重700倍的猎物；《科学美国人》描述了它们在亚马孙雨林合力进攻蜻蜓的场景。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "These tiny spiders synchronize their movements to hunt（National Geographic）",
+        "https://www.nationalgeographic.com/animals/article/these-tiny-spiders-synchronize-their-movements-to-hunt",
+        "媒体"
+      ],
+      [
+        "Packs of hunting spiders are guided by web vibrations（Scientific American）",
+        "https://www.scientificamerican.com/article/packs-of-hunting-spiders-are-guided-by-web-vibrations/",
+        "媒体"
+      ]
+    ],
+    "st": "待核实",
+    "note": "仅有媒体来源。",
+    "upd": "2026-12-23"
   }
 ]

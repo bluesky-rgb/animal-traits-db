@@ -30178,5 +30178,225 @@
       ]
     ],
     "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-255",
+    "cn": "中美刺豚鼠",
+    "alias": "",
+    "en": "Central American agouti",
+    "sci": "Dasyprocta punctata",
+    "cls": "哺乳纲",
+    "ord": "啮齿目",
+    "fam": "刺豚鼠科",
+    "range": "中美洲（研究多在巴拿马巴罗科罗拉多岛）",
+    "env": "热带森林",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以种子和落果为主，主要食物之一是星果棕的种子",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Scatter hoarding by the Central American agouti（Animal Behaviour 2009，史密森热带研究所）",
+        "https://repository.si.edu/items/7accbfd0-e157-4936-9919-dbb701390d9d"
+      ],
+      [
+        "Home-range use by the Central American agouti（J. Trop. Ecol. 2008，史密森）",
+        "https://repository.si.edu/items/5660661f-93b1-478b-9f83-27f533309e5b"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-256",
+    "cn": "狐鼬",
+    "alias": "",
+    "en": "Tayra",
+    "sci": "Eira barbara",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "鼬科",
+    "range": "中美洲和南美洲",
+    "env": "新热带森林",
+    "size": "资料不详",
+    "life": "圈养可活18–22年，野外寿命不详",
+    "diet": "杂食，包括果实",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Prospective thinking in a mustelid? Eira barbara cache unripe fruits（Naturwissenschaften 2011，麦考瑞大学）",
+        "https://researchers.mq.edu.au/en/publications/prospective-thinking-in-a-mustelid-eira-barbara-carnivora-cache-u/"
+      ],
+      [
+        "Tayra (Bush Dog)（拉马尔大学伯利兹野外课程）",
+        "https://www.lamar.edu/arts-sciences/biology/study-abroad-belize/jungle-critters/jungle-critters-3/tayra-bush-dog.html"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AVE-133",
+    "cn": "长尾娇鹟",
+    "alias": "",
+    "en": "Long-tailed manakin",
+    "sci": "Chiroxiphia linearis",
+    "cls": "鸟纲",
+    "ord": "雀形目",
+    "fam": "娇鹟科",
+    "range": "中美洲（研究地点包括哥斯达黎加蒙特韦尔德）",
+    "env": "资料不详",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Vocal repertoire of the Long-tailed Manakin（The Condor 1993）",
+        "https://sora.unm.edu/sites/default/files/journals/condor/v095n04/p0769-p0781.pdf"
+      ],
+      [
+        "Song performance and courtship success in the long-tailed manakin（Behav. Ecol. Sociobiol.）",
+        "https://link.springer.com/doi/10.1007/s002650050188"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "REP-133",
+    "cn": "红尾蚺",
+    "alias": "",
+    "en": "Boa constrictor",
+    "sci": "Boa constrictor",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "蚺科",
+    "range": "中南美洲（研究中的野生个体包括伯利兹的种群）",
+    "env": "资料不详",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详；靠缠绕绞杀猎物",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Snake modulates constriction in response to prey's heartbeat（Biol. Lett. 2012）",
+        "https://pubmed.ncbi.nlm.nih.gov/22258447/"
+      ],
+      [
+        "Modular lung ventilation in Boa constrictor（J. Exp. Biol. 2022）",
+        "https://cob.silverchair.com/jeb/article-pdf/2137226/jeb243119.pdf"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "FIS-131",
+    "cn": "阿氏溅水脂鲤（暂译）",
+    "alias": "",
+    "en": "Splash tetra",
+    "sci": "Copella arnoldi",
+    "cls": "辐鳍鱼纲",
+    "ord": "脂鲤目",
+    "fam": "Lebiasinidae（中文科名资料不详）",
+    "range": "南美洲大西洋沿岸，委内瑞拉奥里诺科河口至巴西帕拉州亚马孙河口之间",
+    "env": "淡水",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "蠕虫、昆虫和甲壳类",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Copella arnoldi, Splash tetra（FishBase）",
+        "https://www.fishbase.org/summary/10741"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AMP-131",
+    "cn": "罗氏角斗士树蛙（暂译）",
+    "alias": "学名异名 Hypsiboas rosenbergi",
+    "en": "Rosenberg's gladiator frog",
+    "sci": "Boana rosenbergi",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "雨蛙科",
+    "range": "哥斯达黎加、巴拿马、哥伦比亚、厄瓜多尔和委内瑞拉",
+    "env": "资料不详；雄蛙筑巢池供产卵",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Boana rosenbergi（AmphibiaWeb，加州大学伯克利分校）",
+        "https://amphibiaweb.org/species/937"
+      ],
+      [
+        "Plasticity and geographic variation in the reproductive ecology of gladiator frogs（Stapfia 88，Höbel）",
+        "https://www.zobodat.at/pdf/STAPFIA_0088_0329-0334.pdf"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "INS-133",
+    "cn": "透翅蝶",
+    "alias": "",
+    "en": "Glasswing butterfly",
+    "sci": "Greta oto",
+    "cls": "昆虫纲",
+    "ord": "鳞翅目",
+    "fam": "蛱蝶科",
+    "range": "资料不详",
+    "env": "资料不详",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "The role of random nanostructures for the omnidirectional anti-reflection properties of the glasswing butterfly（Nat. Commun. 2015）",
+        "https://www.nature.com/ncomms/2015/150422/ncomms7909/abs/ncomms7909.html"
+      ],
+      [
+        "Developmental, cellular and biochemical basis of transparency in clearwing butterflies（J. Exp. Biol. 2021）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8340268"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "ARA-015",
+    "cn": "群居拟肥腹蛛（暂译）",
+    "alias": "",
+    "en": "Social spider",
+    "sci": "Anelosimus eximius",
+    "cls": "蛛形纲",
+    "ord": "蜘蛛目",
+    "fam": "球蛛科",
+    "range": "新热带地区（研究地点包括厄瓜多尔亚马孙地区）",
+    "env": "热带森林中的大型公共网",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "落网昆虫，偏好大型猎物",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Cooperative capture of large prey solves scaling challenge faced by spider societies（PNAS 2008）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2575263"
+      ],
+      [
+        "Spiders Who Eat Together, Stay Together（不列颠哥伦比亚大学）",
+        "https://science.ubc.ca/news/spiders-who-eat-together-stay-together-ubc-research"
+      ]
+    ],
+    "upd": "2026-12-23"
   }
 ]

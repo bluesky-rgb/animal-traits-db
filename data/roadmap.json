@@ -583,6 +583,10 @@
         [
           "第131批：新增 8 种（北方小食蚁兽、黑掌蛛猴、凤尾绿咬鹃、黑栉尾蜥、银龙鱼、山鸡蛙、马蒂猫头鹰环蝶、加勒比陆寄居蟹），32 条特点",
           true
+        ],
+        [
+          "第132批：新增 8 种（中美刺豚鼠、狐鼬、长尾娇鹟、红尾蚺、阿氏溅水脂鲤、罗氏角斗士树蛙、透翅蝶、群居拟肥腹蛛），32 条特点",
+          true
         ]
       ]
     },
@@ -656,7 +660,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 254,
+      "target": 256,
       "batch": 1,
       "candidates": [
         [
@@ -1674,6 +1678,14 @@
         [
           "黑掌蛛猴",
           "Ateles geoffroyi"
+        ],
+        [
+          "中美刺豚鼠",
+          "Dasyprocta punctata"
+        ],
+        [
+          "狐鼬",
+          "Eira barbara"
         ]
       ]
     },
@@ -1682,7 +1694,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 132,
+      "target": 133,
       "batch": 2,
       "candidates": [
         [
@@ -2208,6 +2220,10 @@
         [
           "凤尾绿咬鹃",
           "Pharomachrus mocinno"
+        ],
+        [
+          "长尾娇鹟",
+          "Chiroxiphia linearis"
         ]
       ]
     },
@@ -2216,7 +2232,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 132,
+      "target": 133,
       "batch": 2,
       "candidates": [
         [
@@ -2742,6 +2758,10 @@
         [
           "黑栉尾蜥",
           "Ctenosaura similis"
+        ],
+        [
+          "红尾蚺",
+          "Boa constrictor"
         ]
       ]
     },
@@ -2755,7 +2775,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 130,
+      "target": 131,
       "batch": 3,
       "candidates": [
         [
@@ -3277,6 +3297,10 @@
         [
           "银龙鱼",
           "Osteoglossum bicirrhosum"
+        ],
+        [
+          "阿氏溅水脂鲤（暂译）",
+          "Copella arnoldi"
         ]
       ]
     },
@@ -3285,7 +3309,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 129,
+      "target": 130,
       "batch": 3,
       "candidates": [
         [
@@ -3803,6 +3827,10 @@
         [
           "山鸡蛙（暂译）",
           "Leptodactylus fallax"
+        ],
+        [
+          "罗氏角斗士树蛙（暂译）",
+          "Boana rosenbergi"
         ]
       ]
     },
@@ -3811,7 +3839,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 132,
+      "target": 133,
       "batch": 4,
       "candidates": [
         [
@@ -4341,6 +4369,10 @@
         [
           "马蒂猫头鹰环蝶（暂译）",
           "Caligo martia"
+        ],
+        [
+          "透翅蝶",
+          "Greta oto"
         ]
       ]
     },
@@ -4498,7 +4530,7 @@
         "多足水螅纲（暂译）",
         "游线虫纲（暂译）"
       ],
-      "target": 131,
+      "target": 132,
       "batch": 5,
       "candidates": [
         [
@@ -5020,6 +5052,10 @@
         [
           "加勒比陆寄居蟹（暂译）",
           "Coenobita clypeatus"
+        ],
+        [
+          "群居拟肥腹蛛（暂译）",
+          "Anelosimus eximius"
         ]
       ]
     }
