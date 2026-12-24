@@ -31294,5 +31294,229 @@
       ]
     ],
     "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-265",
+    "cn": "新西兰小短尾蝠",
+    "alias": "",
+    "en": "Lesser short-tailed bat",
+    "sci": "Mystacina tuberculata",
+    "cls": "哺乳纲",
+    "ord": "翼手目",
+    "fam": "短尾蝠科",
+    "range": "新西兰特有，仅见于少数分散地点（北岛北部、中部及南岛的鳕鱼岛和峡湾地区等）",
+    "env": "原生森林，在空心树中单独或群居栖息",
+    "size": "体重约12–15克",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Short-tailed bat（新西兰自然保护部）",
+        "https://www.doc.govt.nz/nature/native-animals/bats-pekapeka/short-tailed-bat/"
+      ],
+      [
+        "Weather and demographics affect Dactylanthus flower visitation by lesser short-tailed bats（N.Z. J. Ecol. 2018）",
+        "https://newzealandecology.org/nzje/3322"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-266",
+    "cn": "新西兰海狮",
+    "alias": "",
+    "en": "New Zealand sea lion",
+    "sci": "Phocarctos hookeri",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "海狮科",
+    "range": "新西兰特有；约93%的幼崽出生在亚南极的奥克兰群岛和坎贝尔岛",
+    "env": "海岸与近海；母兽带幼崽会进入内陆植被区",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "常捕食底栖猎物",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Species information for New Zealand sea lion（新西兰自然保护部）",
+        "https://www.doc.govt.nz/nature/native-animals/marine-mammals/seals/new-zealand-sea-lion/species/"
+      ],
+      [
+        "New Zealand Sea Lion（哺乳动物手册，Zenodo）",
+        "https://zenodo.org/records/6604528/files/treatment.html"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AVE-138",
+    "cn": "南岛秧鸡",
+    "alias": "",
+    "en": "South Island takahē",
+    "sci": "Porphyrio hochstetteri",
+    "cls": "鸟纲",
+    "ord": "鹤形目",
+    "fam": "秧鸡科",
+    "range": "新西兰特有；野外见于峡湾地区默奇森山脉、卡胡朗伊国家公园古兰丘陵等，另迁至多个岛屿",
+    "env": "原生草地，尤其是高山丛生草地；积雪时进入森林",
+    "size": "资料不详",
+    "life": "野外16–18年，保护区内20–22年",
+    "diet": "以丛生草和莎草富含淀粉的叶基为主",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Takahē（新西兰自然保护部）",
+        "https://www.doc.govt.nz/takahe"
+      ],
+      [
+        "South Island takahē（NZ Birds Online）",
+        "https://nzbirdsonline.org.nz/species/south-island-takahe"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "REP-138",
+    "cn": "宝石绿守宫（暂译）",
+    "alias": "",
+    "en": "Jewelled gecko",
+    "sci": "Naultinus gemmeus",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "Diplodactylidae（中文科名资料不详）",
+    "range": "新西兰南岛的奥塔哥和坎特伯雷等地，种群相互远隔",
+    "env": "树木或灌丛",
+    "size": "头体长通常不超过82毫米，最长87毫米",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Jewelled gecko（奥塔哥地区议会 / 奥塔哥博物馆 2025）",
+        "https://www.orc.govt.nz/media/rrxlldye/geckos-of-otago-guide.pdf"
+      ],
+      [
+        "Geckos of Otago（新西兰自然保护部）",
+        "https://www.doc.govt.nz:443/globalassets/documents/science-and-technical/otagogeckosc.pdf"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "FIS-136",
+    "cn": "南乳鱼",
+    "alias": "",
+    "en": "Īnanga",
+    "sci": "Galaxias maculatus",
+    "cls": "辐鳍鱼纲",
+    "ord": "南乳鱼目",
+    "fam": "南乳鱼科",
+    "range": "环太平洋广布（新西兰全国分布）",
+    "env": "低地溪流与河口；在潮汐影响的河岸植被中产卵",
+    "size": "成鱼通常100–110毫米",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Inanga（NIWA，现为新西兰地球科学研究院）",
+        "https://niwa.co.nz/our-science/freshwater/tools/kaitiaki_tools/species/inanga"
+      ],
+      [
+        "Whitebait conservation and īnanga spawning grounds（Pacific Conservation Biology）",
+        "https://publish.csiro.au/PC/fulltext/PC21004"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AMP-136",
+    "cn": "霍氏滑跖蟾（暂译）",
+    "alias": "",
+    "en": "Hochstetter's frog",
+    "sci": "Leiopelma hochstetteri",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "滑跖蟾科",
+    "range": "新西兰北岛北部（从旺阿雷以南到东角，以及大屏障岛等地）",
+    "env": "原生森林中有遮荫的溪流边，海拔约800米以下",
+    "size": "雌性头体长可达4.7厘米，雄性3.8厘米",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Native frogs（新西兰自然保护部）",
+        "https://www.doc.govt.nz/nature/native-animals/reptiles-and-frogs/frogs-pepeketua/"
+      ],
+      [
+        "Frogs（Te Ara 新西兰百科，新西兰政府）",
+        "https://teara.govt.nz/en/frogs/print"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "INS-138",
+    "cn": "新西兰光蕈蚊",
+    "alias": "",
+    "en": "New Zealand glowworm",
+    "sci": "Arachnocampa luminosa",
+    "cls": "昆虫纲",
+    "ord": "双翅目",
+    "fam": "Keroplatidae（中文科名资料不详）",
+    "range": "新西兰特有",
+    "env": "潮湿、遮荫的林地和洞穴（如怀托摩洞穴）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "幼虫捕食被光吸引的小型无脊椎动物",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Behavioural ecology and prey attraction of the New Zealand Glowworm（梅西大学论文）",
+        "https://mro.massey.ac.nz/items/9970b834-d075-4eb3-a795-f9db96bf8b74"
+      ],
+      [
+        "Characterization of the Fishing Lines in Titiwai（PLOS One 2016）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5156358"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "MOL-017",
+    "cn": "奥古斯塔巨蜗牛（暂译）",
+    "alias": "",
+    "en": "Mount Augustus snail",
+    "sci": "Powelliphanta augusta",
+    "cls": "腹足纲",
+    "ord": "柄眼目",
+    "fam": "Rhytididae（中文科名资料不详）",
+    "range": "新西兰南岛斯托克顿高原的奥古斯塔斯山脊（栖息地已因采矿消失，现有圈养种群）",
+    "env": "潮湿的山地",
+    "size": "资料不详",
+    "life": "可活20年以上",
+    "diet": "蚯蚓和蛞蝓",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Sex life of rare snail revealed（新西兰自然保护部 2025）",
+        "https://www.doc.govt.nz/news/media-releases/2025-media-releases/sex-life-of-rare-snail-revealed/"
+      ],
+      [
+        "Molecular and morphological analyses of faeces to investigate the diet of earthworm predators（Pedobiologia）",
+        "https://www.academia.edu/9586801"
+      ]
+    ],
+    "upd": "2026-12-23"
   }
 ]

@@ -603,6 +603,10 @@
         [
           "第136批：新增 8 种（袋食蚁兽、蜜袋貂、华丽细尾鹩莺、东部长颈龟、澳洲肺鱼、十字蟾、巨古蜓、毛螲蟷），32 条特点",
           true
+        ],
+        [
+          "第137批：新增 8 种（新西兰小短尾蝠、新西兰海狮、南岛秧鸡、宝石绿守宫、南乳鱼、霍氏滑跖蟾、新西兰光蕈蚊、奥古斯塔巨蜗牛），32 条特点",
+          true
         ]
       ]
     },
@@ -676,7 +680,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 264,
+      "target": 266,
       "batch": 1,
       "candidates": [
         [
@@ -1734,6 +1738,14 @@
         [
           "蜜袋貂",
           "Tarsipes rostratus"
+        ],
+        [
+          "新西兰小短尾蝠",
+          "Mystacina tuberculata"
+        ],
+        [
+          "新西兰海狮",
+          "Phocarctos hookeri"
         ]
       ]
     },
@@ -1742,7 +1754,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 137,
+      "target": 138,
       "batch": 2,
       "candidates": [
         [
@@ -2288,6 +2300,10 @@
         [
           "华丽细尾鹩莺",
           "Malurus cyaneus"
+        ],
+        [
+          "南岛秧鸡",
+          "Porphyrio hochstetteri"
         ]
       ]
     },
@@ -2296,7 +2312,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 137,
+      "target": 138,
       "batch": 2,
       "candidates": [
         [
@@ -2842,6 +2858,10 @@
         [
           "东部长颈龟",
           "Chelodina longicollis"
+        ],
+        [
+          "宝石绿守宫（暂译）",
+          "Naultinus gemmeus"
         ]
       ]
     },
@@ -2855,7 +2875,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 135,
+      "target": 136,
       "batch": 3,
       "candidates": [
         [
@@ -3397,6 +3417,10 @@
         [
           "澳洲肺鱼",
           "Neoceratodus forsteri"
+        ],
+        [
+          "南乳鱼",
+          "Galaxias maculatus"
         ]
       ]
     },
@@ -3405,7 +3429,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 134,
+      "target": 135,
       "batch": 3,
       "candidates": [
         [
@@ -3943,6 +3967,10 @@
         [
           "十字蟾（暂译）",
           "Notaden bennettii"
+        ],
+        [
+          "霍氏滑跖蟾（暂译）",
+          "Leiopelma hochstetteri"
         ]
       ]
     },
@@ -3951,7 +3979,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 137,
+      "target": 138,
       "batch": 4,
       "candidates": [
         [
@@ -4501,6 +4529,10 @@
         [
           "巨古蜓（暂译）",
           "Petalura gigantea"
+        ],
+        [
+          "新西兰光蕈蚊",
+          "Arachnocampa luminosa"
         ]
       ]
     },
@@ -4658,7 +4690,7 @@
         "多足水螅纲（暂译）",
         "游线虫纲（暂译）"
       ],
-      "target": 136,
+      "target": 137,
       "batch": 5,
       "candidates": [
         [
@@ -5200,6 +5232,10 @@
         [
           "毛螲蟷（暂译）",
           "Gaius villosus"
+        ],
+        [
+          "奥古斯塔巨蜗牛（暂译）",
+          "Powelliphanta augusta"
         ]
       ]
     }

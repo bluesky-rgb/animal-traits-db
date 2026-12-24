@@ -109958,5 +109958,810 @@
     "st": "已核实",
     "note": "",
     "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4391",
+    "aid": "MAM-265",
+    "sys": "运动",
+    "f": "把翅膀当前腿在地上跑",
+    "d": "新西兰小短尾蝠是世界上少数会在森林地面花大量时间活动的蝙蝠之一，它把折起的翅膀当作“前肢”在地上爬行。与大多数在空中捕猎的蝙蝠不同，它已适应在地面觅食。",
+    "h": "可折叠当前肢用的翅膀",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Short-tailed bat（新西兰自然保护部）",
+        "https://www.doc.govt.nz/link/d0d626b7af8740b38dfcd176ca6947f6.aspx",
+        "政府机构"
+      ],
+      [
+        "Short-tailed bat（新西兰自然保护部）",
+        "https://dxcprod.doc.govt.nz/nature/native-animals/bats-pekapeka/short-tailed-bat",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4392",
+    "aid": "MAM-265",
+    "sys": "生存",
+    "f": "唯一给地面开花植物授粉的蝙蝠",
+    "d": "寄生植物“木玫瑰”被认为是唯一由蝙蝠授粉的地面开花植物，它的授粉者就是新西兰小短尾蝠。它的花序在2月下旬至5月初从土中冒出，分泌大量富含葡萄糖的花蜜。研究者用植入的芯片监测发现，成年雄性和幼年个体访花更频繁，访花次数与夜间平均气温正相关，降雨的影响可能比以往认为的更大。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Weather and demographics affect Dactylanthus flower visitation（N.Z. J. Ecol. 2018）",
+        "https://newzealandecology.org/node/6162",
+        "论文"
+      ],
+      [
+        "Dactylanthus visitation by Mystacina appears influenced by rainfall（N.Z. J. Ecol. 2021）",
+        "https://newzealandecology.org/nzje/3436_.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4393",
+    "aid": "MAM-265",
+    "sys": "繁殖",
+    "f": "雄蝠在“歌台”唱歌求偶",
+    "d": "新西兰小短尾蝠被认为是求偶场繁殖者：雄蝠争夺传统的“唱歌”位置，靠“唱歌”吸引雌蝠。天冷时它们会在栖所中进入蛰伏，天气一转暖就醒来。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Short-tailed bat（新西兰自然保护部）",
+        "https://www.doc.govt.nz/link/d0d626b7af8740b38dfcd176ca6947f6.aspx",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4394",
+    "aid": "MAM-265",
+    "sys": "遗传",
+    "f": "科里仅存的一种",
+    "d": "它是短尾蝠科唯一仍然存活的成员。另一种大短尾蝠曾见于斯图尔特岛外的两座小岛，船鼠入侵后，1967年最后一次被看到，可能已经灭绝。新西兰小短尾蝠被分为三个亚种。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Short-tailed bat（新西兰自然保护部）",
+        "https://www.doc.govt.nz/link/d0d626b7af8740b38dfcd176ca6947f6.aspx",
+        "政府机构"
+      ],
+      [
+        "Short-tailed bat（新西兰自然保护部）",
+        "https://www.doc.govt.nz/nature/native-animals/bats-pekapeka/short-tailed-bat/",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4395",
+    "aid": "MAM-266",
+    "sys": "运动",
+    "f": "最能深潜的海狮之一",
+    "d": "新西兰海狮在海中潜水十分卖力，是潜得最深的海狮之一，常常捕食底栖猎物。奥克兰群岛的哺乳期雌性是潜得最深、最久的海狮类之一。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "New Zealand Sea Lion（哺乳动物手册，Zenodo）",
+        "https://zenodo.org/records/6604528/files/treatment.html",
+        "论文"
+      ],
+      [
+        "Foraging behaviour of juvenile female NZ sea lions in contrasting environments（PLOS One 2013）",
+        "https://researchonline.jcu.edu.au/28029/1/Leung_et_al_2013_Juveniles_Aucklands_vs_Otago.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4396",
+    "aid": "MAM-266",
+    "sys": "繁殖",
+    "f": "母兽带崽躲进内陆",
+    "d": "它的繁殖系统是一雄多雌，大体与海狗类似。雄性大约在1月中旬离开繁殖场，雌性随后带着幼崽离开，向内陆的植被区转移，以避开留下的雄性的骚扰。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "New Zealand Sea Lion（哺乳动物手册，Zenodo）",
+        "https://zenodo.org/records/6604528/files/treatment.html",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4397",
+    "aid": "MAM-266",
+    "sys": "生存",
+    "f": "一只“开拓者”母兽重建本岛种群",
+    "d": "新西兰海狮曾在南北岛等地广泛繁殖，后因狩猎和商业捕猎从本岛消失。1993年，一只来自奥克兰群岛的怀孕雌性北上400多千米来到奥塔哥；这只没有表现出典型恋巢性的“女族长”开创了本岛的新种群，1994年至2010年间这里共出生了45只幼崽。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Species information for New Zealand sea lion（新西兰自然保护部）",
+        "https://www.doc.govt.nz/nature/native-animals/marine-mammals/seals/new-zealand-sea-lion/species/",
+        "政府机构"
+      ],
+      [
+        "Marginal habitat foraging of NZ sea lions（Mar. Ecol. Prog. Ser. 2011）",
+        "https://researchonline.jcu.edu.au/24084/4/24084_Auge_et_al_2011.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4398",
+    "aid": "MAM-266",
+    "sys": "代谢",
+    "f": "年轻雌性更拼",
+    "d": "对奥克兰群岛幼年个体的研究发现，体型更大的幼年雄性潜水能力更强，但平均而言幼年雌性付出的觅食努力更大，潜得更深、潜水时间更长；两性的觅食区域也不同，雌性与渔业活动的重叠更多。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Foraging behaviour of juvenile New Zealand sea lions（奥塔哥大学博士论文）",
+        "https://ourarchive.otago.ac.nz/handle/10523/4006",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4399",
+    "aid": "AVE-138",
+    "sys": "生存",
+    "f": "“死而复生”的鸟",
+    "d": "1849到1898年间只采集到4件标本，之后南岛秧鸡被认为已经灭绝；直到1948年11月20日，在蒂阿瑙湖西侧偏远的默奇森山脉被重新发现，因此被称为真正的“拉撒路物种”。1948年时那里约有250–300只，1981年降至120只的低谷。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "复活的鸟",
+    "src": [
+      [
+        "South Island takahē（NZ Birds Online）",
+        "https://nzbirdsonline.org.nz/species/south-island-takahe",
+        "科研机构"
+      ],
+      [
+        "The takahē story（新西兰自然保护部）",
+        "https://doc.govt.nz/our-work/takahe-recovery-programme/the-takahe-story",
+        "政府机构"
+      ],
+      [
+        "South Island Takahe factsheet（国际鸟盟）",
+        "https://datazone.birdlife.org/species/factsheet/south-island-takahe-porphyrio-hochstetteri/text",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4400",
+    "aid": "AVE-138",
+    "sys": "代谢",
+    "f": "吃草根，一天拉9米",
+    "d": "南岛秧鸡主要吃丛生草和莎草富含淀粉的叶基。由于食物纤维极多，它们一天的粪便可达9米。积雪厚时，它们会移入森林，主要吃一种夏绿蕨的地下根茎。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Takahē（新西兰自然保护部）",
+        "https://www.doc.govt.nz/nature/native-animals/birds/birds-a-z/takahe/",
+        "政府机构"
+      ],
+      [
+        "Takahē（新西兰自然保护部）",
+        "https://www.doc.govt.nz/takahe",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4401",
+    "aid": "AVE-138",
+    "sys": "运动",
+    "f": "有翅膀却不会飞",
+    "d": "南岛秧鸡是世界上现存最大的秧鸡，不会飞。它有翅膀，但只在求偶展示或表示攻击时使用。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Takahē（新西兰自然保护部）",
+        "https://www.doc.govt.nz/nature/native-animals/birds/birds-a-z/takahe/",
+        "政府机构"
+      ],
+      [
+        "Takahē（新西兰自然保护部）",
+        "https://www.doc.govt.nz/takahe",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4402",
+    "aid": "AVE-138",
+    "sys": "繁殖",
+    "f": "剥好草芯喂雏鸟",
+    "d": "亲鸟会把丛生草芽的坚韧外叶剥掉再喂给雏鸟；雏鸟一能走动，亲鸟就带着全家转移到新的觅食地，并不断重复。它们每年育1到2只雏鸟，巢是建在大丛草或密灌下的地面碗状巢。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "South Island takahē（NZ Birds Online）",
+        "https://nzbirdsonline.org.nz/node/332",
+        "科研机构"
+      ],
+      [
+        "Takahē（新西兰自然保护部）",
+        "https://www.doc.govt.nz/takahe",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4403",
+    "aid": "REP-138",
+    "sys": "皮肤与体色",
+    "f": "一地一种花纹",
+    "d": "宝石绿守宫背面是青柠绿到翠绿色，花纹在不同地点甚至同一种群内差异很大：通常有菱形或条纹，也可能完全没有而呈纯绿色。南地的个体常常没有花纹；极少数个体是亮黄色而非绿色。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Reptiles of Otago synopsis（奥塔哥地区议会 2025）",
+        "https://www.orc.govt.nz/media/lohnqllp/reptiles-of-otago-synopsis-2025-guide.pdf",
+        "政府机构"
+      ],
+      [
+        "Geckos of Otago（新西兰自然保护部）",
+        "https://www.doc.govt.nz:443/globalassets/documents/science-and-technical/otagogeckosc.pdf",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4404",
+    "aid": "REP-138",
+    "sys": "皮肤与体色",
+    "f": "张嘴露出蓝色口腔",
+    "d": "它的口腔颜色可以是亮蓝、紫、粉或淡紫色，舌头为紫、粉或淡紫色；在奥塔哥的检索表中，“口腔内部蓝色或紫色、身体亮绿色”是识别它的关键特征之一。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Jewelled gecko（奥塔哥地区议会 / 奥塔哥博物馆 2025）",
+        "https://www.orc.govt.nz/media/rrxlldye/geckos-of-otago-guide.pdf",
+        "政府机构"
+      ],
+      [
+        "Geckos of Otago key（新西兰自然保护部）",
+        "https://www.doc.govt.nz:443/globalassets/documents/science-and-technical/otagogeckosa.pdf",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4405",
+    "aid": "REP-138",
+    "sys": "代谢",
+    "f": "爱晒太阳的白天活动守宫",
+    "d": "宝石绿守宫大多在白天活动，但也会在夜间觅食。它们生活在树木或灌丛中，非常爱晒太阳。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Reptiles of Otago synopsis（奥塔哥地区议会 2025）",
+        "https://www.orc.govt.nz/media/lohnqllp/reptiles-of-otago-synopsis-2025-guide.pdf",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4406",
+    "aid": "REP-138",
+    "sys": "生存",
+    "f": "雄性有绿有褐",
+    "d": "在班克斯半岛与奥塔哥半岛之间的一些种群中，雄性绿色和灰褐色的个体数量几乎各半，而雌性似乎全是绿色底色；背部花纹通常是白色或黄色的菱形排列。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Naultinus gemmeus（新西兰爬行动物学会）",
+        "https://reptiles.org.nz/node/43",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4407",
+    "aid": "FIS-136",
+    "sys": "繁殖",
+    "f": "踩着大潮在草里产卵",
+    "d": "南乳鱼的产卵行为高度特化，与月相潮汐同步：成鱼聚集在河口附近，在新月或满月后的最高大潮时，游进被淹没的河岸边缘，通常在咸淡水交汇的“盐水楔”上限附近，把卵产在河岸植被中。调查发现，产卵通常在高潮后约40分钟、潮水退去时开始，持续近40分钟。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Location and productivity of īnanga spawning grounds in the Arahura catchment（新西兰自然保护部 2020）",
+        "https://www.doc.govt.nz:443/globalassets/documents/our-work/nga-awa-river-restoration/location-and-productivity-of-inanga-spawning-grounds-in-the-arahura-catchment-2020.pdf",
+        "政府机构"
+      ],
+      [
+        "Īnanga（NIWA 2026）",
+        "https://niwa.co.nz/sites/default/files/2026-07/09_inanga.pdf",
+        "科研机构"
+      ],
+      [
+        "Inanga spawning survey（NIWA 报告）",
+        "https://webstatic.niwa.co.nz/library/NZffr133.pdf",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4408",
+    "aid": "FIS-136",
+    "sys": "繁殖",
+    "f": "卵在空气中发育2到4周",
+    "d": "卵产在潮间带植被中，离开水发育2到4周；植被既能防止卵干掉，也能保护它们免受捕食。下一轮大潮会刺激卵孵化，仔鱼随水被带入大海觅食生长。同一产卵地年复一年被使用，因此关键产卵区可以被保护和改善。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Īnanga taonga species（NIWA）",
+        "https://niwa.co.nz/taonga-species/taonga-species-series/inanga",
+        "科研机构"
+      ],
+      [
+        "A guide to restoring inanga habitat（NIWA 2002）",
+        "https://www.gdc.govt.nz/__data/assets/pdf_file/0011/9011/a-guide-to-restoring-inanga-habitat.pdf",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4409",
+    "aid": "FIS-136",
+    "sys": "运动",
+    "f": "不会爬的白饵鱼",
+    "d": "南乳鱼是白饵鱼中体型最小的，成鱼通常100–110毫米。与其他白饵鱼不同，它不会攀爬，只能靠爆发式游泳越过小障碍，因此被视为低地物种。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Inanga（NIWA）",
+        "https://niwa.co.nz/our-science/freshwater/tools/kaitiaki_tools/species/inanga",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4410",
+    "aid": "FIS-136",
+    "sys": "生存",
+    "f": "新西兰白饵鱼的主角",
+    "d": "南乳鱼是两侧洄游鱼类，是支撑新西兰白饵鱼渔业的五种南乳鱼中数量最多的，在大多数河流中都是白饵鱼渔获的主体。它在环太平洋广泛分布，但正在减少，如今产卵生境的减少被认为是主要限制因素。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Whitebait conservation and īnanga spawning grounds（Pacific Conservation Biology）",
+        "https://publish.csiro.au/PC/fulltext/PC21004",
+        "论文"
+      ],
+      [
+        "A guide to restoring inanga habitat（NIWA 2002）",
+        "https://www.gdc.govt.nz/__data/assets/pdf_file/0011/9011/a-guide-to-restoring-inanga-habitat.pdf",
+        "科研机构"
+      ],
+      [
+        "Inanga（NIWA）",
+        "https://niwa.co.nz/our-science/freshwater/tools/kaitiaki_tools/species/inanga",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4411",
+    "aid": "AMP-136",
+    "sys": "代谢",
+    "f": "幼体不吃东西，只靠卵黄",
+    "d": "霍氏滑跖蟾的幼体完全水生，但并不是真正的蝌蚪：蝌蚪会活跃地取食藻类或水生昆虫，而它的幼体完全不进食，孵化后还要再依靠卵黄囊生活约50天。成蛙也不像另外两种新西兰本土蛙那样照顾后代。",
+    "h": "卵黄囊",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Hochstetter's Frog booklet（霍赖森斯地区议会）",
+        "https://www.horizons.govt.nz/media/l55h04ez/hochstetters-frog-booklet-web.pdf",
+        "政府机构"
+      ],
+      [
+        "Frogs（新西兰自然保护部）",
+        "https://www.doc.govt.nz/frogs",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4412",
+    "aid": "AMP-136",
+    "sys": "生存",
+    "f": "新西兰唯一的半水生本土蛙",
+    "d": "霍氏滑跖蟾是新西兰分布最广、也是唯一半水生的本土蛙，生活在原生森林中有遮荫的溪流边，海拔可达约800米，夜间活动。它通常呈深褐色，后脚部分有蹼，疣粒比另外两种本土蛙多。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Native frogs（新西兰自然保护部）",
+        "https://www.doc.govt.nz/nature/native-animals/reptiles-and-frogs/frogs-pepeketua/",
+        "政府机构"
+      ],
+      [
+        "Hochstetter's frog atlas（新西兰自然保护部）",
+        "https://www.doc.govt.nz/our-work/reptiles-and-frogs-distribution/atlas/atlas-details/?SpeciesID=13191",
+        "政府机构"
+      ],
+      [
+        "Hochstetter's Frog booklet（霍赖森斯地区议会）",
+        "https://www.horizons.govt.nz/media/l55h04ez/hochstetters-frog-booklet-web.pdf",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4413",
+    "aid": "AMP-136",
+    "sys": "遗传",
+    "f": "世界上最古老的蛙类之一",
+    "d": "新西兰特有蛙类是世界上最古老的蛙类之一，与1.35亿年前的古老化石蛙以及美国落基山脉的尾蟾科共有一些特征。霍氏滑跖蟾没有外露的鼓膜，外形和栖息地都与另外两种本土蛙很不相同。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "活化石",
+    "src": [
+      [
+        "Frogs（Te Ara 新西兰百科）",
+        "https://teara.govt.nz/en/frogs/print",
+        "政府机构"
+      ],
+      [
+        "Hochstetter's frog atlas（新西兰自然保护部）",
+        "https://www.doc.govt.nz/our-work/reptiles-and-frogs-distribution/atlas/atlas-details/?SpeciesID=13191",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4414",
+    "aid": "AMP-136",
+    "sys": "沟通",
+    "f": "和外来蛙一听就能分开",
+    "d": "新西兰的本土蛙体型小、夜行、善于伪装，很难被发现；新西兰的三种外来蛙则很容易区分，因为它们有响亮的求偶叫声并经过蝌蚪阶段。霍氏滑跖蟾雌性头体长可达4.7厘米，雄性3.8厘米。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Native frogs（新西兰自然保护部）",
+        "https://www.doc.govt.nz/nature/native-animals/reptiles-and-frogs/frogs-pepeketua/",
+        "政府机构"
+      ],
+      [
+        "Frogs（新西兰自然保护部）",
+        "https://www.doc.govt.nz/frogs",
+        "政府机构"
+      ],
+      [
+        "Frogs（Te Ara 新西兰百科）",
+        "https://teara.govt.nz/mi/frogs/print",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4415",
+    "aid": "INS-138",
+    "sys": "感官",
+    "f": "用光“钓鱼”的幼虫",
+    "d": "新西兰光蕈蚊的幼虫俗称“萤火虫”，生活在潮湿、遮荫的林地和洞穴中。它住在黏液管里，从管上垂下一根根由丝和黏液做成的“钓线”，用生物发光吸引无脊椎动物，猎物被钓线粘住后，幼虫把它拉上来吃掉。研究者用透明粘虫板比较有无幼虫的位置，检验了发光的诱捕效果。",
+    "h": "发光器官与黏液钓线",
+    "m": "洞穴中缺少食物",
+    "w": "会发光的钓鱼人",
+    "src": [
+      [
+        "Behavioural ecology and prey attraction of the New Zealand Glowworm（梅西大学论文）",
+        "https://mro.massey.ac.nz/items/9970b834-d075-4eb3-a795-f9db96bf8b74",
+        "大学"
+      ],
+      [
+        "Behavioural ecology and prey attraction of the NZ Glowworm（梅西大学）",
+        "https://mro.massey.ac.nz/handle/10179/10514",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4416",
+    "aid": "INS-138",
+    "sys": "感官",
+    "f": "靠味道或气味辨认猎物",
+    "d": "实验发现，它的幼虫识别猎物需要味觉和/或嗅觉：沾有压碎果蝇汁液的纸片中有72%被拉进了网里，且一片都没有被丢弃。在怀托摩洞穴，不同幼虫的发光强度不同，影响了被吸引的猎物数量。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Behavioural ecology and prey attraction of the New Zealand Glowworm（梅西大学论文）",
+        "https://mro.massey.ac.nz/items/9970b834-d075-4eb3-a795-f9db96bf8b74",
+        "大学"
+      ],
+      [
+        "Behavioural ecology and prey attraction of the NZ Glowworm（梅西大学）",
+        "https://mro.massey.ac.nz/handle/10179/10514",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4417",
+    "aid": "INS-138",
+    "sys": "代谢",
+    "f": "黏液里含尿素",
+    "d": "2016年的研究发现，钓线上的黏液滴主要由水组成，在不同湿度下表现出吸湿性；与早先的看法不同，黏液中存在的是尿素或尿酸，而不是草酸。研究者推测，由于幼虫的尾端是发光器官，代谢废物只能从产胶的口部排出，产胶可能是排泄的一部分。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Characterization of the Fishing Lines in Titiwai（维也纳大学存档）",
+        "https://services.phaidra.univie.ac.at/api/object/o:546698/download",
+        "论文"
+      ],
+      [
+        "Characterization of the Fishing Lines in Titiwai（PLOS One 2016）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5156358",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4418",
+    "aid": "INS-138",
+    "sys": "生存",
+    "f": "洞里的钓线更长",
+    "d": "据《科学美国人》介绍，幼虫吐出钓线时会每隔一段沾上一滴黏液，像串起的珠子；它会吐出几十根30–40厘米长的钓线，因此必须生活在黑暗而几乎无风的地方。光蕈蚊属共9种，全部是澳大利亚和新西兰特有。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "The Glowing Spider-Worms of New Zealand（Scientific American）",
+        "https://www.scientificamerican.com/blog/artful-amoeba/the-glowing-spider-worms-of-new-zealand/",
+        "媒体"
+      ],
+      [
+        "Characterization of the Fishing Lines in Titiwai（PLOS One 2016）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5156358",
+        "论文"
+      ]
+    ],
+    "st": "待核实",
+    "note": "钓线长度目前仅见于科普媒体。",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4419",
+    "aid": "MOL-017",
+    "sys": "代谢",
+    "f": "像吃意大利面一样吸蚯蚓",
+    "d": "这类巨型蜗牛是肉食性的，特别爱吃蚯蚓，会像人吃意大利面一样把蚯蚓吸进嘴里，也吃蛞蝓。研究者通过粪便中的蚯蚓刚毛和分子分析，确认了奥古斯塔巨蜗牛的食谱中有蚯蚓。圈养个体每月被喂4到6条蚯蚓。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Powelliphanta snail（新西兰自然保护部）",
+        "https://www.doc.govt.nz/link/256618ef47a94b19947b75dc0efbeab9.aspx",
+        "政府机构"
+      ],
+      [
+        "Molecular and morphological analyses of faeces to investigate the diet of earthworm predators（Pedobiologia）",
+        "https://www.academia.edu/9586801",
+        "论文"
+      ],
+      [
+        "Snail care continues over lockdown（新西兰自然保护部 2020）",
+        "https://doc.govt.nz/news/media-releases/2020-media-releases/snail-care-continues-over-lockdown",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4420",
+    "aid": "MOL-017",
+    "sys": "繁殖",
+    "f": "从脖子上产卵",
+    "d": "2025年，新西兰自然保护部的护林员首次拍下奥古斯塔巨蜗牛产卵：一枚像小鸡蛋的卵从它的颈部冒出来。坚硬的外壳能抵御捕食者和干燥，却也带来如何交换精子、如何产卵的难题。RNZ 报道称，它是雌雄同体，生殖孔长在颈部，只需从壳中稍稍探出就能交配。",
+    "h": "颈部生殖孔",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Sex life of rare snail revealed（新西兰自然保护部 2025）",
+        "https://www.doc.govt.nz/news/media-releases/2025-media-releases/sex-life-of-rare-snail-revealed/",
+        "政府机构"
+      ],
+      [
+        "Rare endemic New Zealand snail been filmed laying an egg（RNZ）",
+        "https://www.rnz.co.nz/national/programmes/ninetonoon/audio/2018987087/rare-endemic-new-zealand-snail-been-filmed-laying-an-egg",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4421",
+    "aid": "MOL-017",
+    "sys": "繁殖",
+    "f": "8岁才成年，一年只下5个蛋",
+    "d": "奥古斯塔巨蜗牛生长缓慢、寿命很长，大约8岁才性成熟，此后每年只产约5枚大卵，卵可能要一年多才能孵化。这类蜗牛的卵长可达12毫米，呈珍珠粉色、硬壳，就像小鸟蛋。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Sex life of rare snail revealed（新西兰自然保护部 2025）",
+        "https://dxcprod.doc.govt.nz/news/media-releases/2025-media-releases/sex-life-of-rare-snail-revealed/",
+        "政府机构"
+      ],
+      [
+        "Powelliphanta snails（新西兰自然保护部）",
+        "https://www.doc.govt.nz/nature/native-animals/invertebrates/powelliphanta-snails/",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
+  },
+  {
+    "tid": "T-4422",
+    "aid": "MOL-017",
+    "sys": "生存",
+    "f": "住在冰箱里的濒危蜗牛",
+    "d": "2006年，因为采矿公司开始开采它在斯托克顿高原奥古斯塔斯山脊上的栖息地，新西兰自然保护部在霍基蒂卡建立了圈养种群，把蜗牛养在冷藏容器里、铺着苔藓。2020年时这里养着1400只。这类蜗牛多为“点状特有”，每个种或亚种只分布在很小的区域。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Sex life of rare snail revealed（新西兰自然保护部 2025）",
+        "https://www.doc.govt.nz/news/media-releases/2025-media-releases/sex-life-of-rare-snail-revealed/",
+        "政府机构"
+      ],
+      [
+        "Snail care continues over lockdown（新西兰自然保护部 2020）",
+        "https://doc.govt.nz/news/media-releases/2020-media-releases/snail-care-continues-over-lockdown",
+        "政府机构"
+      ],
+      [
+        "Powelliphanta snails（新西兰自然保护部）",
+        "https://www.doc.govt.nz/nature/native-animals/invertebrates/powelliphanta-snails/",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-23"
   }
 ]
