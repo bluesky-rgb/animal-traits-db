@@ -615,6 +615,10 @@
         [
           "第139批：新增 8 种（柯氏喙鲸、短肢领航鲸、黄蹼洋海燕、肯氏丽龟、皇带鱼、黄条背蟾蜍、海潮摇蚊、幽灵蛸），32 条特点",
           true
+        ],
+        [
+          "第140批：新增 8 种（印度黑羚、懒熊、印度鸨、印度星龟、金色马希尔鱼、半蹼印度蛙、枯叶蛱蝶、刺背棘腹蛛），32 条特点",
+          true
         ]
       ]
     },
@@ -688,7 +692,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 270,
+      "target": 272,
       "batch": 1,
       "candidates": [
         [
@@ -1770,6 +1774,14 @@
         [
           "短肢领航鲸",
           "Globicephala macrorhynchus"
+        ],
+        [
+          "印度黑羚",
+          "Antilope cervicapra"
+        ],
+        [
+          "懒熊",
+          "Melursus ursinus"
         ]
       ]
     },
@@ -1778,7 +1790,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 140,
+      "target": 141,
       "batch": 2,
       "candidates": [
         [
@@ -2336,6 +2348,10 @@
         [
           "黄蹼洋海燕",
           "Oceanites oceanicus"
+        ],
+        [
+          "印度鸨",
+          "Ardeotis nigriceps"
         ]
       ]
     },
@@ -2344,7 +2360,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 140,
+      "target": 141,
       "batch": 2,
       "candidates": [
         [
@@ -2902,6 +2918,10 @@
         [
           "肯氏丽龟",
           "Lepidochelys kempii"
+        ],
+        [
+          "印度星龟",
+          "Geochelone elegans"
         ]
       ]
     },
@@ -2915,7 +2935,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 138,
+      "target": 139,
       "batch": 3,
       "candidates": [
         [
@@ -3469,6 +3489,10 @@
         [
           "皇带鱼",
           "Regalecus glesne"
+        ],
+        [
+          "金色马希尔鱼（暂译）",
+          "Tor putitora"
         ]
       ]
     },
@@ -3477,7 +3501,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 137,
+      "target": 138,
       "batch": 3,
       "candidates": [
         [
@@ -4027,6 +4051,10 @@
         [
           "黄条背蟾蜍",
           "Epidalea calamita"
+        ],
+        [
+          "半蹼印度蛙（暂译）",
+          "Indirana semipalmata"
         ]
       ]
     },
@@ -4035,7 +4063,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 140,
+      "target": 141,
       "batch": 4,
       "candidates": [
         [
@@ -4597,6 +4625,10 @@
         [
           "海潮摇蚊（暂译）",
           "Clunio marinus"
+        ],
+        [
+          "枯叶蛱蝶",
+          "Kallima inachus"
         ]
       ]
     },
@@ -4754,7 +4786,7 @@
         "多足水螅纲（暂译）",
         "游线虫纲（暂译）"
       ],
-      "target": 139,
+      "target": 140,
       "batch": 5,
       "candidates": [
         [
@@ -5308,6 +5340,10 @@
         [
           "幽灵蛸",
           "Vampyroteuthis infernalis"
+        ],
+        [
+          "刺背棘腹蛛（暂译）",
+          "Gasteracantha cancriformis"
         ]
       ]
     }

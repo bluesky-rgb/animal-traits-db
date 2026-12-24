@@ -31962,5 +31962,225 @@
       ]
     ],
     "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-271",
+    "cn": "印度黑羚",
+    "alias": "",
+    "en": "Blackbuck",
+    "sci": "Antilope cervicapra",
+    "cls": "哺乳纲",
+    "ord": "偶蹄目",
+    "fam": "牛科",
+    "range": "印度（研究地点包括古吉拉特邦韦拉瓦达尔、安得拉邦穆德马尔等）",
+    "env": "草原",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Lek Territory Size and the Evolution of Leks（Front. Ecol. Evol. 2021，印度科学研究所）",
+        "https://www.frontiersin.org/articles/10.3389/fevo.2020.539061"
+      ],
+      [
+        "Territoriality in Indian Blackbuck（J. Bombay Nat. Hist. Soc.，BioStor）",
+        "https://archive.org/download/biostor-153077/biostor-153077.pdf"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-272",
+    "cn": "懒熊",
+    "alias": "",
+    "en": "Sloth bear",
+    "sci": "Melursus ursinus",
+    "cls": "哺乳纲",
+    "ord": "食肉目",
+    "fam": "熊科",
+    "range": "印度、斯里兰卡，以及孟加拉国、尼泊尔和不丹",
+    "env": "资料不详",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "以白蚁和蚂蚁为主，果季也吃果实",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Sloth bear（史密森国家动物园）",
+        "https://nationalzoo.si.edu/node/6810"
+      ],
+      [
+        "Sloth Bear（哺乳动物手册，Zenodo）",
+        "https://zenodo.org/records/5714775"
+      ],
+      [
+        "Melursus ursinus（国际熊类研究与管理协会）",
+        "https://www.bearbiology.org/the-eight-bear-species/melursus-ursinus-sloth-bear/"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AVE-141",
+    "cn": "印度鸨",
+    "alias": "",
+    "en": "Great Indian bustard",
+    "sci": "Ardeotis nigriceps",
+    "cls": "鸟纲",
+    "ord": "鸨形目",
+    "fam": "鸨科",
+    "range": "印度特有；现仅存五个破碎分布区，最大种群在拉贾斯坦邦塔尔沙漠",
+    "env": "开阔的自然生态系统（草原、半荒漠）",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Status and trend of Great Indian Bustard in Thar（印度野生动物研究所 2025）",
+        "https://www.wii.gov.in/uploads/media/pdf/GIB_Report_24_25.pdf"
+      ],
+      [
+        "RTI reply on Great Indian Bustard（印度野生动物研究所 2021）",
+        "https://www.wii.gov.in/uploads/media/pdf/rti/2020-21_Qtr_4_RTI_101_Reply_Gopal-Singh-Bhati.pdf"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "REP-141",
+    "cn": "印度星龟",
+    "alias": "",
+    "en": "Indian star tortoise",
+    "sci": "Geochelone elegans",
+    "cls": "爬行纲",
+    "ord": "龟鳖目",
+    "fam": "陆龟科",
+    "range": "资料不详",
+    "env": "资料不详",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Geometry and self-righting of turtles（Proc. R. Soc. B 2008）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2562404"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "FIS-139",
+    "cn": "金色马希尔鱼（暂译）",
+    "alias": "",
+    "en": "Golden mahseer",
+    "sci": "Tor putitora",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲤形目",
+    "fam": "鲤科",
+    "range": "喜马拉雅山南麓水系，从阿富汗到缅甸",
+    "env": "山麓河流、溪流、河中深潭和湖泊",
+    "size": "体重可超过50千克，体长超过200厘米",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详",
+    "src": [
+      [
+        "Golden mahseer review（Rev. Fish Biol. Fish. 2015）",
+        "https://link.springer.com/10.1007/s11160-015-9409-7"
+      ],
+      [
+        "Study on ecology and migratory patterns of golden mahseer in river Ganga（印度野生动物研究所 2021）",
+        "https://digitalrepository.wii.gov.in/bitstreams/31f8de2c-0c09-4904-b69f-6a9f5e365b57/download"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AMP-139",
+    "cn": "半蹼印度蛙（暂译）",
+    "alias": "",
+    "en": "Half-webbed leaping frog",
+    "sci": "Indirana semipalmata",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "Ranixalidae（中文科名资料不详）",
+    "range": "印度西高止山脉南部，海拔约200–1100米",
+    "env": "湿润常绿林和半常绿林中的河岸植被和落叶层，也见于咖啡园和受干扰森林",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "无危（LC）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Indirana semipalmata（AmphibiaWeb）",
+        "https://amphibiaweb.org/species/4729"
+      ],
+      [
+        "Morphology of Indirana semipalmata adults and tadpoles（香港大学存档 2012）",
+        "https://hub.hku.hk/handle/10722/292737"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "INS-141",
+    "cn": "枯叶蛱蝶",
+    "alias": "",
+    "en": "Orange oakleaf",
+    "sci": "Kallima inachus",
+    "cls": "昆虫纲",
+    "ord": "鳞翅目",
+    "fam": "蛱蝶科",
+    "range": "亚洲（枯叶蛱蝶属起源于喜马拉雅东部，扩散到东亚和东南亚）",
+    "env": "山地和低地",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "成虫取食发酵果汁等",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详",
+    "src": [
+      [
+        "The evolution and diversification of oakleaf butterflies（Cell 2022）",
+        "https://pubmed.ncbi.nlm.nih.gov/35926506/"
+      ],
+      [
+        "Gradual and contingent evolutionary emergence of leaf mimicry（BMC Evol. Biol. 2014）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/4261531"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "ARA-017",
+    "cn": "刺背棘腹蛛（暂译）",
+    "alias": "",
+    "en": "Spinybacked orbweaver",
+    "sci": "Gasteracantha cancriformis",
+    "cls": "蛛形纲",
+    "ord": "蜘蛛目",
+    "fam": "园蛛科",
+    "range": "美洲，从美国南部向南分布",
+    "env": "林地",
+    "size": "雌蛛长5–9毫米、宽10–13毫米；雄蛛2–3毫米",
+    "life": "资料不详",
+    "diet": "昆虫和其他小型节肢动物",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Spiny Orb Weaver Spider, Gasteracantha cancriformis（佛罗里达大学 IFAS）",
+        "https://ask.ifas.ufl.edu/IN324"
+      ]
+    ],
+    "upd": "2026-12-23"
   }
 ]
