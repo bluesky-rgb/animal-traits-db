@@ -32630,5 +32630,229 @@
       ]
     ],
     "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-277",
+    "cn": "盘羊",
+    "alias": "",
+    "en": "Argali",
+    "sci": "Ovis ammon",
+    "cls": "哺乳纲",
+    "ord": "偶蹄目",
+    "fam": "牛科",
+    "range": "中亚温带地区，包括蒙古及其邻国",
+    "env": "山地、草原覆盖的山谷、荒漠和岩石露头",
+    "size": "阿尔泰盘羊雄性头体长172–180厘米、体重101–175千克；雌性体重80–100千克",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详",
+    "src": [
+      [
+        "Argali Ovis ammon surveys in Mongolia's South Gobi（Oryx 1997）",
+        "https://cambridge.org/core/services/aop-cambridge-core/content/view/C54B958FA834B43E66E21516CB899725/S0030605300022249a.pdf/argali-ovis-ammon-surveys-in-mongolias-south-gobi.pdf"
+      ],
+      [
+        "Ovis ammon（Handbook of the Mammals of the World 卷2，Plazi）",
+        "https://tb.plazi.org/GgServer/html/03F507139932FF8903DCFD0DF692FA85"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "MAM-278",
+    "cn": "长爪沙鼠",
+    "alias": "",
+    "en": "Mongolian gerbil",
+    "sci": "Meriones unguiculatus",
+    "cls": "哺乳纲",
+    "ord": "啮齿目",
+    "fam": "鼠科",
+    "range": "资料不详",
+    "env": "资料不详",
+    "size": "资料不详",
+    "life": "平均寿命3–4年",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详",
+    "src": [
+      [
+        "The Mongolian Gerbil as a Model for Age-Dependent Hearing Loss（雷根斯堡大学）",
+        "https://epub.uni-regensburg.de/36534/1/33864.pdf"
+      ],
+      [
+        "Spatial hearing and temporal processing ability of the Mongolian gerbil（Hear. Res. 2026）",
+        "https://pubmed.ncbi.nlm.nih.gov/41448075/"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AVE-144",
+    "cn": "蓑羽鹤",
+    "alias": "",
+    "en": "Demoiselle crane",
+    "sci": "Anthropoides virgo",
+    "cls": "鸟纲",
+    "ord": "鹤形目",
+    "fam": "鹤科",
+    "range": "繁殖地包括蒙古、乌克兰、俄罗斯和哈萨克斯坦；越冬地在印度西北部",
+    "env": "资料不详",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详",
+    "src": [
+      [
+        "Differences in on-ground and aloft conditions explain seasonally different migration paths in Demoiselle crane（Movement Ecology 2022）",
+        "https://link.springer.com/doi/10.1186/s40462-022-00302-z"
+      ],
+      [
+        "Demoiselle crane GPS-GSM tracking（Biology Bulletin 2022）",
+        "https://link.springer.com/article/10.1134/S1062359022070068"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "REP-144",
+    "cn": "伊犁沙虎",
+    "alias": "",
+    "en": "Frog-eyed gecko",
+    "sci": "Teratoscincus scincus",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "球趾虎科",
+    "range": "中亚荒漠地区",
+    "env": "荒漠",
+    "size": "体长6–7英寸（约15–18厘米）",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详",
+    "src": [
+      [
+        "Teratoscincus scincus（Carl Gans, Reptiles of the World）",
+        "https://carlgans.org/?p=1072"
+      ],
+      [
+        "A new species of frog-eyed gecko from central Iran（莫斯科大学动物博物馆 2017）",
+        "https://zmmu.msu.ru/dbs/pdf/nazarov_et_al_2017.pdf"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "FIS-142",
+    "cn": "小体鲟",
+    "alias": "学名异名 Huso ruthenus",
+    "en": "Sterlet",
+    "sci": "Acipenser ruthenus",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲟形目",
+    "fam": "鲟科",
+    "range": "欧亚大陆：注入黑海、亚速海和里海的河流，以及西伯利亚鄂毕河至叶尼塞河流域",
+    "env": "大河及其支流，常在急流和深水中",
+    "size": "最大全长125厘米，最大体重16千克；初次性成熟体长约42.8厘米",
+    "life": "已知最大年龄36岁",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详",
+    "src": [
+      [
+        "Acipenser ruthenus（FishBase）",
+        "https://fishbase.mnhn.fr/summary/4604"
+      ],
+      [
+        "Acipenser ruthenus（多瑙河鲟鱼工作组 DSTF）",
+        "https://dstf.eu/species/acipenser-ruthenus"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "AMP-142",
+    "cn": "新疆北鲵",
+    "alias": "",
+    "en": "Semirechensk salamander",
+    "sci": "Ranodon sibiricus",
+    "cls": "两栖纲",
+    "ord": "有尾目",
+    "fam": "小鲵科",
+    "range": "仅见于哈萨克斯坦东南部和中国新疆西北部的准噶尔阿拉套山",
+    "env": "山间小溪和溪流的源头",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详",
+    "src": [
+      [
+        "Ranodon sibiricus（AmphibiaWeb）",
+        "https://amphibiaweb.org/species/3910"
+      ],
+      [
+        "Ranodon sibiricus（Amphibian Species of the World，美国自然历史博物馆）",
+        "https://amphibiansoftheworld.amnh.org/Amphibia/Caudata/Hynobiidae/Hynobiinae/Ranodon/Ranodon-sibiricus"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "INS-144",
+    "cn": "掠食硕螽（暂译）",
+    "alias": "",
+    "en": "Predatory bush cricket",
+    "sci": "Saga pedo",
+    "cls": "昆虫纲",
+    "ord": "直翅目",
+    "fam": "螽斯科",
+    "range": "属内物种分布于古北区西部；本种已被引入北美",
+    "env": "资料不详",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "专性肉食",
+    "iucn": "资料不详",
+    "cn_protect": "资料不详",
+    "src": [
+      [
+        "Molecular phylogeny of the European Saga species（PLoS One，ProQuest）",
+        "https://www.proquest.com/docview/1326513724"
+      ],
+      [
+        "Phylogeny of Saga and the origin of the tetraploid Saga pedo（CORE）",
+        "https://core.ac.uk/download/42938632.pdf"
+      ]
+    ],
+    "upd": "2026-12-23"
+  },
+  {
+    "aid": "CRU-016",
+    "cn": "沙漠鼠妇（暂译）",
+    "alias": "",
+    "en": "Desert isopod",
+    "sci": "Hemilepistus reaumuri",
+    "cls": "软甲纲",
+    "ord": "等足目",
+    "fam": "Agnaridae（中文科名资料不详）",
+    "range": "北非和小亚细亚的干旱地区",
+    "env": "荒漠，依赖自己挖的洞穴",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "植食和碎屑食性",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "On the sociobiology of the desert isopod Hemilepistus reaumuri（维尔茨堡大学）",
+        "https://opus.bibliothek.uni-wuerzburg.de/frontdoor/index/index/year/2009/docId/3345"
+      ],
+      [
+        "Comparative studies on the social behaviour of the desert isopod（维尔茨堡大学）",
+        "https://opus.bibliothek.uni-wuerzburg.de/opus4-wuerzburg/frontdoor/index/index/year/2009/docId/3149"
+      ]
+    ],
+    "upd": "2026-12-23"
   }
 ]

@@ -627,6 +627,10 @@
         [
           "第142批：新增 8 种（欧洲：榛睡鼠、阿尔卑斯岩羚羊、红翅旋壁雀、水游蛇、欧洲茴鱼、黄腹铃蟾、小豆长喙天蛾、罗马蜗牛），32 条特点",
           true
+        ],
+        [
+          "第143批：新增 8 种（中亚与干旱带：盘羊、长爪沙鼠、蓑羽鹤、伊犁沙虎、小体鲟、新疆北鲵、掠食硕螽、沙漠鼠妇），32 条特点",
+          true
         ]
       ]
     },
@@ -700,7 +704,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 276,
+      "target": 278,
       "batch": 1,
       "candidates": [
         [
@@ -1806,6 +1810,14 @@
         [
           "阿尔卑斯岩羚羊",
           "Rupicapra rupicapra"
+        ],
+        [
+          "盘羊",
+          "Ovis ammon"
+        ],
+        [
+          "长爪沙鼠",
+          "Meriones unguiculatus"
         ]
       ]
     },
@@ -1814,7 +1826,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 143,
+      "target": 144,
       "batch": 2,
       "candidates": [
         [
@@ -2384,6 +2396,10 @@
         [
           "红翅旋壁雀",
           "Tichodroma muraria"
+        ],
+        [
+          "蓑羽鹤",
+          "Anthropoides virgo"
         ]
       ]
     },
@@ -2392,7 +2408,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 143,
+      "target": 144,
       "batch": 2,
       "candidates": [
         [
@@ -2962,6 +2978,10 @@
         [
           "水游蛇",
           "Natrix natrix"
+        ],
+        [
+          "伊犁沙虎",
+          "Teratoscincus scincus"
         ]
       ]
     },
@@ -2975,7 +2995,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 141,
+      "target": 142,
       "batch": 3,
       "candidates": [
         [
@@ -3541,6 +3561,10 @@
         [
           "欧洲茴鱼",
           "Thymallus thymallus"
+        ],
+        [
+          "小体鲟",
+          "Acipenser ruthenus"
         ]
       ]
     },
@@ -3549,7 +3573,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 140,
+      "target": 141,
       "batch": 3,
       "candidates": [
         [
@@ -4111,6 +4135,10 @@
         [
           "黄腹铃蟾",
           "Bombina variegata"
+        ],
+        [
+          "新疆北鲵",
+          "Ranodon sibiricus"
         ]
       ]
     },
@@ -4119,7 +4147,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 143,
+      "target": 144,
       "batch": 4,
       "candidates": [
         [
@@ -4693,6 +4721,10 @@
         [
           "小豆长喙天蛾",
           "Macroglossum stellatarum"
+        ],
+        [
+          "掠食硕螽（暂译）",
+          "Saga pedo"
         ]
       ]
     },
@@ -4850,7 +4882,7 @@
         "多足水螅纲（暂译）",
         "游线虫纲（暂译）"
       ],
-      "target": 142,
+      "target": 143,
       "batch": 5,
       "candidates": [
         [
@@ -5416,6 +5448,10 @@
         [
           "罗马蜗牛",
           "Helix pomatia"
+        ],
+        [
+          "沙漠鼠妇（暂译）",
+          "Hemilepistus reaumuri"
         ]
       ]
     }
