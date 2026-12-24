@@ -655,6 +655,10 @@
         [
           "第149批：新增 8 种（中西非雨林：西部大猩猩、山魈、红冠蕉鹃、侏儒鳄、齿蝶鱼、膜趾蟾、大王花金龟、帝王蝎），32 条特点",
           true
+        ],
+        [
+          "第150批：新增 8 种（东部与南部非洲：柯氏犬羚、金臀象鼩、红脸地犀鸟、杰克森变色龙、尼罗尖吻鲈、大理石铲鼻蛙、粗壮疾行蚁、开普河蟹），32 条特点",
+          true
         ]
       ]
     },
@@ -728,7 +732,7 @@
       "classes": [
         "哺乳纲"
       ],
-      "target": 290,
+      "target": 292,
       "batch": 1,
       "candidates": [
         [
@@ -1890,6 +1894,14 @@
         [
           "山魈",
           "Mandrillus sphinx"
+        ],
+        [
+          "柯氏犬羚",
+          "Madoqua kirkii"
+        ],
+        [
+          "金臀象鼩",
+          "Rhynchocyon chrysopygus"
         ]
       ]
     },
@@ -1898,7 +1910,7 @@
       "classes": [
         "鸟纲"
       ],
-      "target": 150,
+      "target": 151,
       "batch": 2,
       "candidates": [
         [
@@ -2496,6 +2508,10 @@
         [
           "红冠蕉鹃",
           "Tauraco erythrolophus"
+        ],
+        [
+          "红脸地犀鸟",
+          "Bucorvus leadbeateri"
         ]
       ]
     },
@@ -2504,7 +2520,7 @@
       "classes": [
         "爬行纲"
       ],
-      "target": 150,
+      "target": 151,
       "batch": 2,
       "candidates": [
         [
@@ -3102,6 +3118,10 @@
         [
           "侏儒鳄",
           "Osteolaemus tetraspis"
+        ],
+        [
+          "杰克森变色龙",
+          "Trioceros jacksonii"
         ]
       ]
     },
@@ -3115,7 +3135,7 @@
         "腔棘鱼纲",
         "七鳃鳗纲"
       ],
-      "target": 148,
+      "target": 149,
       "batch": 3,
       "candidates": [
         [
@@ -3709,6 +3729,10 @@
         [
           "齿蝶鱼",
           "Pantodon buchholzi"
+        ],
+        [
+          "尼罗尖吻鲈",
+          "Lates niloticus"
         ]
       ]
     },
@@ -3717,7 +3741,7 @@
       "classes": [
         "两栖纲"
       ],
-      "target": 147,
+      "target": 148,
       "batch": 3,
       "candidates": [
         [
@@ -4307,6 +4331,10 @@
         [
           "膜趾蟾",
           "Hymenochirus boettgeri"
+        ],
+        [
+          "大理石铲鼻蛙（暂译）",
+          "Hemisus marmoratus"
         ]
       ]
     },
@@ -4315,7 +4343,7 @@
       "classes": [
         "昆虫纲"
       ],
-      "target": 150,
+      "target": 151,
       "batch": 4,
       "candidates": [
         [
@@ -4917,6 +4945,10 @@
         [
           "大王花金龟",
           "Goliathus goliatus"
+        ],
+        [
+          "粗壮疾行蚁（暂译）",
+          "Ocymyrmex robustior"
         ]
       ]
     },
@@ -5074,7 +5106,7 @@
         "多足水螅纲（暂译）",
         "游线虫纲（暂译）"
       ],
-      "target": 149,
+      "target": 150,
       "batch": 5,
       "candidates": [
         [
@@ -5668,6 +5700,10 @@
         [
           "帝王蝎",
           "Pandinus imperator"
+        ],
+        [
+          "开普河蟹（暂译）",
+          "Potamonautes perlatus"
         ]
       ]
     }

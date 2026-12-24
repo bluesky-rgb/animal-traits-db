@@ -119713,5 +119713,715 @@
     "st": "已核实",
     "note": "",
     "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4807",
+    "aid": "MAM-291",
+    "sys": "繁殖",
+    "f": "基因层面的忠贞",
+    "d": "对这种社会性一夫一妻的矮羚羊的行为和遗传研究发现，DNA微卫星分析没有检出任何婚外父权：受检的12只幼崽，其父亲基因型都与母亲的配偶相符。雄性有机会时会尝试婚外交配，但维持配偶关系的活动也限制了它们外出寻找机会。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Genetic and behavioural evidence of monogamy in a mammal, Kirk's dik-dik（Proc. R. Soc. B 1997）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1688408",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4808",
+    "aid": "MAM-291",
+    "sys": "繁殖",
+    "f": "雌性不愿“出轨”",
+    "d": "研究者认为，柯氏犬羚的遗传一夫一妻主要取决于雌性的行为：与许多一夫一妻的雌鸟不同，雌性犬羚似乎不寻求婚外交配；研究者推测，这是因为它们无法在不引发潜在危险冲突的情况下与外来雄性交配（为推测）。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Genetic and behavioural evidence of monogamy in Kirk's dik-dik（Scilit）",
+        "https://scilit.com/publications/8fc3b7f59bac90443851d09b68e9ba81",
+        "论文"
+      ],
+      [
+        "Genetic and behavioural evidence of monogamy in a mammal, Kirk's dik-dik（Proc. R. Soc. B 1997）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1688408",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4809",
+    "aid": "MAM-291",
+    "sys": "生存",
+    "f": "不到一公顷的家",
+    "d": "在坦桑尼亚的研究中，20个犬羚领地里有14个空间固定且稳定，6个不稳定，其中2个被完全放弃；雨季和旱季的平均领地面积分别为0.11和0.13公顷。尽管1982–1987年稳定领地内的灌木冠层覆盖减少了44.6%，70%的领地中配偶关系仍得以维持。",
+    "h": "资料不详",
+    "m": "灌丛减少",
+    "w": "资料不详",
+    "src": [
+      [
+        "Assessment of permanence and stability in the territories of Kirk's dikdik in Tanzania（J. Trop. Ecol.）",
+        "https://www.cambridge.org/core/product/C9C579AD21D3DADBB1141ED7F456031D",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4810",
+    "aid": "MAM-291",
+    "sys": "繁殖",
+    "f": "一夫一妻却不一起带孩子",
+    "d": "哺乳动物一夫一妻的传统解释多基于双亲共同抚育的好处。一项研究检验了三种假说，考察雄性对柯氏犬羚后代存活是否重要。对美国国家动物园4对圈养犬羚的观察发现，配偶关系建立得很快，表现出兼性一夫一妻物种的典型特征。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Monogamy without biparental care in a dwarf antelope（Scilit）",
+        "https://scilit.net/publications/c509b9aaa9f43d22ae311959c7a48dc7",
+        "论文"
+      ],
+      [
+        "Monogamy in the dik-dik（Appl. Anim. Behav. Sci. 1991，费城动物园）",
+        "https://data.zhenzhi.com/details/1/1007636546",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4811",
+    "aid": "MAM-292",
+    "sys": "生存",
+    "f": "只住在一片森林里",
+    "d": "濒危的金臀象鼩只分布在肯尼亚中部沿海的阿拉布科-索科克森林（约395.4平方千米森林生境），也许还有几块总面积不到30平方千米的孤立林地和灌丛。大规模相机调查表明，它似乎仅限于阿拉布科-索科克地区，而塔纳河以东博尼-多多里森林中的大型象鼩是另一种。",
+    "h": "资料不详",
+    "m": "栖息地破碎",
+    "w": "资料不详",
+    "src": [
+      [
+        "Habitat use of the endangered golden-rumped sengi（FAO AGRIS 2021）",
+        "https://agris.fao.org/search/es/records/65df47c50f3e94b9e5d6f8a9",
+        "论文"
+      ],
+      [
+        "Status and behavioural ecology of sengis in Boni-Dodori and Arabuko-Sokoke（J. East Afr. Nat. Hist. 2016）",
+        "https://core.ac.uk/download/478389839.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4812",
+    "aid": "MAM-292",
+    "sys": "代谢",
+    "f": "专吃虫子",
+    "d": "金臀象鼩的食物完全是无脊椎动物，主要是节肢动物；主要猎物按重要性依次为甲虫、蜈蚣、白蚁、蟋蟀、蚂蚁、蜘蛛和蚯蚓。",
+    "h": "长而灵活的鼻子",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Rhynchocyon chrysopygus（Handbook of the Mammals of the World 卷8，Plazi）",
+        "https://treatment.plazi.org/GgServer/html/038C87A8FFA9AC07FFDD7D34FA8D3FB5",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4813",
+    "aid": "MAM-292",
+    "sys": "生存",
+    "f": "每隔一两天搭新窝",
+    "d": "金臀象鼩完全地栖、严格昼行，黎明前出窝，日落前回窝；窝是把落叶堆在挖出的浅坑上做成的。它每1–3天就搭一个新窝，每次约需2小时。相机调查也证实它是严格的昼行动物。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Rhynchocyon chrysopygus（HMW，Plazi）",
+        "https://tb.plazi.org/GgServer/html/038C87A8FFA9AC07FFDD7D34FA8D3FB5",
+        "论文"
+      ],
+      [
+        "Rhynchocyon chrysopygus（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Rhynchocyon_chrysopygus/",
+        "大学"
+      ],
+      [
+        "Status and behavioural ecology of sengis in Boni-Dodori and Arabuko-Sokoke（J. East Afr. Nat. Hist. 2016）",
+        "https://core.ac.uk/download/478389839.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4814",
+    "aid": "MAM-292",
+    "sys": "生存",
+    "f": "种群可能在回升",
+    "d": "2023年在阿拉布科-索科克森林的调查结果显示，金臀象鼩数量较2009年估计的12750只有所增加，但仍需持续监测。据 Mongabay 报道，调查还在森林旁的外来树种人工林中发现了很高密度的象鼩窝。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Abundance and habitat use of golden-rumped sengi in Arabuko-Sokoke（Afr. J. Ecol. 2023，A Rocha）",
+        "https://arocha.org/wp-content/uploads/2025/06/Ondoro-et-al-2023-AF-J-ECOL-Examining-the-abundance-and-habitat-use-of-golden%E2%80%90rumped-sengi-Rhynchocyon.pdf",
+        "论文"
+      ],
+      [
+        "Kenyan elephant shrew may be adapting to human disturbance（Mongabay）",
+        "https://news.mongabay.com/2023/05/study-shows-kenyan-elephant-shrew-may-be-adapting-to-human-disturbance-drought/",
+        "媒体"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4815",
+    "aid": "AVE-151",
+    "sys": "繁殖",
+    "f": "最大的专性合作繁殖鸟",
+    "d": "红脸地犀鸟寿命长、繁殖率低，是体型最大的专性合作繁殖鸟类，这些特征使它容易走向灭绝。它分布在从肯尼亚南部到南非东开普省的地区。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Review of trial reintroductions of the long-lived, cooperative breeding Southern Ground-hornbill（Bird Conserv. Int. 2020）",
+        "https://www.cambridge.org/core/product/D61849E76AC7A928B6FB5993C42936A8/core-reader",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4816",
+    "aid": "AVE-151",
+    "sys": "繁殖",
+    "f": "老二总是饿死",
+    "d": "红脸地犀鸟巢中第二只孵出的雏鸟在野外无一例外会饿死。开普敦大学的长期项目把这些“多余”的第二雏取出，送往马布拉地犀鸟项目人工饲养，之后再放归野外。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Southern Ground-Hornbill research（开普敦大学）",
+        "https://science.uct.ac.za/node/139721",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4817",
+    "aid": "AVE-151",
+    "sys": "生存",
+    "f": "缺少大树洞",
+    "d": "红脸地犀鸟是群居的大型鸟类，需要有大树供繁殖和栖息的大片领地。过去一百年里，栖息地丧失使它在南非的分布区缩小了三分之二。2002–2015年研究者在南非东北部1800平方千米的研究区安装了31个木制巢箱；巢箱本身没有提高总体繁殖成功率，但若间距合适，在缺乏天然树洞的地区能有效提高繁殖产出。",
+    "h": "资料不详",
+    "m": "天然树洞稀缺",
+    "w": "资料不详",
+    "src": [
+      [
+        "Southern Ground-Hornbill research（开普敦大学）",
+        "https://science.uct.ac.za/node/139721",
+        "大学"
+      ],
+      [
+        "Breeding success and population growth of Southern Ground Hornbills with nest-boxes（Bird Conserv. Int. 2019）",
+        "https://www.cambridge.org/core/product/identifier/S0959270919000108/type/journal_article",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4818",
+    "aid": "AVE-151",
+    "sys": "生存",
+    "f": "放归带来的新发现",
+    "d": "自1995年起，研究者以不同管理策略试验放归了42只红脸地犀鸟。这些准实验性的放归揭示了新的威胁，例如巢对维持群体凝聚力的重要性；还表明人工取出的第二雏可作为可行的放归个体，相当于让野外繁殖产出翻倍。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Review of trial reintroductions（蒂赛德大学）",
+        "https://research.tees.ac.uk/en/publications/review-of-trial-reintroductions-of-the-long-lived-cooperative-bre/",
+        "大学"
+      ],
+      [
+        "Review of trial reintroductions of the Southern Ground-hornbill（Bird Conserv. Int.）",
+        "https://www.cambridge.org/core/journals/bird-conservation-international/article/review-of-trial-reintroductions-of-the-longlived-cooperative-breeding-southern-groundhornbill/D61849E76AC7A928B6FB5993C42936A8",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4819",
+    "aid": "REP-151",
+    "sys": "生存",
+    "f": "从宠物到入侵者",
+    "d": "杰克森变色龙于1972年从肯尼亚和坦桑尼亚被引入夏威夷，在卡内奥赫被有意放生，如今已在夏威夷岛、毛伊岛和瓦胡岛建立了自由生活的种群。它在夏威夷被列为“有害野生动物”，在岛间运输或商业出口到美国本土都是违法的。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Jackson's Chameleon（夏威夷入侵物种委员会，夏威夷州土地与自然资源部）",
+        "https://dlnr.hawaii.gov/hisc/info/species/jacksons-chameleon/",
+        "政府机构"
+      ],
+      [
+        "Jackson's Chameleon regulatory status（夏威夷州土地与自然资源部）",
+        "https://dlnr.hawaii.gov/hisc/?p=3932",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4820",
+    "aid": "REP-151",
+    "sys": "运动",
+    "f": "会卷起来的尾巴",
+    "d": "杰克森变色龙独居，大部分时间待在树上，以一种独特的缓慢摇摆动作移动。它的尾巴约占体长的一半，可以缠绕抓握，伏击猎物时常卷成侧扁的螺旋；四肢长而灵活。在毛伊岛的观察中，各年龄段都独居，较小的个体通常回避较大的个体。",
+    "h": "缠绕尾",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Jackson's Chameleon（夏威夷入侵物种委员会，夏威夷州土地与自然资源部）",
+        "https://dlnr.hawaii.gov/hisc/info/species/jacksons-chameleon/",
+        "政府机构"
+      ],
+      [
+        "Chamaeleo jacksonii（IUCN 入侵物种专家组 GISD）",
+        "https://www.iucngisd.org/gisd/species.php?sc=1575",
+        "科研机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4821",
+    "aid": "REP-151",
+    "sys": "皮肤与体色",
+    "f": "岛上的意外进化实验",
+    "d": "1972年的一批杰克森变色龙意外被带到了一个此前没有它们、捕食压力较低的新环境。研究者利用这次意外的“进化实验”，研究在捕食选择放松的情况下，这种以快速变色闻名的蜥蜴的动态体色信号会如何变化。它们的种群内在增长率很高，世代时间只有9–12个月。",
+    "h": "资料不详",
+    "m": "低捕食压力",
+    "w": "资料不详",
+    "src": [
+      [
+        "Color signal evolution in introduced Jackson's chameleons（澳大利亚国立大学存档）",
+        "https://openresearch-repository.anu.edu.au/bitstreams/05141b17-b617-4b51-b8bf-1b2338876626/download",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4822",
+    "aid": "REP-151",
+    "sys": "运动",
+    "f": "角和头在岛上变了形",
+    "d": "夏威夷大学的研究发现，杰克森变色龙的头部大小和角长在不同岛屿之间、同一岛屿内部以及原产地与引入地之间都有显著差异，提示它们可能对引入地的微生境发生了快速的生态形态适应，并摆脱了原产地影响两性差异性状的自然选择压力。",
+    "h": "角",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Invasion Ecology and Control Feasibility of the Jackson Chameleon in Hawai'i（夏威夷大学 2016）",
+        "https://scholarspace.manoa.hawaii.edu/items/02c2a1b9-79a4-4697-9ab4-be242ba7593e/full",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4823",
+    "aid": "FIS-149",
+    "sys": "生存",
+    "f": "吃掉了一个物种群",
+    "d": "维多利亚湖曾有一个由300多种特有慈鲷组成的物种群。为振兴渔业，1950年代人们把尼罗尖吻鲈引入湖中。研究认为，虽然捕捞也有影响，但慈鲷减少的主要原因是尼罗尖吻鲈的捕食；不同物种减少的速度取决于其丰度、体型以及与尼罗尖吻鲈生境重叠的程度。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Destruction of fishes in Lake Victoria by Nile perch（Environ. Biol. Fish.）",
+        "https://link.springer.com/doi/10.1007/BF00004782",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4824",
+    "aid": "FIS-149",
+    "sys": "运动",
+    "f": "沉寂25年后突然爆发",
+    "d": "1954年，尼罗尖吻鲈首先被秘密引入维多利亚湖乌干达一侧；之后多年只偶尔见到个体，并未引起明显变化。直到1979–1987年，即引入25年后，它才突然大量入侵全湖。研究者用零模型探讨了这种“迟到”的爆发。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Was Lates Late? A Null Model for the Nile Perch Boom in Lake Victoria（PLoS ONE 2013）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3800122",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4825",
+    "aid": "FIS-149",
+    "sys": "遗传",
+    "f": "化石牙齿讲出的另一面",
+    "d": "对沉积物岩芯中鱼牙化石的时间序列研究发现，单倍体慈鲷和罗非鱼类的数量在尼罗尖吻鲈到来之前很久就已开始显著下降，岩芯中也没有能确定属于尼罗尖吻鲈的化石。这是首次把维多利亚湖鱼类群落的时间序列重建到50年以前，有助于理解当地生物多样性丧失的过程。",
+    "h": "资料不详",
+    "m": "富营养化",
+    "w": "资料不详",
+    "src": [
+      [
+        "Testing alternative hypotheses for the decline of cichlid fish in Lake Victoria（PMC）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10950456",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4826",
+    "aid": "FIS-149",
+    "sys": "生存",
+    "f": "两米多长的大鱼",
+    "d": "尼罗尖吻鲈体长可超过2米。文字记录和对前殖民官员的访谈显示，来自艾伯特湖的尼罗尖吻鲈是被蓄意（但秘密）放入维多利亚湖的。联合国粮农组织的资料指出，作为试验引入基奥加湖后，那里一些鱼类数量下降，另一些则完全消失；如今它占据了维多利亚湖商业和生物生产力最高的浅水近岸区。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Nile perch（Pringle, Encyclopedia of Biological Invasions，普林斯顿大学）",
+        "https://pringle.princeton.edu/wp-content/uploads/sites/798/2020/10/2011_Pringle-Encyclopedia-Invasive-Spp.pdf",
+        "大学"
+      ],
+      [
+        "Nile perch in Lake Kyoga and Lake Victoria（联合国粮农组织）",
+        "https://www.fao.org/4/ad864e/AD864E03.htm",
+        "政府机构"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4827",
+    "aid": "AMP-149",
+    "sys": "繁殖",
+    "f": "妈妈当“出租车”",
+    "d": "野外观察表明，大理石铲鼻蛙的雌蛙会把后代运到水里：她把两条后腿粘在一起，增加表面积，让蝌蚪在途中附着。",
+    "h": "粘合的后腿",
+    "m": "干燥的陆地",
+    "w": "会背孩子的妈妈",
+    "src": [
+      [
+        "Mom's Taxi – Maternal Care in Shovel-Nosed Frogs（African Zoology 2020）",
+        "https://ajol.info/index.php/az/article/view/196303",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4828",
+    "aid": "AMP-149",
+    "sys": "运动",
+    "f": "头朝前挖洞",
+    "d": "铲鼻蛙与几乎所有其他蛙类不同，是头先钻进土里挖洞的，这得益于它们高度骨化的头骨。它们鼻端尖硬，前肢短而粗壮，主要穴居，专吃蚂蚁和螨。",
+    "h": "骨化的头骨和尖鼻",
+    "m": "土壤",
+    "w": "会钻地的蛙",
+    "src": [
+      [
+        "Hemisotidae（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Hemisotidae/",
+        "大学"
+      ],
+      [
+        "Hemisotidae（AmphibiaWeb）",
+        "https://amphibiaweb.org/lists/Hemisotidae.shtml",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4829",
+    "aid": "AMP-149",
+    "sys": "生存",
+    "f": "雨季才出来",
+    "d": "据 Encyclopedia.com 介绍，铲鼻蛙生活在砂质土壤的开阔和疏林稀树草原，下雨后出来在地面觅食，也会像鼹鼠一样挖隧道捕食地下的猎物；它们吃夜出的白蚁。繁殖从雨季第一场雨开始，蝌蚪生活在泥底的深临时水池中。",
+    "h": "资料不详",
+    "m": "干季",
+    "w": "资料不详",
+    "src": [
+      [
+        "Shovel-Nosed Frogs (Hemisotidae)（Encyclopedia.com）",
+        "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/shovel-nosed-frogs-hemisotidae",
+        "媒体"
+      ],
+      [
+        "Hemisotidae（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Hemisotidae/",
+        "大学"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4830",
+    "aid": "AMP-149",
+    "sys": "繁殖",
+    "f": "被反复引用的老故事",
+    "d": "关于无尾类亲代照料的文献经常提到铲鼻蛙，而这些说法大多来自已故博物学家 Vincent Wager 的记述。一篇论文专门分析了人们对铲鼻蛙雌蛙与蝌蚪互动究竟知道多少、哪些只是被转述的说法。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Parental care in Hemisus: what is actually known（African Zoology）",
+        "https://ajol.info/index.php/az/article/view/154566/144146",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4831",
+    "aid": "INS-151",
+    "sys": "生存",
+    "f": "在60°C的沙面上觅食",
+    "d": "粗壮疾行蚁是一种嗜热的沙漠蚂蚁。它们的招募行为在觅食蚁整个白天的活动期都会发生，甚至在地表温度超过60°C时也是如此。",
+    "h": "资料不详",
+    "m": "酷热地表",
+    "w": "资料不详",
+    "src": [
+      [
+        "Group recruitment in a thermophilic desert ant, Ocymyrmex robustior（J. Comp. Physiol. A 2013）",
+        "https://doc.rero.ch/record/312736/files/359_2013_Article_830.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4832",
+    "aid": "INS-151",
+    "sys": "沟通",
+    "f": "一只搬不动就叫帮手",
+    "d": "研究发现，粗壮疾行蚁主要采用单独觅食的方式，但遇到单只无法处理的食物时，会定期进行群体招募。研究者认为这是一种“基础”但常见的化学招募。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Group recruitment in a thermophilic desert ant, Ocymyrmex robustior（J. Comp. Physiol. A 2013）",
+        "https://doc.rero.ch/record/312736/files/359_2013_Article_830.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4833",
+    "aid": "INS-151",
+    "sys": "运动",
+    "f": "高速奔向招募点",
+    "d": "被招募的粗壮疾行蚁会高速奔向招募地点。研究者认为，这种行为为研究化学信号定向与路径整合等视觉导航之间的相互作用提供了很有前景的实验范式。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Group recruitment in a thermophilic desert ant, Ocymyrmex robustior（J. Comp. Physiol. A 2013）",
+        "https://doc.rero.ch/record/312736/files/359_2013_Article_830.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4834",
+    "aid": "INS-151",
+    "sys": "繁殖",
+    "f": "没有翅膀的蚁后",
+    "d": "据 AntWiki 介绍，粗壮疾行蚁的蚁后是无翅的“工蚁型蚁后”；早年一系列纳米布沙漠蚂蚁研究中所称的 Ocymyrmex barbiger 实际上就是本种，因为当时它被误作前者的次异名。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Ocymyrmex robustior（AntWiki）",
+        "https://antwiki.org/wiki/Ocymyrmex_robustior",
+        "媒体"
+      ]
+    ],
+    "st": "待核实",
+    "note": "目前仅有 AntWiki 来源。",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4835",
+    "aid": "CRU-019",
+    "sys": "生存",
+    "f": "南部非洲河里最大的无脊椎动物",
+    "d": "开普河蟹是南部非洲河流中天然存在的最大无脊椎动物，但人们对它在河流生态系统中的生态了解很少。对布法罗河上游的24小时观察显示，它在夜间活动。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Some aspects of the ecology of the freshwater crab Potamonautes perlatus（S. Afr. J. Aquat. Sci. 1992）",
+        "https://www.nisc.co.za/products/abstracts/6581/some-aspects-of-the-ecology-of-the-freshwater-crab-potamonautes-perlatus-milne-edwards-in-the-upper-reaches-of-the-buffalo-river-eastern-cape",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4836",
+    "aid": "CRU-019",
+    "sys": "防御",
+    "f": "大蟹不一定称王",
+    "d": "研究者检验了“大蟹支配小蟹、存在线性等级”的预测，发现只有部分群组中支配等级与最大螯或头胸甲宽度显著相关。西开普省埃尔斯特河中的密度为每平方米平均2.89到15.57只，而且全年的体型组成意外地保持不变。",
+    "h": "大螯",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Dominance and population structure of freshwater crabs（斯泰伦博斯大学）",
+        "https://scholar.sun.ac.za:443/handle/10019.1/9888",
+        "大学"
+      ],
+      [
+        "Dominance and population structure of freshwater crabs（S. Afr. J. Zool. 1998）",
+        "https://ajol.info/index.php/az/article/view/154720/144303",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4837",
+    "aid": "CRU-019",
+    "sys": "遗传",
+    "f": "一个名字下的隐存种",
+    "d": "开普河蟹广泛分布于西开普省的溪流和河流，形态变异很大。在奥勒芬兹河水系的遗传研究发现了一个新的隐存种，研究者随后用同工酶电泳分析了伯格河水系125千米范围内6个种群的遗传结构。",
+    "h": "资料不详",
+    "m": "资料不详",
+    "w": "资料不详",
+    "src": [
+      [
+        "Allozyme variation amongst populations of Potamonautes perlatus（S. Afr. J. Zool. 1999）",
+        "https://core.ac.uk/download/478465499.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
+  },
+  {
+    "tid": "T-4838",
+    "aid": "CRU-019",
+    "sys": "生存",
+    "f": "水獭和獴的盘中餐",
+    "d": "对开普省奥勒芬兹河的研究发现，开普河蟹是同域分布的开普小爪水獭和沼泽獴的重要猎物，研究还讨论了两种捕食者觅食方式的差异。",
+    "h": "资料不详",
+    "m": "捕食者",
+    "w": "资料不详",
+    "src": [
+      [
+        "Crabs Potamonautes perlatus in the diet of otter and water mongoose（Z. Säugetierkunde 1994）",
+        "https://archive.org/download/biostor-183561/biostor-183561.pdf",
+        "论文"
+      ]
+    ],
+    "st": "已核实",
+    "note": "",
+    "upd": "2026-12-24"
   }
 ]

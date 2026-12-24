@@ -34198,5 +34198,229 @@
       ]
     ],
     "upd": "2026-12-24"
+  },
+  {
+    "aid": "MAM-291",
+    "cn": "柯氏犬羚",
+    "alias": "",
+    "en": "Kirk's dik-dik",
+    "sci": "Madoqua kirkii",
+    "cls": "哺乳纲",
+    "ord": "偶蹄目",
+    "fam": "牛科",
+    "range": "东非（研究地点包括坦桑尼亚）",
+    "env": "灌丛",
+    "size": "矮小型羚羊",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Genetic and behavioural evidence of monogamy in a mammal, Kirk's dik-dik（Proc. R. Soc. B 1997）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1688408"
+      ],
+      [
+        "Assessment of permanence and stability in the territories of Kirk's dikdik in Tanzania（J. Trop. Ecol.）",
+        "https://www.cambridge.org/core/product/C9C579AD21D3DADBB1141ED7F456031D"
+      ]
+    ],
+    "upd": "2026-12-24"
+  },
+  {
+    "aid": "MAM-292",
+    "cn": "金臀象鼩",
+    "alias": "",
+    "en": "Golden-rumped sengi",
+    "sci": "Rhynchocyon chrysopygus",
+    "cls": "哺乳纲",
+    "ord": "象鼩目",
+    "fam": "象鼩科",
+    "range": "仅见于肯尼亚中部沿海的阿拉布科-索科克森林（约395平方千米）及少数零星林地",
+    "env": "森林",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "只吃无脊椎动物，主要是节肢动物",
+    "iucn": "濒危（EN）",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Habitat use of the endangered golden-rumped sengi（FAO AGRIS 2021）",
+        "https://agris.fao.org/search/es/records/65df47c50f3e94b9e5d6f8a9"
+      ],
+      [
+        "Rhynchocyon chrysopygus（Handbook of the Mammals of the World 卷8，Plazi）",
+        "https://treatment.plazi.org/GgServer/html/038C87A8FFA9AC07FFDD7D34FA8D3FB5"
+      ]
+    ],
+    "upd": "2026-12-24"
+  },
+  {
+    "aid": "AVE-151",
+    "cn": "红脸地犀鸟",
+    "alias": "",
+    "en": "Southern ground hornbill",
+    "sci": "Bucorvus leadbeateri",
+    "cls": "鸟纲",
+    "ord": "犀鸟目",
+    "fam": "地犀鸟科",
+    "range": "从肯尼亚南部到南非东开普省",
+    "env": "需要有大树的大片领地",
+    "size": "资料不详",
+    "life": "长寿",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Review of trial reintroductions of the long-lived, cooperative breeding Southern Ground-hornbill（Bird Conserv. Int. 2020）",
+        "https://www.cambridge.org/core/product/D61849E76AC7A928B6FB5993C42936A8/core-reader"
+      ],
+      [
+        "Southern Ground-Hornbill research（开普敦大学）",
+        "https://science.uct.ac.za/node/139721"
+      ]
+    ],
+    "upd": "2026-12-24"
+  },
+  {
+    "aid": "REP-151",
+    "cn": "杰克森变色龙",
+    "alias": "学名异名 Chamaeleo jacksonii",
+    "en": "Jackson's chameleon",
+    "sci": "Trioceros jacksonii",
+    "cls": "爬行纲",
+    "ord": "有鳞目",
+    "fam": "避役科",
+    "range": "原产肯尼亚和坦桑尼亚；1972年被引入夏威夷",
+    "env": "树栖",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Jackson's Chameleon（夏威夷入侵物种委员会，夏威夷州土地与自然资源部）",
+        "https://dlnr.hawaii.gov/hisc/info/species/jacksons-chameleon/"
+      ],
+      [
+        "Chamaeleo jacksonii（IUCN 入侵物种专家组 GISD）",
+        "https://www.iucngisd.org/gisd/species.php?sc=1575"
+      ]
+    ],
+    "upd": "2026-12-24"
+  },
+  {
+    "aid": "FIS-149",
+    "cn": "尼罗尖吻鲈",
+    "alias": "",
+    "en": "Nile perch",
+    "sci": "Lates niloticus",
+    "cls": "辐鳍鱼纲",
+    "ord": "鲈形目",
+    "fam": "尖吻鲈科",
+    "range": "非洲；1950年代被引入维多利亚湖",
+    "env": "湖泊",
+    "size": "体长可超过2米",
+    "life": "资料不详",
+    "diet": "捕食其他鱼类",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Nile perch（Pringle, Encyclopedia of Biological Invasions，普林斯顿大学）",
+        "https://pringle.princeton.edu/wp-content/uploads/sites/798/2020/10/2011_Pringle-Encyclopedia-Invasive-Spp.pdf"
+      ],
+      [
+        "Was Lates Late? A Null Model for the Nile Perch Boom in Lake Victoria（PLoS ONE 2013）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3800122"
+      ]
+    ],
+    "upd": "2026-12-24"
+  },
+  {
+    "aid": "AMP-149",
+    "cn": "大理石铲鼻蛙（暂译）",
+    "alias": "",
+    "en": "Marbled shovel-nosed frog",
+    "sci": "Hemisus marmoratus",
+    "cls": "两栖纲",
+    "ord": "无尾目",
+    "fam": "Hemisotidae（中文科名资料不详）",
+    "range": "撒哈拉以南非洲",
+    "env": "稀树草原和灌丛林，主要穴居",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "专吃蚂蚁和螨",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Mom's Taxi – Maternal Care in Shovel-Nosed Frogs（African Zoology 2020）",
+        "https://ajol.info/index.php/az/article/view/196303"
+      ],
+      [
+        "Hemisotidae（动物多样性网，密歇根大学）",
+        "https://animaldiversity.org/accounts/Hemisotidae/"
+      ]
+    ],
+    "upd": "2026-12-24"
+  },
+  {
+    "aid": "INS-151",
+    "cn": "粗壮疾行蚁（暂译）",
+    "alias": "",
+    "en": "Namib desert ant",
+    "sci": "Ocymyrmex robustior",
+    "cls": "昆虫纲",
+    "ord": "膜翅目",
+    "fam": "蚁科",
+    "range": "纳米布沙漠",
+    "env": "炎热的沙漠地表",
+    "size": "资料不详",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Group recruitment in a thermophilic desert ant, Ocymyrmex robustior（J. Comp. Physiol. A 2013）",
+        "https://doc.rero.ch/record/312736/files/359_2013_Article_830.pdf"
+      ],
+      [
+        "Ocymyrmex robustior（AntWiki）",
+        "https://antwiki.org/wiki/Ocymyrmex_robustior"
+      ]
+    ],
+    "upd": "2026-12-24"
+  },
+  {
+    "aid": "CRU-019",
+    "cn": "开普河蟹（暂译）",
+    "alias": "",
+    "en": "Cape river crab",
+    "sci": "Potamonautes perlatus",
+    "cls": "软甲纲",
+    "ord": "十足目",
+    "fam": "Potamonautidae（中文科名资料不详）",
+    "range": "南非，主要在开普省",
+    "env": "河流与溪流",
+    "size": "南部非洲河流中天然存在的最大无脊椎动物",
+    "life": "资料不详",
+    "diet": "资料不详",
+    "iucn": "资料不详",
+    "cn_protect": "非中国原生物种",
+    "src": [
+      [
+        "Some aspects of the ecology of the freshwater crab Potamonautes perlatus（S. Afr. J. Aquat. Sci. 1992）",
+        "https://www.nisc.co.za/products/abstracts/6581/some-aspects-of-the-ecology-of-the-freshwater-crab-potamonautes-perlatus-milne-edwards-in-the-upper-reaches-of-the-buffalo-river-eastern-cape"
+      ],
+      [
+        "Dominance and population structure of freshwater crabs（斯泰伦博斯大学）",
+        "https://scholar.sun.ac.za:443/handle/10019.1/9888"
+      ]
+    ],
+    "upd": "2026-12-24"
   }
 ]
